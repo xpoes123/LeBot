@@ -262,7 +262,7 @@ if __name__ == "__main__":
 
     per_set = {}
     for name in args.sets.split(","):
-        facts = os.path.expanduser(f"~/code/scibowl-org/stats/{name}/facts")
+        facts = os.path.expanduser(f"~/code/scibowl/scibowl-org/stats/{name}/facts")
         qs = data.load_sa_questions(facts)
         cache = build(qs, args.limit, args.stride)
         for key, q in qs.items():   # backfill stem words for entries cached before they were stored

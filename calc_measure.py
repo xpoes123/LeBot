@@ -23,7 +23,7 @@ CACHE = os.path.join(os.path.dirname(__file__), ".cache_calc.json")
 
 
 def calc_questions(name):
-    qs = data.load_sa_questions(os.path.expanduser(f"~/code/scibowl-org/stats/{name}/facts"))
+    qs = data.load_sa_questions(os.path.expanduser(f"~/code/scibowl/scibowl-org/stats/{name}/facts"))
     return {k: q for k, q in qs.items() if re.search(r"\d", q["stem"]) and re.match(r"^\s*[-−]?[\d.,/ ]+", q["gold"])
             and q["category"] in ("MATH", "PHYSICS", "CHEMISTRY", "EARTH_SPACE", "ENERGY")}
 
@@ -65,7 +65,7 @@ if __name__ == "__main__":
     judged = {}
     for name in sys.argv[1:]:
         qs = calc_questions(name)
-        bz = data.load_buzzes(os.path.expanduser(f"~/code/scibowl-org/stats/{name}/facts"))
+        bz = data.load_buzzes(os.path.expanduser(f"~/code/scibowl/scibowl-org/stats/{name}/facts"))
         todo = [(k, q) for k, q in qs.items() if "|".join(k) not in cache]
         for i, (k, q) in enumerate(todo):
             cache["|".join(k)] = run(k, q)

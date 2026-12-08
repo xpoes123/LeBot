@@ -12,7 +12,7 @@ import data
 import run
 
 facts = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser(
-    "~/code/scibowl-org/stats/dasoni-2/facts")
+    "~/code/scibowl/scibowl-org/stats/dasoni-2/facts")
 n = int(sys.argv[2]) if len(sys.argv) > 2 else 3
 stride = int(sys.argv[3]) if len(sys.argv) > 3 else 2
 S = int(sys.argv[4]) if len(sys.argv) > 4 else 1

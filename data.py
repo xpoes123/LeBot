@@ -132,7 +132,7 @@ def load_buzzes(facts_dir):
 if __name__ == "__main__":
     # smoke test against the real Stanford facts
     fd = os.path.expanduser(
-        "~/code/scibowl-org/stats/stanford-science-bowl/facts"
+        "~/code/scibowl/scibowl-org/stats/stanford-science-bowl/facts"
     )
     qs = load_questions(fd)
     bz = load_buzzes(fd)

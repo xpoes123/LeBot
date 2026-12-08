@@ -466,7 +466,7 @@ def demo():
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--facts", default=os.path.expanduser(
-        "~/code/scibowl-org/stats/stanford-science-bowl/facts"))
+        "~/code/scibowl/scibowl-org/stats/stanford-science-bowl/facts"))
     p.add_argument("--limit", type=int, default=0, help="0 = all")
     p.add_argument("--n", type=int, default=5, help="self-consistency samples")
     p.add_argument("--dry", action="store_true", help="scoring self-check only")

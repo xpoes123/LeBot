@@ -60,7 +60,7 @@ def load(judge):
     cache = json.load(open(measure.CACHE))
     out = {}
     for name in SETS:
-        facts = os.path.expanduser(f"~/code/scibowl-org/stats/{name}/facts")
+        facts = os.path.expanduser(f"~/code/scibowl/scibowl-org/stats/{name}/facts")
         qs, bz = data.load_sa_questions(facts), data.load_buzzes(facts)
         out[name] = []
         for key in qs:
