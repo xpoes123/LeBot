@@ -1,19 +1,22 @@
 # LeBot status
 
 ## Now
-- VOD benchmark (`vod_bench.py`): real match audio through the bot, raced against the players' real buzzers.
-- 2019 Nevada final, tossups only, LeBot vs both teams: 52-28 before the unit cue, 52-36 after. Q6 and Q10 flip between
-  runs on their own, so single runs are noisy: compare per question, or average several.
-- Unit cue (`answerer.unit_cue`): at "..., in watts," solve silently, buzz on an agreed answer. 23/25 on past tossups.
-- The unit cue and the end-of-question fix are on `vod-bench`, not deployed. A test copy runs on the VPS as
-  `lebot-staging` (localhost:7899, /opt/lebot-staging); remove it after deploying.
+- **Anthropic credit is empty (2026-12-24, used up by benchmark runs). Live LeBot returns 500s; Sage shares the key.**
+- Six Nevada finals labelled with real buzzer times (`vods/`, 114 tossups). `vod_cuts.py` tests buzz rules with no API
+  credit: transcript timing (`vod_bench.py --ears`) + answers via `claude -p`.
+- LeBot loses on speed, not knowledge: of 31 tossups a human won first, it knew 26. The last word arrives 0.5 s after it is
+  spoken, but it buzzes 1.4 s (SA) / 2.2 s (MC) after the end. Humans: median 0.1 s BEFORE the end.
+- Opus's own odds are honest: >= 80% was right 93% of the time, on tuning and unseen matches alike.
+- Simulated margin per match, all six: today +7.3; 80% odds + Y rule + known end +12.7; if the end were spotted 1 s sooner
+  +17 to +21. The locked-in rule (80%, no Y rule) LOST on the unseen matches (-5.3 vs +1.3 today). The +12.7 rule was
+  picked after seeing all six, so it needs new matches to confirm.
+- Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. EV gate with an opponent-pace curve: Nevada waits for the end, so gambling seconds early loses points (Q5, Q6, Q10).
-   Jev said 95% on Q5's coin flip: recalibrate it on clues that fit two answers.
-2. Work out the answer from the stem before the choices (Q3, Q4), then match choices as they are read.
-3. Lists and vectors: buzz before the last item and take it in the overread (Q7, Q9).
-4. More Nevada matches (2017, 2018, 2020), then LADWP, then nationals.
+1. Spot the end sooner: pause detection on the raw audio (not Deepgram's), plus "?" / choice Z started.
+2. Guesser returns answer + own odds in one call; buzz at >= 80%. Replaces Jev's judgement of the guess.
+3. Keep the Y rule for fast opponents; drop it for slow ones (EV by opponent pace).
+4. Confirm on LADWP matches, then nationals.
 
 ## Parked
 - The Anthropic key in the local `.env` is dead (401); the benchmark uses the VPS server instead.

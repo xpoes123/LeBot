@@ -112,6 +112,7 @@ def grade(v):
     print(v, "graded", len(todo))
 
 
+EARS = {}      # question -> its transcript, filled in by play()
 DELAY = 1.0    # words heard -> answer and odds back
 
 
@@ -131,15 +132,42 @@ def rule(T, mc_y=False):
     return pick
 
 
+def known_end(q, x):
+    """First moment the words themselves say the question is over: choice Z has started, or a closing "?" (10+ words)."""
+    for m in x["heard"]:
+        if x["buzz"] and m[0] >= x["buzz"]["t"]:
+            return None
+        if (choice_at(m[1], 3) is not None) if q["mc"] else (len(m[1].split()) >= 10 and m[1].rstrip().endswith("?")):
+            return m[0]
+    return None
+
+
+def known_end_rule(base, ears, floor):
+    """base, but buzz at the known end instead of waiting for silence, if the latest odds are at least `floor` (a "?"
+    can land on a mid-question pause). Counted right only if the answer at that point, or for a true end the final one, is."""
+    def pick(q, cs):
+        t, ok = base(q, cs)
+        k = known_end(q, ears[id(q)])
+        if k is None or (t is not None and t <= k):
+            return t, ok
+        past = [c for c in cs[:4] if c and c["t"] <= k + 0.05]
+        if not past or past[-1]["p"] < floor:
+            return t, ok
+        over = q["end"] and k >= q["end"] - q["start"] - 0.3
+        return k, (cs[4]["ok"] if over else past[-1]["ok"])
+    return pick
+
+
 def play(vids, pick):
     from vod_bench import outcome
     out = []
     for v in vids:
-        qs, _ = data(v)
+        qs, ears = data(v)
         R = json.load(open(HERE / f"vods/{v}.cuts.json"))
         b = h = won = early = 0
         for q in qs:
             cs = R[str(q["n"])]
+            EARS[id(q)] = ears[str(q["n"])]["first"]
             t, ok = pick(q, cs)
             syn = {"first": {"buzz": {"t": t} if t else None, "ok": ok}}
             if q.get("reread"):
@@ -159,6 +187,9 @@ def sim(vids):
         rules[f"own odds >= {T:.0%}"] = rule(T)
         rules[f"own odds >= {T:.0%} + Y rule"] = rule(T, True)
     rules["80% + end spotted 1 s sooner"] = lambda q, cs: (lambda t, ok: (t - 1 if t and t == cs[4]["t"] else t, ok))(*rule(.8)(q, cs))
+    for n, b in (("today", rule(None, True)), ("80%", rule(.8)), ("80% + Y", rule(.8, True))):
+        for fl in (0, .5, .7):
+            rules[f"{n}, known end, floor {fl:.0%}"] = known_end_rule(b, EARS, fl)
     print(f"{'rule':<30}" + "".join(f"{v[:6]:>9}" for v in vids) + "  margin  won  wrong early")
     for n, p in rules.items():
         o = play(vids, p)

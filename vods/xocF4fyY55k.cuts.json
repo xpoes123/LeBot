@@ -1,0 +1,726 @@
+{
+ "1": [
+  {
+   "t": 10.94,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is",
+   "a": "umbra",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 11.94,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing",
+   "a": "in the umbra",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 12.94,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region",
+   "a": "umbra",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 13.94,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region of the moon's",
+   "a": "umbra",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region of the moon's shadow?",
+   "a": "umbra",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 12.35,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One, nucleophile two,",
+   "a": "nucleophile and amphoteric/amphiprotic (and base)",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 13.35,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One, nucleophile, two, Lewis base,",
+   "a": "all three (1, 2, 3)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 14.35,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base,",
+   "a": "all three (nucleophile, Lewis base, Brønsted base)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 15.35,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base, Three,",
+   "a": "all three (nucleophile, Lewis base, Brønsted base)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 17.54,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base, Three, acid.",
+   "a": "nucleophile, Lewis base, and Brønsted acid (all three)",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 21.02,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, one hundred",
+   "a": "Y (closest to ~900)",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 23.61,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, one thousand one",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 25.31,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, 1,100 Y, eleven",
+   "a": "X",
+   "p": 0.72,
+   "ok": true
+  },
+  null,
+  {
+   "t": 27.51,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, 1,100, y, 11,000.",
+   "a": "Z (nearest, ~11000 too low; likely Z)",
+   "p": 0.45,
+   "ok": false
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 9.42,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy.",
+   "a": "Y or Z (work/heat)",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 11.06,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy",
+   "a": "X (enthalpy is a state function — path function is heat/work; answer likely Z)",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 13.12,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy Y, entropy.",
+   "a": "none; but path function = Y (none of these are)... heat/work are path; of listed all are state functions",
+   "p": 0.3,
+   "ok": false
+  },
+  null,
+  {
+   "t": 14.64,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy Y, entropy.",
+   "a": "X enthalpy? No—path function is work/heat; of listed, none truly, but Y entropy is state... path function = none standard; answer likely a later choice Z (work)",
+   "p": 0.4,
+   "ok": false
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 9.98,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs: One,",
+   "a": "Reptilia, Aves, Mammalia",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 10.98,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia",
+   "a": "1, 2, 3 (Reptilia, Aves, Mammalia)",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 11.98,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two,",
+   "a": "reptilia, aves, mammalia (1,2,3)",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 12.98,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two, avies",
+   "a": "1, 2, 3 (all three)",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 15.61,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two, aves three, mammalia.",
+   "a": "1, 2, and 3 (all)",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  {
+   "t": 11.99,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, five point",
+   "a": "Z (highest)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 13.93,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, seven",
+   "a": "X (7)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 15.8,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, eight point",
+   "a": "X (7.1)... core ~10-13; closest listed is higher",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 17.53,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9, Z, twelve",
+   "a": "Z",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 20.74,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9, Z, 12.8",
+   "a": "Z 12.8",
+   "p": 0.72,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 16.25,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has six hundred",
+   "a": "50 turns",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 17.25,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns,",
+   "a": "50 turns",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 18.25,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required",
+   "a": "50 turns",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 19.25,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required on the secondary",
+   "a": "50 turns",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 20.5,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required on the secondary winding?",
+   "a": "50 turns",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 8.07,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.94,
+   "ok": true
+  },
+  {
+   "t": 9.07,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 10.07,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases to",
+   "a": "CRISPR",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 11.07,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases to target sites for",
+   "a": "CRISPR",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 13.63,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases to target sites for gene editing.",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "9": [
+  {
+   "t": 4.17,
+   "heard": "Math is your category, it's a short answer question. What is the largest",
+   "a": "(need more)",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor",
+   "a": "largest prime factor",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 6.17,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 7.17,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of one hundred and",
+   "a": "depends on number; likely 101",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 8.21,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of 165?",
+   "a": "11",
+   "p": 0.98,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  {
+   "t": 17.01,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst.",
+   "a": "X (solvent)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 18.12,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent",
+   "a": "X (solvent)",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 19.41,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant",
+   "a": "X (solvent)",
+   "p": 0.78,
+   "ok": true
+  },
+  {
+   "t": 21.1,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant Z, chaotropic agent",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 23.22,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant Z, chaotropic agent",
+   "a": "X solvent",
+   "p": 0.72,
+   "ok": true
+  },
+  null
+ ],
+ "11": [
+  {
+   "t": 25.01,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she",
+   "a": "X (racemic mixture)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 28.81,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture X, only certain",
+   "a": "W (racemic mixture)",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 32.2,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric",
+   "a": "W (racemic mixture)",
+   "p": 0.62,
+   "ok": true
+  },
+  {
+   "t": 36.4,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, only",
+   "a": "X",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 42.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, Only larger, more complex chiral molecules demonstrate optical rotation.",
+   "a": "W racemic mixture",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "12": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 13.03,
+   "heard": "Biology, the category, multiple choice. In the lac operon can be classified as what? W repressor X, inducer.",
+   "a": "Y inducer",
+   "p": 0.55,
+   "ok": false
+  },
+  null
+ ],
+ "13": [
+  {
+   "t": 10.51,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon.",
+   "a": "(need more)",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 11.51,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many",
+   "a": "number of diagonals from P",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 12.51,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals",
+   "a": "39",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 13.51,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals of the polygon",
+   "a": "39",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 16.0,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals of the polygon have point",
+   "a": "39",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 14.89,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 15.89,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands.",
+   "a": "metal-organic framework (MOF)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 16.89,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for",
+   "a": "metal-organic framework (MOF)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 17.89,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for this group of complexes",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 19.42,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for this group of complexes?",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 10.2,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band",
+   "a": "Y (band gap / forbidden gap)",
+   "p": 0.78,
+   "ok": false
+  },
+  {
+   "t": 11.63,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band",
+   "a": "Y (band gap / forbidden gap)",
+   "p": 0.85,
+   "ok": false
+  },
+  {
+   "t": 13.62,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction",
+   "a": "X (band gap)",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 15.32,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction band Z, ground",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 17.9,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction band Z, ground state.",
+   "a": "X band gap",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 5.5,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that",
+   "a": "terminal moraine",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 6.5,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farther",
+   "a": "terminal moraine",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 7.5,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farthest advance of",
+   "a": "terminal moraine",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 8.5,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farthest advance of glacial ice?",
+   "a": "terminal moraine",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 10.25,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farthest advance of glacial ice?",
+   "a": "terminal moraine",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "17": [
+  {
+   "t": 9.82,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium",
+   "a": "X",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 11.11,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesia",
+   "a": "X (magnesium)",
+   "p": 0.7,
+   "ok": false
+  },
+  {
+   "t": 12.62,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y, calcium",
+   "a": "Y (calcium)",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 13.62,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y, calcium Z, Strontium",
+   "a": "X",
+   "p": 0.93,
+   "ok": false
+  },
+  {
+   "t": 15.86,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y, calcium Z, strontium",
+   "a": "Y calcium",
+   "p": 0.7,
+   "ok": true
+  },
+  null
+ ],
+ "18": [
+  {
+   "t": 8.85,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus seven j",
+   "a": "(need the second vector)",
+   "p": 0.15,
+   "ok": false
+  },
+  {
+   "t": 9.85,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of four I minus seven j and",
+   "a": "dot product",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 10.85,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j and 5i",
+   "a": "20",
+   "p": 0.8,
+   "ok": false
+  },
+  {
+   "t": 11.85,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j and five I plus",
+   "a": "depends on second vector; likely 20 - 7j_coeff",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 13.84,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j and five I plus two j.",
+   "a": "6",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "19": [
+  {
+   "t": 7.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler,",
+   "a": "belts",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 8.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond",
+   "a": "belts",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 9.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to",
+   "a": "belts",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 10.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to atmospheric downwell",
+   "a": "belts",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 12.43,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to atmospheric downwelling.",
+   "a": "belts",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "20": [
+  {
+   "t": 13.58,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a",
+   "a": "electric flux",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 14.58,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a particular surface area.",
+   "a": "electric flux",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.58,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a particular surface area. What physical",
+   "a": "electric flux",
+   "p": 0.94,
+   "ok": true
+  },
+  {
+   "t": 16.58,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a particular surface area. What physical quantity is the",
+   "a": "electric flux",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 17.61,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a surface area. What physical quantity is the student determining?",
+   "a": "electric flux",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ]
+}

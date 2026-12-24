@@ -1,0 +1,544 @@
+{
+ "2": [
+  {
+   "t": 16.24,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 25.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 29.62,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 34.42,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z: In a plant",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 40.45,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 15.72,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium.",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 17.73,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen.",
+   "a": "W",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 19.01,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular",
+   "a": "W",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 21.0,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 23.25,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 9.6,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter.",
+   "a": "1/3",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 10.6,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One",
+   "a": "1/3",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 11.6,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth,",
+   "a": "1/3",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 12.6,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. Onesixteen, and onesixteen.",
+   "a": "1/3",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 14.87,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth.",
+   "a": "1/3",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 11.32,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal.",
+   "a": "Z",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane",
+   "a": "X",
+   "p": 0.9,
+   "ok": false
+  },
+  {
+   "t": 13.76,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.62,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 17.15,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+   "a": "Y",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  {
+   "t": 8.32,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it",
+   "a": "X",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 11.62,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre",
+   "a": "X",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 15.0,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the gulf. Y, it is among",
+   "a": "Y",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 18.51,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is sub",
+   "a": "Y",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 23.23,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature.",
+   "a": "Y",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 10.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the",
+   "a": "X",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 14.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which",
+   "a": "X",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 17.91,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are oxidized and which atoms are reduced. Y, balance",
+   "a": "Y",
+   "p": 0.5,
+   "ok": true
+  },
+  {
+   "t": 24.41,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each",
+   "a": "Y",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 30.63,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h.",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 10.1,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W, ATP",
+   "a": "X",
+   "p": 0.35,
+   "ok": false
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 31.76,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP.",
+   "a": "W",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  {
+   "t": 6.75,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus",
+   "a": "product of diagonals over 2",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 7.75,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals",
+   "a": "half the product of the diagonals",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 8.75,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths",
+   "a": "half the product of the diagonals",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 9.75,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six",
+   "a": "incomplete",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 11.91,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight.",
+   "a": "24",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "11": [
+  {
+   "t": 7.1,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons",
+   "a": "from high to low concentration (down their gradient, out of the matrix into intermembrane space pumped, flowing back through ATP synthase)",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 8.1,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water",
+   "a": "from the intermembrane space into the matrix",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 9.1,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer",
+   "a": "from anode to cathode",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 10.1,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane",
+   "a": "from anode to cathode",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?",
+   "a": "from anode to cathode",
+   "p": 0.78,
+   "ok": true
+  },
+  null
+ ],
+ "12": [
+  {
+   "t": 8.5,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is a",
+   "a": "X",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 11.9,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises",
+   "a": "X",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 17.92,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Y, it is",
+   "a": "Y",
+   "p": 0.45,
+   "ok": true
+  },
+  null,
+  {
+   "t": 27.63,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along",
+   "a": "Y",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "13": [
+  {
+   "t": 9.22,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both",
+   "a": "X",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 13.81,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 15.71,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral y, they are considered",
+   "a": "Y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 18.03,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are",
+   "a": "Z",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 21.91,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name.",
+   "a": "Z",
+   "p": 0.88,
+   "ok": false
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 12.82,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W: DNA.",
+   "a": "Y",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 14.32,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA.",
+   "a": "Y",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 15.32,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+   "a": "Y",
+   "p": 0.96,
+   "ok": true
+  },
+  null,
+  {
+   "t": 17.45,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+   "a": "Y",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 34.31,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight.",
+   "a": "Y",
+   "p": 0.35,
+   "ok": false
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 8.01,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of forty",
+   "a": "need more info",
+   "p": 0.15,
+   "ok": false
+  },
+  {
+   "t": 9.01,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second.",
+   "a": "need more of question",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 10.01,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this",
+   "a": "2pi/9 radians per second",
+   "p": 0.88,
+   "ok": false
+  },
+  {
+   "t": 11.01,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to",
+   "a": "2pi/9 radians per second",
+   "p": 0.8,
+   "ok": false
+  },
+  {
+   "t": 12.9,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions",
+   "a": "1/9 revolution per second",
+   "p": 0.85,
+   "ok": false
+  },
+  null
+ ],
+ "18": [
+  {
+   "t": 10.02,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene,",
+   "a": "Y",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 11.04,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene X, Paleozoic",
+   "a": "X",
+   "p": 0.92,
+   "ok": false
+  },
+  {
+   "t": 12.63,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene. X, Paleozoic. Y, Permian.",
+   "a": "Y",
+   "p": 0.82,
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+   "a": "Y",
+   "p": 0.82,
+   "ok": true
+  },
+  {
+   "t": 15.93,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+   "a": "Y",
+   "p": 0.55,
+   "ok": true
+  },
+  null
+ ],
+ "19": [
+  {
+   "t": 10.21,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure",
+   "a": "X",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 15.42,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure,",
+   "a": "X",
+   "p": 0.6,
+   "ok": true
+  },
+  null,
+  null,
+  {
+   "t": 20.13,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ]
+}
