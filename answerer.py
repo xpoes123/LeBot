@@ -15,7 +15,7 @@ import os
 import re
 import urllib.request
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import anthropic
 
@@ -360,6 +360,24 @@ def quick_compute(prefix, category, k=3, bet=False):
     return _vote_in_time([lambda: _quick_once(prefix, category, bet)] * k, budget=1.8) or "UNKNOWN"
 
 
+def quick_compute_agreed(prefix, category, k=3):
+    """Like quick_compute, betting on the likeliest ask, but None unless two solves agree: decides whether to buzz."""
+    votes, ex = [], ThreadPoolExecutor(max_workers=k)
+    try:
+        for f in as_completed([ex.submit(_quick_once, prefix, category, True) for _ in range(k)]):
+            try:
+                v = f.result()
+            except Exception:
+                continue
+            if v and v.upper() != "UNKNOWN":
+                if any(_norm_ans(v) == _norm_ans(x) for x in votes):
+                    return v
+                votes.append(v)
+        return None
+    finally:
+        ex.shutdown(wait=False)   # don't sit on a slow third vote
+
+
 def _vote_in_time(calls, budget):
     """Run the calls in parallel; return as soon as two answers agree, else at `budget` seconds the most common answer
     so far (the answer window is ~2 s — a slow third vote must not sink it). Waits past the budget only if nothing
@@ -428,6 +446,23 @@ def asked_yet(prefix):
     """Has the tossup asked something ("what is…") or pointed at its answer ("this element…")? Held out, balanced
     buzzes before that were right 43% of the time (topic guesses), after it 87%."""
     return bool(_ASKED.search(prefix))
+
+
+_UNIT = (r"(?:(?:kilo|centi|milli|nano|micro|mega)?(?:meter|gram|joule|watt|volt|newton|pascal|liter|hertz|second|mole|ohm|coulomb|tesla)s?"
+         r"|amperes?|amps?|kelvins?|degrees|minutes|hours|days|atmospheres?|calories|kilocalories|electron volts|molar|square units)")
+_CUE = re.compile(rf"\b(?:in(?: terms of)?|to the nearest(?: whole| tenth of an?| hundredth of an?)?) {_UNIT}(?: (?:per|squared|cubed) [a-z ]+?)?,", re.I)
+_NUM = re.compile(r"\d|\b(?:two|three|four|five|six|seven|eight|nine|ten|twelve|twenty|thirty|forty|fifty|sixty|hundred|thousand)\b", re.I)
+
+
+def unit_cue(prefix):
+    """The prefix up to a unit announced before the ask ("..., in watts, | how much power ..."), or None. Once the numbers
+    are given, the unit nearly fixes what can be asked: on 35 past tossups cut right there, with >= 2 numbers already
+    heard, the solve was right 23 of the 25 times it gave an answer, a median 4 s before the question ended."""
+    found = None
+    for m in _CUE.finditer(prefix):
+        if len(_NUM.findall(re.sub(r"(?i)^.*?short answer( question)?", "", prefix[:m.start()]))) >= 2:
+            found = m
+    return prefix[:found.end()] if found else None
 
 
 def anticipate_fast_confirm(prefix, category, n=3, force=False, haiku=True):

@@ -8,6 +8,7 @@ import hmac
 import json
 import os
 import re
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -58,6 +59,9 @@ def _p_buzz(feats, prefix, category, traj):
 
 BUZZ_T = 0.75  # raised from 0.70 — old threshold was tuned on Haiku-primary data
 _EX = ThreadPoolExecutor(max_workers=16)   # fast-path guesses that a stale-guess buzz may return ahead of
+
+
+_EX_CUE = ThreadPoolExecutor(max_workers=4)   # silent solves at a unit cue; apart so they never queue behind guesses
 
 
 def _norm(s):
@@ -307,6 +311,14 @@ def analyze(req: AnalyzeReq):
                                                bet=req.mode == "full" and not answerer.asked_yet(req.prefix))
                 return {"guess": guess, "reasoning": "", "mode": "quick-compute", "agrees": None, "p_jev": None,
                         "p_gate": None, "gate_T": None, "gate_buzz": False}
+            # preset: a unit announced before the ask. Solve silently (one shared solve per cue, however many words tick
+            # past meanwhile) and buzz only with an agreed answer in hand.
+            cue = answerer.unit_cue(req.prefix) if req.mode != "confident" else None
+            if cue:
+                guess = _cue_solve(cue, req.category)
+                if guess:
+                    return {"guess": guess, "reasoning": "", "mode": "calc-cue", "agrees": None, "p_jev": ready,
+                            "p_calc": round(p_calc, 2), "p_gate": CUE_P, "gate_T": None, "gate_buzz": True}
             t = CALC_T.get(req.mode, 1.01)
             fire = ready is not None and ready >= t
             if req.mode == "full" and not fire and setup is not None and setup >= SETUP_T:
@@ -362,6 +374,25 @@ SETUP_T = 0.3            # full send: buzz once the calc setup is complete, befo
 # mid-sentence pause ("... minus 33 squared" was still coming) -> 1849. Held out, readiness fires late anyway (springs:
 # word 44/46), so this costs ~nothing; full send keeps the gamble (readiness >= 0.5, setup-complete MLE bets).
 CALC_T = {"full": 0.5, "balanced": 1.01, "confident": 1.01}
+CUE_P = 0.92    # how often an answer solved at the unit cue is right (answerer.unit_cue)
+_cue_jobs, _cue_lock = {}, threading.Lock()
+
+
+def _cue_solve(cue, category):
+    """2-of-3 agreed answer for the question cut at its unit cue, else None."""
+    k = _norm(cue)
+    with _cue_lock:
+        if k not in _cue_jobs:
+            if len(_cue_jobs) > 200:
+                _cue_jobs.clear()
+            _cue_jobs[k] = _EX_CUE.submit(answerer.quick_compute_agreed, cue, category)
+        job = _cue_jobs[k]
+    try:
+        return job.result(timeout=4)
+    except Exception:
+        return None
+
+
 PRE_ASK_T = 0.95   # before the question asks anything, only near-certain buzzes (balanced/confident)
 
 
