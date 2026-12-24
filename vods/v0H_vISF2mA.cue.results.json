@@ -1,0 +1,6280 @@
+{
+ "1": {
+  "first": {
+   "buzz": {
+    "t": 18.91,
+    "word": 53,
+    "kind": "calc-cue",
+    "guess": "36",
+    "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the",
+    "answered": 18.91
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.26,
+     "ms": 1002,
+     "n": 3,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.42,
+     "ms": 1100,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.28,
+     "ms": 1003,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.21,
+     "ms": 924,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.4,
+     "ms": 89,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 6.33,
+     "ms": 69,
+     "n": 18,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 7.34,
+     "ms": 64,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 8.36,
+     "ms": 87,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 9.4,
+     "ms": 122,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 10.39,
+     "ms": 101,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 11.38,
+     "ms": 91,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 12.11,
+     "ms": 127,
+     "n": 32,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 12.56,
+     "ms": 177,
+     "n": 34,
+     "guess": "UNKNOWN",
+     "p": 0.03,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 13.51,
+     "ms": 131,
+     "n": 37,
+     "guess": "UNKNOWN",
+     "p": 0.02,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 14.52,
+     "ms": 122,
+     "n": 41,
+     "guess": "UNKNOWN",
+     "p": 0.02,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 14.87,
+     "ms": 89,
+     "n": 42,
+     "guess": "UNKNOWN",
+     "p": 0.07,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 15.91,
+     "ms": 125,
+     "n": 46,
+     "guess": "UNKNOWN",
+     "p": 0.13,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 16.51,
+     "ms": 91,
+     "n": 47,
+     "guess": "UNKNOWN",
+     "p": 0.16,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 18.91,
+     "ms": 518,
+     "n": 53,
+     "guess": "36",
+     "p": 0.92,
+     "T": null,
+     "mode": "calc-cue",
+     "stale": false
+    },
+    {
+     "t": 18.91,
+     "ms": 1519,
+     "n": 48,
+     "guess": "36",
+     "p": 0.92,
+     "T": null,
+     "mode": "calc-cue",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.26,
+     "The category is",
+     false
+    ],
+    [
+     2.32,
+     "The category is chemistry, and this is a",
+     false
+    ],
+    [
+     3.27,
+     "The category is chemistry, and this is a short answer question.",
+     false
+    ],
+    [
+     4.29,
+     "The category is chemistry, and this is a short answer question. A gas tank",
+     false
+    ],
+    [
+     5.28,
+     "The category is chemistry, and this is a short answer question.",
+     false
+    ],
+    [
+     5.31,
+     "The category is chemistry, and this is a short answer question. A gas tank contains eighty two",
+     false
+    ],
+    [
+     6.26,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of",
+     false
+    ],
+    [
+     7.27,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two",
+     false
+    ],
+    [
+     8.27,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two point seven",
+     false
+    ],
+    [
+     8.28,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at",
+     false
+    ],
+    [
+     8.28,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two point seven",
+     false
+    ],
+    [
+     9.28,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure.",
+     false
+    ],
+    [
+     10.29,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature",
+     false
+    ],
+    [
+     11.29,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank",
+     false
+    ],
+    [
+     11.99,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is",
+     false
+    ],
+    [
+     12.38,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees",
+     false
+    ],
+    [
+     13.38,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the",
+     false
+    ],
+    [
+     14.4,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with",
+     false
+    ],
+    [
+     14.78,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium,",
+     false
+    ],
+    [
+     15.79,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest",
+     false
+    ],
+    [
+     16.41,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium,",
+     false
+    ],
+    [
+     16.42,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole",
+     false
+    ],
+    [
+     17.39,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram,",
+     false
+    ],
+    [
+     18.39,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the",
+     false
+    ],
+    [
+     19.41,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     true
+    ],
+    [
+     20.37,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     false
+    ],
+    [
+     21.4,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     false
+    ],
+    [
+     22.41,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     false
+    ],
+    [
+     23.36,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     false
+    ]
+   ],
+   "cat": "CHEMISTRY",
+   "ok": true
+  }
+ },
+ "2": {
+  "first": {
+   "buzz": {
+    "t": 11.71,
+    "word": 28,
+    "kind": "calc-cue",
+    "guess": "54",
+    "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+    "answered": 11.71
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 3.42,
+     "ms": 1099,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.72,
+     "ms": 184,
+     "n": 7,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 4.6,
+     "ms": 89,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 5.43,
+     "ms": 103,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 6.41,
+     "ms": 102,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.22,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 7.41,
+     "ms": 91,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.07,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 8.48,
+     "ms": 137,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.19,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 9.44,
+     "ms": 107,
+     "n": 22,
+     "guess": "UNKNOWN",
+     "p": 0.09,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 11.71,
+     "ms": 332,
+     "n": 28,
+     "guess": "54",
+     "p": 0.92,
+     "T": null,
+     "mode": "calc-cue",
+     "stale": false
+    },
+    {
+     "t": 11.71,
+     "ms": 1384,
+     "n": 25,
+     "guess": "54",
+     "p": 0.92,
+     "T": null,
+     "mode": "calc-cue",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.32,
+     "Category physics,",
+     false
+    ],
+    [
+     2.32,
+     "Category physics short answer question.",
+     false
+    ],
+    [
+     2.51,
+     "Category physics short answer question.",
+     false
+    ],
+    [
+     3.53,
+     "Category physics short answer question. Two resistors",
+     false
+    ],
+    [
+     4.51,
+     "Category physics short answer question. Two resistors of 12 ohm",
+     false
+    ],
+    [
+     5.33,
+     "Category physics short answer question. Two, resist",
+     false
+    ],
+    [
+     5.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected",
+     false
+    ],
+    [
+     6.31,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel",
+     false
+    ],
+    [
+     7.32,
+     "Category physics short answer question. Two, resist resistors of 12 ohms each are connected in parallel to a three",
+     false
+    ],
+    [
+     8.34,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source.",
+     false
+    ],
+    [
+     8.36,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel",
+     false
+    ],
+    [
+     8.36,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source.",
+     false
+    ],
+    [
+     9.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In",
+     false
+    ],
+    [
+     10.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much",
+     false
+    ],
+    [
+     11.38,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+     false
+    ],
+    [
+     11.42,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts,",
+     false
+    ],
+    [
+     11.48,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+     false
+    ],
+    [
+     12.42,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     false
+    ],
+    [
+     13.12,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     true
+    ],
+    [
+     14.11,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     false
+    ],
+    [
+     15.11,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     false
+    ],
+    [
+     16.11,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     false
+    ]
+   ],
+   "cat": "PHYSICS",
+   "ok": true
+  }
+ },
+ "3": {
+  "first": {
+   "buzz": {
+    "t": 16.3,
+    "word": 37,
+    "kind": "mc-past-y",
+    "guess": "X",
+    "heard": "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, one hundred",
+    "answered": 17.68
+   },
+   "answers": [
+    {
+     "t": 17.54,
+     "guess": "X",
+     "how": "live text"
+    },
+    {
+     "t": 17.68,
+     "guess": "X",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.54,
+     "ms": 1233,
+     "n": 3,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.42,
+     "ms": 1099,
+     "n": 7,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.28,
+     "ms": 950,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.05,
+     "ms": 747,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.05,
+     "ms": 731,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.58,
+     "ms": 983,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.41,
+     "ms": 810,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.51,
+     "ms": 1196,
+     "n": 24,
+     "guess": "About 1.3%",
+     "p": 0.56,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.32,
+     "ms": 999,
+     "n": 28,
+     "guess": "About 1.3%",
+     "p": 0.63,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.21,
+     "ms": 896,
+     "n": 30,
+     "guess": "About 1.3%",
+     "p": 0.64,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.38,
+     "ms": 1287,
+     "n": 31,
+     "guess": "W",
+     "p": 0.03,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.81,
+     "ms": 700,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 16.04,
+     "ms": 741,
+     "n": 34,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.31,
+     "Category, Earth and",
+     false
+    ],
+    [
+     2.32,
+     "Category, Earth and space. It's a multiple",
+     false
+    ],
+    [
+     3.33,
+     "Category, Earth and space. It's a multiple choice question.",
+     false
+    ],
+    [
+     4.3,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best",
+     false
+    ],
+    [
+     5.31,
+     "Category, Earth and space. It's a multiple choice question.",
+     false
+    ],
+    [
+     5.31,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass",
+     false
+    ],
+    [
+     5.62,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass,",
+     false
+    ],
+    [
+     6.6,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in",
+     false
+    ],
+    [
+     7.6,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a",
+     false
+    ],
+    [
+     8.32,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage",
+     false
+    ],
+    [
+     9.32,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of",
+     false
+    ],
+    [
+     10.32,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon.",
+     false
+    ],
+    [
+     10.42,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon.",
+     false
+    ],
+    [
+     11.1,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon. W",
+     false
+    ],
+    [
+     12.11,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon. W, zero point",
+     false
+    ],
+    [
+     13.12,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001.",
+     false
+    ],
+    [
+     13.3,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001.",
+     false
+    ],
+    [
+     14.21,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X,",
+     false
+    ],
+    [
+     15.3,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one",
+     false
+    ],
+    [
+     16.3,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, one hundred",
+     false
+    ],
+    [
+     17.89,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, one hundred.",
+     false
+    ],
+    [
+     18.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     true
+    ],
+    [
+     18.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     false
+    ],
+    [
+     19.89,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     false
+    ]
+   ],
+   "cat": "EARTH_SPACE",
+   "ok": true
+  },
+  "reread": {
+   "buzz": {
+    "t": 13.42,
+    "word": 30,
+    "kind": "end",
+    "guess": "X",
+    "heard": "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+    "answered": 14.99
+   },
+   "answers": [
+    {
+     "t": 14.99,
+     "guess": "X",
+     "how": "quick"
+    },
+    {
+     "t": 16.45,
+     "guess": "X",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.11,
+     "ms": 836,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.43,
+     "ms": 1131,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.24,
+     "ms": 959,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.21,
+     "ms": 902,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.26,
+     "ms": 942,
+     "n": 22,
+     "guess": "1.3%",
+     "p": 0.54,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.27,
+     "ms": 1069,
+     "n": 25,
+     "guess": "W",
+     "p": 0.01,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.28,
+     "ms": 1078,
+     "n": 28,
+     "guess": "W",
+     "p": 0.06,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.24,
+     "ms": 955,
+     "n": 29,
+     "guess": "W",
+     "p": 0.02,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.24,
+     "ms": 933,
+     "n": 30,
+     "guess": "X",
+     "p": 0.15,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.27,
+     "Choice. Which is the following",
+     false
+    ],
+    [
+     2.3,
+     "Choice. Which of the following best describes the mass",
+     false
+    ],
+    [
+     3.28,
+     "Choice. Which of the following best describes the massive series in terms of",
+     false
+    ],
+    [
+     4.31,
+     "Choice. Which of the following best describes the mass of series in terms of a percentage of the mass",
+     false
+    ],
+    [
+     5.32,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon",
+     false
+    ],
+    [
+     6.2,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w zero point",
+     false
+    ],
+    [
+     7.2,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w zero point zero zero one",
+     false
+    ],
+    [
+     7.61,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001,",
+     false
+    ],
+    [
+     8.62,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one",
+     false
+    ],
+    [
+     9.79,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001, x one, y one",
+     false
+    ],
+    [
+     10.23,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one",
+     false
+    ],
+    [
+     10.28,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y one hundred,",
+     false
+    ],
+    [
+     11.31,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     11.89,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     true
+    ],
+    [
+     12.93,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     13.87,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     14.89,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     15.87,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     16.89,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     16.9,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ],
+    [
+     17.88,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false
+    ]
+   ],
+   "cat": "EARTH_SPACE",
+   "ok": true
+  }
+ },
+ "4": {
+  "first": {
+   "buzz": {
+    "t": 17.81,
+    "word": 42,
+    "kind": "recall",
+    "guess": "W",
+    "heard": "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, It's true regardless of the truth value of A",
+    "answered": 17.81
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 3.44,
+     "ms": 1121,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.27,
+     "ms": 965,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.21,
+     "ms": 873,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.65,
+     "ms": 1044,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.67,
+     "ms": 763,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.68,
+     "ms": 762,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.43,
+     "ms": 802,
+     "n": 25,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.38,
+     "ms": 773,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.93,
+     "ms": 819,
+     "n": 29,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.9,
+     "ms": 989,
+     "n": 30,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.88,
+     "ms": 966,
+     "n": 31,
+     "guess": "The implication",
+     "p": 0.1,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.33,
+     "ms": 767,
+     "n": 32,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.56,
+     "ms": 956,
+     "n": 33,
+     "guess": "W",
+     "p": 0.1,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.85,
+     "ms": 639,
+     "n": 36,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.45,
+     "ms": 714,
+     "n": 38,
+     "guess": "W",
+     "p": 0.45,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.81,
+     "ms": 105,
+     "n": 42,
+     "guess": "W",
+     "p": 0.91,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    }
+   ],
+   "heard": [
+    [
+     1.32,
+     "Categories, multiple",
+     false
+    ],
+    [
+     2.31,
+     "Categories, multiple, categories, mass",
+     false
+    ],
+    [
+     3.31,
+     "Category is multiple, category is math. It's a multiple choice",
+     false
+    ],
+    [
+     4.33,
+     "Category is multiple, category is math. It's a multiple choice question. A,",
+     false
+    ],
+    [
+     4.82,
+     "Category is multiple, category is math. It's a multiple choice question. A",
+     false
+    ],
+    [
+     5.31,
+     "Category is multiple, category is math. It's a multiple choice question. A",
+     false
+    ],
+    [
+     5.6,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are",
+     false
+    ],
+    [
+     6.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements,",
+     false
+    ],
+    [
+     7.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true",
+     false
+    ],
+    [
+     8.42,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false
+    ],
+    [
+     8.73,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false
+    ],
+    [
+     9.61,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false
+    ],
+    [
+     9.63,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is",
+     false
+    ],
+    [
+     10.6,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the",
+     false
+    ],
+    [
+     11.11,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement",
+     false
+    ],
+    [
+     11.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A",
+     false
+    ],
+    [
+     12.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies?",
+     false
+    ],
+    [
+     13.56,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A",
+     false
+    ],
+    [
+     13.56,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B",
+     false
+    ],
+    [
+     14.61,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false
+    ],
+    [
+     14.8,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false
+    ],
+    [
+     14.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false
+    ],
+    [
+     15.22,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W,",
+     false
+    ],
+    [
+     16.21,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regarding",
+     false
+    ],
+    [
+     16.71,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W,",
+     false
+    ],
+    [
+     16.74,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the",
+     false
+    ],
+    [
+     17.71,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, It's true regardless of the truth value of A",
+     false
+    ],
+    [
+     18.41,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     true
+    ],
+    [
+     19.44,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     false
+    ],
+    [
+     20.41,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     false
+    ],
+    [
+     21.41,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     false
+    ]
+   ],
+   "cat": "MATH",
+   "ok": true
+  }
+ },
+ "5": {
+  "first": {
+   "buzz": {
+    "t": 6.36,
+    "word": 19,
+    "kind": "recall",
+    "guess": "Hydrochloric acid",
+    "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach,",
+    "answered": 6.36
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.3,
+     "ms": 996,
+     "n": 3,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.6,
+     "ms": 1284,
+     "n": 7,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.29,
+     "ms": 991,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.19,
+     "ms": 873,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.36,
+     "ms": 1052,
+     "n": 15,
+     "guess": "Hydrochloric acid",
+     "p": 0.95,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.56,
+     "ms": 1203,
+     "n": 19,
+     "guess": "Intrinsic factor",
+     "p": 0.27,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.3,
+     "Category of biology",
+     false
+    ],
+    [
+     2.31,
+     "Category of biology. It's a short answer",
+     false
+    ],
+    [
+     3.3,
+     "Category of biology. It's a short answer question. What substance",
+     false
+    ],
+    [
+     4.32,
+     "Category of biology. It's a short answer question. What substance, which is produced",
+     false
+    ],
+    [
+     5.31,
+     "Category of biology. It's a short answer question. What substance, which is",
+     false
+    ],
+    [
+     5.31,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal",
+     false
+    ],
+    [
+     6.36,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach,",
+     false
+    ],
+    [
+     7.7,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+     true
+    ],
+    [
+     8.7,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+     false
+    ],
+    [
+     9.7,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+     false
+    ],
+    [
+     10.7,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+     false
+    ]
+   ],
+   "cat": "BIOLOGY",
+   "ok": false
+  }
+ },
+ "6": {
+  "first": {
+   "buzz": {
+    "t": 27.49,
+    "word": 59,
+    "kind": "mc-past-y",
+    "guess": "Y",
+    "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular",
+    "answered": 29.41
+   },
+   "answers": [
+    {
+     "t": 29.14,
+     "guess": "Z",
+     "how": "live text"
+    },
+    {
+     "t": 29.41,
+     "guess": "Y",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.12,
+     "ms": 884,
+     "n": 3,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.21,
+     "ms": 762,
+     "n": 6,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.16,
+     "ms": 772,
+     "n": 7,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.41,
+     "ms": 1026,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.06,
+     "ms": 742,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.15,
+     "ms": 901,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.12,
+     "ms": 837,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.5,
+     "ms": 813,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.46,
+     "ms": 778,
+     "n": 22,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.57,
+     "ms": 895,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.43,
+     "ms": 779,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.55,
+     "ms": 861,
+     "n": 32,
+     "guess": "combustion reactions",
+     "p": 0.57,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.42,
+     "ms": 817,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.99,
+     "ms": 945,
+     "n": 36,
+     "guess": "Low probability",
+     "p": 0.53,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.87,
+     "ms": 2393,
+     "n": 35,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.12,
+     "ms": 1046,
+     "n": 37,
+     "guess": "Low probability of three-body collisions",
+     "p": 0.87,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 17.07,
+     "ms": 949,
+     "n": 39,
+     "guess": "Low probability of three-body collision",
+     "p": 0.92,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 18.04,
+     "ms": 928,
+     "n": 43,
+     "guess": "Low probability of three-body collisions",
+     "p": 0.78,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 20.12,
+     "ms": 1270,
+     "n": 44,
+     "guess": "W",
+     "p": 0.14,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 20.7,
+     "ms": 731,
+     "n": 45,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 22.24,
+     "ms": 1341,
+     "n": 48,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 22.34,
+     "ms": 727,
+     "n": 49,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 23.32,
+     "ms": 760,
+     "n": 51,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 24.34,
+     "ms": 766,
+     "n": 52,
+     "guess": "W",
+     "p": 0.19,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 25.43,
+     "ms": 826,
+     "n": 54,
+     "guess": "W",
+     "p": 0.25,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 26.29,
+     "ms": 770,
+     "n": 56,
+     "guess": "W",
+     "p": 0.23,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 27.09,
+     "ms": 770,
+     "n": 57,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "mc",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.24,
+     "Category is energy,",
+     false
+    ],
+    [
+     1.48,
+     "Category is energy,",
+     false
+    ],
+    [
+     2.45,
+     "Category is energy, a multiple choice",
+     false
+    ],
+    [
+     3.39,
+     "Category is energy, a multiple choice question.",
+     false
+    ],
+    [
+     4.39,
+     "Category is energy, a multiple choice question. Both the Department of",
+     false
+    ],
+    [
+     5.31,
+     "Category is energy, a multiple choice question.",
+     false
+    ],
+    [
+     5.32,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne",
+     false
+    ],
+    [
+     6.25,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs were",
+     false
+    ],
+    [
+     7.28,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found",
+     false
+    ],
+    [
+     7.69,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that",
+     false
+    ],
+    [
+     8.28,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that",
+     false
+    ],
+    [
+     8.68,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular",
+     false
+    ],
+    [
+     9.67,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions",
+     false
+    ],
+    [
+     10.65,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant",
+     false
+    ],
+    [
+     11.69,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of",
+     false
+    ],
+    [
+     12.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes.",
+     false
+    ],
+    [
+     12.68,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes.",
+     false
+    ],
+    [
+     13.47,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had",
+     false
+    ],
+    [
+     14.05,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists",
+     false
+    ],
+    [
+     15.07,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously",
+     false
+    ],
+    [
+     16.12,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular",
+     false
+    ],
+    [
+     17.12,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be in",
+     false
+    ],
+    [
+     17.47,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions",
+     false
+    ],
+    [
+     17.56,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant?",
+     false
+    ],
+    [
+     17.86,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant?",
+     false
+    ],
+    [
+     18.85,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W,",
+     false
+    ],
+    [
+     19.97,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular",
+     false
+    ],
+    [
+     20.9,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high",
+     false
+    ],
+    [
+     21.62,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have",
+     false
+    ],
+    [
+     21.62,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes",
+     false
+    ],
+    [
+     22.56,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy.",
+     false
+    ],
+    [
+     22.76,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy.",
+     false
+    ],
+    [
+     23.57,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X,",
+     false
+    ],
+    [
+     24.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions",
+     false
+    ],
+    [
+     25.47,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X,",
+     false
+    ],
+    [
+     25.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, x-termolecular reactions are usually",
+     false
+    ],
+    [
+     26.32,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic,",
+     false
+    ],
+    [
+     26.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic,",
+     false
+    ],
+    [
+     27.49,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular",
+     false
+    ],
+    [
+     28.5,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular reactions",
+     false
+    ],
+    [
+     29.48,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular reactions",
+     false
+    ],
+    [
+     30.47,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular reactions",
+     false
+    ],
+    [
+     31.49,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular reactions",
+     false
+    ]
+   ],
+   "cat": "ENERGY",
+   "ok": false
+  }
+ },
+ "7": {
+  "first": {
+   "buzz": {
+    "t": 17.24,
+    "word": 31,
+    "kind": "end",
+    "guess": "1, 3, 2",
+    "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+    "answered": 18.99
+   },
+   "answers": [
+    {
+     "t": 18.99,
+     "guess": "1, 3, 2",
+     "how": "quick"
+    },
+    {
+     "t": 20.81,
+     "guess": "1, 3, 2",
+     "how": "live text"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.12,
+     "ms": 860,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.11,
+     "ms": 849,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.19,
+     "ms": 910,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.11,
+     "ms": 838,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.18,
+     "ms": 862,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.11,
+     "ms": 837,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.33,
+     "ms": 1016,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.11,
+     "ms": 799,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.84,
+     "ms": 910,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.48,
+     "ms": 794,
+     "n": 22,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.07,
+     "ms": 1014,
+     "n": 25,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.38,
+     "ms": 1078,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.57,
+     "ms": 932,
+     "n": 29,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.61,
+     "ms": 920,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.26,
+     "The category is chemistry",
+     false
+    ],
+    [
+     2.27,
+     "The category is chemistry. It's a short answer question.",
+     false
+    ],
+    [
+     3.28,
+     "The category is chemistry. It's a short answer question. Arrange",
+     false
+    ],
+    [
+     4.27,
+     "The category is chemistry. It's a short answer question. Arrange the following four",
+     false
+    ],
+    [
+     5.3,
+     "The category is chemistry. It's a short answer question. Arrange the following",
+     false
+    ],
+    [
+     5.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic",
+     false
+    ],
+    [
+     6.27,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order",
+     false
+    ],
+    [
+     7.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing",
+     false
+    ],
+    [
+     8.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond",
+     false
+    ],
+    [
+     8.93,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length.",
+     false
+    ],
+    [
+     9.68,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One",
+     false
+    ],
+    [
+     9.88,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One,",
+     false
+    ],
+    [
+     12.06,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two two",
+     false
+    ],
+    [
+     13.29,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two",
+     true
+    ],
+    [
+     13.3,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two.",
+     false
+    ],
+    [
+     13.63,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two.",
+     false
+    ],
+    [
+     14.64,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three,",
+     false
+    ],
+    [
+     15.69,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     true
+    ],
+    [
+     16.68,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     17.66,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     18.68,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     19.67,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     20.67,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     20.71,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ],
+    [
+     21.65,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false
+    ]
+   ],
+   "cat": "CHEMISTRY",
+   "ok": false
+  },
+  "reread": {
+   "buzz": {
+    "t": 14.96,
+    "word": 38,
+    "kind": "end",
+    "guess": "1, 4, 3, 2",
+    "heard": "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+    "answered": 16.81
+   },
+   "answers": [
+    {
+     "t": 16.81,
+     "guess": "1, 4, 3, 2",
+     "how": "quick"
+    },
+    {
+     "t": 18.55,
+     "guess": "1, 4, 3, 2",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.09,
+     "ms": 830,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.12,
+     "ms": 839,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.1,
+     "ms": 821,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.22,
+     "ms": 900,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.23,
+     "ms": 919,
+     "n": 18,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.15,
+     "ms": 838,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.28,
+     "ms": 964,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.15,
+     "ms": 852,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.52,
+     "ms": 840,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.59,
+     "ms": 893,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.2,
+     "ms": 929,
+     "n": 32,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.26,
+     "ms": 976,
+     "n": 35,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.61,
+     "ms": 932,
+     "n": 38,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.26,
+     "Question in its entirety",
+     false
+    ],
+    [
+     2.28,
+     "Question in its entirety for team a only category",
+     false
+    ],
+    [
+     3.28,
+     "Question in its entirety for team a only category chemistry. Short answer",
+     false
+    ],
+    [
+     4.32,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the",
+     false
+    ],
+    [
+     5.29,
+     "Question in its entirety for team a only category chemistry. Short answer question.",
+     false
+    ],
+    [
+     5.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic",
+     false
+    ],
+    [
+     6.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order",
+     false
+    ],
+    [
+     7.32,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond",
+     false
+    ],
+    [
+     8.3,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and",
+     false
+    ],
+    [
+     9.68,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two",
+     false
+    ],
+    [
+     9.7,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l",
+     false
+    ],
+    [
+     10.27,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two",
+     false
+    ],
+    [
+     11.28,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two, three f two,",
+     false
+    ],
+    [
+     11.71,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two, three f two,",
+     false
+    ],
+    [
+     12.68,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two",
+     false
+    ],
+    [
+     13.46,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     true
+    ],
+    [
+     14.45,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false
+    ],
+    [
+     15.45,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false
+    ],
+    [
+     16.47,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false
+    ],
+    [
+     17.49,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false
+    ],
+    [
+     18.47,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false
+    ]
+   ],
+   "cat": "CHEMISTRY",
+   "ok": true
+  }
+ },
+ "8": {
+  "first": {
+   "buzz": {
+    "t": 24.92,
+    "word": 71,
+    "kind": "recall",
+    "guess": "X",
+    "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth.",
+    "answered": 24.92
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.17,
+     "ms": 891,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.08,
+     "ms": 810,
+     "n": 6,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.08,
+     "ms": 802,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.06,
+     "ms": 781,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.31,
+     "ms": 840,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.31,
+     "ms": 814,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.62,
+     "ms": 979,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.3,
+     "ms": 786,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.07,
+     "ms": 766,
+     "n": 25,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.99,
+     "ms": 784,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.07,
+     "ms": 877,
+     "n": 30,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.1,
+     "ms": 905,
+     "n": 32,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.07,
+     "ms": 876,
+     "n": 34,
+     "guess": "Voltage decreases to v/10",
+     "p": 0.85,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.18,
+     "ms": 969,
+     "n": 37,
+     "guess": "Voltage decreases to v/10",
+     "p": 0.85,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.05,
+     "ms": 850,
+     "n": 41,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 17.29,
+     "ms": 1073,
+     "n": 43,
+     "guess": "Voltage decreases to v/10",
+     "p": 0.85,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 18.0,
+     "ms": 796,
+     "n": 44,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 19.03,
+     "ms": 817,
+     "n": 47,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 19.98,
+     "ms": 775,
+     "n": 50,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 20.61,
+     "ms": 834,
+     "n": 53,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 21.55,
+     "ms": 740,
+     "n": 57,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 22.82,
+     "ms": 805,
+     "n": 60,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 23.77,
+     "ms": 748,
+     "n": 64,
+     "guess": "X",
+     "p": 0.76,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 24.71,
+     "ms": 884,
+     "n": 68,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 24.92,
+     "ms": 125,
+     "n": 71,
+     "guess": "X",
+     "p": 0.96,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    }
+   ],
+   "heard": [
+    [
+     1.28,
+     "Our category is physics,",
+     false
+    ],
+    [
+     2.27,
+     "Category is physics, multiple choice question.",
+     false
+    ],
+    [
+     3.27,
+     "Category is physics. Multiple choice question. Suppose a",
+     false
+    ],
+    [
+     4.27,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge",
+     false
+    ],
+    [
+     5.26,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge",
+     false
+    ],
+    [
+     5.47,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q, and",
+     false
+    ],
+    [
+     6.5,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v",
+     false
+    ],
+    [
+     7.64,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not",
+     false
+    ],
+    [
+     8.51,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a",
+     false
+    ],
+    [
+     9.3,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source.",
+     false
+    ],
+    [
+     9.52,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source.",
+     false
+    ],
+    [
+     10.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric",
+     false
+    ],
+    [
+     11.19,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric",
+     false
+    ],
+    [
+     12.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant ten",
+     false
+    ],
+    [
+     13.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted",
+     false
+    ],
+    [
+     14.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates",
+     false
+    ],
+    [
+     15.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the",
+     false
+    ],
+    [
+     16.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is",
+     false
+    ],
+    [
+     17.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true?",
+     false
+    ],
+    [
+     18.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage",
+     false
+    ],
+    [
+     19.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates",
+     false
+    ],
+    [
+     19.78,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by",
+     false
+    ],
+    [
+     20.81,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10.",
+     false
+    ],
+    [
+     21.01,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10.",
+     false
+    ],
+    [
+     22.02,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage",
+     false
+    ],
+    [
+     23.02,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is",
+     false
+    ],
+    [
+     23.82,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage",
+     false
+    ],
+    [
+     23.83,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor",
+     false
+    ],
+    [
+     24.79,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth.",
+     false
+    ],
+    [
+     26.31,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+     true
+    ],
+    [
+     27.27,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+     false
+    ],
+    [
+     28.27,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+     false
+    ],
+    [
+     29.28,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+     false
+    ]
+   ],
+   "cat": "PHYSICS",
+   "ok": true
+  }
+ },
+ "9": {
+  "first": {
+   "buzz": {
+    "t": 14.95,
+    "word": 29,
+    "kind": "end",
+    "guess": "14",
+    "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+    "answered": 17.52
+   },
+   "answers": [
+    {
+     "t": 16.19,
+     "guess": "14",
+     "how": "quick"
+    },
+    {
+     "t": 17.43,
+     "guess": "14",
+     "how": "live text"
+    },
+    {
+     "t": 17.52,
+     "guess": "14",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 1.42,
+     "ms": 176,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 2.34,
+     "ms": 87,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 4.06,
+     "ms": 811,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.59,
+     "ms": 939,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.79,
+     "ms": 116,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 5.39,
+     "ms": 110,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 6.82,
+     "ms": 177,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 7.72,
+     "ms": 129,
+     "n": 22,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 9.09,
+     "ms": 134,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 10.49,
+     "ms": 107,
+     "n": 25,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 11.47,
+     "ms": 127,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.14,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 12.52,
+     "ms": 127,
+     "n": 29,
+     "guess": "UNKNOWN",
+     "p": 0.97,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.24,
+     "Now the category's math are",
+     false
+    ],
+    [
+     2.26,
+     "Now the category is math, a short answer question.",
+     false
+    ],
+    [
+     3.25,
+     "Now the category is math. A short answer question. What is the",
+     false
+    ],
+    [
+     3.65,
+     "Now the category is math. A short answer question. What is the dot",
+     false
+    ],
+    [
+     4.67,
+     "Now the category is math. A short answer question. What is the dot product of the",
+     false
+    ],
+    [
+     5.28,
+     "Now the category is math. A short answer question. What is the dot",
+     false
+    ],
+    [
+     5.28,
+     "Now the category is math. A short answer question. What is the dot product of the vectors",
+     false
+    ],
+    [
+     5.56,
+     "Now the category is math. A short answer question. What is the dot product of the vectors",
+     false
+    ],
+    [
+     6.64,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I",
+     false
+    ],
+    [
+     7.59,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false
+    ],
+    [
+     8.05,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false
+    ],
+    [
+     8.56,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false
+    ],
+    [
+     8.95,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+     false
+    ],
+    [
+     9.44,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+     false
+    ],
+    [
+     10.38,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and",
+     false
+    ],
+    [
+     11.34,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I",
+     false
+    ],
+    [
+     11.36,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I",
+     false
+    ],
+    [
+     12.39,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     12.99,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     13.99,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     14.95,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     15.94,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     16.95,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     17.95,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ],
+    [
+     18.83,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false
+    ]
+   ],
+   "cat": "MATH",
+   "ok": true
+  }
+ },
+ "10": {
+  "first": {
+   "buzz": {
+    "t": 7.52,
+    "word": 20,
+    "kind": "recall",
+    "guess": "Gastrula",
+    "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is",
+    "answered": 7.52
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.16,
+     "ms": 809,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.32,
+     "ms": 1051,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.11,
+     "ms": 832,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.2,
+     "ms": 894,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.12,
+     "ms": 802,
+     "n": 15,
+     "guess": "gastrulation",
+     "p": 0.19,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.52,
+     "ms": 1208,
+     "n": 19,
+     "guess": "Gastrula",
+     "p": 0.82,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.22,
+     "ms": 918,
+     "n": 20,
+     "guess": "Blastula",
+     "p": 0.97,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.35,
+     "The category is biology",
+     false
+    ],
+    [
+     2.27,
+     "The category is biology. This is a short answer",
+     false
+    ],
+    [
+     3.28,
+     "The category is biology. This is a short answer question. What",
+     false
+    ],
+    [
+     4.31,
+     "Category is biology. This is a short answer question. What stage of m",
+     false
+    ],
+    [
+     5.29,
+     "The category is biology. This is a short answer question. What",
+     false
+    ],
+    [
+     5.31,
+     "The category is biology. This is a short answer question. What stage of embryonic development",
+     false
+    ],
+    [
+     6.31,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the more",
+     false
+    ],
+    [
+     7.3,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is",
+     false
+    ],
+    [
+     8.3,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false
+    ],
+    [
+     8.32,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula",
+     false
+    ],
+    [
+     8.34,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false
+    ],
+    [
+     8.92,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     true
+    ],
+    [
+     9.9,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false
+    ],
+    [
+     10.86,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false
+    ],
+    [
+     11.87,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false
+    ]
+   ],
+   "cat": "BIOLOGY",
+   "ok": false
+  }
+ },
+ "11": {
+  "first": {
+   "buzz": {
+    "t": 18.99,
+    "word": 44,
+    "kind": "recall",
+    "guess": "W",
+    "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons.",
+    "answered": 20.97
+   },
+   "answers": [
+    {
+     "t": 20.97,
+     "guess": "W",
+     "how": "overread"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.12,
+     "ms": 853,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.11,
+     "ms": 848,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.91,
+     "ms": 1044,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.7,
+     "ms": 828,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.73,
+     "ms": 841,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.2,
+     "ms": 911,
+     "n": 14,
+     "guess": "Oak Ridge National Laborat",
+     "p": 0.77,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.09,
+     "ms": 918,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.76,
+     "ms": 617,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.87,
+     "ms": 684,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.89,
+     "ms": 692,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.89,
+     "ms": 669,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.97,
+     "ms": 780,
+     "n": 30,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.27,
+     "ms": 649,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.37,
+     "ms": 1076,
+     "n": 32,
+     "guess": "High-energy protons striking a heavy",
+     "p": 0.57,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.22,
+     "ms": 940,
+     "n": 33,
+     "guess": "W",
+     "p": 0.03,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.17,
+     "ms": 889,
+     "n": 36,
+     "guess": "W",
+     "p": 0.3,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.09,
+     "ms": 802,
+     "n": 39,
+     "guess": "W",
+     "p": 0.38,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.97,
+     "ms": 658,
+     "n": 42,
+     "guess": "W",
+     "p": 0.29,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 18.99,
+     "ms": 202,
+     "n": 44,
+     "guess": "W",
+     "p": 0.88,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    },
+    {
+     "t": 19.17,
+     "ms": 877,
+     "n": 43,
+     "guess": "W",
+     "p": 0.26,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.27,
+     "Category is energy. It's",
+     false
+    ],
+    [
+     2.27,
+     "This category is energy. It's a multiple choice",
+     false
+    ],
+    [
+     2.87,
+     "This category is energy. It's a multiple choice question.",
+     false
+    ],
+    [
+     3.87,
+     "This category is energy. It's a multiple choice question. The spallation",
+     false
+    ],
+    [
+     4.88,
+     "This category is energy. It's a multiple choice question. The spallation neutron source",
+     false
+    ],
+    [
+     5.29,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at",
+     false
+    ],
+    [
+     6.18,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National",
+     false
+    ],
+    [
+     7.15,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to",
+     false
+    ],
+    [
+     8.18,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material",
+     false
+    ],
+    [
+     9.2,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties.",
+     false
+    ],
+    [
+     10.18,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties.",
+     false
+    ],
+    [
+     10.22,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following",
+     false
+    ],
+    [
+     11.19,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes",
+     false
+    ],
+    [
+     11.57,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes",
+     false
+    ],
+    [
+     12.62,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron",
+     false
+    ],
+    [
+     13.29,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation?",
+     false
+    ],
+    [
+     14.08,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation?",
+     false
+    ],
+    [
+     14.28,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W,",
+     false
+    ],
+    [
+     15.28,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy proton",
+     false
+    ],
+    [
+     16.29,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a",
+     false
+    ],
+    [
+     17.31,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then",
+     false
+    ],
+    [
+     18.3,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits",
+     false
+    ],
+    [
+     18.79,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons.",
+     false
+    ],
+    [
+     19.82,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     false
+    ],
+    [
+     20.28,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     true
+    ],
+    [
+     21.26,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     false
+    ],
+    [
+     22.31,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     false
+    ],
+    [
+     23.27,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     false
+    ]
+   ],
+   "cat": "ENERGY",
+   "ok": true
+  }
+ },
+ "12": {
+  "first": {
+   "buzz": {
+    "t": 27.71,
+    "word": 61,
+    "kind": "recall",
+    "guess": "W",
+    "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+    "answered": 27.71
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.31,
+     "ms": 1001,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.39,
+     "ms": 1074,
+     "n": 6,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.12,
+     "ms": 815,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.1,
+     "ms": 809,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.05,
+     "ms": 707,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.1,
+     "ms": 812,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.87,
+     "ms": 554,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.02,
+     "ms": 731,
+     "n": 21,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.42,
+     "ms": 776,
+     "n": 22,
+     "guess": "Magnetic stripes",
+     "p": 0.87,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.34,
+     "ms": 755,
+     "n": 27,
+     "guess": "magnetic stripes",
+     "p": 0.96,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.34,
+     "ms": 775,
+     "n": 29,
+     "guess": "Parallel to the mid-ocean",
+     "p": 0.42,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.3,
+     "ms": 712,
+     "n": 31,
+     "guess": "Mid-ocean ridges",
+     "p": 0.86,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.22,
+     "ms": 846,
+     "n": 34,
+     "guess": "Magnetic stripes",
+     "p": 0.9,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.23,
+     "ms": 913,
+     "n": 37,
+     "guess": "Magnetic reversals",
+     "p": 0.31,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.96,
+     "ms": 647,
+     "n": 38,
+     "guess": "Magnetic polarity reversals",
+     "p": 0.96,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.24,
+     "ms": 835,
+     "n": 39,
+     "guess": "Vine Matthews Morley hyp",
+     "p": 0.56,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.32,
+     "ms": 788,
+     "n": 40,
+     "guess": "Earth's magnetic field polarity",
+     "p": 0.95,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 17.52,
+     "ms": 1036,
+     "n": 43,
+     "guess": "Field reversals",
+     "p": 0.61,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 18.04,
+     "ms": 1022,
+     "n": 44,
+     "guess": "Vine-Matthews-Morley",
+     "p": 0.62,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 19.12,
+     "ms": 1080,
+     "n": 45,
+     "guess": "magnetic striping",
+     "p": 0.78,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 19.74,
+     "ms": 1100,
+     "n": 48,
+     "guess": "Isochron",
+     "p": 0.58,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 20.61,
+     "ms": 1007,
+     "n": 50,
+     "guess": "Isochron",
+     "p": 0.18,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 21.52,
+     "ms": 901,
+     "n": 52,
+     "guess": "Isochron",
+     "p": 0.29,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 22.49,
+     "ms": 791,
+     "n": 53,
+     "guess": "Isochron",
+     "p": 0.5,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 23.42,
+     "ms": 752,
+     "n": 55,
+     "guess": "Isochron",
+     "p": 0.66,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 24.35,
+     "ms": 672,
+     "n": 57,
+     "guess": "Isochron",
+     "p": 0.61,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 25.29,
+     "ms": 825,
+     "n": 58,
+     "guess": "Isochron",
+     "p": 0.69,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 26.61,
+     "ms": 846,
+     "n": 59,
+     "guess": "W",
+     "p": 0.41,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 27.25,
+     "ms": 864,
+     "n": 60,
+     "guess": "W",
+     "p": 0.36,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 27.71,
+     "ms": 147,
+     "n": 61,
+     "guess": "W",
+     "p": 0.82,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    }
+   ],
+   "heard": [
+    [
+     1.31,
+     "Earth and space are",
+     false
+    ],
+    [
+     2.31,
+     "Earth and space, your category, a",
+     false
+    ],
+    [
+     3.31,
+     "Earth and space, your category, a multiple choice question.",
+     false
+    ],
+    [
+     4.29,
+     "Earth and space, your category, a multiple choice question. On a map",
+     false
+    ],
+    [
+     5.31,
+     "Earth and space, your category, a multiple choice question.",
+     false
+    ],
+    [
+     5.34,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic",
+     false
+    ],
+    [
+     6.29,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies",
+     false
+    ],
+    [
+     7.32,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's",
+     false
+    ],
+    [
+     8.29,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic",
+     false
+    ],
+    [
+     8.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's",
+     false
+    ],
+    [
+     8.64,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust,",
+     false
+    ],
+    [
+     9.59,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of",
+     false
+    ],
+    [
+     10.57,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned",
+     false
+    ],
+    [
+     11.59,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel",
+     false
+    ],
+    [
+     12.33,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned",
+     false
+    ],
+    [
+     12.37,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid",
+     false
+    ],
+    [
+     13.32,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading center",
+     false
+    ],
+    [
+     14.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers, representing",
+     false
+    ],
+    [
+     15.4,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals",
+     false
+    ],
+    [
+     15.49,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers",
+     false
+    ],
+    [
+     15.54,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in",
+     false
+    ],
+    [
+     16.48,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic",
+     false
+    ],
+    [
+     17.01,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field.",
+     false
+    ],
+    [
+     18.04,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A",
+     false
+    ],
+    [
+     18.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field.",
+     false
+    ],
+    [
+     18.64,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that",
+     false
+    ],
+    [
+     19.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two",
+     false
+    ],
+    [
+     20.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic and",
+     false
+    ],
+    [
+     21.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false
+    ],
+    [
+     21.76,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false
+    ],
+    [
+     21.98,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false
+    ],
+    [
+     22.66,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of",
+     false
+    ],
+    [
+     23.68,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following:",
+     false
+    ],
+    [
+     24.47,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W",
+     false
+    ],
+    [
+     25.76,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron,",
+     false
+    ],
+    [
+     26.38,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron x,",
+     false
+    ],
+    [
+     26.46,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron x,",
+     false
+    ],
+    [
+     26.67,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron,",
+     false
+    ],
+    [
+     26.71,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x,",
+     false
+    ],
+    [
+     27.57,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+     false
+    ],
+    [
+     27.88,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+     false
+    ],
+    [
+     29.12,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, X, isochor, Y",
+     true
+    ],
+    [
+     30.07,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, X, isochor, Y",
+     false
+    ],
+    [
+     31.06,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, X, isochor, Y",
+     false
+    ],
+    [
+     32.06,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, X, isochor, Y",
+     false
+    ]
+   ],
+   "cat": "EARTH_SPACE",
+   "ok": true
+  }
+ },
+ "13": {
+  "first": {
+   "buzz": {
+    "t": 11.21,
+    "word": 24,
+    "kind": "mc-past-y",
+    "guess": "X",
+    "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas",
+    "answered": 13.11
+   },
+   "answers": [
+    {
+     "t": 12.22,
+     "guess": "X",
+     "how": "live text"
+    },
+    {
+     "t": 12.38,
+     "guess": "X",
+     "how": "re-listened"
+    },
+    {
+     "t": 13.11,
+     "guess": "X",
+     "how": "overread"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 1.99,
+     "ms": 736,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.19,
+     "ms": 934,
+     "n": 7,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.23,
+     "ms": 866,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.17,
+     "ms": 838,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.12,
+     "ms": 840,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.79,
+     "ms": 575,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.65,
+     "ms": 545,
+     "n": 18,
+     "guess": "Malaria",
+     "p": 0.95,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.04,
+     "ms": 952,
+     "n": 19,
+     "guess": "Malaria",
+     "p": 0.96,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.71,
+     "ms": 800,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 10.79,
+     "ms": 886,
+     "n": 22,
+     "guess": "X",
+     "p": 0.04,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 11.11,
+     "ms": 898,
+     "n": 23,
+     "guess": "X",
+     "p": 0.05,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.26,
+     "Now the category is biology.",
+     false
+    ],
+    [
+     2.26,
+     "Now the category is biology, multiple choice",
+     false
+    ],
+    [
+     3.37,
+     "Now the category is biology, multiple choice question. Which of the",
+     false
+    ],
+    [
+     4.34,
+     "Now the category is biology, multiple choice question. Which of the following diseases",
+     false
+    ],
+    [
+     5.28,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused",
+     false
+    ],
+    [
+     6.21,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an",
+     false
+    ],
+    [
+     7.1,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan?",
+     false
+    ],
+    [
+     8.09,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W,",
+     false
+    ],
+    [
+     8.91,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis",
+     false
+    ],
+    [
+     9.91,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan: w, tuberculosis x, malaria",
+     false
+    ],
+    [
+     10.09,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan: W, tuberculosis X, malaria",
+     false
+    ],
+    [
+     10.2,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis",
+     false
+    ],
+    [
+     10.22,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y,",
+     false
+    ],
+    [
+     11.21,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas",
+     false
+    ],
+    [
+     11.82,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease",
+     false
+    ],
+    [
+     12.6,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z...",
+     true
+    ],
+    [
+     13.61,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z...",
+     false
+    ],
+    [
+     14.58,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z...",
+     false
+    ],
+    [
+     15.58,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z...",
+     false
+    ]
+   ],
+   "cat": "BIOLOGY",
+   "ok": true
+  }
+ },
+ "14": {
+  "first": {
+   "buzz": {
+    "t": 18.27,
+    "word": 46,
+    "kind": "end",
+    "guess": "Negative y",
+    "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+    "answered": 20.79
+   },
+   "answers": [
+    {
+     "t": 19.51,
+     "guess": "Negative y",
+     "how": "quick"
+    },
+    {
+     "t": 20.55,
+     "guess": "Negative y",
+     "how": "live text"
+    },
+    {
+     "t": 20.79,
+     "guess": "Negative y",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 1.89,
+     "ms": 633,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.11,
+     "ms": 837,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.0,
+     "ms": 673,
+     "n": 11,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.92,
+     "ms": 631,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.9,
+     "ms": 588,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.69,
+     "ms": 707,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.59,
+     "ms": 610,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.83,
+     "ms": 842,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.01,
+     "ms": 590,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.24,
+     "ms": 859,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.09,
+     "ms": 1207,
+     "n": 29,
+     "guess": "Positive y-axis",
+     "p": 0.24,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.79,
+     "ms": 931,
+     "n": 32,
+     "guess": "Negative y",
+     "p": 0.24,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 13.74,
+     "ms": 872,
+     "n": 36,
+     "guess": "Positive y",
+     "p": 0.32,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.52,
+     "ms": 652,
+     "n": 38,
+     "guess": "-y",
+     "p": 0.39,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.75,
+     "ms": 973,
+     "n": 39,
+     "guess": "Positive y axis",
+     "p": 0.32,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.74,
+     "ms": 948,
+     "n": 43,
+     "guess": "Positive y",
+     "p": 0.42,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 17.73,
+     "ms": 843,
+     "n": 46,
+     "guess": "Positive y",
+     "p": 0.5,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.25,
+     "Now category is physics.",
+     false
+    ],
+    [
+     2.28,
+     "Now category is physics. A short answer question.",
+     false
+    ],
+    [
+     3.33,
+     "Now category is physics. A short answer question. A light wave",
+     false
+    ],
+    [
+     4.29,
+     "Category is physics. A short answer question. A light wave is propagating",
+     false
+    ],
+    [
+     5.28,
+     "Now category is physics. A short answer question. A light wave is",
+     false
+    ],
+    [
+     5.31,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive",
+     false
+    ],
+    [
+     5.98,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction.",
+     false
+    ],
+    [
+     6.98,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric",
+     false
+    ],
+    [
+     7.99,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently",
+     false
+    ],
+    [
+     8.4,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric",
+     false
+    ],
+    [
+     8.42,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented",
+     false
+    ],
+    [
+     9.38,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive",
+     false
+    ],
+    [
+     10.88,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis,",
+     true
+    ],
+    [
+     11.86,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your",
+     false
+    ],
+    [
+     12.87,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign",
+     false
+    ],
+    [
+     13.86,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an",
+     false
+    ],
+    [
+     14.78,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis,",
+     false
+    ],
+    [
+     15.79,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the",
+     false
+    ],
+    [
+     15.89,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis,",
+     false
+    ],
+    [
+     15.89,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the",
+     false
+    ],
+    [
+     16.89,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field or",
+     false
+    ],
+    [
+     17.48,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     17.69,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     18.27,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     18.49,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     18.57,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     19.38,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     true
+    ],
+    [
+     20.34,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     21.36,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ],
+    [
+     22.35,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false
+    ]
+   ],
+   "cat": "PHYSICS",
+   "ok": true
+  }
+ },
+ "15": {
+  "first": {
+   "buzz": {
+    "t": 17.97,
+    "word": 40,
+    "kind": "recall",
+    "guess": "X",
+    "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions.",
+    "answered": 19.84
+   },
+   "answers": [
+    {
+     "t": 19.84,
+     "guess": "X",
+     "how": "overread"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.05,
+     "ms": 823,
+     "n": 3,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.18,
+     "ms": 938,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.1,
+     "ms": 850,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.08,
+     "ms": 815,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.09,
+     "ms": 824,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.99,
+     "ms": 917,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.87,
+     "ms": 805,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.98,
+     "ms": 900,
+     "n": 21,
+     "guess": "Lone pairs occupy equator",
+     "p": 0.94,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.89,
+     "ms": 823,
+     "n": 22,
+     "guess": "Lone pairs occupy equator",
+     "p": 0.89,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.99,
+     "ms": 837,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 11.89,
+     "ms": 729,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 13.09,
+     "ms": 919,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 13.84,
+     "ms": 683,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 14.72,
+     "ms": 768,
+     "n": 34,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 15.89,
+     "ms": 993,
+     "n": 35,
+     "guess": "W",
+     "p": 0.05,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 16.94,
+     "ms": 1080,
+     "n": 37,
+     "guess": "W",
+     "p": 0.09,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.77,
+     "ms": 911,
+     "n": 39,
+     "guess": "X",
+     "p": 0.77,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 17.97,
+     "ms": 108,
+     "n": 40,
+     "guess": "X",
+     "p": 0.83,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    }
+   ],
+   "heard": [
+    [
+     1.23,
+     "Category chemistry, multiple",
+     false
+    ],
+    [
+     2.24,
+     "Category chemistry, multiple choice question.",
+     false
+    ],
+    [
+     3.25,
+     "Category chemistry, multiple choice question. According to the",
+     false
+    ],
+    [
+     4.27,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of",
+     false
+    ],
+    [
+     5.27,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements",
+     false
+    ],
+    [
+     6.08,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true,",
+     false
+    ],
+    [
+     7.06,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigger",
+     false
+    ],
+    [
+     8.08,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal",
+     false
+    ],
+    [
+     9.07,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false
+    ],
+    [
+     9.18,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false
+    ],
+    [
+     10.07,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false
+    ],
+    [
+     10.16,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the",
+     false
+    ],
+    [
+     11.17,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of",
+     false
+    ],
+    [
+     12.17,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five.",
+     false
+    ],
+    [
+     13.16,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal",
+     false
+    ],
+    [
+     13.96,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal.",
+     false
+    ],
+    [
+     14.17,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal.",
+     false
+    ],
+    [
+     14.89,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X,",
+     false
+    ],
+    [
+     15.86,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs",
+     false
+    ],
+    [
+     16.86,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial",
+     false
+    ],
+    [
+     17.86,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions.",
+     false
+    ],
+    [
+     18.87,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X, lone pairs occupy equatorial positions y, the associated",
+     false
+    ],
+    [
+     19.87,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X, lone pairs occupy equatorial positions y, the associated",
+     false
+    ],
+    [
+     20.84,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X, lone pairs occupy equatorial positions y, the associated associate",
+     false
+    ],
+    [
+     21.84,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X, lone pairs occupy equatorial positions y, the associated",
+     false
+    ]
+   ],
+   "cat": "CHEMISTRY",
+   "ok": true
+  }
+ },
+ "16": {
+  "first": {
+   "buzz": {
+    "t": 15.01,
+    "word": 37,
+    "kind": "end",
+    "guess": "X",
+    "heard": "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+    "answered": 17.61
+   },
+   "answers": [
+    {
+     "t": 15.91,
+     "guess": "X",
+     "how": "quick"
+    },
+    {
+     "t": 16.76,
+     "guess": "X",
+     "how": "live text"
+    },
+    {
+     "t": 17.61,
+     "guess": "X",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 2.01,
+     "ms": 673,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.06,
+     "ms": 808,
+     "n": 9,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 4.07,
+     "ms": 807,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.04,
+     "ms": 795,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.06,
+     "ms": 799,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.14,
+     "ms": 990,
+     "n": 21,
+     "guess": "Fusing hydrogen into helium",
+     "p": 0.22,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.65,
+     "ms": 794,
+     "n": 24,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 10.28,
+     "ms": 1399,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 10.55,
+     "ms": 677,
+     "n": 30,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 11.84,
+     "ms": 671,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 12.89,
+     "ms": 740,
+     "n": 35,
+     "guess": "X",
+     "p": 0.68,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    },
+    {
+     "t": 14.31,
+     "ms": 809,
+     "n": 37,
+     "guess": "X",
+     "p": 0.57,
+     "T": 0.8,
+     "mode": "mc",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.34,
+     "The category is earth and",
+     false
+    ],
+    [
+     2.25,
+     "The category is Earth and Space, a multiple choice",
+     false
+    ],
+    [
+     3.26,
+     "The category is earth and space, a multiple choice question. Which of the",
+     false
+    ],
+    [
+     4.25,
+     "The category is earth and space, a multiple choice question. Which of the following statements is",
+     false
+    ],
+    [
+     5.27,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine,",
+     false
+    ],
+    [
+     6.14,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence star?",
+     false
+    ],
+    [
+     6.85,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars?",
+     false
+    ],
+    [
+     7.85,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class a",
+     false
+    ],
+    [
+     8.88,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false
+    ],
+    [
+     8.89,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false
+    ],
+    [
+     9.88,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, X, less",
+     false
+    ],
+    [
+     10.17,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false
+    ],
+    [
+     10.21,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less",
+     false
+    ],
+    [
+     11.17,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have",
+     false
+    ],
+    [
+     12.15,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes",
+     false
+    ],
+    [
+     13.51,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     true
+    ],
+    [
+     14.45,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     15.44,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     16.45,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     17.45,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     18.45,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     18.47,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ],
+    [
+     19.44,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false
+    ]
+   ],
+   "cat": "EARTH_SPACE",
+   "ok": true
+  }
+ },
+ "17": {
+  "first": {
+   "buzz": {
+    "t": 15.25,
+    "word": 35,
+    "kind": "end",
+    "guess": "4/13",
+    "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+    "answered": 17.56
+   },
+   "answers": [
+    {
+     "t": 16.51,
+     "guess": "4/13",
+     "how": "quick"
+    },
+    {
+     "t": 17.56,
+     "guess": "4/13",
+     "how": "live text"
+    },
+    {
+     "t": 18.71,
+     "guess": "4/13",
+     "how": "re-listened"
+    }
+   ],
+   "ticks": [
+    {
+     "t": 1.96,
+     "ms": 730,
+     "n": 5,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.21,
+     "ms": 949,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.34,
+     "ms": 86,
+     "n": 12,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 4.35,
+     "ms": 80,
+     "n": 15,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 5.36,
+     "ms": 114,
+     "n": 17,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 5.76,
+     "ms": 99,
+     "n": 19,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 7.23,
+     "ms": 82,
+     "n": 22,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 8.24,
+     "ms": 67,
+     "n": 25,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 9.38,
+     "ms": 89,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.03,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 9.79,
+     "ms": 100,
+     "n": 28,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 10.76,
+     "ms": 101,
+     "n": 30,
+     "guess": "UNKNOWN",
+     "p": 0.02,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 11.26,
+     "ms": 90,
+     "n": 31,
+     "guess": "UNKNOWN",
+     "p": 0.01,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 12.26,
+     "ms": 91,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.93,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    },
+    {
+     "t": 13.21,
+     "ms": 126,
+     "n": 35,
+     "guess": "UNKNOWN",
+     "p": 0.95,
+     "T": 1.01,
+     "mode": "calc-wait",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.23,
+     "Now the category is math",
+     false
+    ],
+    [
+     2.26,
+     "Now the category is math. This is a short answer",
+     false
+    ],
+    [
+     3.25,
+     "Now the category is math. This is a short answer question. What",
+     false
+    ],
+    [
+     4.27,
+     "Now, category is math. This is a short answer question. What is the limit as",
+     false
+    ],
+    [
+     5.24,
+     "Now, the category is math. This is a short answer question. What is the limit as x",
+     false
+    ],
+    [
+     5.66,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches y?",
+     false
+    ],
+    [
+     6.17,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one",
+     false
+    ],
+    [
+     7.15,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction?",
+     false
+    ],
+    [
+     8.18,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false
+    ],
+    [
+     8.26,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false
+    ],
+    [
+     9.29,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared",
+     false
+    ],
+    [
+     9.66,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false
+    ],
+    [
+     9.69,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus",
+     false
+    ],
+    [
+     10.66,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and",
+     false
+    ],
+    [
+     11.17,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator",
+     false
+    ],
+    [
+     12.17,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed",
+     false
+    ],
+    [
+     13.06,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x",
+     false
+    ],
+    [
+     13.09,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus twenty",
+     false
+    ],
+    [
+     14.27,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     true
+    ],
+    [
+     15.25,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false
+    ],
+    [
+     16.27,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false
+    ],
+    [
+     17.25,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false
+    ],
+    [
+     18.25,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false
+    ],
+    [
+     19.25,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false
+    ]
+   ],
+   "cat": "MATH",
+   "ok": true
+  }
+ },
+ "18": {
+  "first": {
+   "buzz": {
+    "t": 19.62,
+    "word": 52,
+    "kind": "recall",
+    "guess": "Antarctic Circumpolar",
+    "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and",
+    "answered": 19.62
+   },
+   "answers": [],
+   "ticks": [
+    {
+     "t": 2.19,
+     "ms": 888,
+     "n": 4,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.04,
+     "ms": 734,
+     "n": 8,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 3.99,
+     "ms": 641,
+     "n": 10,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.02,
+     "ms": 700,
+     "n": 13,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 5.54,
+     "ms": 623,
+     "n": 14,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 6.75,
+     "ms": 911,
+     "n": 16,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 7.59,
+     "ms": 744,
+     "n": 20,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 8.69,
+     "ms": 844,
+     "n": 23,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 9.52,
+     "ms": 678,
+     "n": 26,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.82,
+     "ms": 967,
+     "n": 27,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 10.89,
+     "ms": 677,
+     "n": 29,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 11.92,
+     "ms": 693,
+     "n": 33,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 12.97,
+     "ms": 743,
+     "n": 34,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.1,
+     "ms": 870,
+     "n": 36,
+     "guess": "Eddies",
+     "p": 0.12,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 14.85,
+     "ms": 624,
+     "n": 37,
+     "guess": "UNKNOWN",
+     "p": 0.0,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 15.71,
+     "ms": 983,
+     "n": 40,
+     "guess": "Submarine canyons",
+     "p": 0.17,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 16.74,
+     "ms": 1006,
+     "n": 41,
+     "guess": "Seamounts",
+     "p": 0.39,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 17.52,
+     "ms": 755,
+     "n": 44,
+     "guess": "Drake Passage",
+     "p": 0.34,
+     "T": 0.95,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 18.86,
+     "ms": 1132,
+     "n": 47,
+     "guess": "Antarctic Circumpolar",
+     "p": 0.43,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    },
+    {
+     "t": 19.62,
+     "ms": 202,
+     "n": 52,
+     "guess": "Antarctic Circumpolar",
+     "p": 0.91,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": true
+    },
+    {
+     "t": 19.68,
+     "ms": 939,
+     "n": 49,
+     "guess": "Antarctic Circumpolar",
+     "p": 0.88,
+     "T": 0.8,
+     "mode": "recall",
+     "stale": false
+    }
+   ],
+   "heard": [
+    [
+     1.3,
+     "The category is energy",
+     false
+    ],
+    [
+     2.31,
+     "The category is energy, a short answer question",
+     false
+    ],
+    [
+     3.35,
+     "The category is energy, a short answer question. Scientists that",
+     false
+    ],
+    [
+     4.32,
+     "The category is energy, a short answer question. Scientists at Los Alamos National",
+     false
+    ],
+    [
+     4.92,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab",
+     false
+    ],
+    [
+     5.82,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab",
+     false
+    ],
+    [
+     5.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying",
+     false
+    ],
+    [
+     6.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the southern",
+     false
+    ],
+    [
+     7.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a",
+     false
+    ],
+    [
+     8.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater",
+     false
+    ],
+    [
+     9.85,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements",
+     false
+    ],
+    [
+     10.22,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling.",
+     false
+    ],
+    [
+     11.23,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they had",
+     false
+    ],
+    [
+     12.22,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five",
+     false
+    ],
+    [
+     13.23,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling",
+     false
+    ],
+    [
+     14.23,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots",
+     false
+    ],
+    [
+     14.73,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with under",
+     false
+    ],
+    [
+     15.74,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic",
+     false
+    ],
+    [
+     16.76,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the",
+     false
+    ],
+    [
+     17.72,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what",
+     false
+    ],
+    [
+     18.74,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current",
+     false
+    ],
+    [
+     19.42,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and",
+     false
+    ],
+    [
+     20.42,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false
+    ],
+    [
+     20.92,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     true
+    ],
+    [
+     21.91,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false
+    ],
+    [
+     22.91,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false
+    ],
+    [
+     23.91,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false
+    ]
+   ],
+   "cat": "ENERGY",
+   "ok": true
+  }
+ }
+}

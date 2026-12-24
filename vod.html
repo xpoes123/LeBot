@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeBot vs Nevada: watch it buzz</title>
+<link rel="stylesheet" href="https://share.djiang.xyz/ui/ui.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 var(--font-sans)}
+main{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;line-height:1.2;margin:0 0 4px}h2{font-size:16px;margin:0 0 8px}
+p{margin:0 0 10px}.dim{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-top:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px}
+.vid{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}.vid>*{width:100%;height:100%;border:0;display:block}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.score div{display:flex;justify-content:space-between;align-items:baseline;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 14px}
+.score b{font-size:28px;font-variant-numeric:tabular-nums}
+.lamps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lamp{border:2px solid var(--line);border-radius:8px;padding:8px 10px;min-height:78px;color:var(--muted)}
+.lamp strong{display:block}.lamp span{font-size:14px;display:block;overflow-wrap:anywhere}
+.lamp.on{border-color:var(--warn);color:var(--text)}.lamp.ok{border-color:var(--ok);color:var(--text)}.lamp.bad{border-color:var(--bad);color:var(--text)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:12px 0 0}
+button{font:inherit;color:var(--text);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:40px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}input{accent-color:var(--accent);width:18px;height:18px}
+.now{font-size:19px;font-weight:600;line-height:1.35;min-height:2.7em}
+.heard{min-height:5.6em;font-size:15px;color:var(--text)}
+.meter{height:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;position:relative;margin:26px 0 6px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:5px;width:0}.meter.pass i{background:var(--ok)}
+.meter u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--text)}
+.meter u span{position:absolute;bottom:100%;right:-2px;font-size:12px;white-space:nowrap;text-decoration:none;color:var(--muted)}
+.guess{font-size:22px;font-weight:650;min-height:1.4em;overflow-wrap:anywhere}
+.feed{list-style:none;margin:0;padding:0;height:230px;overflow:auto;font-size:14px}
+.feed li{padding:6px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:48px 1fr;gap:8px}
+.feed time{color:var(--muted);font-variant-numeric:tabular-nums}.feed .key{font-weight:600}
+.sec{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.note{border:1px solid var(--accent);margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;border:0}tr.cur td{background:var(--surface-2)}td button{padding:4px 10px;min-height:32px}
+.g{color:var(--ok)}.r{color:var(--bad)}.scroll{overflow-x:auto}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:8px}
+main{padding:12px 12px 50px}.score{margin:8px 0}.score div{padding:2px 12px;font-size:14px}.score b{font-size:22px}.lamp{padding:6px 8px;min-height:70px;font-size:14px}.lamp span{font-size:12px}.hide{display:none}
+.feed{height:auto;max-height:260px}}
+</style></head><body><main>
+<h1>LeBot vs Nevada: watch it buzz</h1>
+<p class="dim">2019 Nevada Science Bowl final. LeBot heard the same audio at real speed. Its buzzes, guesses and thoughts are replayed here in sync with the video.</p>
+<div class="grid">
+ <section>
+  <div class="sticky"><div class="vid"><div id="yt"></div></div>
+  <div class="score"><div>LeBot <b id="sb">0</b></div><div>Both teams <b id="sr">0</b></div></div>
+  <div class="lamps"><div class="lamp" id="lL"></div><div class="lamp" id="lA"></div><div class="lamp" id="lB"></div></div></div>
+  <div class="ctl"><button id="prev">Previous</button><button id="again">Replay question</button><button id="next">Next question</button>
+   <label><input type="checkbox" id="skip" checked>Skip bonuses and halftime</label><label><input type="checkbox" id="snd" checked>LeBot buzzer sound</label></div>
+  <div class="card note" id="note" hidden><h2 id="nh"></h2><p id="nt" style="margin:0"></p></div>
+ </section>
+ <section class="card">
+  <div class="dim" id="qn"></div>
+  <div class="now" id="now" aria-live="polite">Press play to start.</div>
+  <div class="sec"><div class="dim">LeBot's best guess</div><div class="guess" id="guess">None yet</div>
+   <div class="meter" id="meter"><i></i><u><span></span></u></div><div class="dim" id="conf"></div></div>
+  <div class="sec"><div class="dim">What LeBot has heard</div><div class="heard" id="heard"></div></div>
+  <div class="sec"><div class="dim">Its thinking, newest first</div><ul class="feed" id="feed"></ul></div>
+ </section>
+</div>
+<section class="card" style="margin-top:16px"><h2>All 18 tossups</h2><div class="scroll"><table><thead><tr><th>#</th><th>Question</th><th>LeBot vs the first human buzz</th><th>Result</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="card" style="margin-top:16px"><h2>How to read this</h2>
+<p><b>Human buzzes are real.</b> They are timed from the buzzer tones in the video, to about 0.05 s.</p>
+<p><b>LeBot never hears a human's answer.</b> Its audio goes silent when a human buzzes. If it answers after that, you see what it would have said.</p>
+<p><b>Scoring.</b> Tossups only: 4 points for the first right answer, and 4 to the other side for a wrong interrupt. LeBot plays against both teams at once. The match itself, with bonuses, ended Clark 82, Davidson 38.</p>
+<p style="margin:0"><b>One match is a small sample.</b> In an earlier run LeBot missed question 6, which made it 48 to 36. These questions are also from 2019, so the model may have seen some of them in training.</p></section>
+</main>
+<script>
+const D=__DATA__, $=i=>document.getElementById(i), pc=x=>Math.round(x*100)+'%';
+const isG=g=>g&&g!=='…'&&g.toUpperCase()!=='UNKNOWN', clk=t=>{t=Math.max(0,Math.floor(t));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const WHY={
+ end:'The reader has stopped, so there is no interrupt risk. LeBot buzzes and works out its answer inside the 2-second window.',
+ 'mc-past-y':'Choice Y has started. LeBot always buzzes here on multiple choice, then picks a letter inside the 2-second window.'};
+// turn the raw log into a plain-language story, once per question
+for(const q of D.qs){
+  q.story=[];
+  q.passes.forEach((p,pi)=>{
+    const s=(t,x,k)=>q.story.push({t,x,k});
+    s(p.start,pi?'The question is being read again after the wrong interrupt. LeBot gets another shot.':'New tossup. LeBot checks its best guess at nearly every new word.');
+    let last='';
+    for(const [t,g,pr,T,m] of p.ticks){
+      if(p.buzz&&t>=p.buzz.t)break;
+      if(p.cut&&t>p.cut)break;
+      let k,x;
+      if(m==='calc-wait'){k='calc';x='This needs a calculation. LeBot holds its buzz until the whole question is read, because one more number could change the answer.'}
+      else if(!isG(g)){k='none'+(m==='mc');x=m==='mc'?'Choices are being read. Nothing it trusts yet, so it keeps listening.':'Nothing specific enough to guess yet. Listening.'}
+      else{k=g.toLowerCase()+(pr>=.5);x=`Guessing "${g}", ${pc(pr)} sure. `+(pr>=T?'That is sure enough, but on multiple choice it must answer with a letter.':T>.9?`It needs ${pc(T)} this early, before the question says what it is asking.`:`It needs ${pc(T)} to buzz.`)}
+      if(k!==last)s(t,x);last=k;
+    }
+    if(p.buzz){const b=p.buzz,late=p.cut&&b.t>=p.cut;
+      const conf=p.ticks.filter(a=>a[0]<=b.t+.05&&isG(a[1])).pop();
+      s(b.t,(late?'BUZZ, but a human was already in. ':'BUZZ. ')+(WHY[b.kind]||`"${b.guess}" passed the bar${conf&&conf[2]?` at ${pc(conf[2])} sure`:''}, so LeBot buzzes without waiting for the rest.`),1);
+      if(b.answered)s(Math.max(b.answered,b.t+.01),`Final answer: ${b.guess}. ${p.ok?'Correct.':'Wrong.'}`,1)}
+  });
+  for(const h of q.humans)q.story.push({t:h.t,x:`${D.teams[h.team]} buzzes. LeBot's audio is cut here.`},{t:h.t+1.5,x:`${D.teams[h.team]} says "${h.said}". ${h.ok?'Correct.':'Wrong.'}`});
+  q.story.sort((a,b)=>a.t-b.t);
+}
+const RES={'bot first':['LeBot beat them to it','g'],'bot only':['Only LeBot got it','g'],'bot (rebound)':['LeBot got the rebound','g'],
+ 'human first':['Humans won it','r'],'human first (rebound)':['Humans won the rebound','r'],'bot wrong interrupt':['LeBot buzzed early and missed','r'],'bot wrong':['LeBot missed','r']};
+let player,ready=false,cur=-2,lastT=-1,feedN=-1,ac,base=0,baseAt=0;
+const seek=q=>{if(!ready)return;player.seekTo(q.start-.5,true);player.playVideo()};
+D.qs.forEach((q,i)=>{const tr=el('tr'),b=q.passes[0].buzz,h=q.humans[0],a=el('td'),go=el('button','Watch '+q.n);go.onclick=()=>{seek(q);scrollTo({top:0,behavior:'smooth'})};a.append(go);
+  const d=b&&h?h.t-b.t:null;
+  tr.append(a,el('td',`${q.cat}, ${q.mc?'multiple choice':'short answer'}`),el('td',!b?'LeBot never buzzed':!h?'No human buzzed in time':d>=0?`${d.toFixed(1)} s earlier`:`${(-d).toFixed(1)} s later`),el('td',(RES[q.how]||[q.how])[0],(RES[q.how]||['',''])[1]));tr.id='r'+i;$('rows').append(tr)});
+function beep(){if(!$('snd').checked)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.value=440;g.gain.value=.07;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.3)}catch(e){}}
+function lamp(id,name,b,t){const e=$(id);let c='lamp',x='Listening';if(b&&t>=b.t){const done=t>=b.a;c+=done?(b.ok?' ok':' bad'):' on';x=done?`${b.said} (${b.ok?'right':'wrong'})`:'Buzzed!'+(b.why||'')}
+  if(e.className!==c)e.className=c;const k=name+x;if(e.dataset.k!==k){e.dataset.k=k;e.replaceChildren(el('strong',name),el('span',x))}}
+function set(id,x){if($(id).textContent!==x)$(id).textContent=x}
+function render(t){
+  let i=-1;D.qs.forEach((q,k)=>{if(t>=q.start-.6)i=k});
+  let sb=0,sr=0;for(const q of D.qs)if(t>=q.done){sb+=q.bot;sr+=q.room}
+  set('sb',sb);set('sr',sr);
+  if(i!==cur){if(cur>=0)$('r'+cur).className='';if(i>=0)$('r'+i).className='cur';cur=i;feedN=-1}
+  if(i<0){lamp('lL','LeBot',null,t);lamp('lA',D.teams.A,null,t);lamp('lB',D.teams.B,null,t);return}
+  const q=D.qs[i];let p=q.passes[0];for(const x of q.passes)if(t>=x.start)p=x;
+  const b=p.buzz;
+  set('qn',`Question ${q.n} of ${D.qs.length}: ${q.cat}, ${q.mc?'multiple choice':'short answer'}`);
+  lamp('lL','LeBot',b&&{t:b.t,a:b.answered||1e9,ok:p.ok,said:b.guess},t);
+  for(const k of ['A','B']){const h=q.humans.filter(x=>x.team===k&&(x.t<=t)).pop();lamp('l'+k,D.teams[k],h&&{t:h.t,a:h.t+1.5,ok:h.ok,said:h.said},t)}
+  let tk=null;for(const x of p.ticks)if(x[0]<=t&&(!b||x[0]<=b.t+.05)&&(!p.cut||x[0]<=p.cut))tk=x;
+  const calc=tk&&tk[4]==='calc-wait',g=b&&b.answered&&t>=b.answered?b.guess:tk&&isG(tk[1])?tk[1]:null;
+  set('guess',g||(calc?'Waiting to compute':'None yet'));
+  const T=tk&&!calc&&tk[3]||.8,v=tk&&!calc&&isG(tk[1])?tk[2]:0;
+  const bar=$('meter');bar.firstElementChild.style.width=v*100+'%';bar.className='meter'+(v>=T?' pass':'');const u=bar.children[1];u.style.left=T*100+'%';u.firstElementChild.textContent='buzz at '+pc(T);
+  set('conf',b&&t>=b.t&&WHY[b.kind]?'This buzz came from timing, not from the sure-meter.':calc?'The sure-meter is off for calculations.':v?`${pc(v)} sure this guess is right`:'Not sure of anything yet');
+  let h='';for(const x of p.heard)if(x[0]<=t&&(!p.cut||x[0]<=p.cut+1.5))h=x[1];set('heard',h||'…');
+  const n=q.story.filter(s=>s.t<=t).length;
+  if(n!==feedN){feedN=n;const vis=q.story.slice(0,n).reverse();$('feed').replaceChildren(...vis.map(s=>{const li=el('li',null,s.k?'key':'');li.append(el('time',clk(s.t)),el('span',s.x));return li}));set('now',vis.length?vis[0].x:'Tossup coming up.')}
+  const over=t>=Math.max(q.done,...q.humans.map(x=>x.t+1.5));$('note').hidden=!over;
+  if(over){set('nh',`${(RES[q.how]||[q.how])[0]}. Answer: ${q.gold}`);set('nt',q.note)}
+}
+function loop(){
+  requestAnimationFrame(loop);if(!ready||!player.getCurrentTime)return;
+  const raw=player.getCurrentTime(),playing=player.getPlayerState()===1,now=performance.now()/1000;
+  // YouTube updates its clock only a few times a second: fill in between so buzzes land on time
+  if(raw!==base){base=raw;baseAt=now}
+  const t=playing?raw+Math.min(now-baseAt,.4)*(player.getPlaybackRate?player.getPlaybackRate():1):raw;
+  if(playing&&t>lastT&&t-lastT<1)for(const q of D.qs)for(const p of q.passes)if(p.buzz&&lastT<p.buzz.t&&t>=p.buzz.t)beep();
+  if(playing&&$('skip').checked){const q=[...D.qs].reverse().find(x=>t>=x.start-.6);const nx=q?D.qs[q.n]:D.qs[0];
+    if(nx&&nx.start-t>4&&(!q||t>q.last)){player.seekTo(nx.start-1,true);lastT=t;return}}
+  lastT=t;render(t);
+}
+$('next').onclick=()=>seek(D.qs[Math.min(cur+1,D.qs.length-1)]||D.qs[0]);
+$('prev').onclick=()=>seek(D.qs[Math.max(cur-1,0)]);$('again').onclick=()=>seek(D.qs[Math.max(cur,0)]);
+window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{videoId:D.vid,playerVars:{playsinline:1,rel:0,start:Math.floor(D.qs[0].start-1)},events:{onReady:()=>{ready=true;loop()},
+  onError:e=>set('now','YouTube would not play this video here (error '+e.data+').')}})};
+window.__render=render;render(0);
+const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
+</script></body></html>

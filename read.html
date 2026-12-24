@@ -92,7 +92,7 @@ const $ = id => document.getElementById(id);
 let sock = null, recorder = null, stream = null, active = false, gen = 0, chunks = [];
 function warn(msg) { $('nosr').textContent = msg; $('nosr').hidden = !msg; }
 let finals = '', interim = '', checked = 0, inflight = 0, history = [], latest = -1;
-let buzzed = null, ended = false, silenceT = null, results = [], lastWordsAt = 0, endpointAt = 0;
+let buzzed = null, ended = false, silenceT = null, results = [], lastWordsAt = 0, endpointAt = 0, lastWordEnd = 0;
 try { results = JSON.parse(localStorage.getItem('lebot-read') || '[]'); } catch (e) {}
 
 const heardText = () => (finals + ' ' + interim).trim();
@@ -276,7 +276,7 @@ async function startMic() {
   gen++; const my = gen;
   warn('');
   finals = interim = ''; chunks = []; checked = 0; inflight = 0; history = []; latest = -1; buzzed = null; ended = false;
-  lastWordsAt = endpointAt = 0;
+  lastWordsAt = endpointAt = lastWordEnd = 0;
   $('guess').textContent = '—'; $('pv').textContent = $('tv').textContent = $('ag').textContent = '—';
   $('buzz').textContent = 'listening…'; $('buzz').className = ''; $('buzzat').textContent = '';
   $('grade').hidden = true; $('log').innerHTML = ''; render();
@@ -303,6 +303,12 @@ async function startMic() {
     const n = words().length;
     if (tr) lastWordsAt = performance.now();
     if (d.speech_final) endpointAt = performance.now();
+    // Deepgram sometimes never sends speech_final after the last words (then the question never ended). Its messages say
+    // how much audio they cover, so audio transcribed past the last word is real silence, not the transcriber lagging.
+    const ws = d.channel.alternatives[0].words || [];
+    if (ws.length) lastWordEnd = ws[ws.length - 1].end;
+    const quiet = lastWordEnd ? d.start + d.duration - lastWordEnd : 0;
+    if (!ended && !buzzed && n >= 6 && quiet >= (endsQuestion(heardText()) ? 1.0 : 1.8)) { endQuestion(); return; }
     // the reader paused (Deepgram endpoint, ~0.5 s; often an empty speech_final message) right after a closing "?":
     // the tossup is over, buzz now
     if (!ended && !buzzed && n >= 6 && d.speech_final && endsQuestion(heardText())) { endQuestion(); return; }
