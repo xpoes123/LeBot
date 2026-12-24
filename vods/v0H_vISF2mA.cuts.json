@@ -1,0 +1,650 @@
+{
+ "1": [
+  {
+   "t": 15.51,
+   "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium,",
+   "a": "9.0 moles of helium",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 16.51,
+   "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole",
+   "a": "9 moles",
+   "p": 0.78,
+   "ok": false
+  },
+  {
+   "t": 17.51,
+   "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram,",
+   "a": "30 grams",
+   "p": 0.72,
+   "ok": false
+  },
+  {
+   "t": 18.51,
+   "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the",
+   "a": "30 grams",
+   "p": 0.82,
+   "ok": false
+  },
+  {
+   "t": 19.44,
+   "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+   "a": "36 grams",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 9.8,
+   "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In",
+   "a": "6 ohms",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 10.8,
+   "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much",
+   "a": "54 watts",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 11.8,
+   "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+   "a": "54 watts",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 12.8,
+   "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+   "a": "54 watts",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 13.53,
+   "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the circuit?",
+   "a": "54 watts",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 12.13,
+   "heard": "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon. W, zero point",
+   "a": "W",
+   "p": 0.55,
+   "ok": false
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 18.91,
+   "heard": "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+   "a": "W",
+   "p": 0.85,
+   "ok": false
+  },
+  {
+   "t": 13.44,
+   "heard": "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+   "a": "X",
+   "p": 0.72,
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 16.22,
+   "heard": "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regarding",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 19.94,
+   "heard": "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 5.68,
+   "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal",
+   "a": "hydrochloric acid (HCl)",
+   "p": 0.8,
+   "ok": false
+  },
+  {
+   "t": 6.68,
+   "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach,",
+   "a": "hydrochloric acid (HCl)",
+   "p": 0.95,
+   "ok": false
+  },
+  {
+   "t": 7.68,
+   "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+   "a": "intrinsic factor",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 8.68,
+   "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b",
+   "a": "intrinsic factor",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 10.0,
+   "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b twelve?",
+   "a": "intrinsic factor",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  {
+   "t": 19.9,
+   "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular",
+   "a": "W",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 24.6,
+   "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions",
+   "a": "X",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 27.51,
+   "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular",
+   "a": "Y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 31.52,
+   "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules z, termolecular",
+   "a": "Y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 36.1,
+   "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are statistically unlikely to occur.",
+   "a": "Z",
+   "p": 0.82,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 11.82,
+   "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One,",
+   "a": "F2 < O2 < N2 < Cl2",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 12.82,
+   "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two two",
+   "a": "N2 < O2 < F2 < (last)",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 13.82,
+   "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two.",
+   "a": "N2 < O2 < F2 < Cl2",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 14.82,
+   "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three,",
+   "a": "N2 < O2 < Cl2 < Br2",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 17.23,
+   "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+   "a": "N2, F2, Cl2 (1, 3, 2)",
+   "p": 0.85,
+   "ok": false
+  },
+  {
+   "t": 15.04,
+   "heard": "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+   "a": "1, 4, 3, 2 (H2 < O2 < F2 < Cl2)",
+   "p": 0.88,
+   "ok": false
+  }
+ ],
+ "8": [
+  {
+   "t": 18.21,
+   "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage",
+   "a": "X",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 22.0,
+   "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage",
+   "a": "Y (voltage divided by 10)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 25.81,
+   "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 29.98,
+   "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 34.57,
+   "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of one ten.",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "9": [
+  {
+   "t": 9.4,
+   "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+   "a": "the dot product value",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 10.4,
+   "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+   "a": "cannot compute without second vector",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 11.4,
+   "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and",
+   "a": "cannot determine (need second vector)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 12.4,
+   "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I",
+   "a": "12 + remaining terms",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 14.99,
+   "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+   "a": "14",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  {
+   "t": 7.23,
+   "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the more",
+   "a": "gastrula",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 8.23,
+   "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is",
+   "a": "blastula (blastocyst)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 9.23,
+   "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+   "a": "blastula (blastocyst)",
+   "p": 0.82,
+   "ok": true
+  },
+  {
+   "t": 10.23,
+   "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled",
+   "a": "blastula (blastocyst)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled sphere?",
+   "a": "blastula (blastocyst)",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "11": [
+  {
+   "t": 15.31,
+   "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy proton",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 19.79,
+   "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 24.81,
+   "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons y, low",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 31.7,
+   "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons",
+   "a": "W",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 36.61,
+   "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "12": [
+  {
+   "t": 25.81,
+   "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron,",
+   "a": "W (isochron)",
+   "p": 0.75,
+   "ok": true
+  },
+  {
+   "t": 27.61,
+   "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+   "a": "W (isochron)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 29.92,
+   "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy,",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 31.72,
+   "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline.",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 33.23,
+   "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline.",
+   "a": "W",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "13": [
+  {
+   "t": 8.93,
+   "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis",
+   "a": "Y",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 9.92,
+   "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan: w, tuberculosis x, malaria",
+   "a": "X (malaria)",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 11.21,
+   "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 12.83,
+   "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z, AIDS",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 15.07,
+   "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria. Y, Chagas disease. Z, AIDS.",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 13.96,
+   "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an",
+   "a": "positive y",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 14.96,
+   "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis,",
+   "a": "positive y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 15.96,
+   "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the",
+   "a": "positive y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 16.96,
+   "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field or",
+   "a": "positive y",
+   "p": 0.72,
+   "ok": false
+  },
+  {
+   "t": 18.31,
+   "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+   "a": "negative y",
+   "p": 0.72,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 10.21,
+   "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the",
+   "a": "W",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 15.92,
+   "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs",
+   "a": "X",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 18.93,
+   "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated",
+   "a": "X",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 23.81,
+   "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three z, the",
+   "a": "X",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 29.85,
+   "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal bipyramidal.",
+   "a": "X",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 7.92,
+   "heard": "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class a",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 9.95,
+   "heard": "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, X, less",
+   "a": "X",
+   "p": 0.45,
+   "ok": true
+  },
+  null,
+  null,
+  {
+   "t": 15.05,
+   "heard": "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "17": [
+  {
+   "t": 10.23,
+   "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus",
+   "a": "2",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 11.23,
+   "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator",
+   "a": "4",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 12.23,
+   "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed",
+   "a": "-8/(denominator at 1)",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 13.23,
+   "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus twenty",
+   "a": "8/19",
+   "p": 0.7,
+   "ok": false
+  },
+  {
+   "t": 15.31,
+   "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+   "a": "4/13",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "18": [
+  {
+   "t": 17.16,
+   "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the",
+   "a": "Southern Ocean (around Antarctica)",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 18.16,
+   "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what",
+   "a": "mid-ocean ridges",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 19.16,
+   "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current",
+   "a": "Antarctic Circumpolar Current",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 20.16,
+   "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and",
+   "a": "Antarctic Circumpolar Current",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 20.91,
+   "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+   "a": "Antarctic Circumpolar Current",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ]
+}

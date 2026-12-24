@@ -60,7 +60,9 @@ def named(d):
 class Replay:
     """One question; the state and rules mirror read.html. All times are seconds since the clip's first sample."""
 
-    def __init__(self, http, pcm, category, mode):
+    def __init__(self, http, pcm, category, mode, observe=False, ears=False):
+        self.ears = ears             # transcript timing only: no model calls at all
+        self.observe = observe       # listen only: log what every word would trigger, answer at the end (vod_policy.py)
         self.http, self.pcm, self.cat, self.mode = http, pcm, category, mode
         self.finals = self.interim = ""
         self.checked = self.inflight = 0
@@ -129,6 +131,8 @@ class Replay:
     async def close(self):
         await asyncio.sleep(1.0)
         n = self.buzz["word"]
+        if self.ears:
+            return self.done.set()
         if self.buzz["kind"] != "end" and len(self.words()) > n:      # overread re-answer
             try:
                 d = await self.analyze(self.text(), final=True)
@@ -144,6 +148,8 @@ class Replay:
             return
         text = self.text()
         self.do_buzz("UNKNOWN", "end")
+        if self.ears:
+            return
 
         async def full():
             d = await self.analyze(text, fast=False)
@@ -158,6 +164,8 @@ class Replay:
         await asyncio.gather(full(), quick(), return_exceptions=True)
 
     async def tick(self, n):
+        if self.ears:
+            return
         self.inflight += 1
         t = self.now()
         try:
@@ -166,11 +174,11 @@ class Replay:
             self.history.sort(key=lambda h: h["words"])
             self.ticks.append({"t": round(self.now(), 2), "ms": round((self.now() - t) * 1000), "n": n,
                                "guess": d["guess"], "p": d.get("p_gate"), "T": d.get("gate_T"), "mode": d["mode"],
-                               "stale": d.get("stale", False)})
+                               "stale": d.get("stale", False), "fire": d["gate_buzz"], "calc": d.get("p_calc")})
             if n < self.latest:
                 return
             self.latest = n
-            if d["gate_buzz"] and not self.buzz and n >= 3:
+            if d["gate_buzz"] and not self.buzz and n >= 3 and not self.observe:
                 self.do_buzz(d["guess"], d["mode"])
                 if d["mode"] == "calc-ready":
                     self.spawn(self.answer_both(True))
@@ -197,7 +205,9 @@ class Replay:
             self.interim = ""
         else:
             self.interim = tr
-        self.heard.append([round(self.now(), 2), self.text(), bool(d.get("speech_final"))])
+        ws = d["channel"]["alternatives"][0].get("words") or []
+        self.heard.append([round(self.now(), 2), self.text(), bool(d.get("speech_final")), bool(d["is_final"]),
+                           round(d["start"] + d["duration"], 2), ws[-1]["end"] if ws else None])
         head = " ".join(self.words()[:6])
         self.cat = next((c for p, c in CATS if re.search(p, head, re.I)), self.cat)
         n = len(self.words())
@@ -215,7 +225,7 @@ class Replay:
             self.spawn(self.end_question())
         elif n >= 6 and d.get("speech_final") and ends_question(self.text()):
             self.spawn(self.end_question())
-        elif tr and mc_past_y(self.text()):
+        elif tr and mc_past_y(self.text()) and not self.observe:
             self.do_buzz("…", "mc-past-y")
             self.spawn(self.answer_both(False))
         elif tr and n >= 3 and n > self.checked and self.inflight < 3:
@@ -360,7 +370,7 @@ async def main(a):
             async with gate:
                 rec = {}
                 for name, s, cut in passes(q):
-                    r = rec[name] = await Replay(http, clip(a.vid, s, cut), q["cat"], a.mode).run()
+                    r = rec[name] = await Replay(http, clip(a.vid, s, cut), q["cat"], a.mode, a.observe or a.ears, a.ears).run()
                     b, ms = r["buzz"] or {}, sorted(t["ms"] for t in r["ticks"] if "ms" in t)
                     errs = sum("error" in t for t in r["ticks"])
                     print(f"Q{q['n']} {name}: cut {cut - s:.1f}s, bot {b.get('t')}s ({b.get('kind')}) {b.get('guess')!r} "
@@ -377,6 +387,8 @@ if __name__ == "__main__":
     p.add_argument("--only")
     p.add_argument("--mode", default="balanced")
     p.add_argument("--tag", default="balanced")
+    p.add_argument("--observe", action="store_true", help="never buzz early; log every word for vod_policy.py")
+    p.add_argument("--ears", action="store_true", help="transcript timing only (Deepgram credit, no model calls)")
     p.add_argument("--jobs", type=int, default=3, help="questions at once; watch the tick latency if you raise it")
     p.add_argument("--report", action="store_true")
     p.add_argument("--check", action="store_true")

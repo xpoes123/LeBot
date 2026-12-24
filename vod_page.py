@@ -23,7 +23,7 @@ def build(vid, tag):
                 "start": p["start"], "cut": cut, "ok": r["ok"],
                 "buzz": b and {"t": p["start"] + b["t"], "kind": b["kind"], "guess": b["guess"],
                                "answered": p["start"] + b["answered"] if b.get("answered") else None},
-                "heard": [[round(p["start"] + t, 2), txt] for t, txt, _ in r["heard"]],
+                "heard": [[round(p["start"] + t, 2), txt] for t, txt, *_ in r["heard"]],
                 "ticks": [[round(p["start"] + t["t"], 2), t["guess"], t["p"], t["T"], t["mode"]] for t in r["ticks"] if "error" not in t]})
         humans = [{"t": t, "team": team, "ok": ok, "said": q["said"][k]} for k, (t, team, ok) in enumerate(q["buzzes"])]
         if q.get("reread"):

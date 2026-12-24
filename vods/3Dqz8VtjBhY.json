@@ -1,0 +1,22 @@
+{"title": "2016 Nevada final", "url": "https://www.youtube.com/watch?v=3Dqz8VtjBhY", "teams": {"A": "781 Hz team", "B": "1234 Hz team"}, "tossups": [
+ {"n": 1, "cat": "EARTH_SPACE", "mc": false, "start": 259.63, "end": 270.45, "gold": "SBa", "buzzes": [[271.92, "A", false], [277.14, "B", false]]},
+ {"n": 2, "cat": "ENERGY", "mc": false, "start": 284.56, "end": 295.11, "gold": "space heating / HVAC / climate control", "buzzes": [[294.94, "B", false], [299.65, "A", true]]},
+ {"n": 3, "cat": "PHYSICS", "mc": false, "start": 351.2, "end": 368.56, "gold": "1 and 3 (silicon and germanium)", "buzzes": [[368.21, "B", true]]},
+ {"n": 4, "cat": "BIOLOGY", "mc": true, "start": 396.45, "end": null, "gold": "Y) deer eats two of three white plants", "buzzes": [[434.91, "B", true]]},
+ {"n": 5, "cat": "MATH", "mc": true, "start": 469.75, "end": 499.6, "gold": "W) even number of nonreal complex roots", "buzzes": [[499.3, "A", false], [502.92, "B", true]]},
+ {"n": 6, "cat": "CHEMISTRY", "mc": false, "start": 548.12, "end": 555.58, "gold": "Hall-Heroult process", "buzzes": [[559.63, "A", false], [563.7, "B", false]]},
+ {"n": 7, "cat": "EARTH_SPACE", "mc": true, "start": 570.47, "end": 590.07, "gold": "W) kaolinite", "buzzes": [[589.63, "A", true]]},
+ {"n": 8, "cat": "PHYSICS", "mc": false, "start": 629.03, "end": null, "gold": "gluon", "buzzes": [[637.19, "A", true]]},
+ {"n": 9, "cat": "BIOLOGY", "mc": false, "start": 693.81, "end": 700.95, "gold": "magnesium", "buzzes": [[701.2, "B", true]]},
+ {"n": 10, "cat": "MATH", "mc": true, "start": 743.68, "end": 789.21, "gold": "X) cos(xy) = sin(xy)", "buzzes": [[788.97, "A", false], [793.2, "B", true]]},
+ {"n": 11, "cat": "CHEMISTRY", "mc": false, "start": 1020.46, "end": 1037.96, "gold": "3, 1, 2 (O2-, Cl-, Br-)", "buzzes": [[1037.76, "B", true]]},
+ {"n": 12, "cat": "ENERGY", "mc": true, "start": 1099.95, "end": null, "gold": "Y) net metering agreement", "buzzes": [[1109.01, "A", false]], "reread": {"start": 1114.98, "end": 1144.17, "buzz": [1144.33, "B", false]}},
+ {"n": 13, "cat": "MATH", "mc": true, "start": 1152.63, "end": null, "gold": "Z", "buzzes": [[1178.29, "A", true]]},
+ {"n": 14, "cat": "BIOLOGY", "mc": false, "start": 1225.99, "end": 1238.96, "gold": "(methyl) salicylic acid", "buzzes": [[1240.5, "B", false], [1246.38, "A", false]]},
+ {"n": 15, "cat": "PHYSICS", "mc": false, "start": 1255.09, "end": 1265.74, "gold": "efficiency", "buzzes": [[1265.63, "B", true]]},
+ {"n": 16, "cat": "CHEMISTRY", "mc": false, "start": 1312.95, "end": 1325.14, "gold": "kinetic isotope effect", "buzzes": [[1329.16, "B", false], [1333.4, "A", false]]},
+ {"n": 17, "cat": "EARTH_SPACE", "mc": true, "start": 1340.05, "end": 1356.21, "gold": "Y) water vapor", "buzzes": [[1355.74, "B", true]]},
+ {"n": 18, "cat": "EARTH_SPACE", "mc": true, "start": 1411.09, "end": null, "gold": "Y) glacial erosion", "buzzes": [[1420.83, "B", false]], "reread": {"start": 1427.02, "end": 1442.72, "buzz": [1443.34, "A", false]}},
+ {"n": 19, "cat": "ENERGY", "mc": true, "start": 1450.11, "end": 1466.51, "gold": "W) one", "buzzes": [[1466.32, "A", false], [1470.26, "B", false]]},
+ {"n": 20, "cat": "CHEMISTRY", "mc": false, "start": 1476.64, "end": 1496.47, "gold": "2 only", "buzzes": [[1496.94, "B", true]]}
+]}

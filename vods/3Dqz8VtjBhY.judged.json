@@ -1,0 +1,96 @@
+{
+ "1": {
+  "SBa": true,
+  "SBc": false
+ },
+ "10": {
+  "W": false,
+  "X": true,
+  "Z": false
+ },
+ "11": {
+  "3, 1, 2": true
+ },
+ "12": {
+  "Net metering": true,
+  "X": false,
+  "Y": true,
+  "net metering": true
+ },
+ "13": {
+  "W": false,
+  "X": false
+ },
+ "14": {
+  "Auxin": false,
+  "Salicylic acid": true,
+  "auxin": false,
+  "salicylic acid": true
+ },
+ "15": {
+  "Efficiency": true,
+  "Thermal efficiency": true,
+  "thermal efficiency": true
+ },
+ "16": {
+  "Kinetic isotope effect": true,
+  "kinetic isotope effect": true
+ },
+ "17": {
+  "Water vapor": true,
+  "Y": true
+ },
+ "18": {
+  "Glacial": false,
+  "Glacial erosion": true,
+  "Glaciation": false,
+  "Glacier": false,
+  "Glaciers": false,
+  "W": false,
+  "X": false,
+  "Y": true,
+  "glacial erosion": true
+ },
+ "19": {
+  "1%": true,
+  "W": true
+ },
+ "2": {
+  "Lighting": false,
+  "Space heating": true
+ },
+ "20": {
+  "2": true
+ },
+ "3": {
+  "1": false,
+  "1, 3": true,
+  "all except copper": false
+ },
+ "4": {
+  "Small isolated population": false,
+  "Small population": false,
+  "W": false,
+  "X": false,
+  "Y": true
+ },
+ "5": {
+  "W": true
+ },
+ "6": {
+  "Hall-Héroult process": true
+ },
+ "7": {
+  "Kaolinite": true,
+  "W": true
+ },
+ "8": {
+  "Gluon": true,
+  "gluon": true
+ },
+ "9": {
+  "Chlorophyll": false,
+  "Magnesium": true,
+  "magnesium": true
+ }
+}

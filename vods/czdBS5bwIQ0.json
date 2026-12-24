@@ -1,0 +1,18 @@
+{"title": "2013 Nevada final", "url": "https://www.youtube.com/watch?v=czdBS5bwIQ0", "teams": {"A": "781 Hz team", "B": "1234 Hz team"}, "tossups": [
+ {"n": 2, "cat": "BIOLOGY", "mc": true, "start": 228.24, "end": 266.48, "gold": "X) muscle cells form a sturdy sheet", "buzzes": [[266.21, "A", false], [270.58, "B", false]]},
+ {"n": 3, "cat": "CHEMISTRY", "mc": true, "start": 279.71, "end": 301.35, "gold": "W) helium", "buzzes": [[300.46, "A", true]]},
+ {"n": 4, "cat": "MATH", "mc": false, "start": 333.28, "end": 345.88, "gold": "1/3", "buzzes": [[346.15, "B", true]]},
+ {"n": 5, "cat": "ENERGY", "mc": true, "start": 402.09, "end": 417.13, "gold": "Y) methane", "buzzes": [[416.74, "B", true]]},
+ {"n": 6, "cat": "EARTH_SPACE", "mc": true, "start": 467.58, "end": 488.25, "gold": "Y) among the deepest gulfs", "buzzes": [[488.53, "A", true]]},
+ {"n": 7, "cat": "CHEMISTRY", "mc": true, "start": 543.67, "end": 571.97, "gold": "Y) adding hydroxide", "buzzes": [[571.9, "A", true]]},
+ {"n": 8, "cat": "BIOLOGY", "mc": true, "start": 629.61, "end": 659.13, "gold": "W) ATP synthase", "buzzes": [[660.13, "B", false], [663.59, "A", false]]},
+ {"n": 10, "cat": "MATH", "mc": false, "start": 718.5, "end": 728.25, "gold": "24", "buzzes": [[727.99, "A", true]]},
+ {"n": 11, "cat": "ENERGY", "mc": false, "start": 946.48, "end": 956.58, "gold": "anode to cathode", "buzzes": [[961.89, "A", false], [970.09, "B", false]]},
+ {"n": 12, "cat": "EARTH_SPACE", "mc": true, "start": 980.6, "end": 1005.89, "gold": "Y) offshore wind causes water to build up", "buzzes": [[1005.74, "B", true]]},
+ {"n": 13, "cat": "CHEMISTRY", "mc": true, "start": 1052.45, "end": 1072.21, "gold": "X) they are chiral", "buzzes": [[1072.46, "B", true]]},
+ {"n": 14, "cat": "BIOLOGY", "mc": true, "start": 1106.6, "end": null, "gold": "Y) protein", "buzzes": [[1121.62, "B", true]]},
+ {"n": 15, "cat": "PHYSICS", "mc": true, "start": 1161.6, "end": 1194.04, "gold": "Z) 18", "buzzes": [[1193.53, "A", true]]},
+ {"n": 16, "cat": "MATH", "mc": false, "start": 1251.83, "end": 1262.84, "gold": "20/3", "buzzes": []},
+ {"n": 18, "cat": "EARTH_SPACE", "mc": true, "start": 1342.83, "end": 1356.9, "gold": "Y) Permian", "buzzes": [[1356.28, "B", true]]},
+ {"n": 19, "cat": "CHEMISTRY", "mc": true, "start": 1385.5, "end": null, "gold": "X) at high pressure", "buzzes": [[1402.94, "B", true]]}
+]}

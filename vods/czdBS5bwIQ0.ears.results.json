@@ -1,0 +1,4130 @@
+{
+ "2": {
+  "first": {
+   "buzz": {
+    "t": 40.45,
+    "word": 94,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "The category is biology.",
+     false,
+     false,
+     2.03,
+     1.5999999
+    ],
+    [
+     3.4,
+     "The category is biology. It's multiple choice.",
+     false,
+     false,
+     3.11,
+     2.8
+    ],
+    [
+     4.41,
+     "The category is biology. It's multiple choice. Different",
+     false,
+     false,
+     4.11,
+     3.84
+    ],
+    [
+     5.31,
+     "The category is biology. It's multiple choice,",
+     false,
+     true,
+     3.02,
+     2.8
+    ],
+    [
+     5.33,
+     "The category is biology. It's multiple choice, Different cell junctions",
+     false,
+     false,
+     5.01,
+     4.8599997
+    ],
+    [
+     6.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect",
+     false,
+     false,
+     6.01,
+     5.8199997
+    ],
+    [
+     7.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells and",
+     false,
+     false,
+     7.01,
+     6.9399996
+    ],
+    [
+     8.32,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their",
+     false,
+     false,
+     8.01,
+     7.9
+    ],
+    [
+     8.33,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their",
+     false,
+     true,
+     7.99,
+     7.9
+    ],
+    [
+     9.34,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions.",
+     false,
+     false,
+     8.99,
+     8.309999
+    ],
+    [
+     10.35,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following",
+     false,
+     false,
+     9.99,
+     9.75
+    ],
+    [
+     11.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe",
+     false,
+     false,
+     10.99,
+     10.87
+    ],
+    [
+     12.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describes a situation that",
+     false,
+     false,
+     11.99,
+     11.91
+    ],
+    [
+     13.32,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe",
+     false,
+     true,
+     11.01,
+     10.87
+    ],
+    [
+     13.32,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing",
+     false,
+     false,
+     12.99,
+     12.610001
+    ],
+    [
+     14.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing",
+     false,
+     false,
+     13.99,
+     12.610001
+    ],
+    [
+     15.21,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes?",
+     false,
+     false,
+     14.95,
+     14.690001
+    ],
+    [
+     16.24,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in",
+     false,
+     false,
+     15.95,
+     15.89
+    ],
+    [
+     16.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes?",
+     false,
+     true,
+     14.87,
+     14.690001
+    ],
+    [
+     16.34,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in",
+     false,
+     false,
+     16.01,
+     15.91
+    ],
+    [
+     17.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryo",
+     false,
+     false,
+     17.01,
+     16.95
+    ],
+    [
+     17.71,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W: In developing embryos.",
+     false,
+     false,
+     17.45,
+     17.19
+    ],
+    [
+     18.73,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W: In developing embryos, ions can travel",
+     false,
+     false,
+     18.45,
+     18.31
+    ],
+    [
+     19.73,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a poor",
+     false,
+     false,
+     19.45,
+     19.11
+    ],
+    [
+     20.11,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions",
+     false,
+     true,
+     17.89,
+     17.75
+    ],
+    [
+     20.14,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the",
+     false,
+     false,
+     19.87,
+     19.81
+    ],
+    [
+     21.12,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of a",
+     false,
+     false,
+     20.87,
+     20.769999
+    ],
+    [
+     22.12,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to",
+     false,
+     false,
+     21.87,
+     21.73
+    ],
+    [
+     23.11,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell",
+     false,
+     false,
+     22.87,
+     22.77
+    ],
+    [
+     23.23,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid",
+     false,
+     true,
+     22.53,
+     22.369999
+    ],
+    [
+     23.83,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication.",
+     false,
+     false,
+     23.53,
+     23.33
+    ],
+    [
+     24.33,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication.",
+     false,
+     false,
+     23.99,
+     23.41
+    ],
+    [
+     25.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle",
+     false,
+     false,
+     24.99,
+     24.93
+    ],
+    [
+     26.32,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined",
+     false,
+     false,
+     25.99,
+     25.890001
+    ],
+    [
+     27.31,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a",
+     false,
+     false,
+     26.99,
+     26.85
+    ],
+    [
+     27.83,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a",
+     false,
+     true,
+     26.93,
+     26.77
+    ],
+    [
+     28.21,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet.",
+     false,
+     false,
+     27.93,
+     27.73
+    ],
+    [
+     28.62,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet.",
+     false,
+     false,
+     28.31,
+     27.73
+    ],
+    [
+     29.62,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin",
+     false,
+     false,
+     29.31,
+     29.17
+    ],
+    [
+     30.63,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to",
+     false,
+     false,
+     30.31,
+     30.210001
+    ],
+    [
+     31.63,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier",
+     false,
+     false,
+     31.31,
+     31.01
+    ],
+    [
+     32.23,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious",
+     false,
+     true,
+     31.9,
+     31.73
+    ],
+    [
+     33.23,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water.",
+     false,
+     false,
+     32.91,
+     32.7
+    ],
+    [
+     33.43,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water.",
+     false,
+     false,
+     33.13,
+     32.7
+    ],
+    [
+     34.42,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z: In a plant",
+     false,
+     false,
+     34.13,
+     34.059998
+    ],
+    [
+     35.42,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small",
+     false,
+     false,
+     35.13,
+     34.86
+    ],
+    [
+     36.42,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the",
+     false,
+     false,
+     36.13,
+     35.739998
+    ],
+    [
+     37.22,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes",
+     false,
+     true,
+     35.52,
+     35.42
+    ],
+    [
+     37.24,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel",
+     false,
+     false,
+     36.91,
+     36.88
+    ],
+    [
+     38.22,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+     false,
+     false,
+     37.91,
+     37.84
+    ],
+    [
+     38.93,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+     true,
+     true,
+     38.62,
+     37.920002
+    ],
+    [
+     39.91,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+     false,
+     false,
+     39.63,
+     null
+    ],
+    [
+     40.91,
+     "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+     false,
+     false,
+     40.63,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "3": {
+  "first": {
+   "buzz": {
+    "t": 23.25,
+    "word": 43,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.4,
+     "The categories",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.31,
+     "The category is chemistry. This is a",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.32,
+     "The category is chemistry. This is a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     4.31,
+     "The category is chemistry. This is a multiple choice question. The following",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.32,
+     "The category is chemistry. This is a multiple choice question.",
+     false,
+     true,
+     3.08,
+     2.72
+    ],
+    [
+     5.32,
+     "The category is chemistry. This is a multiple choice question. The following gases are all",
+     false,
+     false,
+     5.01,
+     4.84
+    ],
+    [
+     6.32,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard",
+     false,
+     false,
+     6.01,
+     5.56
+    ],
+    [
+     7.62,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure.",
+     false,
+     false,
+     7.35,
+     6.7599998
+    ],
+    [
+     8.43,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure.",
+     false,
+     true,
+     7.24,
+     6.68
+    ],
+    [
+     8.51,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the",
+     false,
+     false,
+     8.25,
+     8.04
+    ],
+    [
+     9.54,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will",
+     false,
+     false,
+     9.25,
+     9.16
+    ],
+    [
+     10.52,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the",
+     false,
+     false,
+     10.25,
+     9.719999
+    ],
+    [
+     10.93,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest,",
+     false,
+     false,
+     10.67,
+     10.28
+    ],
+    [
+     11.71,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root",
+     false,
+     false,
+     11.41,
+     11.08
+    ],
+    [
+     12.52,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root",
+     false,
+     true,
+     11.22,
+     11.0
+    ],
+    [
+     12.54,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean",
+     false,
+     false,
+     12.25,
+     11.860001
+    ],
+    [
+     13.51,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed?",
+     false,
+     false,
+     13.25,
+     13.14
+    ],
+    [
+     14.31,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed?",
+     false,
+     false,
+     13.99,
+     13.22
+    ],
+    [
+     15.01,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W",
+     false,
+     false,
+     14.69,
+     14.34
+    ],
+    [
+     15.72,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium.",
+     false,
+     false,
+     15.43,
+     15.06
+    ],
+    [
+     16.41,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X,",
+     false,
+     false,
+     16.13,
+     15.780001
+    ],
+    [
+     16.51,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium.",
+     false,
+     true,
+     15.38,
+     15.06
+    ],
+    [
+     16.71,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X,",
+     false,
+     false,
+     16.39,
+     15.86
+    ],
+    [
+     17.73,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen.",
+     false,
+     false,
+     17.39,
+     17.22
+    ],
+    [
+     18.01,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen.",
+     false,
+     false,
+     17.73,
+     17.3
+    ],
+    [
+     19.01,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular",
+     false,
+     false,
+     18.73,
+     18.58
+    ],
+    [
+     20.23,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen.",
+     false,
+     false,
+     19.89,
+     19.380001
+    ],
+    [
+     20.73,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen.",
+     false,
+     true,
+     19.69,
+     19.380001
+    ],
+    [
+     21.0,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+     false,
+     false,
+     20.69,
+     20.57
+    ],
+    [
+     21.71,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+     true,
+     true,
+     21.39,
+     20.73
+    ],
+    [
+     22.71,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+     false,
+     false,
+     22.39,
+     null
+    ],
+    [
+     23.71,
+     "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+     false,
+     false,
+     23.39,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "4": {
+  "first": {
+   "buzz": {
+    "t": 14.87,
+    "word": 27,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Categories, math, short",
+     false,
+     false,
+     1.01,
+     1.04
+    ],
+    [
+     2.31,
+     "Category is math. Short answer question.",
+     false,
+     false,
+     2.07,
+     1.76
+    ],
+    [
+     3.32,
+     "Category is math. Short answer question. Find the sum",
+     false,
+     false,
+     3.07,
+     2.96
+    ],
+    [
+     3.92,
+     "Category is math. Short answer question. Find the sum",
+     false,
+     false,
+     3.61,
+     3.1999998
+    ],
+    [
+     4.91,
+     "Category is math. Short answer question: Find the sum of the infinite",
+     false,
+     false,
+     4.61,
+     4.4
+    ],
+    [
+     5.34,
+     "Category is math. Short answer question. Find the sum",
+     false,
+     true,
+     3.47,
+     3.1999998
+    ],
+    [
+     5.34,
+     "Category is math. Short answer question. Find the sum of the infinite",
+     false,
+     false,
+     5.01,
+     4.43
+    ],
+    [
+     6.23,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series",
+     false,
+     false,
+     5.95,
+     5.63
+    ],
+    [
+     7.23,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms",
+     false,
+     false,
+     6.95,
+     6.83
+    ],
+    [
+     8.02,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms",
+     false,
+     false,
+     7.71,
+     6.99
+    ],
+    [
+     8.83,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter.",
+     false,
+     true,
+     8.44,
+     8.19
+    ],
+    [
+     9.74,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One",
+     false,
+     false,
+     9.45,
+     9.32
+    ],
+    [
+     10.93,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth,",
+     false,
+     false,
+     10.65,
+     10.039999
+    ],
+    [
+     11.93,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. Onesixteen, and onesixteen.",
+     false,
+     false,
+     11.65,
+     11.639999
+    ],
+    [
+     13.33,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth.",
+     true,
+     true,
+     13.03,
+     12.36
+    ],
+    [
+     14.31,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth.",
+     false,
+     false,
+     14.03,
+     null
+    ],
+    [
+     15.34,
+     "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth.",
+     false,
+     false,
+     15.03,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "5": {
+  "first": {
+   "buzz": {
+    "t": 17.15,
+    "word": 35,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.5,
+     "The category is energy,",
+     false,
+     false,
+     1.19,
+     0.88
+    ],
+    [
+     2.33,
+     "The category is energy, multiple choice.",
+     false,
+     false,
+     2.05,
+     1.76
+    ],
+    [
+     3.32,
+     "The category is energy. Multiple choice. Volatile",
+     false,
+     false,
+     3.05,
+     2.8799999
+    ],
+    [
+     4.32,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend",
+     false,
+     false,
+     4.05,
+     4.0
+    ],
+    [
+     5.32,
+     "The category is energy. Multiple choice. Volatile fossil fuels",
+     false,
+     true,
+     3.83,
+     3.6799998
+    ],
+    [
+     5.34,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low",
+     false,
+     false,
+     5.01,
+     4.63
+    ],
+    [
+     6.32,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen",
+     false,
+     false,
+     6.01,
+     5.75
+    ],
+    [
+     7.13,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios.",
+     false,
+     false,
+     6.83,
+     6.2299995
+    ],
+    [
+     8.15,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil",
+     false,
+     false,
+     7.83,
+     7.67
+    ],
+    [
+     9.18,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most",
+     false,
+     true,
+     8.74,
+     8.629999
+    ],
+    [
+     10.05,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile?",
+     false,
+     false,
+     9.75,
+     9.139999
+    ],
+    [
+     10.54,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W,",
+     false,
+     false,
+     10.25,
+     9.94
+    ],
+    [
+     11.32,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal.",
+     false,
+     false,
+     10.99,
+     10.58
+    ],
+    [
+     12.33,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane",
+     false,
+     false,
+     11.99,
+     11.86
+    ],
+    [
+     12.72,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane",
+     false,
+     false,
+     12.41,
+     11.86
+    ],
+    [
+     13.76,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane",
+     false,
+     false,
+     13.41,
+     13.299999
+    ],
+    [
+     14.02,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane",
+     false,
+     true,
+     12.24,
+     11.86
+    ],
+    [
+     14.11,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane",
+     false,
+     false,
+     13.79,
+     13.5199995
+    ],
+    [
+     15.62,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+     true,
+     true,
+     15.29,
+     14.639999
+    ],
+    [
+     16.61,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+     false,
+     false,
+     16.29,
+     null
+    ],
+    [
+     17.63,
+     "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+     false,
+     false,
+     17.29,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "6": {
+  "first": {
+   "buzz": {
+    "t": 23.23,
+    "word": 60,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.39,
+     "Category, earth",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Category, Earth and space. This is a",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "Category, Earth and space. This is a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     4.31,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statement",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Category, Earth and space. This is a multiple choice question.",
+     false,
+     true,
+     3.02,
+     2.8
+    ],
+    [
+     5.33,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.3,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf of",
+     false,
+     false,
+     6.01,
+     5.8999996
+    ],
+    [
+     7.2,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine?",
+     false,
+     false,
+     6.95,
+     6.46
+    ],
+    [
+     7.53,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine?",
+     false,
+     false,
+     7.25,
+     6.46
+    ],
+    [
+     8.2,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W",
+     false,
+     false,
+     7.93,
+     7.58
+    ],
+    [
+     8.32,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine?",
+     false,
+     true,
+     6.85,
+     6.46
+    ],
+    [
+     8.32,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it",
+     false,
+     false,
+     8.03,
+     7.97
+    ],
+    [
+     9.3,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile.",
+     false,
+     false,
+     9.03,
+     8.93
+    ],
+    [
+     9.91,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile.",
+     false,
+     false,
+     9.67,
+     9.09
+    ],
+    [
+     10.61,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X,",
+     false,
+     false,
+     10.33,
+     9.889999
+    ],
+    [
+     11.62,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre",
+     false,
+     false,
+     11.33,
+     11.01
+    ],
+    [
+     12.1,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X,",
+     false,
+     true,
+     10.17,
+     9.889999
+    ],
+    [
+     12.12,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates",
+     false,
+     false,
+     11.85,
+     11.61
+    ],
+    [
+     13.11,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through",
+     false,
+     false,
+     12.85,
+     12.809999
+    ],
+    [
+     13.81,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf.",
+     false,
+     false,
+     13.53,
+     13.29
+    ],
+    [
+     14.01,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf.",
+     false,
+     false,
+     13.69,
+     13.29
+    ],
+    [
+     15.0,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the gulf. Y, it is among",
+     false,
+     false,
+     14.69,
+     14.65
+    ],
+    [
+     15.41,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf.",
+     false,
+     true,
+     13.46,
+     13.21
+    ],
+    [
+     15.43,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the",
+     false,
+     false,
+     15.17,
+     14.82
+    ],
+    [
+     16.41,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the",
+     false,
+     false,
+     16.17,
+     15.940001
+    ],
+    [
+     16.92,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world.",
+     false,
+     false,
+     16.67,
+     16.26
+    ],
+    [
+     17.5,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z,",
+     false,
+     false,
+     17.25,
+     16.9
+    ],
+    [
+     18.51,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is sub",
+     false,
+     false,
+     18.25,
+     18.02
+    ],
+    [
+     18.71,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world.",
+     false,
+     true,
+     16.48,
+     16.18
+    ],
+    [
+     18.73,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic",
+     false,
+     false,
+     18.47,
+     18.4
+    ],
+    [
+     19.72,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide",
+     false,
+     false,
+     19.47,
+     19.359999
+    ],
+    [
+     20.72,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water",
+     false,
+     false,
+     20.47,
+     20.16
+    ],
+    [
+     21.72,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature.",
+     true,
+     true,
+     21.45,
+     20.72
+    ],
+    [
+     22.69,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature.",
+     false,
+     false,
+     22.45,
+     null
+    ],
+    [
+     23.7,
+     "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature.",
+     false,
+     false,
+     23.45,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "7": {
+  "first": {
+   "buzz": {
+    "t": 30.63,
+    "word": 72,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.41,
+     "Category, chemistry.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.19,
+     "Category chemistry, multiple choice.",
+     false,
+     false,
+     1.89,
+     1.68
+    ],
+    [
+     3.2,
+     "Category chemistry, multiple choice. Which of the following",
+     false,
+     false,
+     2.89,
+     2.72
+    ],
+    [
+     4.2,
+     "Category chemistry, multiple choice. Which of the following is not a step",
+     false,
+     false,
+     3.89,
+     3.84
+    ],
+    [
+     5.21,
+     "Category, chemistry, multiple choice. Which of the following is not a step in balancing a",
+     false,
+     false,
+     4.91,
+     4.88
+    ],
+    [
+     5.3,
+     "Category chemistry, multiple choice. Which of the following is not",
+     false,
+     true,
+     3.5,
+     3.36
+    ],
+    [
+     5.3,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.3,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction",
+     false,
+     false,
+     6.01,
+     5.8999996
+    ],
+    [
+     7.32,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic",
+     false,
+     false,
+     7.01,
+     6.9399996
+    ],
+    [
+     8.23,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution?",
+     false,
+     false,
+     7.93,
+     7.5
+    ],
+    [
+     8.8,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution?",
+     false,
+     true,
+     7.87,
+     7.5
+    ],
+    [
+     9.13,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W,",
+     false,
+     false,
+     8.87,
+     8.51
+    ],
+    [
+     10.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the",
+     false,
+     false,
+     9.87,
+     9.55
+    ],
+    [
+     11.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net",
+     false,
+     false,
+     10.87,
+     10.67
+    ],
+    [
+     12.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation.",
+     false,
+     false,
+     11.87,
+     11.63
+    ],
+    [
+     12.43,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation.",
+     false,
+     false,
+     12.17,
+     11.63
+    ],
+    [
+     12.63,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation.",
+     false,
+     false,
+     12.29,
+     11.71
+    ],
+    [
+     13.21,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X,",
+     false,
+     true,
+     12.81,
+     12.51
+    ],
+    [
+     14.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which",
+     false,
+     false,
+     13.81,
+     13.690001
+    ],
+    [
+     15.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are",
+     false,
+     false,
+     14.81,
+     14.33
+    ],
+    [
+     16.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms",
+     false,
+     false,
+     15.81,
+     15.610001
+    ],
+    [
+     16.93,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are oxidized and which atoms are reduced.",
+     false,
+     false,
+     16.59,
+     16.25
+    ],
+    [
+     17.91,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are oxidized and which atoms are reduced. Y, balance",
+     false,
+     false,
+     17.59,
+     17.53
+    ],
+    [
+     18.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced.",
+     false,
+     true,
+     16.52,
+     16.25
+    ],
+    [
+     18.13,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance",
+     false,
+     false,
+     17.81,
+     17.640001
+    ],
+    [
+     19.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Why? Balance each half react",
+     false,
+     false,
+     18.81,
+     18.68
+    ],
+    [
+     20.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for O",
+     false,
+     false,
+     19.83,
+     19.560001
+    ],
+    [
+     21.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for O by adding",
+     false,
+     false,
+     20.83,
+     20.36
+    ],
+    [
+     21.81,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o",
+     false,
+     true,
+     19.75,
+     19.560001
+    ],
+    [
+     21.83,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the",
+     false,
+     false,
+     21.53,
+     21.43
+    ],
+    [
+     22.8,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less",
+     false,
+     false,
+     22.53,
+     22.07
+    ],
+    [
+     23.2,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen.",
+     false,
+     false,
+     22.95,
+     22.55
+    ],
+    [
+     23.42,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen.",
+     false,
+     false,
+     23.13,
+     22.55
+    ],
+    [
+     24.41,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each",
+     false,
+     false,
+     24.13,
+     24.07
+    ],
+    [
+     25.03,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen.",
+     false,
+     true,
+     22.83,
+     22.47
+    ],
+    [
+     25.03,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction",
+     false,
+     false,
+     24.75,
+     24.75
+    ],
+    [
+     26.0,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H",
+     false,
+     false,
+     25.75,
+     25.47
+    ],
+    [
+     27.04,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H",
+     false,
+     false,
+     26.75,
+     26.51
+    ],
+    [
+     28.01,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with",
+     false,
+     false,
+     27.75,
+     27.63
+    ],
+    [
+     28.11,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus",
+     false,
+     true,
+     26.99,
+     26.83
+    ],
+    [
+     28.31,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less",
+     false,
+     false,
+     27.99,
+     27.869999
+    ],
+    [
+     29.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h.",
+     true,
+     true,
+     28.83,
+     28.27
+    ],
+    [
+     30.12,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h.",
+     false,
+     false,
+     29.83,
+     null
+    ],
+    [
+     31.1,
+     "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h.",
+     false,
+     false,
+     30.83,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "8": {
+  "first": {
+   "buzz": {
+    "t": 31.76,
+    "word": 49,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "The category is biology.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.2,
+     "The category is biology, multiple choice.",
+     false,
+     false,
+     1.95,
+     1.68
+    ],
+    [
+     3.21,
+     "The category is biology, multiple choice. Which of the following is",
+     false,
+     false,
+     2.95,
+     2.8799999
+    ],
+    [
+     4.2,
+     "The category is biology, multiple choice. Which of the following is not an example of",
+     false,
+     false,
+     3.95,
+     3.76
+    ],
+    [
+     5.22,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level",
+     false,
+     false,
+     4.97,
+     4.72
+    ],
+    [
+     5.32,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level",
+     false,
+     true,
+     4.97,
+     4.72
+    ],
+    [
+     6.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation",
+     false,
+     false,
+     5.97,
+     5.7699995
+    ],
+    [
+     7.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration?",
+     false,
+     false,
+     6.97,
+     6.97
+    ],
+    [
+     8.02,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration?",
+     false,
+     false,
+     7.69,
+     7.21
+    ],
+    [
+     8.2,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration?",
+     false,
+     false,
+     7.95,
+     7.21
+    ],
+    [
+     8.83,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W",
+     false,
+     false,
+     8.55,
+     8.25
+    ],
+    [
+     9.12,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W,",
+     false,
+     false,
+     8.83,
+     8.25
+    ],
+    [
+     10.1,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W, ATP",
+     false,
+     false,
+     9.83,
+     9.61
+    ],
+    [
+     10.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W",
+     false,
+     true,
+     8.62,
+     8.25
+    ],
+    [
+     10.23,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP",
+     false,
+     false,
+     9.97,
+     9.74
+    ],
+    [
+     11.1,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase",
+     false,
+     false,
+     10.79,
+     10.54
+    ],
+    [
+     12.1,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates",
+     false,
+     false,
+     11.79,
+     11.58
+    ],
+    [
+     13.12,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP",
+     false,
+     false,
+     12.79,
+     12.46
+    ],
+    [
+     13.91,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates",
+     false,
+     true,
+     11.64,
+     11.5
+    ],
+    [
+     13.91,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosus.",
+     false,
+     false,
+     13.63,
+     13.56
+    ],
+    [
+     14.63,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosus.",
+     false,
+     false,
+     14.29,
+     13.64
+    ],
+    [
+     15.61,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis.",
+     false,
+     false,
+     15.29,
+     15.08
+    ],
+    [
+     15.71,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during chemiosmosis.",
+     false,
+     false,
+     15.47,
+     15.16
+    ],
+    [
+     16.71,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during chemiosmosis. X, g",
+     false,
+     false,
+     16.47,
+     16.36
+    ],
+    [
+     16.91,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis.",
+     false,
+     true,
+     15.38,
+     15.16
+    ],
+    [
+     16.91,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP",
+     false,
+     false,
+     16.65,
+     16.58
+    ],
+    [
+     17.9,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated",
+     false,
+     false,
+     17.65,
+     17.54
+    ],
+    [
+     19.01,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol,",
+     false,
+     false,
+     18.69,
+     18.42
+    ],
+    [
+     20.0,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA",
+     false,
+     false,
+     19.69,
+     19.54
+    ],
+    [
+     20.72,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol,",
+     false,
+     true,
+     18.55,
+     18.42
+    ],
+    [
+     20.76,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to",
+     false,
+     false,
+     20.39,
+     20.31
+    ],
+    [
+     21.71,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate.",
+     false,
+     false,
+     21.43,
+     20.949999
+    ],
+    [
+     22.71,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y,",
+     false,
+     false,
+     22.43,
+     21.75
+    ],
+    [
+     22.91,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y,",
+     false,
+     false,
+     22.59,
+     21.75
+    ],
+    [
+     23.81,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y,",
+     false,
+     true,
+     22.17,
+     21.75
+    ],
+    [
+     23.81,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinin",
+     false,
+     false,
+     23.55,
+     23.61
+    ],
+    [
+     24.5,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase",
+     false,
+     false,
+     24.21,
+     23.93
+    ],
+    [
+     25.5,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates aid",
+     false,
+     false,
+     25.21,
+     25.130001
+    ],
+    [
+     26.3,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP.",
+     false,
+     false,
+     26.03,
+     25.53
+    ],
+    [
+     26.41,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP.",
+     false,
+     false,
+     26.15,
+     25.53
+    ],
+    [
+     27.41,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate",
+     false,
+     false,
+     27.15,
+     27.130001
+    ],
+    [
+     27.43,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP.",
+     false,
+     true,
+     25.88,
+     25.53
+    ],
+    [
+     27.43,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z pyruvate",
+     false,
+     false,
+     27.17,
+     27.08
+    ],
+    [
+     28.41,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z pyruvate kinase",
+     false,
+     false,
+     28.17,
+     27.64
+    ],
+    [
+     29.41,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z pyruvate kinase phosphorylates ADP,",
+     false,
+     false,
+     29.17,
+     29.0
+    ],
+    [
+     30.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP.",
+     true,
+     true,
+     29.95,
+     29.24
+    ],
+    [
+     31.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP.",
+     false,
+     false,
+     30.95,
+     null
+    ],
+    [
+     32.21,
+     "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP.",
+     false,
+     false,
+     31.95,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "10": {
+  "first": {
+   "buzz": {
+    "t": 11.91,
+    "word": 24,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.39,
+     "And the category is",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     1.73,
+     "In the category is math.",
+     false,
+     false,
+     1.43,
+     1.1999999
+    ],
+    [
+     1.9,
+     "In the category is math.",
+     false,
+     false,
+     1.59,
+     1.1999999
+    ],
+    [
+     2.91,
+     "And the category is math. It's a short answer question.",
+     false,
+     false,
+     2.61,
+     2.48
+    ],
+    [
+     3.2,
+     "And the category is math. It's a short answer question.",
+     false,
+     false,
+     2.97,
+     2.56
+    ],
+    [
+     3.6,
+     "And the category is math. It's a short answer question.",
+     false,
+     false,
+     3.31,
+     2.6399999
+    ],
+    [
+     4.7,
+     "The category is math. It's a short answer question. What is the area",
+     false,
+     false,
+     4.41,
+     4.08
+    ],
+    [
+     5.3,
+     "And the category is math. It's a short answer question.",
+     false,
+     true,
+     3.11,
+     2.6399999
+    ],
+    [
+     5.34,
+     "And the category is math. It's a short answer question. What is the area of a",
+     false,
+     false,
+     5.01,
+     4.71
+    ],
+    [
+     6.04,
+     "And the category is math. It's a short answer question. What is the area of a rhombus",
+     false,
+     false,
+     5.73,
+     5.35
+    ],
+    [
+     7.01,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals",
+     false,
+     false,
+     6.73,
+     6.5499997
+    ],
+    [
+     8.01,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths",
+     false,
+     false,
+     7.75,
+     7.4299994
+    ],
+    [
+     8.41,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths",
+     false,
+     true,
+     7.66,
+     7.3499994
+    ],
+    [
+     8.9,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six",
+     false,
+     false,
+     8.67,
+     8.139999
+    ],
+    [
+     10.4,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight.",
+     true,
+     true,
+     10.07,
+     9.42
+    ],
+    [
+     11.29,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight.",
+     false,
+     false,
+     11.07,
+     null
+    ],
+    [
+     12.3,
+     "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight.",
+     false,
+     false,
+     12.07,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "11": {
+  "first": {
+   "buzz": {
+    "t": 11.11,
+    "word": 25,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.4,
+     "The categories and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     1.79,
+     "The category is energy",
+     false,
+     false,
+     1.49,
+     1.28
+    ],
+    [
+     2.8,
+     "The category is energy, and it is a short answer.",
+     false,
+     false,
+     2.49,
+     2.32
+    ],
+    [
+     3.7,
+     "The category is energy, and it is a short answer question.",
+     false,
+     false,
+     3.45,
+     2.8799999
+    ],
+    [
+     4.7,
+     "The category is energy, and it is a short answer question. In which direct",
+     false,
+     false,
+     4.47,
+     4.4
+    ],
+    [
+     5.3,
+     "The category is energy, and it is a short answer question.",
+     false,
+     true,
+     3.11,
+     2.8
+    ],
+    [
+     5.32,
+     "The category is energy, and it is a short answer question. In which direction do",
+     false,
+     false,
+     5.01,
+     4.95
+    ],
+    [
+     6.3,
+     "The category is energy, and it is a short answer question. In which direction do protons",
+     false,
+     false,
+     6.01,
+     5.75
+    ],
+    [
+     7.3,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water",
+     false,
+     false,
+     7.01,
+     6.79
+    ],
+    [
+     8.3,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer",
+     false,
+     false,
+     8.01,
+     7.75
+    ],
+    [
+     8.41,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a",
+     false,
+     true,
+     7.33,
+     7.2699995
+    ],
+    [
+     8.59,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer",
+     false,
+     false,
+     8.33,
+     7.81
+    ],
+    [
+     9.59,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane",
+     false,
+     false,
+     9.33,
+     9.09
+    ],
+    [
+     10.6,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?",
+     false,
+     false,
+     10.33,
+     9.969999
+    ],
+    [
+     11.11,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?",
+     true,
+     true,
+     10.82,
+     10.05
+    ],
+    [
+     12.1,
+     "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?",
+     false,
+     false,
+     11.83,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "12": {
+  "first": {
+   "buzz": {
+    "t": 27.63,
+    "word": 72,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.41,
+     "The categories earth and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.29,
+     "The category is Earth and space. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.01,
+     "The category is earth and space. It's a multiple choice question.",
+     false,
+     false,
+     2.75,
+     2.48
+    ],
+    [
+     4.0,
+     "The category is Earth and space. It's a multiple choice question. Which of the following",
+     false,
+     false,
+     3.75,
+     3.6
+    ],
+    [
+     5.0,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not",
+     false,
+     false,
+     4.75,
+     4.56
+    ],
+    [
+     5.3,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not",
+     false,
+     true,
+     4.64,
+     4.48
+    ],
+    [
+     5.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about",
+     false,
+     false,
+     5.65,
+     5.52
+    ],
+    [
+     6.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling",
+     false,
+     false,
+     6.65,
+     6.56
+    ],
+    [
+     7.51,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling?",
+     false,
+     false,
+     7.21,
+     6.72
+    ],
+    [
+     8.5,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is a",
+     false,
+     false,
+     8.21,
+     8.16
+    ],
+    [
+     9.51,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good",
+     false,
+     false,
+     9.21,
+     8.959999
+    ],
+    [
+     9.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing.",
+     false,
+     true,
+     9.61,
+     9.36
+    ],
+    [
+     10.9,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X,",
+     false,
+     false,
+     10.61,
+     10.17
+    ],
+    [
+     11.9,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises",
+     false,
+     false,
+     11.61,
+     11.45
+    ],
+    [
+     12.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result",
+     false,
+     false,
+     12.61,
+     12.57
+    ],
+    [
+     13.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is",
+     false,
+     false,
+     13.61,
+     13.53
+    ],
+    [
+     14.9,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is",
+     false,
+     true,
+     13.56,
+     13.53
+    ],
+    [
+     14.93,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically cold",
+     false,
+     false,
+     14.61,
+     17.560001
+    ],
+    [
+     15.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer",
+     false,
+     false,
+     15.63,
+     15.4800005
+    ],
+    [
+     16.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients.",
+     false,
+     false,
+     16.67,
+     16.28
+    ],
+    [
+     17.92,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Y, it is",
+     false,
+     false,
+     17.67,
+     17.64
+    ],
+    [
+     18.81,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients.",
+     false,
+     true,
+     16.58,
+     16.28
+    ],
+    [
+     18.83,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when off",
+     false,
+     false,
+     18.57,
+     18.5
+    ],
+    [
+     19.83,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind",
+     false,
+     false,
+     19.57,
+     19.14
+    ],
+    [
+     20.82,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water",
+     false,
+     false,
+     20.57,
+     20.5
+    ],
+    [
+     21.82,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up",
+     false,
+     false,
+     21.57,
+     21.3
+    ],
+    [
+     21.94,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes",
+     false,
+     true,
+     19.84,
+     19.7
+    ],
+    [
+     21.94,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along",
+     false,
+     false,
+     21.59,
+     21.52
+    ],
+    [
+     22.91,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline.",
+     false,
+     false,
+     22.59,
+     22.32
+    ],
+    [
+     23.93,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs",
+     false,
+     false,
+     23.59,
+     23.52
+    ],
+    [
+     24.92,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean",
+     false,
+     false,
+     24.59,
+     24.48
+    ],
+    [
+     25.13,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z,",
+     false,
+     true,
+     23.04,
+     22.880001
+    ],
+    [
+     25.13,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean",
+     false,
+     false,
+     24.85,
+     24.560001
+    ],
+    [
+     26.12,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along",
+     true,
+     true,
+     25.78,
+     25.2
+    ],
+    [
+     27.11,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along",
+     false,
+     false,
+     26.79,
+     null
+    ],
+    [
+     28.1,
+     "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along",
+     false,
+     false,
+     27.79,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "13": {
+  "first": {
+   "buzz": {
+    "t": 21.91,
+    "word": 47,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Category is chemistry.",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.38,
+     "Category is chemistry, multiple choice.",
+     false,
+     false,
+     2.05,
+     1.68
+    ],
+    [
+     3.32,
+     "Category is chemistry, multiple choice. Which of the following",
+     false,
+     false,
+     3.05,
+     2.8799999
+    ],
+    [
+     3.62,
+     "Category is chemistry, multiple choice. Which of the following",
+     false,
+     false,
+     3.31,
+     3.04
+    ],
+    [
+     4.38,
+     "Category is chemistry, multiple choice. Which of the following is not",
+     false,
+     false,
+     4.07,
+     3.76
+    ],
+    [
+     5.31,
+     "Category is chemistry, multiple choice. Which of the following is not",
+     false,
+     true,
+     3.92,
+     3.6799998
+    ],
+    [
+     5.32,
+     "Category is chemistry, multiple choice. Which of the following is not a property of",
+     false,
+     false,
+     5.01,
+     4.96
+    ],
+    [
+     6.3,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino",
+     false,
+     false,
+     6.03,
+     5.92
+    ],
+    [
+     7.32,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids?",
+     false,
+     false,
+     7.03,
+     6.7200003
+    ],
+    [
+     7.41,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids?",
+     false,
+     false,
+     7.17,
+     6.8
+    ],
+    [
+     8.24,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W,",
+     false,
+     false,
+     7.97,
+     7.52
+    ],
+    [
+     9.2,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W,",
+     false,
+     true,
+     7.78,
+     7.52
+    ],
+    [
+     9.22,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both",
+     false,
+     false,
+     8.93,
+     8.74
+    ],
+    [
+     10.19,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic",
+     false,
+     false,
+     9.93,
+     9.780001
+    ],
+    [
+     10.32,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic",
+     false,
+     false,
+     10.03,
+     9.780001
+    ],
+    [
+     11.31,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and",
+     false,
+     false,
+     11.03,
+     10.74
+    ],
+    [
+     12.3,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional",
+     false,
+     false,
+     12.03,
+     11.780001
+    ],
+    [
+     13.02,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups.",
+     false,
+     false,
+     12.69,
+     12.18
+    ],
+    [
+     13.11,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups.",
+     false,
+     true,
+     12.51,
+     12.18
+    ],
+    [
+     13.81,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are",
+     false,
+     false,
+     13.51,
+     13.39
+    ],
+    [
+     14.71,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral",
+     false,
+     false,
+     14.43,
+     13.95
+    ],
+    [
+     15.71,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral y, they are considered",
+     false,
+     false,
+     15.43,
+     15.31
+    ],
+    [
+     16.71,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic",
+     false,
+     false,
+     16.43,
+     15.87
+    ],
+    [
+     17.21,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral y, they are considered organic molecules",
+     false,
+     false,
+     16.95,
+     16.51
+    ],
+    [
+     17.81,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules",
+     false,
+     true,
+     16.76,
+     16.43
+    ],
+    [
+     18.03,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are",
+     false,
+     false,
+     17.77,
+     17.48
+    ],
+    [
+     19.0,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by",
+     false,
+     false,
+     18.77,
+     18.6
+    ],
+    [
+     20.41,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name.",
+     true,
+     true,
+     20.16,
+     19.48
+    ],
+    [
+     21.41,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name.",
+     false,
+     false,
+     21.17,
+     null
+    ],
+    [
+     22.4,
+     "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name.",
+     false,
+     false,
+     22.17,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "14": {
+  "first": {
+   "buzz": {
+    "t": 17.45,
+    "word": 33,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.34,
+     "The category is biology",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is biology. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     2.81,
+     "The category is biology. It's a multiple choice question.",
+     false,
+     false,
+     2.53,
+     2.1599998
+    ],
+    [
+     3.91,
+     "The category is biology. It's a multiple choice question. If you're doing",
+     false,
+     false,
+     3.53,
+     3.28
+    ],
+    [
+     4.91,
+     "The category is biology. It's a multiple choice question. If you're doing a Western",
+     false,
+     false,
+     4.61,
+     4.24
+    ],
+    [
+     7.1,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot",
+     true,
+     true,
+     5.82,
+     5.16
+    ],
+    [
+     7.12,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following",
+     false,
+     false,
+     6.83,
+     6.62
+    ],
+    [
+     8.11,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macro",
+     false,
+     false,
+     7.83,
+     7.66
+    ],
+    [
+     9.11,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule",
+     false,
+     false,
+     8.83,
+     8.62
+    ],
+    [
+     10.11,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to",
+     false,
+     false,
+     9.83,
+     9.58
+    ],
+    [
+     11.11,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect?",
+     false,
+     true,
+     10.73,
+     10.059999
+    ],
+    [
+     12.01,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W,",
+     false,
+     false,
+     11.73,
+     11.209999
+    ],
+    [
+     12.82,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W: DNA.",
+     false,
+     false,
+     12.49,
+     12.009999
+    ],
+    [
+     13.32,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA, X,",
+     false,
+     false,
+     13.03,
+     12.73
+    ],
+    [
+     14.32,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA.",
+     false,
+     false,
+     14.01,
+     13.61
+    ],
+    [
+     15.32,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+     false,
+     false,
+     15.01,
+     14.809999
+    ],
+    [
+     15.92,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+     true,
+     true,
+     15.66,
+     14.969999
+    ],
+    [
+     16.91,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+     false,
+     false,
+     16.67,
+     null
+    ],
+    [
+     17.92,
+     "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+     false,
+     false,
+     17.67,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "15": {
+  "first": {
+   "buzz": {
+    "t": 34.31,
+    "word": 74,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "The category physics",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "The category physics, a multiple choice question.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "The category physics, a multiple choice question. And",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     4.2,
+     "The category of physics, a multiple choice question. Anne Atwood's",
+     false,
+     false,
+     3.95,
+     3.76
+    ],
+    [
+     5.2,
+     "The category of physics, a multiple choice question. An Atwood's machine is",
+     false,
+     false,
+     4.97,
+     4.7999997
+    ],
+    [
+     5.31,
+     "The category physics, a multiple choice question. Anne Atwood's",
+     false,
+     true,
+     3.83,
+     3.6799998
+    ],
+    [
+     5.31,
+     "The category physics, a multiple choice question. Anne Atwood's machine is billed",
+     false,
+     false,
+     5.01,
+     5.0299997
+    ],
+    [
+     6.3,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a",
+     false,
+     false,
+     6.01,
+     5.59
+    ],
+    [
+     7.11,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless",
+     false,
+     false,
+     6.81,
+     6.39
+    ],
+    [
+     8.1,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and",
+     false,
+     false,
+     7.81,
+     6.63
+    ],
+    [
+     8.71,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless",
+     false,
+     false,
+     8.39,
+     8.07
+    ],
+    [
+     9.11,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless",
+     false,
+     true,
+     8.32,
+     8.07
+    ],
+    [
+     9.69,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley.",
+     false,
+     false,
+     9.39,
+     8.799999
+    ],
+    [
+     9.8,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley.",
+     false,
+     false,
+     9.55,
+     8.799999
+    ],
+    [
+     10.8,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one",
+     false,
+     false,
+     10.55,
+     10.4
+    ],
+    [
+     11.81,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one",
+     false,
+     false,
+     11.55,
+     11.44
+    ],
+    [
+     12.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side",
+     true,
+     true,
+     12.63,
+     11.84
+    ],
+    [
+     13.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four",
+     false,
+     false,
+     13.63,
+     13.51
+    ],
+    [
+     14.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the",
+     false,
+     false,
+     14.63,
+     14.47
+    ],
+    [
+     15.71,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side.",
+     false,
+     false,
+     15.43,
+     15.03
+    ],
+    [
+     16.7,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the",
+     false,
+     false,
+     16.43,
+     16.31
+    ],
+    [
+     17.71,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due",
+     false,
+     false,
+     17.43,
+     17.27
+    ],
+    [
+     17.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side.",
+     false,
+     true,
+     15.65,
+     14.95
+    ],
+    [
+     17.91,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to",
+     false,
+     false,
+     17.63,
+     17.49
+    ],
+    [
+     18.89,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is ten",
+     false,
+     false,
+     18.63,
+     18.449999
+    ],
+    [
+     19.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second square,",
+     false,
+     false,
+     19.63,
+     19.49
+    ],
+    [
+     20.6,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared,",
+     false,
+     false,
+     20.35,
+     19.73
+    ],
+    [
+     20.91,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared,",
+     false,
+     true,
+     20.02,
+     19.65
+    ],
+    [
+     21.3,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the",
+     false,
+     false,
+     21.03,
+     20.9
+    ],
+    [
+     22.3,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the",
+     false,
+     false,
+     22.03,
+     21.78
+    ],
+    [
+     23.31,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in",
+     false,
+     false,
+     23.03,
+     22.74
+    ],
+    [
+     24.3,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second",
+     false,
+     false,
+     24.07,
+     23.62
+    ],
+    [
+     25.31,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second",
+     false,
+     true,
+     23.94,
+     23.62
+    ],
+    [
+     25.32,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three",
+     false,
+     false,
+     25.03,
+     24.5
+    ],
+    [
+     26.29,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being",
+     false,
+     false,
+     26.05,
+     25.86
+    ],
+    [
+     27.0,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released.",
+     false,
+     false,
+     26.71,
+     26.34
+    ],
+    [
+     27.6,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W",
+     false,
+     false,
+     27.31,
+     26.98
+    ],
+    [
+     28.31,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five.",
+     false,
+     false,
+     28.05,
+     27.62
+    ],
+    [
+     28.91,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five x",
+     false,
+     false,
+     28.65,
+     28.42
+    ],
+    [
+     29.2,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five",
+     false,
+     true,
+     27.95,
+     27.62
+    ],
+    [
+     29.22,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five x, six",
+     false,
+     false,
+     28.95,
+     28.91
+    ],
+    [
+     29.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six.",
+     false,
+     false,
+     29.59,
+     29.070002
+    ],
+    [
+     30.9,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15.",
+     false,
+     false,
+     30.59,
+     30.43
+    ],
+    [
+     31.4,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15.",
+     false,
+     false,
+     31.15,
+     30.51
+    ],
+    [
+     32.01,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five x, six y, 15 z,",
+     false,
+     false,
+     31.71,
+     31.390001
+    ],
+    [
+     32.81,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight.",
+     true,
+     true,
+     32.48,
+     31.95
+    ],
+    [
+     33.79,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight.",
+     false,
+     false,
+     33.49,
+     null
+    ],
+    [
+     34.79,
+     "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight.",
+     false,
+     false,
+     34.49,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "16": {
+  "first": {
+   "buzz": {
+    "t": 12.9,
+    "word": 27,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is math. It's",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is math. It's a short answer question",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "The category is math. It's a short answer question. A point",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "The category is math. It's a short answer question. A point rotates",
+     false,
+     false,
+     4.01,
+     3.6799998
+    ],
+    [
+     5.32,
+     "The category is math. It's a short answer question. A point",
+     false,
+     true,
+     3.08,
+     2.96
+    ],
+    [
+     5.32,
+     "The category is math. It's a short answer question. A point rotates around a circle",
+     false,
+     false,
+     5.01,
+     4.7599998
+    ],
+    [
+     5.51,
+     "The category is math. It's a short answer question. A point rotates around a circle",
+     false,
+     false,
+     5.19,
+     4.7599998
+    ],
+    [
+     6.52,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of",
+     false,
+     false,
+     6.19,
+     5.96
+    ],
+    [
+     6.54,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of",
+     false,
+     false,
+     6.27,
+     5.96
+    ],
+    [
+     7.12,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of forty",
+     false,
+     false,
+     6.87,
+     6.6
+    ],
+    [
+     8.13,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second.",
+     false,
+     false,
+     7.87,
+     7.72
+    ],
+    [
+     8.42,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second.",
+     false,
+     true,
+     8.05,
+     7.7999997
+    ],
+    [
+     9.32,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this",
+     false,
+     false,
+     9.05,
+     9.01
+    ],
+    [
+     10.31,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to",
+     false,
+     false,
+     10.03,
+     9.49
+    ],
+    [
+     11.31,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions",
+     false,
+     false,
+     11.03,
+     10.77
+    ],
+    [
+     11.91,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions",
+     true,
+     true,
+     11.59,
+     10.77
+    ],
+    [
+     12.9,
+     "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions",
+     false,
+     false,
+     12.59,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "18": {
+  "first": {
+   "buzz": {
+    "t": 15.93,
+    "word": 31,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "The categories earth and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.34,
+     "The categories earth and space, it's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.32,
+     "The categories earth and space, it's a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.56
+    ],
+    [
+     4.34,
+     "The categories earth and space, it's a multiple choice question. Pangaea forms",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.34,
+     "The category is Earth and space. It's a multiple choice question. Pangaea",
+     false,
+     true,
+     3.59,
+     3.4399998
+    ],
+    [
+     5.34,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of",
+     false,
+     false,
+     5.01,
+     4.79
+    ],
+    [
+     6.32,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the follow",
+     false,
+     false,
+     6.01,
+     5.99
+    ],
+    [
+     7.33,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic",
+     false,
+     false,
+     7.01,
+     6.87
+    ],
+    [
+     8.03,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods?",
+     false,
+     false,
+     7.73,
+     7.35
+    ],
+    [
+     8.44,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods?",
+     false,
+     false,
+     8.11,
+     7.43
+    ],
+    [
+     8.94,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods?",
+     false,
+     true,
+     7.63,
+     7.35
+    ],
+    [
+     8.94,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W",
+     false,
+     false,
+     8.63,
+     8.35
+    ],
+    [
+     10.02,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene,",
+     false,
+     false,
+     9.71,
+     9.23
+    ],
+    [
+     11.04,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene X, Paleozoic",
+     false,
+     false,
+     10.71,
+     10.67
+    ],
+    [
+     11.52,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene X, Paleozoic",
+     false,
+     false,
+     11.27,
+     10.99
+    ],
+    [
+     12.63,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene. X, Paleozoic. Y, Permian.",
+     false,
+     false,
+     12.29,
+     12.110001
+    ],
+    [
+     12.97,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene. X, Paleozoic. Y, Permian.",
+     false,
+     false,
+     12.59,
+     12.190001
+    ],
+    [
+     12.97,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic,",
+     false,
+     true,
+     11.1,
+     10.91
+    ],
+    [
+     12.97,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian.",
+     false,
+     false,
+     12.63,
+     12.22
+    ],
+    [
+     14.42,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+     true,
+     true,
+     14.09,
+     13.34
+    ],
+    [
+     15.44,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+     false,
+     false,
+     15.09,
+     null
+    ],
+    [
+     16.42,
+     "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+     false,
+     false,
+     16.09,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "19": {
+  "first": {
+   "buzz": {
+    "t": 20.13,
+    "word": 37,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "Now the category is chemistry",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     1.71,
+     "Now the category is chemistry.",
+     false,
+     false,
+     1.41,
+     1.12
+    ],
+    [
+     2.61,
+     "Now the category is chemistry, multiple choice.",
+     false,
+     false,
+     2.31,
+     2.0
+    ],
+    [
+     3.61,
+     "Now the category is chemistry, multiple choice. Which of the following",
+     false,
+     false,
+     3.31,
+     3.1999998
+    ],
+    [
+     4.64,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the",
+     false,
+     false,
+     4.31,
+     4.24
+    ],
+    [
+     5.32,
+     "Now the category is chemistry, multiple choice. Which of the following best",
+     false,
+     true,
+     3.77,
+     3.52
+    ],
+    [
+     5.33,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between",
+     false,
+     false,
+     5.01,
+     4.97
+    ],
+    [
+     6.33,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases",
+     false,
+     false,
+     6.01,
+     5.85
+    ],
+    [
+     6.62,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases",
+     false,
+     false,
+     6.31,
+     5.93
+    ],
+    [
+     7.62,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal",
+     false,
+     false,
+     7.31,
+     7.05
+    ],
+    [
+     8.33,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases?",
+     false,
+     false,
+     8.01,
+     7.6099997
+    ],
+    [
+     8.52,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases?",
+     false,
+     false,
+     8.27,
+     7.6899996
+    ],
+    [
+     9.03,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases?",
+     false,
+     true,
+     7.9,
+     7.6099997
+    ],
+    [
+     9.21,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W,",
+     false,
+     false,
+     8.91,
+     8.62
+    ],
+    [
+     10.21,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure",
+     false,
+     false,
+     9.91,
+     9.66
+    ],
+    [
+     11.23,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular",
+     false,
+     false,
+     10.91,
+     10.62
+    ],
+    [
+     12.22,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become",
+     false,
+     false,
+     11.91,
+     11.58
+    ],
+    [
+     13.23,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant.",
+     false,
+     true,
+     12.87,
+     12.38
+    ],
+    [
+     14.11,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X",
+     false,
+     false,
+     13.87,
+     13.67
+    ],
+    [
+     14.42,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X,",
+     false,
+     false,
+     14.13,
+     13.83
+    ],
+    [
+     15.42,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure,",
+     false,
+     false,
+     15.13,
+     14.87
+    ],
+    [
+     16.43,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X: At high pressure, intermolecular",
+     false,
+     false,
+     16.13,
+     15.75
+    ],
+    [
+     17.43,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     false,
+     17.13,
+     17.029999
+    ],
+    [
+     17.73,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     false,
+     17.41,
+     17.11
+    ],
+    [
+     18.22,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     true,
+     17.84,
+     17.189999
+    ],
+    [
+     19.12,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     false,
+     18.85,
+     null
+    ],
+    [
+     20.13,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     false,
+     19.85,
+     null
+    ],
+    [
+     21.11,
+     "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+     false,
+     false,
+     20.85,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "1": [
+  {
+   "t": 21.92,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane.",
+   "a": "X (cis-alkene)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 24.12,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene,",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 25.43,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 27.13,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene. Y, trans alkene. Z, alcohol.",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 29.32,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 11.23,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein",
+   "a": "leptin",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 12.23,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible",
+   "a": "leptin",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 13.23,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling",
+   "a": "leptin",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 14.23,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling",
+   "a": "leptin",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 15.93,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+   "a": "leptin",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 12.23,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, ten",
+   "a": "X (25%)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 14.52,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%,",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 15.82,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, y, fifty",
+   "a": "X",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 17.45,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, ninety",
+   "a": "X",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 19.83,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%.",
+   "a": "X",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 5.27,
+   "heard": "Physics is your category. This is a short answer question. A wheat",
+   "a": "Wheatstone bridge",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 6.27,
+   "heard": "Physics is your category. This is a short answer question. A Wheatstone bridge",
+   "a": "a device to measure unknown resistance",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 7.27,
+   "heard": "Physics is your category. This is a short answer question. A Wheatstone bridge is used to measure",
+   "a": "resistance",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 8.27,
+   "heard": "Physics is your category. This is a short answer question. A Wheatstone bridge is used to measure",
+   "a": "resistance",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 9.48,
+   "heard": "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?",
+   "a": "electrical resistance",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 8.19,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two",
+   "a": "f(x)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 9.19,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+   "a": "2-x",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 10.19,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+   "a": "2-x",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 11.19,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x, what is",
+   "a": "f(x) = 2 - x",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 11.83,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?",
+   "a": "f(x) = 2 - x",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 26.53,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium.",
+   "a": "Z",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 10.3,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the",
+   "a": "W (it increases the cost)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 14.6,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America",
+   "a": "W",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 17.0,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar",
+   "a": "W",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 20.62,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 25.26,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 11.31,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction.",
+   "a": "X (polarimetry)",
+   "p": 0.45,
+   "ok": false
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 22.45,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy.",
+   "a": "X",
+   "p": 0.7,
+   "ok": true
+  },
+  null
+ ],
+ "9": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 9.49,
+   "heard": "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two",
+   "a": "orbital period and semi-major axis (distance)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 21.9,
+   "heard": "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of orbiting body.",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 10.21,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons w, wave like nature,",
+   "a": "X (particle-like nature)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 11.28,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature. X, part",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 13.52,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  null,
+  {
+   "t": 16.33,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle.",
+   "a": "X",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 15.6,
+   "heard": "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, Z, masslessness.",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 13.04,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia",
+   "a": "2 and 3",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 14.04,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia. Two, Salmon",
+   "a": "none / only those that are gram positive (need genera 3)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 15.04,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella.",
+   "a": "none (3 only / none of these)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 16.04,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three,",
+   "a": "none / only 3rd",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 18.25,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio.",
+   "a": "1",
+   "p": 0.9,
+   "ok": false
+  },
+  null
+ ],
+ "12": [
+  {
+   "t": 6.86,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex",
+   "a": "modulus of complex number",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 7.86,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of",
+   "a": "the modulus of the complex number",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 8.86,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four",
+   "a": "4",
+   "p": 0.9,
+   "ok": false
+  },
+  {
+   "t": 9.86,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus",
+   "a": "sqrt(16+b^2)",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 10.99,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus five?",
+   "a": "sqrt(41)",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "13": [
+  {
+   "t": 15.51,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W, ten",
+   "a": "W (10^-35)",
+   "p": 0.7,
+   "ok": false
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 30.15,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh.",
+   "a": "Y",
+   "p": 0.88,
+   "ok": false
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 7.5,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand.",
+   "a": "iron (Fe)",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 8.5,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating",
+   "a": "yes (it is a chelating ligand - tetradentate)",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 9.5,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds",
+   "a": "4",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 10.5,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a",
+   "a": "4",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 11.8,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?",
+   "a": "4",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 4.14,
+   "heard": "Biology the category, a short answer question. What second",
+   "a": "second messenger",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 5.14,
+   "heard": "Biology the category, a short answer question. What second messenger",
+   "a": "cyclic AMP",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 6.14,
+   "heard": "Biology the category, a short answer question. What second messenger is produced",
+   "a": "cAMP",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 7.14,
+   "heard": "Biology the category, a short answer question. What second messenger is produced by",
+   "a": "cAMP",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 8.13,
+   "heard": "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?",
+   "a": "cyclic AMP (cAMP)",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 16.03,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult",
+   "a": "X",
+   "p": 0.35,
+   "ok": true
+  },
+  {
+   "t": 17.91,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have",
+   "a": "X",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 20.91,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity Y, they have poor cell",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 22.82,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 26.2,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system.",
+   "a": "X",
+   "p": 0.65,
+   "ok": true
+  },
+  null
+ ],
+ "17": [
+  {
+   "t": 3.19,
+   "heard": "Earth and space is your category. It's a short answer question.",
+   "a": "",
+   "p": 0.02,
+   "ok": false
+  },
+  {
+   "t": 4.19,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes",
+   "a": "three",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 5.19,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does",
+   "a": "one",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 6.19,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does a",
+   "a": "depends on mineral",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 7.42,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite possess?",
+   "a": "1",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "18": [
+  {
+   "t": 17.34,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+   "a": "10^-9",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 18.34,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many",
+   "a": "one in 10^9",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 19.34,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules",
+   "a": "10^9",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 20.34,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would",
+   "a": "10^9",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 21.32,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?",
+   "a": "1 in 10^9",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ]
+}

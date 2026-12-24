@@ -1,0 +1,20 @@
+{"title": "2017 Nevada final", "url": "https://www.youtube.com/watch?v=uEaaddSigZY", "teams": {"A": "781 Hz team", "B": "1234 Hz team"}, "tossups": [
+ {"n": 1, "cat": "CHEMISTRY", "mc": true, "start": 222.78, "end": 249.9, "gold": "X) cis alkene", "buzzes": [[249.61, "A", false], [254.26, "B", false]]},
+ {"n": 2, "cat": "BIOLOGY", "mc": false, "start": 263.2, "end": 277.43, "gold": "leptin", "buzzes": [[278.28, "A", false], [282.41, "B", true]]},
+ {"n": 3, "cat": "ENERGY", "mc": true, "start": 316.89, "end": 334.62, "gold": "X) 25%", "buzzes": [[334.33, "B", true]]},
+ {"n": 4, "cat": "PHYSICS", "mc": false, "start": 393.12, "end": 401.39, "gold": "resistance", "buzzes": [[400.79, "B", true]]},
+ {"n": 5, "cat": "MATH", "mc": false, "start": 445.25, "end": 456.44, "gold": "2 - x", "buzzes": [[456.16, "B", false], [465.01, "A", false]]},
+ {"n": 6, "cat": "EARTH_SPACE", "mc": true, "start": 472.46, "end": 496.81, "gold": "Z) tritium", "buzzes": [[496.66, "A", false], [501.66, "B", true]]},
+ {"n": 7, "cat": "ENERGY", "mc": true, "start": 549.79, "end": 573.06, "gold": "W) increases the price of a home", "buzzes": [[572.53, "B", false], [575.97, "A", true]]},
+ {"n": 8, "cat": "CHEMISTRY", "mc": true, "start": 622.63, "end": 642.86, "gold": "X) quadrupole mass spectrometry", "buzzes": [[642.62, "A", true]]},
+ {"n": 9, "cat": "EARTH_SPACE", "mc": true, "start": 695.08, "end": null, "gold": "X) orbital period and semimajor axis", "buzzes": [[702.66, "B", false]], "reread": {"start": 715.08, "end": 734.94, "buzz": [734.54, "A", true]}},
+ {"n": 10, "cat": "PHYSICS", "mc": true, "start": 1021.98, "end": null, "gold": "X) particle like nature", "buzzes": [[1035.83, "B", false]], "reread": {"start": 1045.93, "end": 1059.49, "buzz": [1060.88, "A", false]}},
+ {"n": 11, "cat": "BIOLOGY", "mc": false, "start": 1068.0, "end": 1084.04, "gold": "none of them", "buzzes": [[1083.83, "B", false], [1088.4, "A", false]]},
+ {"n": 12, "cat": "MATH", "mc": false, "start": 1096.47, "end": 1106.33, "gold": "square root of 41", "buzzes": [[1105.78, "B", true]]},
+ {"n": 13, "cat": "PHYSICS", "mc": true, "start": 1157.11, "end": 1185.08, "gold": "X) 10^-35", "buzzes": [[1184.77, "B", true]]},
+ {"n": 14, "cat": "CHEMISTRY", "mc": false, "start": 1208.28, "end": 1218.78, "gold": "4", "buzzes": [[1219.96, "A", false], [1224.59, "B", true]]},
+ {"n": 15, "cat": "BIOLOGY", "mc": false, "start": 1267.96, "end": 1275.1, "gold": "cyclic AMP", "buzzes": [[1275.35, "A", true]]},
+ {"n": 16, "cat": "ENERGY", "mc": true, "start": 1312.06, "end": 1336.51, "gold": "X) poor specificity", "buzzes": [[1336.41, "A", false], [1339.85, "B", true]]},
+ {"n": 17, "cat": "EARTH_SPACE", "mc": false, "start": 1398.08, "end": 1404.27, "gold": "1", "buzzes": [[1405.2, "B", false], [1408.75, "A", false]]},
+ {"n": 18, "cat": "CHEMISTRY", "mc": false, "start": 1415.7, "end": 1436.04, "gold": "10^9", "buzzes": [[1436.2, "A", true]]}
+]}

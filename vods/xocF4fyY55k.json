@@ -1,0 +1,22 @@
+{"title": "2018 Nevada final", "url": "https://www.youtube.com/watch?v=xocF4fyY55k", "teams": {"A": "781 Hz team", "B": "1234 Hz team"}, "tossups": [
+ {"n": 1, "cat": "EARTH_SPACE", "mc": false, "start": 173.95, "end": 187.89, "gold": "umbra", "buzzes": [[187.42, "B", true]]},
+ {"n": 2, "cat": "CHEMISTRY", "mc": false, "start": 230.69, "end": 246.04, "gold": "all", "buzzes": [[245.73, "A", true]]},
+ {"n": 3, "cat": "ENERGY", "mc": true, "start": 300.31, "end": null, "gold": "X) 1,100", "buzzes": [[326.26, "A", true]]},
+ {"n": 4, "cat": "PHYSICS", "mc": true, "start": 367.7, "end": null, "gold": "Z) heat", "buzzes": [[379.95, "A", true]]},
+ {"n": 5, "cat": "BIOLOGY", "mc": false, "start": 451.21, "end": 464.19, "gold": "all", "buzzes": [[464.14, "A", false], [468.91, "B", false]]},
+ {"n": 6, "cat": "EARTH_SPACE", "mc": true, "start": 475.35, "end": 493.17, "gold": "Z) 12.8", "buzzes": [[496.62, "A", false], [500.55, "B", false]]},
+ {"n": 7, "cat": "PHYSICS", "mc": false, "start": 506.33, "end": 525.58, "gold": "50", "buzzes": [[525.31, "A", true]]},
+ {"n": 8, "cat": "BIOLOGY", "mc": false, "start": 566.05, "end": 577.12, "gold": "CRISPR", "buzzes": [[578.33, "A", true]]},
+ {"n": 9, "cat": "MATH", "mc": false, "start": 648.45, "end": 655.62, "gold": "11", "buzzes": [[657.68, "A", true]]},
+ {"n": 10, "cat": "ENERGY", "mc": true, "start": 906.51, "end": 927.32, "gold": "X) solvent", "buzzes": [[927.37, "B", false], [930.8, "A", false]]},
+ {"n": 11, "cat": "CHEMISTRY", "mc": true, "start": 936.64, "end": 976.51, "gold": "W) racemic mixture", "buzzes": [[977.64, "A", false], [980.89, "B", false]]},
+ {"n": 12, "cat": "BIOLOGY", "mc": true, "start": 987.96, "end": null, "gold": "X) inducer", "buzzes": [[998.58, "A", true]]},
+ {"n": 13, "cat": "MATH", "mc": false, "start": 1047.98, "end": null, "gold": "39", "buzzes": [[1061.49, "A", true]]},
+ {"n": 14, "cat": "ENERGY", "mc": false, "start": 1118.16, "end": 1136.05, "gold": "metal organic frameworks", "buzzes": [[1137.36, "B", false], [1143.47, "A", false]]},
+ {"n": 15, "cat": "PHYSICS", "mc": true, "start": 1150.89, "end": 1166.54, "gold": "X) band gap", "buzzes": [[1166.41, "A", true]]},
+ {"n": 16, "cat": "EARTH_SPACE", "mc": false, "start": 1224.57, "end": 1233.07, "gold": "terminal moraine", "buzzes": [[1233.9, "A", false], [1248.79, "B", false]]},
+ {"n": 17, "cat": "CHEMISTRY", "mc": true, "start": 1256.14, "end": 1269.85, "gold": "Y) calcium", "buzzes": [[1269.47, "B", true]]},
+ {"n": 18, "cat": "MATH", "mc": false, "start": 1307.14, "end": 1318.99, "gold": "6", "buzzes": [[1318.56, "B", false], [1323.28, "A", true]]},
+ {"n": 19, "cat": "EARTH_SPACE", "mc": false, "start": 1353.35, "end": 1363.68, "gold": "belts", "buzzes": [[1366.5, "B", false], [1377.65, "A", false]]},
+ {"n": 20, "cat": "PHYSICS", "mc": false, "start": 1382.27, "end": 1398.85, "gold": "electric flux", "buzzes": [[1399.76, "B", false], [1403.82, "A", false]]}
+]}

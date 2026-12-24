@@ -1,0 +1,4590 @@
+{
+ "1": {
+  "first": {
+   "buzz": {
+    "t": 19.44,
+    "word": 54,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.35,
+     "The category is",
+     false,
+     false,
+     1.01,
+     0.71999997
+    ],
+    [
+     2.31,
+     "The category is chemistry, and this is a",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.33,
+     "The category is chemistry, and this is a short answer question.",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     4.33,
+     "The category is chemistry, and this is a short answer question. A gas tank",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.32,
+     "The category is chemistry, and this is a short answer question.",
+     false,
+     true,
+     3.02,
+     2.72
+    ],
+    [
+     5.32,
+     "The category is chemistry, and this is a short answer question. A gas tank contains eighty two",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.32,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of",
+     false,
+     false,
+     6.01,
+     5.8199997
+    ],
+    [
+     7.32,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two",
+     false,
+     false,
+     7.01,
+     6.8599997
+    ],
+    [
+     8.39,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two point seven",
+     false,
+     false,
+     8.01,
+     7.5
+    ],
+    [
+     8.39,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at",
+     false,
+     true,
+     6.7,
+     6.62
+    ],
+    [
+     8.39,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at two point seven",
+     false,
+     false,
+     8.03,
+     7.5
+    ],
+    [
+     9.33,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure.",
+     false,
+     false,
+     9.05,
+     8.7
+    ],
+    [
+     10.38,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature",
+     false,
+     false,
+     10.05,
+     9.98
+    ],
+    [
+     11.33,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank",
+     false,
+     false,
+     11.05,
+     10.86
+    ],
+    [
+     12.01,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is",
+     false,
+     true,
+     11.13,
+     11.0199995
+    ],
+    [
+     12.44,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees",
+     false,
+     false,
+     12.13,
+     12.01
+    ],
+    [
+     13.42,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the",
+     false,
+     false,
+     13.13,
+     12.97
+    ],
+    [
+     14.43,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with",
+     false,
+     false,
+     14.13,
+     13.85
+    ],
+    [
+     14.83,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium,",
+     false,
+     false,
+     14.51,
+     14.25
+    ],
+    [
+     15.83,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest",
+     false,
+     false,
+     15.51,
+     15.37
+    ],
+    [
+     16.42,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium,",
+     false,
+     true,
+     14.39,
+     14.17
+    ],
+    [
+     16.43,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole",
+     false,
+     false,
+     16.13,
+     15.91
+    ],
+    [
+     17.42,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram,",
+     false,
+     false,
+     17.13,
+     16.55
+    ],
+    [
+     18.44,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the",
+     false,
+     false,
+     18.13,
+     18.07
+    ],
+    [
+     19.44,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     true,
+     true,
+     19.14,
+     18.39
+    ],
+    [
+     20.41,
+     "The category is chemistry, and this is a short answer question. A gas tank contains 82 liters of helium at 2.7 atmospheres of pressure. Given that the temperature of the tank is 27 degrees Celsius and the tank is filled with helium, then to the nearest whole gram, how much helium's in the tank?",
+     false,
+     false,
+     20.15,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "2": {
+  "first": {
+   "buzz": {
+    "t": 13.53,
+    "word": 32,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the circuit?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.36,
+     "Category physics,",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.32,
+     "Category physics short answer question.",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     2.5,
+     "Category physics short answer question.",
+     false,
+     false,
+     2.21,
+     1.76
+    ],
+    [
+     3.5,
+     "Category physics short answer question. Two resistors",
+     false,
+     false,
+     3.21,
+     3.12
+    ],
+    [
+     4.51,
+     "Category physics short answer question. Two resistors of 12 ohm",
+     false,
+     false,
+     4.21,
+     4.16
+    ],
+    [
+     5.33,
+     "Category physics short answer question. Two, resist",
+     false,
+     true,
+     3.02,
+     2.96
+    ],
+    [
+     5.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.32,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel",
+     false,
+     false,
+     6.01,
+     5.8199997
+    ],
+    [
+     7.32,
+     "Category physics short answer question. Two, resist resistors of 12 ohms each are connected in parallel to a three",
+     false,
+     false,
+     7.01,
+     6.7799997
+    ],
+    [
+     8.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source.",
+     false,
+     false,
+     8.01,
+     7.9
+    ],
+    [
+     8.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel",
+     false,
+     true,
+     6.13,
+     5.8199997
+    ],
+    [
+     8.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source.",
+     false,
+     false,
+     8.03,
+     7.9700003
+    ],
+    [
+     9.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In",
+     false,
+     false,
+     9.03,
+     8.85
+    ],
+    [
+     10.38,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much",
+     false,
+     false,
+     10.03,
+     9.89
+    ],
+    [
+     11.33,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+     false,
+     false,
+     11.03,
+     10.93
+    ],
+    [
+     11.42,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts,",
+     false,
+     true,
+     9.45,
+     9.25
+    ],
+    [
+     11.43,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is",
+     false,
+     false,
+     11.13,
+     12.809999
+    ],
+    [
+     12.41,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the",
+     false,
+     false,
+     12.13,
+     12.01
+    ],
+    [
+     13.53,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the circuit?",
+     true,
+     true,
+     13.24,
+     12.41
+    ],
+    [
+     14.51,
+     "Category physics short answer question. Two, resist of 12 ohms each are connected in parallel to a three ampere current source. In watts, how much total power is dissipated by the circuit?",
+     false,
+     false,
+     14.25,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "3": {
+  "first": {
+   "buzz": {
+    "t": 18.91,
+    "word": 36,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.36,
+     "Category, Earth and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.32,
+     "Category, Earth and space. It's a multiple",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.33,
+     "Category, Earth and space. It's a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.6399999
+    ],
+    [
+     4.33,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.33,
+     "Category, Earth and space. It's a multiple choice question.",
+     false,
+     true,
+     3.02,
+     2.6399999
+    ],
+    [
+     5.34,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     5.63,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass,",
+     false,
+     false,
+     5.29,
+     5.02
+    ],
+    [
+     6.61,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in",
+     false,
+     false,
+     6.29,
+     6.22
+    ],
+    [
+     7.64,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a",
+     false,
+     false,
+     7.29,
+     7.02
+    ],
+    [
+     8.33,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage",
+     false,
+     true,
+     7.99,
+     7.58
+    ],
+    [
+     9.31,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of",
+     false,
+     false,
+     8.99,
+     8.87
+    ],
+    [
+     10.38,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon.",
+     false,
+     false,
+     9.99,
+     9.59
+    ],
+    [
+     10.45,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon.",
+     false,
+     false,
+     10.13,
+     9.59
+    ],
+    [
+     11.13,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon. W",
+     false,
+     false,
+     10.83,
+     10.469999
+    ],
+    [
+     12.13,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon. W, zero point",
+     false,
+     false,
+     11.83,
+     11.59
+    ],
+    [
+     13.14,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001.",
+     false,
+     false,
+     12.83,
+     12.629999
+    ],
+    [
+     13.33,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001.",
+     false,
+     true,
+     12.96,
+     12.629999
+    ],
+    [
+     14.21,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X,",
+     false,
+     false,
+     13.97,
+     13.6
+    ],
+    [
+     15.31,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one",
+     false,
+     false,
+     14.99,
+     14.24
+    ],
+    [
+     16.31,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, one hundred",
+     false,
+     false,
+     15.99,
+     15.84
+    ],
+    [
+     17.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, one hundred.",
+     false,
+     false,
+     17.61,
+     15.92
+    ],
+    [
+     18.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     true,
+     true,
+     16.61,
+     15.92
+    ],
+    [
+     18.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     false,
+     false,
+     18.61,
+     null
+    ],
+    [
+     19.91,
+     "Category, Earth and space. It's a multiple choice question. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon, w 0.001. X, one. Y, 100.",
+     false,
+     false,
+     19.61,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  },
+  "reread": {
+   "buzz": {
+    "t": 13.44,
+    "word": 30,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Choice. Which is the following",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.29,
+     "Choice. Which of the following best describes the mass",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "Choice. Which of the following best describes the massive series in terms of",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.31,
+     "Choice. Which of the following best describes the mass of series in terms of a percentage of the mass",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon",
+     false,
+     true,
+     4.97,
+     4.72
+    ],
+    [
+     6.21,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w zero point",
+     false,
+     false,
+     5.97,
+     5.93
+    ],
+    [
+     7.21,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w zero point zero zero one",
+     false,
+     false,
+     6.97,
+     6.8099995
+    ],
+    [
+     7.63,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001,",
+     false,
+     false,
+     7.31,
+     6.89
+    ],
+    [
+     8.6,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one",
+     false,
+     false,
+     8.31,
+     8.01
+    ],
+    [
+     9.63,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001, x one, y one",
+     false,
+     false,
+     9.31,
+     9.129999
+    ],
+    [
+     10.21,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one",
+     false,
+     true,
+     8.38,
+     8.09
+    ],
+    [
+     10.23,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y one hundred,",
+     false,
+     false,
+     9.97,
+     9.58
+    ],
+    [
+     11.3,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false,
+     false,
+     10.99,
+     10.78
+    ],
+    [
+     11.91,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     true,
+     true,
+     11.62,
+     10.860001
+    ],
+    [
+     12.9,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false,
+     false,
+     12.63,
+     null
+    ],
+    [
+     13.93,
+     "Choice. Which of the following best describes the mass of Ceres in terms of a percentage of the mass of our moon w 0.001 x one y 100, z 200.",
+     false,
+     false,
+     13.63,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "4": {
+  "first": {
+   "buzz": {
+    "t": 19.94,
+    "word": 42,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.38,
+     "Categories, multiple",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.31,
+     "Categories, multiple, categories, mass",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.32,
+     "Category is multiple, category is math. It's a multiple choice",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.34,
+     "Category is multiple, category is math. It's a multiple choice question. A,",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     4.81,
+     "Category is multiple, category is math. It's a multiple choice question. A",
+     false,
+     false,
+     4.51,
+     4.08
+    ],
+    [
+     5.33,
+     "Category is multiple, category is math. It's a multiple choice question. A",
+     false,
+     true,
+     4.37,
+     4.0
+    ],
+    [
+     5.61,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are",
+     false,
+     false,
+     5.37,
+     5.33
+    ],
+    [
+     6.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements,",
+     false,
+     false,
+     6.59,
+     5.89
+    ],
+    [
+     7.93,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true",
+     false,
+     false,
+     7.59,
+     7.5699997
+    ],
+    [
+     8.43,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false,
+     false,
+     8.15,
+     7.7299995
+    ],
+    [
+     8.72,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false,
+     false,
+     8.45,
+     7.7299995
+    ],
+    [
+     9.66,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true.",
+     false,
+     true,
+     8.26,
+     7.7299995
+    ],
+    [
+     9.66,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is",
+     false,
+     false,
+     9.37,
+     9.22
+    ],
+    [
+     10.69,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the",
+     false,
+     false,
+     10.37,
+     10.18
+    ],
+    [
+     11.11,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement",
+     false,
+     false,
+     10.83,
+     10.5
+    ],
+    [
+     11.92,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A",
+     false,
+     false,
+     11.61,
+     11.22
+    ],
+    [
+     12.92,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies?",
+     false,
+     false,
+     12.61,
+     12.26
+    ],
+    [
+     13.52,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A",
+     false,
+     true,
+     11.46,
+     11.14
+    ],
+    [
+     13.53,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B",
+     false,
+     false,
+     13.27,
+     13.059999
+    ],
+    [
+     14.63,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false,
+     false,
+     14.29,
+     14.1
+    ],
+    [
+     14.81,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false,
+     false,
+     14.49,
+     14.18
+    ],
+    [
+     14.91,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W",
+     false,
+     false,
+     14.67,
+     14.18
+    ],
+    [
+     15.24,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W,",
+     false,
+     false,
+     14.93,
+     14.26
+    ],
+    [
+     16.22,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regarding",
+     false,
+     false,
+     15.95,
+     15.860001
+    ],
+    [
+     16.72,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W,",
+     false,
+     true,
+     14.69,
+     14.18
+    ],
+    [
+     16.72,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the",
+     false,
+     false,
+     16.47,
+     16.369999
+    ],
+    [
+     17.72,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, It's true regardless of the truth value of A",
+     false,
+     false,
+     17.47,
+     17.33
+    ],
+    [
+     18.41,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     true,
+     true,
+     18.14,
+     17.41
+    ],
+    [
+     19.42,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     false,
+     false,
+     19.15,
+     null
+    ],
+    [
+     20.41,
+     "Category is multiple, category is math. It's a multiple choice question. A and b are statements, and b is true. Which of the following is true regarding the statement A implies B? W, it's true regardless of the truth value of A.",
+     false,
+     false,
+     20.15,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "5": {
+  "first": {
+   "buzz": {
+    "t": 10.0,
+    "word": 28,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b twelve?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Category of biology",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Category of biology. It's a short answer",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.3,
+     "Category of biology. It's a short answer question. What substance",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.3,
+     "Category of biology. It's a short answer question. What substance, which is produced",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Category of biology. It's a short answer question. What substance, which is",
+     false,
+     true,
+     3.74,
+     3.6799998
+    ],
+    [
+     5.31,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal",
+     false,
+     false,
+     5.01,
+     4.86
+    ],
+    [
+     6.31,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach,",
+     false,
+     false,
+     6.01,
+     5.8199997
+    ],
+    [
+     7.31,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the",
+     false,
+     false,
+     7.01,
+     6.7799997
+    ],
+    [
+     8.3,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b",
+     false,
+     false,
+     8.01,
+     7.8999996
+    ],
+    [
+     9.03,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b twelve?",
+     false,
+     true,
+     8.68,
+     8.3
+    ],
+    [
+     10.0,
+     "Category of biology. It's a short answer question. What substance, which is produced by parietal cells in the stomach, is needed for the uptake of vitamin b twelve?",
+     false,
+     false,
+     9.69,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "6": {
+  "first": {
+   "buzz": {
+    "t": 36.1,
+    "word": 76,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are statistically unlikely to occur."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Category is energy,",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     1.5,
+     "Category is energy,",
+     false,
+     false,
+     1.27,
+     0.96
+    ],
+    [
+     2.5,
+     "Category is energy, a multiple choice",
+     false,
+     false,
+     2.27,
+     2.0
+    ],
+    [
+     3.41,
+     "Category is energy, a multiple choice question.",
+     false,
+     false,
+     3.17,
+     2.56
+    ],
+    [
+     4.4,
+     "Category is energy, a multiple choice question. Both the Department of",
+     false,
+     false,
+     4.17,
+     4.0
+    ],
+    [
+     5.31,
+     "Category is energy, a multiple choice question.",
+     false,
+     true,
+     3.02,
+     2.56
+    ],
+    [
+     5.31,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.3,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs were",
+     false,
+     false,
+     6.01,
+     5.8999996
+    ],
+    [
+     7.32,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found",
+     false,
+     false,
+     7.01,
+     6.9399996
+    ],
+    [
+     7.71,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that",
+     false,
+     false,
+     7.47,
+     7.2599998
+    ],
+    [
+     8.31,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that",
+     false,
+     true,
+     7.39,
+     7.2599998
+    ],
+    [
+     8.7,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular",
+     false,
+     false,
+     8.39,
+     8.19
+    ],
+    [
+     9.7,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions",
+     false,
+     false,
+     9.39,
+     9.15
+    ],
+    [
+     10.7,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant",
+     false,
+     false,
+     10.39,
+     10.35
+    ],
+    [
+     11.71,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of",
+     false,
+     false,
+     11.39,
+     11.309999
+    ],
+    [
+     12.62,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes.",
+     false,
+     false,
+     12.37,
+     11.79
+    ],
+    [
+     12.71,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes.",
+     false,
+     true,
+     12.24,
+     11.79
+    ],
+    [
+     13.5,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had",
+     false,
+     false,
+     13.25,
+     13.04
+    ],
+    [
+     14.12,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists",
+     false,
+     false,
+     13.83,
+     13.599999
+    ],
+    [
+     15.1,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously",
+     false,
+     false,
+     14.85,
+     14.32
+    ],
+    [
+     16.1,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular",
+     false,
+     false,
+     15.85,
+     15.679999
+    ],
+    [
+     17.11,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be in",
+     false,
+     false,
+     16.85,
+     16.72
+    ],
+    [
+     17.5,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions",
+     false,
+     true,
+     16.37,
+     16.24
+    ],
+    [
+     17.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant?",
+     false,
+     false,
+     17.37,
+     17.17
+    ],
+    [
+     17.9,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant?",
+     false,
+     false,
+     17.63,
+     17.17
+    ],
+    [
+     18.9,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W,",
+     false,
+     false,
+     18.63,
+     18.210001
+    ],
+    [
+     19.9,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular",
+     false,
+     false,
+     19.63,
+     19.25
+    ],
+    [
+     20.9,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high",
+     false,
+     false,
+     20.63,
+     20.53
+    ],
+    [
+     21.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have",
+     false,
+     true,
+     20.2,
+     20.050001
+    ],
+    [
+     21.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes",
+     false,
+     false,
+     21.37,
+     21.16
+    ],
+    [
+     22.62,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy.",
+     false,
+     false,
+     22.37,
+     22.12
+    ],
+    [
+     22.8,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy.",
+     false,
+     false,
+     22.57,
+     22.2
+    ],
+    [
+     23.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X,",
+     false,
+     false,
+     23.29,
+     23.0
+    ],
+    [
+     24.6,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions",
+     false,
+     false,
+     24.29,
+     24.12
+    ],
+    [
+     25.5,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X,",
+     false,
+     true,
+     23.22,
+     23.0
+    ],
+    [
+     25.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, x-termolecular reactions are usually",
+     false,
+     false,
+     25.21,
+     24.9
+    ],
+    [
+     26.3,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic,",
+     false,
+     false,
+     26.07,
+     25.859999
+    ],
+    [
+     26.5,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic,",
+     false,
+     false,
+     26.21,
+     25.859999
+    ],
+    [
+     27.51,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular",
+     false,
+     false,
+     27.21,
+     27.22
+    ],
+    [
+     28.53,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic. Y, termolecular reactions are",
+     false,
+     false,
+     28.21,
+     28.019999
+    ],
+    [
+     28.53,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic,",
+     false,
+     true,
+     26.24,
+     25.939999
+    ],
+    [
+     28.53,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden.",
+     false,
+     false,
+     28.23,
+     28.24
+    ],
+    [
+     29.51,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the wood word",
+     false,
+     false,
+     29.23,
+     29.119999
+    ],
+    [
+     30.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules,",
+     false,
+     false,
+     30.23,
+     30.08
+    ],
+    [
+     31.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules z, termolecular",
+     false,
+     false,
+     31.23,
+     31.279999
+    ],
+    [
+     31.52,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules,",
+     false,
+     true,
+     30.4,
+     30.16
+    ],
+    [
+     31.71,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular",
+     false,
+     false,
+     31.41,
+     31.359999
+    ],
+    [
+     32.71,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are",
+     false,
+     false,
+     32.41,
+     32.079998
+    ],
+    [
+     33.7,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are statistically",
+     false,
+     false,
+     33.41,
+     32.8
+    ],
+    [
+     35.2,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are statistically unlikely to occur.",
+     true,
+     true,
+     34.82,
+     34.0
+    ],
+    [
+     36.1,
+     "Category is energy, a multiple choice question. Both the Department of Energy and Argonne National Labs researchers have recently found that termolecular reactions may play a significant role in a number of processes. Why had chemists previously considered termolecular reactions to be insignificant? W, termolecular reactions have high changes in entropy. X, termolecular reactions are usually endothermic, y, termolecular reactions are forbidden by the Woodward Hoffman rules, Z, term molecular reactions are statistically unlikely to occur.",
+     false,
+     false,
+     35.83,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "7": {
+  "first": {
+   "buzz": {
+    "t": 17.23,
+    "word": 31,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "The category is chemistry",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.31,
+     "The category is chemistry. It's a short answer question.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "The category is chemistry. It's a short answer question. Arrange",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.32,
+     "The category is chemistry. It's a short answer question. Arrange the following",
+     false,
+     true,
+     3.65,
+     3.52
+    ],
+    [
+     5.32,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic",
+     false,
+     false,
+     5.01,
+     4.85
+    ],
+    [
+     6.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order",
+     false,
+     false,
+     6.01,
+     5.8900003
+    ],
+    [
+     7.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing",
+     false,
+     false,
+     7.01,
+     6.85
+    ],
+    [
+     8.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond",
+     false,
+     false,
+     8.01,
+     7.5699997
+    ],
+    [
+     8.91,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length.",
+     false,
+     true,
+     8.38,
+     8.13
+    ],
+    [
+     9.7,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One",
+     false,
+     false,
+     9.45,
+     9.02
+    ],
+    [
+     9.91,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One,",
+     false,
+     false,
+     9.59,
+     9.02
+    ],
+    [
+     12.1,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two two",
+     false,
+     false,
+     11.83,
+     11.39
+    ],
+    [
+     13.3,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two",
+     true,
+     true,
+     10.83,
+     10.14
+    ],
+    [
+     13.31,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two.",
+     false,
+     false,
+     13.05,
+     12.51
+    ],
+    [
+     13.61,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two.",
+     false,
+     false,
+     13.37,
+     12.59
+    ],
+    [
+     14.51,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three,",
+     false,
+     false,
+     14.25,
+     13.71
+    ],
+    [
+     15.71,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     true,
+     true,
+     15.46,
+     14.75
+    ],
+    [
+     16.7,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false,
+     false,
+     16.47,
+     null
+    ],
+    [
+     17.7,
+     "The category is chemistry. It's a short answer question. Arrange the following four diatomic molecules in order of increasing bond length. One n two Two, c l two. Three, f two.",
+     false,
+     false,
+     17.47,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  },
+  "reread": {
+   "buzz": {
+    "t": 15.04,
+    "word": 38,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Question in its entirety",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Question in its entirety for team a only category",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "Question in its entirety for team a only category chemistry. Short answer",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     4.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.32,
+     "Question in its entirety for team a only category chemistry. Short answer question.",
+     false,
+     true,
+     3.44,
+     3.1999998
+    ],
+    [
+     5.32,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic",
+     false,
+     false,
+     5.01,
+     5.04
+    ],
+    [
+     6.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order",
+     false,
+     false,
+     6.03,
+     6.0
+    ],
+    [
+     7.32,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond",
+     false,
+     false,
+     7.03,
+     6.88
+    ],
+    [
+     8.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and",
+     false,
+     false,
+     8.03,
+     7.84
+    ],
+    [
+     9.7,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two",
+     false,
+     true,
+     8.41,
+     8.16
+    ],
+    [
+     9.71,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l",
+     false,
+     false,
+     9.41,
+     9.37
+    ],
+    [
+     10.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two",
+     false,
+     false,
+     10.05,
+     9.69
+    ],
+    [
+     11.31,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two, three f two,",
+     false,
+     false,
+     11.05,
+     10.889999
+    ],
+    [
+     11.7,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two, three f two,",
+     false,
+     false,
+     11.45,
+     11.049999
+    ],
+    [
+     12.7,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two",
+     false,
+     false,
+     12.45,
+     12.33
+    ],
+    [
+     13.5,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     true,
+     true,
+     13.23,
+     12.49
+    ],
+    [
+     14.49,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false,
+     false,
+     14.23,
+     null
+    ],
+    [
+     15.5,
+     "Question in its entirety for team a only category chemistry. Short answer question. Arrange the following four diatomic molecules in order of increasing bond length one and two two c l two three f two four zero two.",
+     false,
+     false,
+     15.23,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "8": {
+  "first": {
+   "buzz": {
+    "t": 34.57,
+    "word": 98,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of one ten."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Our category is physics.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.29,
+     "Category is physics, multiple choice question.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "Category is physics. Multiple choice question. Suppose a",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     4.3,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge",
+     false,
+     true,
+     4.19,
+     4.0
+    ],
+    [
+     5.5,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q, and",
+     false,
+     false,
+     5.19,
+     4.99
+    ],
+    [
+     6.51,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v",
+     false,
+     false,
+     6.19,
+     5.95
+    ],
+    [
+     7.5,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not",
+     false,
+     false,
+     7.19,
+     7.15
+    ],
+    [
+     8.5,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a",
+     false,
+     false,
+     8.19,
+     7.95
+    ],
+    [
+     9.3,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source.",
+     false,
+     false,
+     9.03,
+     8.67
+    ],
+    [
+     9.5,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source.",
+     false,
+     true,
+     8.95,
+     8.67
+    ],
+    [
+     10.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric",
+     false,
+     false,
+     9.95,
+     9.99
+    ],
+    [
+     11.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric",
+     false,
+     false,
+     10.95,
+     10.87
+    ],
+    [
+     12.2,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant ten",
+     false,
+     false,
+     11.95,
+     11.75
+    ],
+    [
+     13.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted",
+     false,
+     false,
+     12.95,
+     12.71
+    ],
+    [
+     14.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates",
+     false,
+     true,
+     13.92,
+     13.67
+    ],
+    [
+     15.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the",
+     false,
+     false,
+     14.93,
+     14.8
+    ],
+    [
+     16.23,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is",
+     false,
+     false,
+     15.93,
+     15.6
+    ],
+    [
+     17.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true?",
+     false,
+     false,
+     16.93,
+     16.24
+    ],
+    [
+     18.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage",
+     false,
+     false,
+     17.93,
+     17.68
+    ],
+    [
+     19.21,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates",
+     false,
+     true,
+     18.56,
+     18.48
+    ],
+    [
+     19.8,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by",
+     false,
+     false,
+     19.57,
+     19.519999
+    ],
+    [
+     20.86,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10.",
+     false,
+     false,
+     20.57,
+     20.4
+    ],
+    [
+     21.0,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10.",
+     false,
+     false,
+     20.71,
+     20.4
+    ],
+    [
+     22.0,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage",
+     false,
+     false,
+     21.71,
+     21.599998
+    ],
+    [
+     23.02,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is",
+     false,
+     false,
+     22.71,
+     22.48
+    ],
+    [
+     23.82,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage",
+     false,
+     true,
+     21.61,
+     21.52
+    ],
+    [
+     23.84,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor",
+     false,
+     false,
+     23.57,
+     23.45
+    ],
+    [
+     24.81,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth.",
+     false,
+     false,
+     24.57,
+     24.25
+    ],
+    [
+     25.81,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth y, the charge",
+     false,
+     false,
+     25.57,
+     25.45
+    ],
+    [
+     26.82,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of oneten y, the charge on the plates is",
+     false,
+     false,
+     26.57,
+     26.25
+    ],
+    [
+     26.91,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth.",
+     false,
+     true,
+     24.63,
+     24.25
+    ],
+    [
+     26.93,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied",
+     false,
+     false,
+     26.61,
+     26.55
+    ],
+    [
+     27.91,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor",
+     false,
+     false,
+     27.61,
+     27.429998
+    ],
+    [
+     28.91,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of ten",
+     false,
+     false,
+     28.61,
+     27.99
+    ],
+    [
+     29.98,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge",
+     false,
+     false,
+     29.61,
+     29.429998
+    ],
+    [
+     29.98,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10",
+     false,
+     true,
+     28.61,
+     27.99
+    ],
+    [
+     29.98,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge",
+     false,
+     false,
+     29.63,
+     29.49
+    ],
+    [
+     30.91,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is",
+     false,
+     false,
+     30.63,
+     30.37
+    ],
+    [
+     31.98,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of",
+     false,
+     false,
+     31.63,
+     31.49
+    ],
+    [
+     33.03,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of one ten.",
+     true,
+     true,
+     32.69,
+     32.05
+    ],
+    [
+     34.01,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of one ten.",
+     false,
+     false,
+     33.69,
+     null
+    ],
+    [
+     35.0,
+     "Category is physics. Multiple choice question. Suppose a capacitor holds a charge q and voltage v but is currently not connected to a voltage source. If a dielectric with dielectric constant 10 is inserted between the plates then which of the following is true? W, the voltage between the plates is multiplied by a factor of 10. X, the voltage between the plates is multiplied by a factor of one tenth. Y, the charge on the plates is multiplied by a factor of 10 Z, the charge on the plates is multiplied by a factor of one ten.",
+     false,
+     false,
+     34.69,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "9": {
+  "first": {
+   "buzz": {
+    "t": 14.99,
+    "word": 29,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Now the category's math are",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Now the category is math, a short answer question.",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.31,
+     "Now the category is math. A short answer question. What is the",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     3.69,
+     "Now the category is math. A short answer question. What is the dot",
+     false,
+     false,
+     3.45,
+     3.12
+    ],
+    [
+     4.72,
+     "Now the category is math. A short answer question. What is the dot product of the",
+     false,
+     false,
+     4.47,
+     4.24
+    ],
+    [
+     5.31,
+     "Now the category is math. A short answer question. What is the dot",
+     false,
+     true,
+     3.29,
+     3.12
+    ],
+    [
+     5.31,
+     "Now the category is math. A short answer question. What is the dot product of the vectors",
+     false,
+     false,
+     5.01,
+     4.81
+    ],
+    [
+     5.6,
+     "Now the category is math. A short answer question. What is the dot product of the vectors",
+     false,
+     false,
+     5.33,
+     4.81
+    ],
+    [
+     6.6,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I",
+     false,
+     false,
+     6.29,
+     5.93
+    ],
+    [
+     7.62,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false,
+     false,
+     7.29,
+     7.21
+    ],
+    [
+     8.11,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false,
+     false,
+     7.85,
+     7.37
+    ],
+    [
+     8.61,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j",
+     false,
+     true,
+     7.72,
+     7.37
+    ],
+    [
+     8.99,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+     false,
+     false,
+     8.73,
+     8.44
+    ],
+    [
+     9.5,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k",
+     false,
+     false,
+     9.25,
+     8.5199995
+    ],
+    [
+     10.4,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and",
+     false,
+     false,
+     10.11,
+     9.559999
+    ],
+    [
+     11.4,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I",
+     false,
+     false,
+     11.11,
+     10.76
+    ],
+    [
+     11.4,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I",
+     false,
+     false,
+     11.15,
+     10.76
+    ],
+    [
+     12.4,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false,
+     false,
+     12.17,
+     11.959999
+    ],
+    [
+     13.0,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false,
+     true,
+     12.69,
+     12.039999
+    ],
+    [
+     13.99,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false,
+     false,
+     13.69,
+     null
+    ],
+    [
+     14.99,
+     "Now the category is math. A short answer question. What is the dot product of the vectors three I minus two j plus k and four I minus j.",
+     false,
+     false,
+     14.69,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "10": {
+  "first": {
+   "buzz": {
+    "t": 11.11,
+    "word": 26,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled sphere?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is biology",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is biology. This is a short answer.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "The category is biology. This is a short answer question. What",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.3,
+     "Category is biology. This is a short answer question. What stage of m",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.37,
+     "The category is biology. This is a short answer question. What",
+     false,
+     true,
+     3.02,
+     2.8799999
+    ],
+    [
+     5.37,
+     "The category is biology. This is a short answer question. What stage of embryonic development",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.31,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the more",
+     false,
+     false,
+     6.01,
+     5.8999996
+    ],
+    [
+     7.4,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is",
+     false,
+     false,
+     7.01,
+     6.7799997
+    ],
+    [
+     8.31,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false,
+     false,
+     8.01,
+     7.9
+    ],
+    [
+     8.33,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula",
+     false,
+     true,
+     6.55,
+     6.38
+    ],
+    [
+     8.33,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a",
+     false,
+     false,
+     8.03,
+     7.9900002
+    ],
+    [
+     9.3,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled",
+     false,
+     false,
+     9.03,
+     8.95
+    ],
+    [
+     10.31,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled sphere?",
+     false,
+     false,
+     10.03,
+     9.83
+    ],
+    [
+     11.11,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled sphere?",
+     true,
+     true,
+     10.81,
+     9.91
+    ],
+    [
+     12.11,
+     "The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a fluid filled sphere?",
+     false,
+     false,
+     11.81,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "11": {
+  "first": {
+   "buzz": {
+    "t": 36.61,
+    "word": 84,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Category is energy. It's",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "This category is energy. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.68
+    ],
+    [
+     2.91,
+     "This category is energy. It's a multiple choice question.",
+     false,
+     false,
+     2.63,
+     2.08
+    ],
+    [
+     3.91,
+     "This category is energy. It's a multiple choice question. The spallation",
+     false,
+     false,
+     3.63,
+     3.36
+    ],
+    [
+     4.91,
+     "This category is energy. It's a multiple choice question. The spallation neutron source",
+     false,
+     false,
+     4.63,
+     4.48
+    ],
+    [
+     5.3,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at",
+     false,
+     true,
+     4.91,
+     4.7999997
+    ],
+    [
+     6.2,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National",
+     false,
+     false,
+     5.91,
+     5.79
+    ],
+    [
+     7.21,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to",
+     false,
+     false,
+     6.91,
+     6.75
+    ],
+    [
+     8.21,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material",
+     false,
+     false,
+     7.91,
+     7.79
+    ],
+    [
+     9.2,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties.",
+     false,
+     false,
+     8.91,
+     8.51
+    ],
+    [
+     10.21,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties.",
+     false,
+     true,
+     8.86,
+     8.51
+    ],
+    [
+     10.21,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following",
+     false,
+     false,
+     9.91,
+     9.82
+    ],
+    [
+     11.22,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes",
+     false,
+     false,
+     10.93,
+     10.78
+    ],
+    [
+     11.61,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes",
+     false,
+     false,
+     11.37,
+     10.94
+    ],
+    [
+     12.61,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron",
+     false,
+     false,
+     12.37,
+     11.9
+    ],
+    [
+     13.31,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation?",
+     false,
+     false,
+     13.05,
+     12.62
+    ],
+    [
+     14.1,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation?",
+     false,
+     true,
+     12.99,
+     12.62
+    ],
+    [
+     14.3,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W,",
+     false,
+     false,
+     13.99,
+     13.71
+    ],
+    [
+     15.31,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy proton",
+     false,
+     false,
+     14.99,
+     14.91
+    ],
+    [
+     16.3,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a",
+     false,
+     false,
+     15.99,
+     15.95
+    ],
+    [
+     17.3,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then",
+     false,
+     false,
+     16.99,
+     16.91
+    ],
+    [
+     18.31,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits",
+     false,
+     true,
+     17.54,
+     17.47
+    ],
+    [
+     18.81,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons.",
+     false,
+     false,
+     18.55,
+     18.18
+    ],
+    [
+     19.79,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high",
+     false,
+     false,
+     19.55,
+     19.300001
+    ],
+    [
+     20.8,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons",
+     false,
+     false,
+     20.55,
+     20.26
+    ],
+    [
+     21.84,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus",
+     false,
+     false,
+     21.55,
+     21.300001
+    ],
+    [
+     21.91,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus",
+     false,
+     false,
+     21.59,
+     21.300001
+    ],
+    [
+     22.81,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus",
+     false,
+     true,
+     21.46,
+     21.300001
+    ],
+    [
+     22.82,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits",
+     false,
+     false,
+     22.55,
+     22.5
+    ],
+    [
+     23.81,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons.",
+     false,
+     false,
+     23.57,
+     23.22
+    ],
+    [
+     24.81,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons y, low",
+     false,
+     false,
+     24.57,
+     24.5
+    ],
+    [
+     25.8,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy",
+     false,
+     false,
+     25.57,
+     25.06
+    ],
+    [
+     26.71,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy",
+     false,
+     true,
+     25.38,
+     25.06
+    ],
+    [
+     26.71,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed",
+     false,
+     false,
+     26.47,
+     26.339998
+    ],
+    [
+     27.81,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which",
+     false,
+     false,
+     27.49,
+     27.38
+    ],
+    [
+     28.8,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits",
+     false,
+     false,
+     28.49,
+     28.419998
+    ],
+    [
+     29.71,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     false,
+     29.45,
+     29.14
+    ],
+    [
+     30.71,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     true,
+     29.39,
+     29.14
+    ],
+    [
+     30.74,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z high",
+     false,
+     false,
+     30.39,
+     33.39
+    ],
+    [
+     31.7,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons",
+     false,
+     false,
+     31.39,
+     31.23
+    ],
+    [
+     32.7,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a",
+     false,
+     false,
+     32.39,
+     32.27
+    ],
+    [
+     33.72,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits",
+     false,
+     false,
+     33.39,
+     33.23
+    ],
+    [
+     34.72,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     true,
+     34.36,
+     34.27
+    ],
+    [
+     35.62,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     false,
+     35.37,
+     null
+    ],
+    [
+     36.61,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     false,
+     36.37,
+     null
+    ],
+    [
+     37.6,
+     "This category is energy. It's a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons. X, high energy neutrons collide with a nucleus which then emits protons. Y, low energy neutrons are absorbed by a nucleus which splits and emits neutrons. Z, high energy neutrons are absorbed by a nucleus which splits and emits neutrons.",
+     false,
+     false,
+     37.37,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "12": {
+  "first": {
+   "buzz": {
+    "t": 33.23,
+    "word": 65,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Earth and space are",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Earth and space, your category. A",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.32,
+     "Earth and space, your category, a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.3,
+     "Earth and space, your category, a multiple choice question. On a mass",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Earth and space, your category, a multiple choice question.",
+     false,
+     true,
+     3.29,
+     3.04
+    ],
+    [
+     5.33,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic",
+     false,
+     false,
+     5.01,
+     6.5699997
+    ],
+    [
+     6.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies",
+     false,
+     false,
+     6.01,
+     5.77
+    ],
+    [
+     7.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's",
+     false,
+     false,
+     7.01,
+     7.05
+    ],
+    [
+     8.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic",
+     false,
+     false,
+     8.03,
+     7.77
+    ],
+    [
+     8.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's",
+     false,
+     true,
+     7.03,
+     7.05
+    ],
+    [
+     8.63,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust,",
+     false,
+     false,
+     8.29,
+     8.07
+    ],
+    [
+     9.62,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of",
+     false,
+     false,
+     9.29,
+     9.110001
+    ],
+    [
+     10.62,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned",
+     false,
+     false,
+     10.29,
+     9.99
+    ],
+    [
+     11.62,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel",
+     false,
+     false,
+     11.29,
+     11.190001
+    ],
+    [
+     12.32,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned",
+     false,
+     true,
+     10.23,
+     9.99
+    ],
+    [
+     12.35,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid",
+     false,
+     false,
+     12.03,
+     11.83
+    ],
+    [
+     13.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading center",
+     false,
+     false,
+     13.05,
+     12.95
+    ],
+    [
+     14.31,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers, representing",
+     false,
+     false,
+     14.05,
+     13.91
+    ],
+    [
+     15.43,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals",
+     false,
+     false,
+     15.09,
+     14.789999
+    ],
+    [
+     15.52,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers",
+     false,
+     true,
+     13.37,
+     13.11
+    ],
+    [
+     15.52,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in",
+     false,
+     false,
+     15.23,
+     15.13
+    ],
+    [
+     16.52,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic",
+     false,
+     false,
+     16.23,
+     16.09
+    ],
+    [
+     17.01,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field.",
+     false,
+     false,
+     16.73,
+     16.49
+    ],
+    [
+     18.01,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A",
+     false,
+     false,
+     17.73,
+     17.289999
+    ],
+    [
+     18.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field.",
+     false,
+     true,
+     16.75,
+     16.49
+    ],
+    [
+     18.63,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that",
+     false,
+     false,
+     18.37,
+     18.35
+    ],
+    [
+     19.63,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two",
+     false,
+     false,
+     19.37,
+     19.31
+    ],
+    [
+     20.62,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic and",
+     false,
+     false,
+     20.37,
+     20.27
+    ],
+    [
+     21.71,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false,
+     false,
+     21.39,
+     21.07
+    ],
+    [
+     21.8,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false,
+     false,
+     21.57,
+     21.15
+    ],
+    [
+     22.01,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is",
+     false,
+     true,
+     21.42,
+     21.15
+    ],
+    [
+     22.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of",
+     false,
+     false,
+     22.43,
+     22.3
+    ],
+    [
+     23.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following:",
+     false,
+     false,
+     23.43,
+     22.94
+    ],
+    [
+     24.51,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W",
+     false,
+     false,
+     24.27,
+     23.9
+    ],
+    [
+     25.81,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron,",
+     false,
+     false,
+     25.49,
+     24.94
+    ],
+    [
+     26.42,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron x,",
+     false,
+     false,
+     26.15,
+     25.82
+    ],
+    [
+     26.51,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron x,",
+     false,
+     false,
+     26.27,
+     25.9
+    ],
+    [
+     26.71,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron,",
+     false,
+     true,
+     25.28,
+     24.94
+    ],
+    [
+     26.73,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x,",
+     false,
+     false,
+     26.43,
+     25.92
+    ],
+    [
+     27.61,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+     false,
+     false,
+     27.31,
+     26.960001
+    ],
+    [
+     27.9,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor",
+     false,
+     false,
+     27.65,
+     27.04
+    ],
+    [
+     28.91,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x isochor, y,",
+     false,
+     false,
+     28.65,
+     27.92
+    ],
+    [
+     29.92,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy,",
+     false,
+     false,
+     29.61,
+     29.04
+    ],
+    [
+     30.62,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy,",
+     false,
+     true,
+     29.41,
+     28.960001
+    ],
+    [
+     30.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z,",
+     false,
+     false,
+     30.41,
+     29.89
+    ],
+    [
+     31.72,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline.",
+     true,
+     true,
+     31.46,
+     30.85
+    ],
+    [
+     32.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline.",
+     false,
+     false,
+     32.47,
+     null
+    ],
+    [
+     33.7,
+     "Earth and space, your category, a multiple choice question. On a map of the magnetic anomalies recorded in the Earth's oceanic crust, you'll see a series of bands aligned roughly parallel to the mid ocean spreading centers representing reversals in the Earth's magnetic field. A contour line that separates two magnetic anomalies is which of the following? W, isochron, x, isochor, y, isostasy, Z, isocline.",
+     false,
+     false,
+     33.47,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "13": {
+  "first": {
+   "buzz": {
+    "t": 15.07,
+    "word": 27,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria. Y, Chagas disease. Z, AIDS."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Now the category is",
+     false,
+     false,
+     1.01,
+     0.71999997
+    ],
+    [
+     2.31,
+     "Now the category is biology, multiple choice",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.31,
+     "Now the category is biology, multiple choice question. Which of the",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Now the category is biology, multiple choice question. Which of the following diseases",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.32,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused",
+     false,
+     true,
+     4.97,
+     4.7999997
+    ],
+    [
+     6.21,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an",
+     false,
+     false,
+     5.97,
+     5.45
+    ],
+    [
+     7.13,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan?",
+     false,
+     false,
+     6.87,
+     6.49
+    ],
+    [
+     8.13,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W,",
+     false,
+     false,
+     7.87,
+     7.37
+    ],
+    [
+     8.93,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis",
+     false,
+     false,
+     8.63,
+     8.17
+    ],
+    [
+     9.92,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan: w, tuberculosis x, malaria",
+     false,
+     false,
+     9.65,
+     9.45
+    ],
+    [
+     10.12,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan: W, tuberculosis X, malaria",
+     false,
+     false,
+     9.81,
+     9.45
+    ],
+    [
+     10.23,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis",
+     false,
+     true,
+     8.47,
+     8.17
+    ],
+    [
+     10.26,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y,",
+     false,
+     false,
+     9.97,
+     9.91
+    ],
+    [
+     11.21,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas",
+     false,
+     false,
+     10.97,
+     10.71
+    ],
+    [
+     11.83,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease",
+     false,
+     false,
+     11.49,
+     11.110001
+    ],
+    [
+     12.83,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria Y, Chagas disease Z, AIDS",
+     false,
+     false,
+     12.49,
+     12.31
+    ],
+    [
+     13.54,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria. Y, Chagas disease. Z, AIDS.",
+     true,
+     true,
+     13.17,
+     12.39
+    ],
+    [
+     14.42,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria. Y, Chagas disease. Z, AIDS.",
+     false,
+     false,
+     14.17,
+     null
+    ],
+    [
+     15.41,
+     "Now the category is biology, multiple choice question. Which of the following diseases is caused by an apicomplexan? W, tuberculosis X, malaria. Y, Chagas disease. Z, AIDS.",
+     false,
+     false,
+     15.17,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "14": {
+  "first": {
+   "buzz": {
+    "t": 18.31,
+    "word": 46,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Now category is physics.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Category is physics. A short answer question.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "Now category is physics. A short answer question. A light wave",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.3,
+     "Category is physics. A short answer question. A light wave is propagating",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.31,
+     "Now category is physics. A short answer question. A light wave is",
+     false,
+     true,
+     3.17,
+     3.12
+    ],
+    [
+     5.33,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive",
+     false,
+     false,
+     5.01,
+     4.77
+    ],
+    [
+     6.01,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction.",
+     false,
+     false,
+     5.71,
+     5.33
+    ],
+    [
+     7.01,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric",
+     false,
+     false,
+     6.71,
+     6.6099997
+    ],
+    [
+     8.03,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently",
+     false,
+     false,
+     7.71,
+     7.57
+    ],
+    [
+     8.42,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric",
+     false,
+     true,
+     6.76,
+     6.6099997
+    ],
+    [
+     8.42,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented",
+     false,
+     false,
+     8.17,
+     8.04
+    ],
+    [
+     9.42,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive",
+     false,
+     false,
+     9.17,
+     8.92
+    ],
+    [
+     10.91,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis,",
+     true,
+     true,
+     10.62,
+     9.8
+    ],
+    [
+     11.9,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your",
+     false,
+     false,
+     11.63,
+     11.58
+    ],
+    [
+     12.91,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign",
+     false,
+     false,
+     12.63,
+     12.54
+    ],
+    [
+     13.91,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an",
+     false,
+     false,
+     13.63,
+     13.42
+    ],
+    [
+     14.81,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis,",
+     false,
+     false,
+     14.49,
+     13.9
+    ],
+    [
+     15.81,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the",
+     false,
+     false,
+     15.51,
+     15.26
+    ],
+    [
+     15.91,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis,",
+     false,
+     true,
+     14.3,
+     13.9
+    ],
+    [
+     15.93,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the",
+     false,
+     false,
+     15.63,
+     15.34
+    ],
+    [
+     16.92,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field or",
+     false,
+     false,
+     16.65,
+     16.54
+    ],
+    [
+     17.51,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     17.27,
+     16.86
+    ],
+    [
+     17.71,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     17.45,
+     16.86
+    ],
+    [
+     18.31,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     18.07,
+     16.94
+    ],
+    [
+     18.53,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     18.21,
+     16.94
+    ],
+    [
+     18.61,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     18.31,
+     16.94
+    ],
+    [
+     19.01,
+     "Now category is physics. A short answer question. A light wave is propagating toward the positive direction. If the electric field is currently oriented toward the positive z axis, then expressing your answer as a sign and an axis, which way is the magnetic field oriented?",
+     false,
+     false,
+     18.77,
+     16.94
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "15": {
+  "first": {
+   "buzz": {
+    "t": 29.85,
+    "word": 65,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal bipyramidal."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Category chemistry, multiple",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "Category chemistry, multiple choice question.",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.31,
+     "Category chemistry, multiple choice question. According to the",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.32,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of",
+     false,
+     false,
+     4.01,
+     4.0
+    ],
+    [
+     5.35,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements",
+     false,
+     true,
+     4.85,
+     4.72
+    ],
+    [
+     6.13,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true?",
+     false,
+     false,
+     5.85,
+     5.41
+    ],
+    [
+     7.11,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the",
+     false,
+     false,
+     6.85,
+     6.5299997
+    ],
+    [
+     8.15,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal",
+     false,
+     false,
+     7.85,
+     7.81
+    ],
+    [
+     9.12,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false,
+     false,
+     8.85,
+     8.45
+    ],
+    [
+     9.21,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false,
+     false,
+     8.97,
+     8.53
+    ],
+    [
+     10.12,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry?",
+     false,
+     true,
+     8.89,
+     8.53
+    ],
+    [
+     10.21,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the",
+     false,
+     false,
+     9.89,
+     9.690001
+    ],
+    [
+     11.21,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of",
+     false,
+     false,
+     10.89,
+     10.81
+    ],
+    [
+     12.21,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five",
+     false,
+     false,
+     11.89,
+     11.85
+    ],
+    [
+     13.22,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal",
+     false,
+     false,
+     12.89,
+     12.650001
+    ],
+    [
+     14.04,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal.",
+     false,
+     false,
+     13.77,
+     13.450001
+    ],
+    [
+     14.23,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal.",
+     false,
+     true,
+     13.65,
+     13.450001
+    ],
+    [
+     14.91,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X,",
+     false,
+     false,
+     14.65,
+     14.37
+    ],
+    [
+     15.92,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs",
+     false,
+     false,
+     15.65,
+     15.25
+    ],
+    [
+     16.93,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial",
+     false,
+     false,
+     16.65,
+     16.529999
+    ],
+    [
+     17.92,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions.",
+     false,
+     false,
+     17.65,
+     17.01
+    ],
+    [
+     18.93,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions.",
+     false,
+     true,
+     17.3,
+     17.01
+    ],
+    [
+     18.93,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated",
+     false,
+     false,
+     18.65,
+     18.5
+    ],
+    [
+     19.92,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central Adam",
+     false,
+     false,
+     19.67,
+     19.539999
+    ],
+    [
+     20.92,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is",
+     false,
+     false,
+     20.67,
+     20.5
+    ],
+    [
+     22.01,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s",
+     false,
+     false,
+     21.69,
+     21.619999
+    ],
+    [
+     22.83,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two",
+     false,
+     true,
+     21.49,
+     21.3
+    ],
+    [
+     22.83,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three.",
+     false,
+     false,
+     22.49,
+     22.289999
+    ],
+    [
+     23.81,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three z, the",
+     false,
+     false,
+     23.49,
+     23.25
+    ],
+    [
+     24.81,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three z, the electron pair",
+     false,
+     false,
+     24.49,
+     24.05
+    ],
+    [
+     25.82,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c",
+     false,
+     false,
+     25.49,
+     25.33
+    ],
+    [
+     27.41,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four",
+     false,
+     true,
+     26.1,
+     25.89
+    ],
+    [
+     27.43,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal by",
+     false,
+     false,
+     27.11,
+     26.9
+    ],
+    [
+     28.31,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal bipyramidal.",
+     true,
+     true,
+     28.03,
+     27.460001
+    ],
+    [
+     29.31,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal bipyramidal.",
+     false,
+     false,
+     29.03,
+     null
+    ],
+    [
+     30.31,
+     "Category chemistry, multiple choice question. According to the VSEPR theory, which of the following statements is true concerning the trigonal bipyramidal geometry? W, the molecular geometry of b r f five is trigonal bipyramidal. X lone pairs occupy equatorial positions. Y, the associated central atom hybridization is d two s p three. Z, the electron pair geometry of c c l four is trigonal bipyramidal.",
+     false,
+     false,
+     30.03,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "16": {
+  "first": {
+   "buzz": {
+    "t": 15.05,
+    "word": 37,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "The category is earth and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is Earth and Space, a multiple choice",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.31,
+     "The category is earth and space, a multiple choice question. Which of the",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.32,
+     "The category is earth and space, a multiple choice question. Which of the following statements is",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.32,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine,",
+     false,
+     true,
+     4.94,
+     4.72
+    ],
+    [
+     6.22,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence star?",
+     false,
+     false,
+     5.95,
+     5.82
+    ],
+    [
+     6.91,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars?",
+     false,
+     false,
+     6.61,
+     6.06
+    ],
+    [
+     7.92,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class a",
+     false,
+     false,
+     7.61,
+     7.5
+    ],
+    [
+     8.93,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false,
+     false,
+     8.61,
+     8.46
+    ],
+    [
+     8.96,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false,
+     false,
+     8.67,
+     8.46
+    ],
+    [
+     9.95,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, X, less",
+     false,
+     false,
+     9.67,
+     9.5
+    ],
+    [
+     10.23,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest,",
+     false,
+     true,
+     8.68,
+     8.46
+    ],
+    [
+     10.25,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less",
+     false,
+     false,
+     9.95,
+     9.64
+    ],
+    [
+     11.23,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have",
+     false,
+     false,
+     10.95,
+     10.84
+    ],
+    [
+     12.22,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes",
+     false,
+     false,
+     11.95,
+     11.8
+    ],
+    [
+     13.53,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     true,
+     true,
+     13.18,
+     12.440001
+    ],
+    [
+     14.53,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false,
+     false,
+     14.19,
+     null
+    ],
+    [
+     15.52,
+     "The category is earth and space, a multiple choice question. Which of the following statements is true of Maine, sequence stars? W, class A stars are the hottest, x, less massive stars have longer lifetimes than more",
+     false,
+     false,
+     15.19,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "17": {
+  "first": {
+   "buzz": {
+    "t": 15.31,
+    "word": 35,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Now the category is math",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Now the category is math. This is a short answer",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.31,
+     "Now the category is math. This is a short answer question. What",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Now, category is math. This is a short answer question. What is the limit as",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Now, the category is math. This is a short answer question. What is the limit as x",
+     false,
+     true,
+     4.43,
+     4.3199997
+    ],
+    [
+     5.71,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches y?",
+     false,
+     false,
+     5.43,
+     5.31
+    ],
+    [
+     6.23,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one",
+     false,
+     false,
+     5.91,
+     5.47
+    ],
+    [
+     7.22,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction?",
+     false,
+     false,
+     6.91,
+     6.67
+    ],
+    [
+     8.21,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false,
+     false,
+     7.91,
+     7.6299996
+    ],
+    [
+     8.34,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false,
+     false,
+     8.01,
+     7.71
+    ],
+    [
+     9.33,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared",
+     false,
+     false,
+     9.01,
+     8.67
+    ],
+    [
+     9.72,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator",
+     false,
+     true,
+     7.87,
+     7.6299996
+    ],
+    [
+     9.73,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus",
+     false,
+     false,
+     9.43,
+     9.23
+    ],
+    [
+     10.72,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and",
+     false,
+     false,
+     10.45,
+     10.03
+    ],
+    [
+     11.21,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator",
+     false,
+     false,
+     10.95,
+     10.59
+    ],
+    [
+     12.21,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed",
+     false,
+     false,
+     11.95,
+     11.79
+    ],
+    [
+     13.11,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x",
+     false,
+     true,
+     11.25,
+     11.15
+    ],
+    [
+     13.13,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus twenty",
+     false,
+     false,
+     12.87,
+     12.77
+    ],
+    [
+     14.31,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     true,
+     true,
+     14.03,
+     13.17
+    ],
+    [
+     15.31,
+     "Now, the category is math. This is a short answer question. What is the limit as x approaches one of the fraction with the numerator x squared minus nine and denominator x cubed minus 27.",
+     false,
+     false,
+     15.03,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "18": {
+  "first": {
+   "buzz": {
+    "t": 20.91,
+    "word": 56,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.32,
+     "The category is energy",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.33,
+     "The category is energy, a short answer question",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.33,
+     "The category is energy, a short answer question. Scientists have",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.33,
+     "The category is energy, a short answer question. Scientists at Los Alamos National",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     4.93,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab",
+     false,
+     false,
+     4.61,
+     4.24
+    ],
+    [
+     5.82,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab",
+     false,
+     true,
+     4.55,
+     4.24
+    ],
+    [
+     5.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying",
+     false,
+     false,
+     5.55,
+     5.27
+    ],
+    [
+     6.83,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the southern",
+     false,
+     false,
+     6.55,
+     6.3900003
+    ],
+    [
+     7.82,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a",
+     false,
+     false,
+     7.55,
+     7.2700005
+    ],
+    [
+     8.83,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater",
+     false,
+     false,
+     8.55,
+     8.39
+    ],
+    [
+     9.84,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements",
+     false,
+     true,
+     8.95,
+     8.79
+    ],
+    [
+     10.23,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling.",
+     false,
+     false,
+     9.95,
+     9.51
+    ],
+    [
+     11.22,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they had",
+     false,
+     false,
+     10.95,
+     10.87
+    ],
+    [
+     12.23,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five",
+     false,
+     false,
+     11.95,
+     11.59
+    ],
+    [
+     13.22,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling",
+     false,
+     false,
+     12.95,
+     12.79
+    ],
+    [
+     14.22,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots",
+     false,
+     true,
+     13.44,
+     13.2699995
+    ],
+    [
+     14.71,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with under",
+     false,
+     false,
+     14.45,
+     14.24
+    ],
+    [
+     15.71,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic",
+     false,
+     false,
+     15.45,
+     15.28
+    ],
+    [
+     16.71,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the",
+     false,
+     false,
+     16.45,
+     16.24
+    ],
+    [
+     17.71,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what",
+     false,
+     false,
+     17.45,
+     17.119999
+    ],
+    [
+     18.72,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current",
+     false,
+     true,
+     18.11,
+     17.92
+    ],
+    [
+     19.42,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and",
+     false,
+     false,
+     19.11,
+     18.91
+    ],
+    [
+     20.42,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false,
+     false,
+     20.11,
+     19.710001
+    ],
+    [
+     20.91,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     true,
+     true,
+     20.62,
+     19.79
+    ],
+    [
+     21.91,
+     "The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and strongest in the globe?",
+     false,
+     false,
+     21.63,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ }
+}

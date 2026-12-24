@@ -1,0 +1,4166 @@
+{
+ "1": {
+  "first": {
+   "buzz": {
+    "t": 29.32,
+    "word": 57,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "It is a",
+     false,
+     false,
+     1.01,
+     0.71999997
+    ],
+    [
+     2.31,
+     "It is a chemistry is your category.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "It is a chemistry user category and multiple choice",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     4.01,
+     "It is a chemistry user category and multiple choice question.",
+     false,
+     false,
+     3.73,
+     3.28
+    ],
+    [
+     5.01,
+     "It is a chemistry category and multiple choice question. An Alcon",
+     false,
+     false,
+     4.73,
+     4.64
+    ],
+    [
+     5.32,
+     "It is a chemistry category and multiple choice question.",
+     false,
+     true,
+     3.62,
+     3.28
+    ],
+    [
+     5.32,
+     "It is a chemistry category and multiple choice question. An alkyne",
+     false,
+     false,
+     5.01,
+     4.8199997
+    ],
+    [
+     6.32,
+     "It is a chemistry category and multiple choice question. An alkyne is added",
+     false,
+     false,
+     6.01,
+     5.7
+    ],
+    [
+     7.32,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction",
+     false,
+     false,
+     7.01,
+     6.74
+    ],
+    [
+     8.33,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing",
+     false,
+     false,
+     8.03,
+     7.8599997
+    ],
+    [
+     8.91,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a",
+     false,
+     true,
+     6.67,
+     6.34
+    ],
+    [
+     8.93,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized",
+     false,
+     false,
+     8.63,
+     8.59
+    ],
+    [
+     9.95,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas",
+     false,
+     false,
+     9.63,
+     9.55
+    ],
+    [
+     10.91,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a",
+     false,
+     false,
+     10.63,
+     10.51
+    ],
+    [
+     11.92,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting",
+     false,
+     false,
+     11.63,
+     11.469999
+    ],
+    [
+     11.93,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas",
+     false,
+     true,
+     9.99,
+     9.71
+    ],
+    [
+     11.93,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting",
+     false,
+     false,
+     11.67,
+     11.51
+    ],
+    [
+     12.91,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium",
+     false,
+     false,
+     12.67,
+     12.389999
+    ],
+    [
+     13.93,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by",
+     false,
+     false,
+     13.67,
+     13.429999
+    ],
+    [
+     15.03,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead",
+     false,
+     false,
+     14.69,
+     14.469999
+    ],
+    [
+     15.03,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead",
+     false,
+     false,
+     14.77,
+     14.549999
+    ],
+    [
+     15.31,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned",
+     false,
+     true,
+     13.19,
+     13.03
+    ],
+    [
+     15.34,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead tube",
+     false,
+     false,
+     14.99,
+     16.39
+    ],
+    [
+     16.21,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions",
+     false,
+     false,
+     15.91,
+     15.509999
+    ],
+    [
+     17.24,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline",
+     false,
+     false,
+     16.91,
+     16.869999
+    ],
+    [
+     17.61,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline.",
+     false,
+     false,
+     17.33,
+     17.029999
+    ],
+    [
+     17.73,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline.",
+     false,
+     false,
+     17.47,
+     17.029999
+    ],
+    [
+     18.11,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline.",
+     false,
+     false,
+     17.79,
+     17.109999
+    ],
+    [
+     18.51,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline.",
+     false,
+     true,
+     17.29,
+     17.029999
+    ],
+    [
+     18.61,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the follow",
+     false,
+     false,
+     18.29,
+     18.25
+    ],
+    [
+     19.61,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product",
+     false,
+     false,
+     19.29,
+     19.130001
+    ],
+    [
+     20.61,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction?",
+     false,
+     false,
+     20.29,
+     20.09
+    ],
+    [
+     20.93,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction?",
+     false,
+     false,
+     20.61,
+     20.09
+    ],
+    [
+     21.92,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane.",
+     false,
+     false,
+     21.61,
+     21.45
+    ],
+    [
+     22.32,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane.",
+     false,
+     false,
+     21.99,
+     21.61
+    ],
+    [
+     22.63,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane.",
+     false,
+     true,
+     21.87,
+     21.61
+    ],
+    [
+     23.13,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X,",
+     false,
+     false,
+     22.87,
+     22.35
+    ],
+    [
+     24.12,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene,",
+     false,
+     false,
+     23.87,
+     23.550001
+    ],
+    [
+     24.41,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene,",
+     false,
+     false,
+     24.13,
+     23.630001
+    ],
+    [
+     25.43,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans",
+     false,
+     false,
+     25.13,
+     24.830002
+    ],
+    [
+     26.12,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene,",
+     false,
+     false,
+     25.85,
+     25.470001
+    ],
+    [
+     27.13,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene. Y, trans alkene. Z, alcohol.",
+     false,
+     false,
+     26.85,
+     26.67
+    ],
+    [
+     27.15,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene,",
+     false,
+     true,
+     25.7,
+     25.470001
+    ],
+    [
+     27.15,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+     false,
+     false,
+     26.87,
+     26.66
+    ],
+    [
+     27.81,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+     true,
+     true,
+     27.48,
+     26.740002
+    ],
+    [
+     28.81,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+     false,
+     false,
+     28.49,
+     null
+    ],
+    [
+     29.81,
+     "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+     false,
+     false,
+     29.49,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "2": {
+  "first": {
+   "buzz": {
+    "t": 15.93,
+    "word": 30,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Biology is your cat",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.33,
+     "Biology is your category. This is a short",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.32,
+     "Biology is your category. This is a short answer question.",
+     false,
+     false,
+     3.01,
+     2.6399999
+    ],
+    [
+     4.32,
+     "Biology is your category. This is a short answer question. What protein",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.32,
+     "Biology is your category. This is a short answer question. What protein hormone",
+     false,
+     true,
+     4.97,
+     4.56
+    ],
+    [
+     6.21,
+     "Biology is your category. This is a short answer question. What protein hormone missing in",
+     false,
+     false,
+     5.97,
+     5.85
+    ],
+    [
+     7.21,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese",
+     false,
+     false,
+     6.97,
+     6.5699997
+    ],
+    [
+     8.22,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with",
+     false,
+     false,
+     7.97,
+     7.6899996
+    ],
+    [
+     9.24,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the",
+     false,
+     false,
+     8.97,
+     8.65
+    ],
+    [
+     10.26,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene?",
+     false,
+     false,
+     9.91,
+     9.45
+    ],
+    [
+     10.34,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene?",
+     false,
+     true,
+     9.79,
+     9.45
+    ],
+    [
+     11.11,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein",
+     false,
+     false,
+     10.79,
+     10.67
+    ],
+    [
+     12.12,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible",
+     false,
+     false,
+     11.79,
+     11.63
+    ],
+    [
+     13.12,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling",
+     false,
+     false,
+     12.79,
+     12.59
+    ],
+    [
+     13.44,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling",
+     false,
+     false,
+     13.11,
+     12.67
+    ],
+    [
+     14.43,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+     false,
+     false,
+     14.11,
+     13.87
+    ],
+    [
+     15.13,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+     false,
+     true,
+     14.61,
+     13.87
+    ],
+    [
+     15.93,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+     false,
+     false,
+     15.61,
+     null
+    ],
+    [
+     16.91,
+     "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+     false,
+     false,
+     16.61,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "3": {
+  "first": {
+   "buzz": {
+    "t": 19.83,
+    "word": 36,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Energy is the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.33,
+     "Energy is the category. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.02,
+     "Energy is the category. It's a multiple choice question.",
+     false,
+     false,
+     2.69,
+     2.3999999
+    ],
+    [
+     3.41,
+     "Energy is the category. It's a multiple choice question.",
+     false,
+     false,
+     3.13,
+     2.48
+    ],
+    [
+     4.42,
+     "Energy is the category. It's a multiple choice question. Which of the following",
+     false,
+     false,
+     4.13,
+     4.0
+    ],
+    [
+     5.34,
+     "Energy is the category. It's a multiple choice question.",
+     false,
+     true,
+     3.02,
+     2.3999999
+    ],
+    [
+     5.34,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages",
+     false,
+     false,
+     5.01,
+     4.8599997
+    ],
+    [
+     6.32,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest",
+     false,
+     false,
+     6.01,
+     5.8999996
+    ],
+    [
+     7.34,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of",
+     false,
+     false,
+     7.01,
+     6.8599997
+    ],
+    [
+     8.35,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine",
+     false,
+     false,
+     8.01,
+     7.42
+    ],
+    [
+     8.37,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest",
+     false,
+     true,
+     6.04,
+     5.8999996
+    ],
+    [
+     8.37,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine",
+     false,
+     false,
+     8.03,
+     7.4
+    ],
+    [
+     9.34,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a",
+     false,
+     false,
+     9.03,
+     8.76
+    ],
+    [
+     10.37,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline",
+     false,
+     false,
+     10.03,
+     9.719999
+    ],
+    [
+     11.26,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile?",
+     false,
+     false,
+     10.95,
+     10.6
+    ],
+    [
+     11.32,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile?",
+     false,
+     true,
+     10.92,
+     10.6
+    ],
+    [
+     12.23,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, ten",
+     false,
+     false,
+     11.93,
+     11.72
+    ],
+    [
+     12.74,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%.",
+     false,
+     false,
+     12.45,
+     12.12
+    ],
+    [
+     13.02,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%.",
+     false,
+     false,
+     12.73,
+     12.12
+    ],
+    [
+     13.53,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10% x,",
+     false,
+     false,
+     13.23,
+     13.0
+    ],
+    [
+     14.52,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%,",
+     false,
+     false,
+     14.23,
+     14.04
+    ],
+    [
+     14.83,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%,",
+     false,
+     false,
+     14.49,
+     14.12
+    ],
+    [
+     15.82,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, y, fifty",
+     false,
+     false,
+     15.49,
+     15.32
+    ],
+    [
+     16.23,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%,",
+     false,
+     true,
+     14.39,
+     14.12
+    ],
+    [
+     16.23,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%.",
+     false,
+     false,
+     15.93,
+     15.67
+    ],
+    [
+     16.43,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%.",
+     false,
+     false,
+     16.13,
+     15.67
+    ],
+    [
+     17.45,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, ninety",
+     false,
+     false,
+     17.13,
+     16.87
+    ],
+    [
+     18.33,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%.",
+     true,
+     true,
+     18.03,
+     17.27
+    ],
+    [
+     19.33,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%.",
+     false,
+     false,
+     19.03,
+     null
+    ],
+    [
+     20.32,
+     "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%.",
+     false,
+     false,
+     20.03,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "4": {
+  "first": {
+   "buzz": {
+    "t": 9.48,
+    "word": 20,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.32,
+     "Physics is your",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.31,
+     "Physics is your category. This is a short answer.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.11,
+     "Physics is your category. This is a short answer question.",
+     false,
+     false,
+     2.81,
+     2.48
+    ],
+    [
+     3.42,
+     "Physics is your category. This is a short answer question.",
+     false,
+     false,
+     3.13,
+     2.56
+    ],
+    [
+     3.71,
+     "Physics is your category. This is a short answer question.",
+     false,
+     false,
+     3.39,
+     2.56
+    ],
+    [
+     4.72,
+     "Physics is your category. This is a short answer question. A wheat",
+     false,
+     false,
+     4.41,
+     4.16
+    ],
+    [
+     5.33,
+     "Physics is your category. This is a short answer question.",
+     false,
+     true,
+     3.2,
+     2.56
+    ],
+    [
+     5.33,
+     "Physics is your category. This is a short answer question. A wheatstone",
+     false,
+     false,
+     5.01,
+     4.7200003
+    ],
+    [
+     6.24,
+     "Physics is your category. This is a short answer question. A Wheatstone bridge",
+     false,
+     false,
+     5.97,
+     5.3599997
+    ],
+    [
+     7.22,
+     "Physics is your category. This is a short answer question. A Wheatstone bridge is used to measure",
+     false,
+     false,
+     6.97,
+     6.8
+    ],
+    [
+     7.63,
+     "Physics is your category. This is a short answer question. A Wheatstone bridge is used to measure",
+     false,
+     false,
+     7.31,
+     6.96
+    ],
+    [
+     8.51,
+     "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?",
+     false,
+     true,
+     8.14,
+     7.84
+    ],
+    [
+     9.48,
+     "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?",
+     false,
+     false,
+     9.15,
+     null
+    ],
+    [
+     10.42,
+     "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?",
+     false,
+     false,
+     10.15,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "5": {
+  "first": {
+   "buzz": {
+    "t": 11.83,
+    "word": 21,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Math is your category.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.34,
+     "Math is your category, a short answer question.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "Math is your category, a short answer question. Given f",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.0,
+     "Math is your category, a short answer question. Given f",
+     false,
+     false,
+     3.75,
+     3.1999998
+    ],
+    [
+     5.03,
+     "Math is your category. A short answer question. Given f inverse of",
+     false,
+     false,
+     4.75,
+     4.64
+    ],
+    [
+     5.31,
+     "Math is your category, a short answer question. Given f",
+     false,
+     true,
+     3.44,
+     3.12
+    ],
+    [
+     5.33,
+     "Math is your category, a short answer question. Given f inverse of x,",
+     false,
+     false,
+     5.01,
+     4.96
+    ],
+    [
+     5.81,
+     "Math is your category, a short answer question. Given f inverse of x,",
+     false,
+     false,
+     5.55,
+     5.12
+    ],
+    [
+     6.81,
+     "Math is your category, a short answer question. Given f inverse of x equals two",
+     false,
+     false,
+     6.55,
+     6.4
+    ],
+    [
+     7.51,
+     "Math is your category, a short answer question. Given f inverse of x equals two",
+     false,
+     false,
+     7.19,
+     6.64
+    ],
+    [
+     8.51,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+     false,
+     false,
+     8.19,
+     8.08
+    ],
+    [
+     8.72,
+     "Math is your category, a short answer question. Given f inverse of x equals two",
+     false,
+     true,
+     7.06,
+     6.56
+    ],
+    [
+     8.74,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+     false,
+     false,
+     8.45,
+     8.26
+    ],
+    [
+     9.11,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+     false,
+     false,
+     8.87,
+     8.26
+    ],
+    [
+     9.4,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+     false,
+     false,
+     9.09,
+     8.26
+    ],
+    [
+     10.21,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x, what is",
+     false,
+     false,
+     9.95,
+     9.54
+    ],
+    [
+     11.2,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?",
+     false,
+     false,
+     10.95,
+     10.74
+    ],
+    [
+     11.83,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?",
+     true,
+     true,
+     11.55,
+     10.74
+    ],
+    [
+     12.81,
+     "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?",
+     false,
+     false,
+     12.55,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "6": {
+  "first": {
+   "buzz": {
+    "t": 26.53,
+    "word": 63,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "The category earth and",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "The category earth and space. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.32,
+     "The category earth and space, it's a multiple choice question. What rate",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.31,
+     "The category earth and space, it's a multiple choice question. What radioactive element was",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.32,
+     "The category earth and space, it's a multiple choice question. What radioactive element was",
+     false,
+     true,
+     3.98,
+     3.9199998
+    ],
+    [
+     5.32,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear",
+     false,
+     false,
+     5.01,
+     4.86
+    ],
+    [
+     6.32,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid",
+     false,
+     false,
+     6.01,
+     5.98
+    ],
+    [
+     7.32,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds?",
+     false,
+     false,
+     7.01,
+     6.7799997
+    ],
+    [
+     8.31,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds and is commonly",
+     false,
+     false,
+     8.01,
+     7.8199997
+    ],
+    [
+     9.33,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds?",
+     false,
+     true,
+     7.0,
+     6.7799997
+    ],
+    [
+     9.34,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by",
+     false,
+     false,
+     8.99,
+     8.36
+    ],
+    [
+     10.31,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the",
+     false,
+     false,
+     9.99,
+     9.8
+    ],
+    [
+     11.31,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water",
+     false,
+     false,
+     10.99,
+     10.68
+    ],
+    [
+     12.34,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses, but will",
+     false,
+     false,
+     11.99,
+     11.96
+    ],
+    [
+     12.34,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses.",
+     false,
+     true,
+     11.43,
+     11.08
+    ],
+    [
+     12.7,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay",
+     false,
+     false,
+     12.43,
+     12.31
+    ],
+    [
+     13.7,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal",
+     false,
+     false,
+     13.43,
+     13.27
+    ],
+    [
+     14.7,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels",
+     false,
+     false,
+     14.43,
+     14.2300005
+    ],
+    [
+     15.7,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming",
+     false,
+     false,
+     15.43,
+     14.950001
+    ],
+    [
+     17.71,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W",
+     false,
+     true,
+     16.4,
+     16.15
+    ],
+    [
+     17.71,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon fourteen",
+     false,
+     false,
+     17.41,
+     17.279999
+    ],
+    [
+     18.11,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14.",
+     false,
+     false,
+     17.81,
+     17.439999
+    ],
+    [
+     18.81,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 X,",
+     false,
+     false,
+     18.55,
+     18.32
+    ],
+    [
+     19.81,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty",
+     false,
+     false,
+     19.55,
+     19.439999
+    ],
+    [
+     20.82,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two",
+     false,
+     false,
+     20.55,
+     19.84
+    ],
+    [
+     21.71,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two",
+     false,
+     true,
+     20.29,
+     19.84
+    ],
+    [
+     21.71,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y,",
+     false,
+     false,
+     21.41,
+     20.77
+    ],
+    [
+     22.72,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium, two thirty eight",
+     false,
+     false,
+     22.41,
+     22.29
+    ],
+    [
+     23.1,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium, two thirty eight",
+     false,
+     false,
+     22.85,
+     22.37
+    ],
+    [
+     23.81,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium, two thirty eight z,",
+     false,
+     false,
+     23.49,
+     23.17
+    ],
+    [
+     25.01,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium.",
+     true,
+     true,
+     24.67,
+     23.970001
+    ],
+    [
+     25.91,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium.",
+     false,
+     false,
+     25.67,
+     null
+    ],
+    [
+     26.9,
+     "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium.",
+     false,
+     false,
+     26.67,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "7": {
+  "first": {
+   "buzz": {
+    "t": 25.26,
+    "word": 54,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Energy is your category",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Energy is your category. This is a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.11,
+     "Energy is your category. This is a multiple choice question.",
+     false,
+     false,
+     2.85,
+     2.48
+    ],
+    [
+     4.14,
+     "Energy is your category. This is a multiple choice question. Why is",
+     false,
+     false,
+     3.85,
+     3.76
+    ],
+    [
+     5.1,
+     "Energy is your category. This is a multiple choice question. Why is solar power",
+     false,
+     false,
+     4.85,
+     4.64
+    ],
+    [
+     5.31,
+     "Energy is your category. This is a multiple choice question.",
+     false,
+     true,
+     3.05,
+     2.48
+    ],
+    [
+     5.33,
+     "Energy is your category. This is a multiple choice question. Why is solar power",
+     false,
+     false,
+     5.01,
+     4.73
+    ],
+    [
+     5.33,
+     "Energy is your category. This is a multiple choice question. Why is solar power",
+     false,
+     false,
+     5.07,
+     4.73
+    ],
+    [
+     6.32,
+     "Energy is your category. This is a multiple choice question. Why is solar power under",
+     false,
+     false,
+     6.07,
+     5.5299997
+    ],
+    [
+     6.92,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized",
+     false,
+     false,
+     6.65,
+     6.17
+    ],
+    [
+     7.92,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American",
+     false,
+     false,
+     7.65,
+     7.21
+    ],
+    [
+     8.31,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households?",
+     false,
+     true,
+     8.02,
+     7.7699995
+    ],
+    [
+     9.29,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W",
+     false,
+     false,
+     9.03,
+     8.580001
+    ],
+    [
+     10.3,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the",
+     false,
+     false,
+     10.03,
+     9.780001
+    ],
+    [
+     11.3,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about",
+     false,
+     false,
+     11.03,
+     10.9800005
+    ],
+    [
+     12.3,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to ten percent",
+     false,
+     false,
+     12.03,
+     11.860001
+    ],
+    [
+     12.72,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%.",
+     false,
+     false,
+     12.41,
+     12.02
+    ],
+    [
+     13.31,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%.",
+     false,
+     true,
+     12.33,
+     12.02
+    ],
+    [
+     13.6,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X,",
+     false,
+     false,
+     13.33,
+     12.89
+    ],
+    [
+     14.6,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America",
+     false,
+     false,
+     14.33,
+     14.09
+    ],
+    [
+     15.6,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy.",
+     false,
+     false,
+     15.33,
+     15.21
+    ],
+    [
+     16.0,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy.",
+     false,
+     false,
+     15.69,
+     15.37
+    ],
+    [
+     17.0,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar",
+     false,
+     false,
+     16.69,
+     16.65
+    ],
+    [
+     17.6,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy.",
+     false,
+     true,
+     15.59,
+     15.29
+    ],
+    [
+     17.62,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology",
+     false,
+     false,
+     17.33,
+     18.87
+    ],
+    [
+     18.6,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not",
+     false,
+     false,
+     18.33,
+     18.15
+    ],
+    [
+     19.63,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective.",
+     false,
+     false,
+     19.33,
+     18.87
+    ],
+    [
+     19.63,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective.",
+     false,
+     false,
+     19.37,
+     18.87
+    ],
+    [
+     20.62,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar",
+     false,
+     false,
+     20.37,
+     20.23
+    ],
+    [
+     20.91,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective.",
+     false,
+     true,
+     19.18,
+     18.87
+    ],
+    [
+     20.93,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cell",
+     false,
+     false,
+     20.59,
+     20.54
+    ],
+    [
+     21.91,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not",
+     false,
+     false,
+     21.59,
+     21.26
+    ],
+    [
+     22.9,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold",
+     false,
+     false,
+     22.59,
+     22.3
+    ],
+    [
+     23.71,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate",
+     true,
+     true,
+     23.37,
+     22.78
+    ],
+    [
+     24.61,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate",
+     false,
+     false,
+     24.37,
+     null
+    ],
+    [
+     25.61,
+     "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate",
+     false,
+     false,
+     25.37,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "8": {
+  "first": {
+   "buzz": {
+    "t": 22.45,
+    "word": 37,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Chemistry is",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Chemistry is the category. It is",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.31,
+     "Chemistry is the category. It is a multiple choice question",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.32,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods",
+     false,
+     true,
+     4.25,
+     4.0
+    ],
+    [
+     5.51,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least",
+     false,
+     false,
+     5.25,
+     4.97
+    ],
+    [
+     6.51,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in",
+     false,
+     false,
+     6.25,
+     6.17
+    ],
+    [
+     7.51,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying",
+     false,
+     false,
+     7.25,
+     6.9700003
+    ],
+    [
+     8.51,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral",
+     false,
+     false,
+     8.25,
+     7.85
+    ],
+    [
+     9.51,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers?",
+     false,
+     true,
+     9.07,
+     8.73
+    ],
+    [
+     10.3,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W,",
+     false,
+     false,
+     10.07,
+     9.71
+    ],
+    [
+     11.31,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction.",
+     false,
+     false,
+     11.07,
+     10.91
+    ],
+    [
+     11.72,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction.",
+     false,
+     false,
+     11.41,
+     10.99
+    ],
+    [
+     12.61,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y,",
+     false,
+     false,
+     12.31,
+     11.95
+    ],
+    [
+     13.61,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass",
+     false,
+     false,
+     13.31,
+     13.23
+    ],
+    [
+     14.31,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y,",
+     false,
+     true,
+     12.15,
+     11.87
+    ],
+    [
+     14.33,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry.",
+     false,
+     false,
+     14.07,
+     13.99
+    ],
+    [
+     15.01,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry.",
+     false,
+     false,
+     14.73,
+     14.07
+    ],
+    [
+     16.01,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, new",
+     false,
+     false,
+     15.73,
+     15.67
+    ],
+    [
+     17.01,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance",
+     false,
+     false,
+     16.73,
+     16.789999
+    ],
+    [
+     18.4,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance",
+     false,
+     true,
+     17.12,
+     16.869999
+    ],
+    [
+     18.43,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy.",
+     false,
+     false,
+     18.13,
+     17.6
+    ],
+    [
+     19.41,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman",
+     false,
+     false,
+     19.13,
+     18.960001
+    ],
+    [
+     20.92,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy.",
+     true,
+     true,
+     20.6,
+     19.92
+    ],
+    [
+     21.91,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy.",
+     false,
+     false,
+     21.61,
+     null
+    ],
+    [
+     22.9,
+     "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy.",
+     false,
+     false,
+     22.61,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "9": {
+  "first": {
+   "buzz": {
+    "t": 9.49,
+    "word": 21,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Earth and space is your",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Earth and space is your category. This is a multiple",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "Earth and space is your category. This is a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     4.31,
+     "Earth and space is your category. This is a multiple choice question. Kepler's",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.31,
+     "Earth and space is your category. This is a multiple choice question. Kepler's",
+     false,
+     true,
+     3.83,
+     3.6799998
+    ],
+    [
+     5.31,
+     "Earth and space is your category. This is a multiple choice question. Kepler's Third Law of",
+     false,
+     false,
+     5.01,
+     4.87
+    ],
+    [
+     6.31,
+     "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion",
+     false,
+     false,
+     6.01,
+     5.67
+    ],
+    [
+     6.91,
+     "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates",
+     false,
+     false,
+     6.63,
+     6.2299995
+    ],
+    [
+     7.91,
+     "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two",
+     false,
+     false,
+     7.63,
+     7.35
+    ],
+    [
+     9.49,
+     "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two",
+     false,
+     false,
+     9.21,
+     7.35
+    ],
+    [
+     10.49,
+     "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two",
+     true,
+     true,
+     8.2,
+     7.35
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  },
+  "reread": {
+   "buzz": {
+    "t": 21.9,
+    "word": 41,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of orbiting body."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Multiple choice",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.31,
+     "Multiple choice. Kepler's third",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.29,
+     "Multiple choice. Kepler's third law of planetary",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Multiple choice. Kepler's third law of planetary motion relates what to",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.3,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters",
+     false,
+     true,
+     4.58,
+     4.4
+    ],
+    [
+     5.91,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting",
+     false,
+     false,
+     5.59,
+     5.38
+    ],
+    [
+     6.91,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body? Double",
+     false,
+     false,
+     6.59,
+     6.5
+    ],
+    [
+     7.9,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body? W, solar",
+     false,
+     false,
+     7.59,
+     7.3
+    ],
+    [
+     8.9,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body? W, solar radiation and distance",
+     false,
+     false,
+     8.59,
+     8.5
+    ],
+    [
+     9.91,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance",
+     false,
+     true,
+     8.95,
+     8.66
+    ],
+    [
+     10.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x,",
+     false,
+     false,
+     9.95,
+     9.51
+    ],
+    [
+     11.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period,",
+     false,
+     false,
+     10.95,
+     10.63
+    ],
+    [
+     12.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor",
+     false,
+     false,
+     11.95,
+     11.75
+    ],
+    [
+     12.91,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis,",
+     false,
+     false,
+     12.63,
+     12.23
+    ],
+    [
+     13.91,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital",
+     false,
+     false,
+     13.65,
+     13.59
+    ],
+    [
+     14.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis,",
+     false,
+     true,
+     12.51,
+     12.23
+    ],
+    [
+     14.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital x",
+     false,
+     false,
+     13.95,
+     13.87
+    ],
+    [
+     15.2,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and",
+     false,
+     false,
+     14.95,
+     14.75
+    ],
+    [
+     16.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass",
+     false,
+     false,
+     15.95,
+     15.55
+    ],
+    [
+     17.21,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c,",
+     false,
+     false,
+     16.95,
+     16.67
+    ],
+    [
+     17.8,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c,",
+     false,
+     true,
+     16.97,
+     16.67
+    ],
+    [
+     18.2,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass,",
+     false,
+     false,
+     17.97,
+     17.689999
+    ],
+    [
+     19.2,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of",
+     false,
+     false,
+     18.97,
+     18.65
+    ],
+    [
+     20.4,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of orbiting body.",
+     true,
+     true,
+     20.1,
+     19.449999
+    ],
+    [
+     21.39,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of orbiting body.",
+     false,
+     false,
+     21.11,
+     null
+    ],
+    [
+     22.41,
+     "Multiple choice. Kepler's third law of planetary motion relates what two parameters of the orbiting body: W, solar radiation and distance x, orbital period and semimajor axis, y, orbital eccentricity and solar mass c, solar mass and mass of orbiting body.",
+     false,
+     false,
+     22.11,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "10": {
+  "first": {
+   "buzz": {
+    "t": 16.33,
+    "word": 28,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Physics, the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "Physics, the category. It is a multiple",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "Physics, the category. It is a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.6399999
+    ],
+    [
+     4.3,
+     "Physics, the category. It is a multiple choice question. The photo",
+     false,
+     false,
+     4.01,
+     3.6799998
+    ],
+    [
+     5.31,
+     "Physics the category. It is a multiple choice question. The photoelectric effect",
+     false,
+     true,
+     4.97,
+     4.72
+    ],
+    [
+     6.2,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals",
+     false,
+     false,
+     5.97,
+     5.6099997
+    ],
+    [
+     7.2,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of",
+     false,
+     false,
+     6.97,
+     6.8099995
+    ],
+    [
+     8.2,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons",
+     false,
+     false,
+     7.97,
+     7.7699995
+    ],
+    [
+     9.2,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons? W",
+     false,
+     false,
+     8.97,
+     8.73
+    ],
+    [
+     10.21,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons",
+     false,
+     true,
+     8.23,
+     7.8499994
+    ],
+    [
+     10.21,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons w, wave like nature,",
+     false,
+     false,
+     9.97,
+     9.83
+    ],
+    [
+     11.28,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature. X, part",
+     false,
+     false,
+     10.97,
+     10.869999
+    ],
+    [
+     12.21,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature,",
+     false,
+     false,
+     11.97,
+     11.75
+    ],
+    [
+     12.61,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature,",
+     false,
+     false,
+     12.33,
+     11.83
+    ],
+    [
+     13.5,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature,",
+     false,
+     true,
+     12.15,
+     11.83
+    ],
+    [
+     13.52,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave",
+     false,
+     false,
+     13.23,
+     13.11
+    ],
+    [
+     14.81,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle.",
+     true,
+     true,
+     14.5,
+     13.83
+    ],
+    [
+     15.8,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle.",
+     false,
+     false,
+     15.51,
+     null
+    ],
+    [
+     16.8,
+     "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle.",
+     false,
+     false,
+     16.51,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  },
+  "reread": {
+   "buzz": {
+    "t": 15.6,
+    "word": 27,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, Z, masslessness."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Physics the category",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Physics, the category, multiple choice.",
+     false,
+     false,
+     2.01,
+     1.68
+    ],
+    [
+     3.3,
+     "Physics, the category, multiple choice. The photoelectric",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Physics, the category, multiple choice. The photoelectric effect reveals what",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.32,
+     "Physics, the category, multiple choice, the photoelectric effect",
+     false,
+     true,
+     3.38,
+     3.28
+    ],
+    [
+     5.32,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons",
+     false,
+     false,
+     5.01,
+     4.9
+    ],
+    [
+     6.31,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w",
+     false,
+     false,
+     6.01,
+     5.7
+    ],
+    [
+     7.32,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature,",
+     false,
+     false,
+     7.01,
+     6.8199997
+    ],
+    [
+     7.51,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature,",
+     false,
+     false,
+     7.25,
+     6.8199997
+    ],
+    [
+     8.52,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle",
+     false,
+     false,
+     8.27,
+     8.1
+    ],
+    [
+     8.75,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature,",
+     false,
+     true,
+     7.21,
+     6.8199997
+    ],
+    [
+     8.75,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle",
+     false,
+     false,
+     8.39,
+     8.25
+    ],
+    [
+     9.71,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature,",
+     false,
+     false,
+     9.39,
+     8.97
+    ],
+    [
+     10.72,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave",
+     false,
+     false,
+     10.39,
+     10.25
+    ],
+    [
+     11.73,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality.",
+     false,
+     false,
+     11.41,
+     11.37
+    ],
+    [
+     12.54,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality,",
+     false,
+     true,
+     11.73,
+     11.45
+    ],
+    [
+     13.01,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, z mass",
+     false,
+     false,
+     12.73,
+     12.61
+    ],
+    [
+     14.01,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, z masslessness.",
+     false,
+     false,
+     13.73,
+     13.41
+    ],
+    [
+     14.61,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, Z, masslessness.",
+     true,
+     true,
+     14.3,
+     13.169999
+    ],
+    [
+     15.6,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, Z, masslessness.",
+     false,
+     false,
+     15.31,
+     null
+    ],
+    [
+     16.6,
+     "Physics, the category, multiple choice, the photoelectric effect reveals what property of photons, w, wave like nature, x, particle like nature, y, wave particle duality, Z, masslessness.",
+     false,
+     false,
+     16.31,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "11": {
+  "first": {
+   "buzz": {
+    "t": 18.25,
+    "word": 30,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.32,
+     "Biology is your",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.31,
+     "Biology is your category, and this is a short",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.32,
+     "Biology is your category, and this is a short answer question.",
+     false,
+     false,
+     3.01,
+     2.72
+    ],
+    [
+     3.53,
+     "Biology is your category, and this is a short answer question.",
+     false,
+     false,
+     3.21,
+     2.72
+    ],
+    [
+     3.61,
+     "Biology is your category, and this is a short answer question.",
+     false,
+     false,
+     3.37,
+     2.8
+    ],
+    [
+     4.72,
+     "Biology is your category, and this is a short answer question. Identify all",
+     false,
+     false,
+     4.39,
+     4.24
+    ],
+    [
+     5.32,
+     "Biology is your category, and this is a short answer question.",
+     false,
+     true,
+     3.02,
+     2.72
+    ],
+    [
+     5.34,
+     "Biology is your category, and this is a short answer question. Identify all of the",
+     false,
+     false,
+     5.01,
+     4.8599997
+    ],
+    [
+     6.32,
+     "Biology is your category, and this is a short answer question. Identify all of the following three",
+     false,
+     false,
+     6.01,
+     5.66
+    ],
+    [
+     7.35,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria",
+     false,
+     false,
+     7.01,
+     6.8599997
+    ],
+    [
+     7.82,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria",
+     false,
+     false,
+     7.49,
+     7.1
+    ],
+    [
+     8.36,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria",
+     false,
+     true,
+     7.33,
+     7.1
+    ],
+    [
+     8.66,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are",
+     false,
+     false,
+     8.33,
+     7.89
+    ],
+    [
+     9.32,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram,",
+     false,
+     false,
+     9.05,
+     8.53
+    ],
+    [
+     10.25,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive.",
+     false,
+     false,
+     9.91,
+     9.49
+    ],
+    [
+     10.46,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive.",
+     false,
+     false,
+     10.09,
+     9.49
+    ],
+    [
+     10.71,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive.",
+     false,
+     false,
+     10.29,
+     9.49
+    ],
+    [
+     11.32,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One,",
+     false,
+     false,
+     11.07,
+     10.61
+    ],
+    [
+     12.32,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia",
+     false,
+     false,
+     12.07,
+     11.969999
+    ],
+    [
+     12.62,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One,",
+     false,
+     true,
+     10.89,
+     10.61
+    ],
+    [
+     13.02,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia",
+     false,
+     false,
+     12.73,
+     12.01
+    ],
+    [
+     14.02,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia. Two, Salmon",
+     false,
+     false,
+     13.75,
+     13.690001
+    ],
+    [
+     14.72,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella.",
+     false,
+     false,
+     14.43,
+     14.01
+    ],
+    [
+     15.72,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three,",
+     false,
+     false,
+     15.43,
+     14.7300005
+    ],
+    [
+     16.25,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella.",
+     false,
+     true,
+     14.3,
+     14.01
+    ],
+    [
+     16.72,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio.",
+     true,
+     true,
+     16.37,
+     15.66
+    ],
+    [
+     17.61,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio.",
+     false,
+     false,
+     17.37,
+     null
+    ],
+    [
+     18.61,
+     "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio.",
+     false,
+     false,
+     18.37,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "12": {
+  "first": {
+   "buzz": {
+    "t": 10.99,
+    "word": 23,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus five?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Is the categories math",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Is the category's math. It is a short answer",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.3,
+     "The category is math. It is a short answer question. What's",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.3,
+     "The category is math. It is a short answer question. What's the absolute",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.0,
+     "The category is math. It is a short answer question. What's the absolute value",
+     false,
+     false,
+     4.71,
+     4.3199997
+    ],
+    [
+     5.2,
+     "The category is math. It is a short answer question. What's the absolute value",
+     false,
+     false,
+     4.89,
+     4.4
+    ],
+    [
+     5.3,
+     "The category is math. It is a short answer question. What's the absolute value",
+     false,
+     true,
+     4.73,
+     4.3199997
+    ],
+    [
+     6.0,
+     "The category is math. It is a short answer question. What's the absolute value of the complex",
+     false,
+     false,
+     5.73,
+     5.5299997
+    ],
+    [
+     7.0,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of",
+     false,
+     false,
+     6.73,
+     6.49
+    ],
+    [
+     7.5,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of",
+     false,
+     false,
+     7.19,
+     6.5699997
+    ],
+    [
+     8.52,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four",
+     false,
+     false,
+     8.19,
+     7.93
+    ],
+    [
+     8.7,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four",
+     false,
+     false,
+     8.47,
+     7.93
+    ],
+    [
+     9.4,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus",
+     false,
+     false,
+     9.15,
+     8.809999
+    ],
+    [
+     10.01,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus five?",
+     false,
+     true,
+     9.7,
+     9.37
+    ],
+    [
+     10.99,
+     "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus five?",
+     false,
+     false,
+     10.71,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "13": {
+  "first": {
+   "buzz": {
+    "t": 30.15,
+    "word": 60,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Physics your category",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "Physics your category and a multiple choice",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.31,
+     "Physics your category and a multiple choice question. A seven",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.3,
+     "Physics your category and a multiple choice question. A seventy kilogram",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.31,
+     "Physics your category and a multiple choice question. A seventy kilogram student,",
+     false,
+     true,
+     4.94,
+     4.48
+    ],
+    [
+     6.31,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking.",
+     false,
+     false,
+     6.01,
+     5.58
+    ],
+    [
+     7.3,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter",
+     false,
+     false,
+     7.03,
+     6.94
+    ],
+    [
+     8.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second.",
+     false,
+     false,
+     8.19,
+     7.66
+    ],
+    [
+     9.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following",
+     false,
+     false,
+     9.19,
+     9.1
+    ],
+    [
+     10.21,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second.",
+     false,
+     true,
+     7.96,
+     7.66
+    ],
+    [
+     10.23,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest",
+     false,
+     false,
+     9.95,
+     9.8
+    ],
+    [
+     11.21,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her De Broglie",
+     false,
+     false,
+     10.95,
+     11.0
+    ],
+    [
+     12.21,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength?",
+     false,
+     false,
+     11.95,
+     11.88
+    ],
+    [
+     13.23,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength in meters?",
+     false,
+     false,
+     12.95,
+     12.84
+    ],
+    [
+     13.23,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength?",
+     false,
+     true,
+     12.21,
+     12.04
+    ],
+    [
+     13.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters?",
+     false,
+     false,
+     13.21,
+     12.85
+    ],
+    [
+     13.71,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters?",
+     false,
+     false,
+     13.39,
+     12.85
+    ],
+    [
+     14.91,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W",
+     false,
+     false,
+     14.59,
+     14.05
+    ],
+    [
+     15.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W, ten",
+     false,
+     false,
+     15.23,
+     14.85
+    ],
+    [
+     16.52,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative",
+     false,
+     false,
+     16.23,
+     15.889999
+    ],
+    [
+     17.53,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth.",
+     false,
+     true,
+     17.18,
+     16.85
+    ],
+    [
+     18.72,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X,",
+     false,
+     false,
+     18.43,
+     17.9
+    ],
+    [
+     19.7,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the",
+     false,
+     false,
+     19.43,
+     19.26
+    ],
+    [
+     20.72,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty",
+     false,
+     false,
+     20.43,
+     20.220001
+    ],
+    [
+     21.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth.",
+     false,
+     false,
+     21.19,
+     20.62
+    ],
+    [
+     21.63,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth.",
+     false,
+     false,
+     21.35,
+     20.62
+    ],
+    [
+     21.81,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth.",
+     false,
+     false,
+     21.51,
+     20.62
+    ],
+    [
+     22.41,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y,",
+     false,
+     false,
+     22.15,
+     21.82
+    ],
+    [
+     22.51,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth.",
+     false,
+     true,
+     20.92,
+     20.62
+    ],
+    [
+     22.53,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y,",
+     false,
+     false,
+     22.19,
+     21.8
+    ],
+    [
+     22.7,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y",
+     false,
+     false,
+     22.45,
+     21.88
+    ],
+    [
+     23.7,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative",
+     false,
+     false,
+     23.45,
+     23.32
+    ],
+    [
+     24.7,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty six,",
+     false,
+     false,
+     24.45,
+     24.2
+    ],
+    [
+     25.33,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth,",
+     false,
+     false,
+     24.99,
+     24.44
+    ],
+    [
+     26.11,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, z,",
+     false,
+     false,
+     25.81,
+     25.4
+    ],
+    [
+     26.23,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth,",
+     false,
+     true,
+     24.78,
+     24.44
+    ],
+    [
+     26.23,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z,",
+     false,
+     false,
+     25.93,
+     25.42
+    ],
+    [
+     27.2,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative",
+     false,
+     false,
+     26.93,
+     26.78
+    ],
+    [
+     28.61,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh.",
+     true,
+     true,
+     28.32,
+     27.66
+    ],
+    [
+     29.61,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh.",
+     false,
+     false,
+     29.33,
+     null
+    ],
+    [
+     30.6,
+     "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh.",
+     false,
+     false,
+     30.33,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "14": {
+  "first": {
+   "buzz": {
+    "t": 11.8,
+    "word": 28,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "Chemistry is the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Chemistry is the category. It is a short",
+     false,
+     false,
+     2.01,
+     2.0
+    ],
+    [
+     3.3,
+     "Chemistry is the category. It is a short answer question.",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     3.71,
+     "Chemistry is the category. It is a short answer question.",
+     false,
+     false,
+     3.43,
+     2.96
+    ],
+    [
+     4.01,
+     "Chemistry is the category. It is a short answer question. For",
+     false,
+     false,
+     3.73,
+     3.6799998
+    ],
+    [
+     5.01,
+     "Chemistry is the category. It is a short answer question. Porphyrin",
+     false,
+     false,
+     4.69,
+     4.3199997
+    ],
+    [
+     5.31,
+     "Chemistry is the category. It is a short answer question.",
+     false,
+     true,
+     3.32,
+     2.96
+    ],
+    [
+     5.31,
+     "Chemistry is the category. It is a short answer question. Porphyrin is key",
+     false,
+     false,
+     5.01,
+     5.0
+    ],
+    [
+     6.3,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand.",
+     false,
+     false,
+     6.01,
+     5.88
+    ],
+    [
+     6.71,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand.",
+     false,
+     false,
+     6.45,
+     5.96
+    ],
+    [
+     7.71,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating",
+     false,
+     false,
+     7.45,
+     7.24
+    ],
+    [
+     8.61,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand.",
+     false,
+     true,
+     7.81,
+     7.6399994
+    ],
+    [
+     9.11,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds",
+     false,
+     false,
+     8.81,
+     8.61
+    ],
+    [
+     10.1,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a",
+     false,
+     false,
+     9.81,
+     9.65
+    ],
+    [
+     11.11,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?",
+     false,
+     false,
+     10.87,
+     10.45
+    ],
+    [
+     11.8,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?",
+     false,
+     false,
+     11.49,
+     10.45
+    ],
+    [
+     12.34,
+     "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?",
+     true,
+     true,
+     12.06,
+     10.45
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "15": {
+  "first": {
+   "buzz": {
+    "t": 8.13,
+    "word": 15,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Biology is the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Biology, the category or short answer?",
+     false,
+     false,
+     2.01,
+     1.68
+    ],
+    [
+     2.61,
+     "Biology the category or short answer question?",
+     false,
+     false,
+     2.37,
+     2.08
+    ],
+    [
+     3.6,
+     "Biology the category, a short answer question. What second",
+     false,
+     false,
+     3.37,
+     3.1999998
+    ],
+    [
+     4.71,
+     "Biology the category, a short answer question. What second messenger",
+     false,
+     false,
+     4.39,
+     4.16
+    ],
+    [
+     5.33,
+     "Biology the category, a short answer question. What second",
+     false,
+     true,
+     3.53,
+     3.28
+    ],
+    [
+     5.33,
+     "Biology the category, a short answer question. What second messenger is produced",
+     false,
+     false,
+     5.01,
+     4.89
+    ],
+    [
+     6.3,
+     "Biology the category, a short answer question. What second messenger is produced by",
+     false,
+     false,
+     6.01,
+     5.29
+    ],
+    [
+     7.31,
+     "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?",
+     false,
+     false,
+     7.01,
+     6.89
+    ],
+    [
+     8.13,
+     "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?",
+     true,
+     true,
+     7.85,
+     7.13
+    ],
+    [
+     9.1,
+     "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?",
+     false,
+     false,
+     8.85,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "16": {
+  "first": {
+   "buzz": {
+    "t": 26.2,
+    "word": 59,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.32,
+     "Energy is the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "Energy is the category. It's a multiple choice",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.3,
+     "Energy is the category. It's a multiple choice question. Research",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.33,
+     "Energy is the category. It's a multiple choice question. Researchers are using the R",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon",
+     false,
+     true,
+     4.34,
+     4.16
+    ],
+    [
+     5.61,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership",
+     false,
+     false,
+     5.35,
+     4.98
+    ],
+    [
+     6.65,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility",
+     false,
+     false,
+     6.35,
+     6.1000004
+    ],
+    [
+     7.61,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model",
+     false,
+     false,
+     7.35,
+     7.3
+    ],
+    [
+     8.12,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model",
+     false,
+     false,
+     7.83,
+     7.38
+    ],
+    [
+     9.15,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide",
+     false,
+     false,
+     8.83,
+     8.42
+    ],
+    [
+     9.65,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide",
+     false,
+     true,
+     8.74,
+     8.42
+    ],
+    [
+     10.01,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics.",
+     false,
+     false,
+     9.75,
+     9.46
+    ],
+    [
+     11.01,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following",
+     false,
+     false,
+     10.75,
+     10.66
+    ],
+    [
+     12.01,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not",
+     false,
+     false,
+     11.75,
+     11.46
+    ],
+    [
+     12.11,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not",
+     false,
+     false,
+     11.85,
+     11.46
+    ],
+    [
+     13.13,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge",
+     false,
+     false,
+     12.85,
+     12.42
+    ],
+    [
+     14.01,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge",
+     false,
+     true,
+     12.45,
+     12.34
+    ],
+    [
+     14.03,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide",
+     false,
+     false,
+     13.75,
+     13.73
+    ],
+    [
+     15.01,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics?",
+     false,
+     false,
+     14.77,
+     14.37
+    ],
+    [
+     16.03,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult",
+     false,
+     false,
+     15.77,
+     15.57
+    ],
+    [
+     17.02,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver",
+     false,
+     false,
+     16.77,
+     16.369999
+    ],
+    [
+     17.71,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver",
+     false,
+     true,
+     16.67,
+     16.369999
+    ],
+    [
+     17.91,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have",
+     false,
+     false,
+     17.67,
+     17.63
+    ],
+    [
+     18.91,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity.",
+     false,
+     false,
+     18.67,
+     18.59
+    ],
+    [
+     19.92,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity Y,",
+     false,
+     false,
+     19.67,
+     19.55
+    ],
+    [
+     20.91,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity Y, they have poor cell",
+     false,
+     false,
+     20.67,
+     20.51
+    ],
+    [
+     21.92,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration?",
+     false,
+     true,
+     21.52,
+     21.15
+    ],
+    [
+     22.82,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are",
+     false,
+     false,
+     22.53,
+     22.24
+    ],
+    [
+     23.83,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circular",
+     false,
+     false,
+     23.53,
+     23.36
+    ],
+    [
+     24.62,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system.",
+     false,
+     false,
+     24.37,
+     24.08
+    ],
+    [
+     25.21,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system.",
+     true,
+     true,
+     24.94,
+     24.08
+    ],
+    [
+     26.2,
+     "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system.",
+     false,
+     false,
+     25.95,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "17": {
+  "first": {
+   "buzz": {
+    "t": 7.42,
+    "word": 20,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite possess?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Earth and space is your",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.32,
+     "Earth and space is your category. It's a short answer.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.11,
+     "Earth and space is your category. It's a short answer question.",
+     false,
+     false,
+     2.79,
+     2.3999999
+    ],
+    [
+     4.11,
+     "Earth and space is your category. It's a short answer question. How many planes",
+     false,
+     false,
+     3.79,
+     3.6799998
+    ],
+    [
+     5.13,
+     "Earth and space is your category. It's a short answer question. How many planes of cleavage does",
+     false,
+     false,
+     4.79,
+     4.72
+    ],
+    [
+     5.32,
+     "Earth and space is your category. It's a short answer question. How many planes of",
+     false,
+     true,
+     4.04,
+     3.9199998
+    ],
+    [
+     5.33,
+     "Earth and space is your category. It's a short answer question. How many planes of cleavage does a",
+     false,
+     false,
+     5.05,
+     5.0
+    ],
+    [
+     6.31,
+     "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite",
+     false,
+     false,
+     6.05,
+     5.72
+    ],
+    [
+     7.42,
+     "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite possess?",
+     true,
+     true,
+     7.16,
+     6.2
+    ],
+    [
+     8.41,
+     "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite possess?",
+     false,
+     false,
+     8.17,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "18": {
+  "first": {
+   "buzz": {
+    "t": 21.32,
+    "word": 49,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Chemistry is the category",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "Chemistry is the category of short answer question",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "Chemistry is the category, a short answer question. Acetylene",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Chemistry is the category, a short answer question. Acetylene has a pKa",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.32,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25.",
+     false,
+     true,
+     4.97,
+     4.72
+    ],
+    [
+     6.21,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While",
+     false,
+     false,
+     5.97,
+     5.45
+    ],
+    [
+     7.21,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have",
+     false,
+     false,
+     6.97,
+     6.89
+    ],
+    [
+     8.22,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about",
+     false,
+     false,
+     7.97,
+     7.93
+    ],
+    [
+     9.43,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16.",
+     false,
+     false,
+     9.17,
+     8.49
+    ],
+    [
+     10.22,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16.",
+     false,
+     true,
+     8.98,
+     8.49
+    ],
+    [
+     10.3,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressed",
+     false,
+     false,
+     9.99,
+     9.94
+    ],
+    [
+     11.31,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to",
+     false,
+     false,
+     10.99,
+     10.82
+    ],
+    [
+     12.33,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power",
+     false,
+     false,
+     11.99,
+     11.86
+    ],
+    [
+     13.33,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10,",
+     false,
+     false,
+     12.99,
+     12.5
+    ],
+    [
+     14.33,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10,",
+     false,
+     true,
+     13.08,
+     12.58
+    ],
+    [
+     14.43,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed",
+     false,
+     false,
+     14.09,
+     13.96
+    ],
+    [
+     15.43,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar",
+     false,
+     false,
+     15.09,
+     14.92
+    ],
+    [
+     16.22,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+     false,
+     false,
+     15.91,
+     15.48
+    ],
+    [
+     16.63,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+     false,
+     false,
+     16.29,
+     15.48
+    ],
+    [
+     17.62,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many",
+     false,
+     false,
+     17.29,
+     17.24
+    ],
+    [
+     18.42,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+     false,
+     true,
+     16.1,
+     15.48
+    ],
+    [
+     18.43,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules",
+     false,
+     false,
+     18.09,
+     17.86
+    ],
+    [
+     19.41,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would",
+     false,
+     false,
+     19.09,
+     19.060001
+    ],
+    [
+     20.42,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?",
+     false,
+     false,
+     20.09,
+     20.1
+    ],
+    [
+     21.32,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?",
+     true,
+     true,
+     21.06,
+     20.26
+    ],
+    [
+     22.31,
+     "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?",
+     false,
+     false,
+     22.07,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ }
+}

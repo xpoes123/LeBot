@@ -1,0 +1,684 @@
+{
+ "1": [
+  {
+   "t": 7.82,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral",
+   "a": "SBc (late-type barred spiral) — Milky Way is SBc",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 8.82,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the",
+   "a": "SBc / late-type (Hubble SBc)",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 9.82,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the most",
+   "a": "SB (SBc)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 10.82,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the most tightly wound",
+   "a": "Sa (type Sa barred spirals)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 12.12,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the most tightly wound arms?",
+   "a": "SBc",
+   "p": 0.55,
+   "ok": false
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 7.55,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of",
+   "a": "transportation",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 8.55,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used",
+   "a": "transportation",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 9.55,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial",
+   "a": "lighting",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 10.55,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial buildings in the United",
+   "a": "lighting",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 12.31,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial buildings in The United States.",
+   "a": "lighting",
+   "p": 0.6,
+   "ok": false
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 14.36,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper.",
+   "a": "1 (and germanium among the remaining)",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 15.36,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper.",
+   "a": "1 (silicon only)",
+   "p": 0.78,
+   "ok": false
+  },
+  {
+   "t": 16.36,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three, germanium.",
+   "a": "1 and 3",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 17.36,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three, germanium. Four,",
+   "a": "1 and 3 (silicon and germanium)",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 19.72,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three, germanium. Four, indium.",
+   "a": "1 and 3",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 13.06,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, non",
+   "a": "Y",
+   "p": 0.35,
+   "ok": true
+  },
+  {
+   "t": 23.33,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large",
+   "a": "X",
+   "p": 0.55,
+   "ok": false
+  },
+  null,
+  null,
+  {
+   "t": 40.95,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals exist. A deer eats two of the three white flowered",
+   "a": "Y",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 15.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an",
+   "a": "X",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 15.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an",
+   "a": "W",
+   "p": 0.35,
+   "ok": true
+  },
+  {
+   "t": 23.63,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X, f of x is of odd degree. Y, f of",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 26.51,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 31.95,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the graph of f of x has a horizontal asymptote.",
+   "a": "W",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  {
+   "t": 4.46,
+   "heard": "Chemistry is your category. This is a short answer question. Molten",
+   "a": "sodium chloride (molten NaCl electrolysis)",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 5.46,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite",
+   "a": "aluminum (Hall-Héroult process)",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 6.46,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite is used in",
+   "a": "aluminum extraction (electrolysis of alumina)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 7.46,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite is used in what industrial",
+   "a": "aluminum production (electrolysis/smelting)",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 9.1,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite is used in what industrial process?",
+   "a": "aluminum extraction (Hall-Héroult smelting)",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 14.32,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W. K.",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 16.43,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 18.22,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y, saponite,",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 19.43,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y, saponite, z, vermiculite.",
+   "a": "W",
+   "p": 0.98,
+   "ok": true
+  },
+  {
+   "t": 21.63,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y, saponite, z, vermiculite.",
+   "a": "W",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 5.16,
+   "heard": "Physics is your category, and it is a short answer question. What force",
+   "a": "normal force",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 6.16,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle",
+   "a": "gluon",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 7.16,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle... What force",
+   "a": "gluon",
+   "p": 0.35,
+   "ok": true
+  },
+  {
+   "t": 8.16,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle what force carrying particle",
+   "a": "gluon",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 9.13,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle holds quarks together?",
+   "a": "gluon",
+   "p": 0.98,
+   "ok": true
+  },
+  null
+ ],
+ "9": [
+  {
+   "t": 4.14,
+   "heard": "Biology is your category, and it's a short answer question. Chlora",
+   "a": "chlorophyll",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 5.14,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment",
+   "a": "green (reflects green light)",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 6.14,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates",
+   "a": "magnesium",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 7.14,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates what",
+   "a": "magnesium",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 8.25,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates what metal center?",
+   "a": "magnesium",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  {
+   "t": 18.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 18.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 20.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the",
+   "a": "W",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 38.2,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals y natural log of x z. Two to the x",
+   "a": "W",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 47.74,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals two to the y power plus three to the x power.",
+   "a": "Z",
+   "p": 0.45,
+   "ok": false
+  },
+  null
+ ],
+ "11": [
+  {
+   "t": 14.5,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus. Two,",
+   "a": "order depends on ions",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 15.5,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus,",
+   "a": "Cl⁻ < Br⁻ < I⁻ (1, 2, 3)",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 16.5,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus,",
+   "a": "Cl-, Br-",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 17.5,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus, Three, o two minus.",
+   "a": "3, 1, 2 (O2-, Cl-, Br-)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 19.7,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus, Three, o two minus.",
+   "a": "1, 3, 2 (Cl⁻, O²⁻, Br⁻)",
+   "p": 0.5,
+   "ok": false
+  },
+  null
+ ],
+ "12": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 11.41,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with renewable energy sources to sell excess electric",
+   "a": "net metering",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 24.61,
+   "heard": "Question in its entirety now for team b only. Energy is the category multiple choice. Which of the following policies allows users with renewable energy sources to sell excess electricity generated to the utility grid and receive compensation. W, renewable energy portfolio standards. X, feed in tariff, y, net metering agreement, z, carbon cap and trade. You've already been",
+   "a": "Y",
+   "p": 0.97,
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 16.91,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains",
+   "a": "X",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 20.41,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains",
+   "a": "Z",
+   "p": 0.3,
+   "ok": true
+  },
+  {
+   "t": 24.59,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y, each set contains",
+   "a": "X",
+   "p": 0.45,
+   "ok": false
+  },
+  null,
+  {
+   "t": 28.16,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y, each set contains at least three elements.",
+   "a": "X",
+   "p": 0.78,
+   "ok": false
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 9.97,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 10.97,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites.",
+   "a": "salicylic acid",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 11.97,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites and carried by the",
+   "a": "salicylic acid",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 12.97,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites. And carried by the phloem throughout",
+   "a": "salicylic acid",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 15.54,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites. And carried by the phloem throughout the plant.",
+   "a": "salicylic acid",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 7.65,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful",
+   "a": "efficiency",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 8.65,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine",
+   "a": "efficiency",
+   "p": 0.94,
+   "ok": true
+  },
+  {
+   "t": 9.65,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine divided by",
+   "a": "efficiency",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 10.65,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine divided by the amount of",
+   "a": "efficiency",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 13.07,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine divided by the amount of heat energy.",
+   "a": "efficiency",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 9.19,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms",
+   "a": "kinetic isotope effect",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 10.19,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants",
+   "a": "kinetic isotope effect",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 11.19,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted?",
+   "a": "kinetic isotope effect",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 12.19,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted with one of its isotopes?",
+   "a": "kinetic isotope effect",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 13.32,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted with one of its isotopes?",
+   "a": "kinetic isotope effect",
+   "p": 0.93,
+   "ok": true
+  },
+  null
+ ],
+ "17": [
+  {
+   "t": 12.02,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone.",
+   "a": "water vapor",
+   "p": 0.65,
+   "ok": true
+  },
+  {
+   "t": 13.43,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen,",
+   "a": "water vapor",
+   "p": 0.5,
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.83,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water vapor, z, carbon",
+   "a": "Y",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 18.15,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water vapor, z, carbon dioxide.",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "18": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 11.97,
+   "heard": "Earth and space is your category, a multiple choice question. Striations, u shaped valleys, and fjords well, they're all landscape features formed.",
+   "a": "by glaciers",
+   "p": 0.97,
+   "ok": false
+  },
+  {
+   "t": 17.81,
+   "heard": "Entirety now for Team A only. Earth and space, the category, multiple choice. Striations, u shaped valleys, fjords, all landscape features formed by what process W, fluvial erosion, x, fluvial deposition, y glacial erosion, z glacial deposition.",
+   "a": "Y",
+   "p": 0.97,
+   "ok": true
+  }
+ ],
+ "19": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 18.1,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x five y 10 z 15.",
+   "a": "W",
+   "p": 0.7,
+   "ok": true
+  },
+  null
+ ],
+ "20": [
+  {
+   "t": 16.83,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three,",
+   "a": "2",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 17.83,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three,",
+   "a": "2",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 18.83,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in internal energy",
+   "a": "2 only",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 19.83,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in internal energy equals heat",
+   "a": "2 only (heat transfer equals zero)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 22.03,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in internal energy equals heat transfer.",
+   "a": "2 only",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ]
+}
