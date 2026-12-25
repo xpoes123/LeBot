@@ -61,7 +61,9 @@ def buzz(q, x, cs, plan, T=.85, TP=.85, delay=1.0, now=True, preset=True, keep=9
     end = end_buzz(q, x, cs)
     best = (end[0] or 1e9, end[1], "end", cs[4]["a"])
     for i, c in enumerate(plan):
-        ready = c["t"] + delay
+        if "a" not in c:
+            continue
+        ready = c["t"] + c.get("lat", delay)
         if ready >= best[0]:
             break
         if now and c["p"] >= T:

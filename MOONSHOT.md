@@ -23,7 +23,7 @@ between hearing words and having an answer. Budget: 3 hours or 15 iterations. No
 | 3 | + presets ("if I hear X next, the answer is Y") at >= 90% | +25.3 | +20.0 | |
 | 4 | one odds bar per stage of the question: REJECTED, +27 fitted but +12 on left-out matches vs +22 for one bar | | | |
 | 5 | asking twice and needing agreement: REJECTED, no gain. Same rule on a second recording: +13 / +12, so noise is ~8 points | | | |
-| 6 | Opus 5.6 instead of 4.8 (no hidden thinking; 1.2 s vs 1.8 s on one identical request) | +45.3 | +24.0 | |
+| 6 | Opus 5.6 instead of 4.8 (batched; later found to think in 10 of 15 sampled batches, see the live-style rerun) | +45.3 | +24.0 | |
 
 **FROZEN before scoring any new match (2012 Nevada, 2016 LADWP):** Opus 5.6, buzz at own odds >= 85%, presets >= 90%,
 known end of question, 1.0 s delay. Compared with the same rule on Opus 4.8 and with today's bot. One run, reported as is.
@@ -43,5 +43,11 @@ known end of question, 1.0 s delay. Compared with the same rule on Opus 4.8 and 
 | Buzzes before the end that are right | 80% | 92% known (66/72), 92% new (33/36) (hit) |
 | Lost while knowing the answer | <= 8 of 114 | 21 of 114 (missed) |
 
-Limits: simulated, 51 new tossups, same YouTube era as the model's training data (no sign of memorising: it is no better than
-4.8 early in questions), and the 1.0 s delay is an assumption for the live API. Next: build it into the live bot, measure delay.
+## Live-style rerun (the number to trust)
+The batched run above let Opus 5.6 think in secret and assumed a 1.0 s delay. Rerun with one question per call, low effort,
+each call paying its own measured delay (median 2.1 s, 90th percentile 4 s), same frozen rule: **+44.0** (2012 +40, 2016 LADWP +48).
+Without presets +46.0, so presets are not earning their place yet. Presets and end detection without the odds: +12.0.
+Sure (>= 85%) and right: 202 of 205 checks. About 11 calls and $0.09 per question at list price (estimate).
+
+Limits: simulated, 51 new tossups, answers after a human's wrong interrupt still come from Opus 4.8, and the matches are on
+YouTube so the model may have seen them (it is no better than 4.8 early in questions, which argues against memorising).
