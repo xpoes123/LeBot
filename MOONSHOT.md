@@ -27,3 +27,21 @@ between hearing words and having an answer. Budget: 3 hours or 15 iterations. No
 
 **FROZEN before scoring any new match (2012 Nevada, 2016 LADWP):** Opus 5.6, buzz at own odds >= 85%, presets >= 90%,
 known end of question, 1.0 s delay. Compared with the same rule on Opus 4.8 and with today's bot. One run, reported as is.
+
+## Result of the one frozen run
+| Match | Today's bot | Same rule, Opus 4.8 | Frozen rule, Opus 5.6 |
+|---|---|---|---|
+| 2012 Nevada (untouched) | 40-32 | 44-28 | **56-16** |
+| 2016 LADWP (untouched) | 80-92 | 96-68 | **100-52** |
+| Average margin | -2 | +22 | **+44** |
+
+| Check | Target | Got |
+|---|---|---|
+| Nevada tuning matches | +40 | +45 (hit) |
+| Nevada other three | +30 | +24 (missed) |
+| New matches vs today's bot | +10 better | +46 better (hit) |
+| Buzzes before the end that are right | 80% | 92% known (66/72), 92% new (33/36) (hit) |
+| Lost while knowing the answer | <= 8 of 114 | 21 of 114 (missed) |
+
+Limits: simulated, 51 new tossups, same YouTube era as the model's training data (no sign of memorising: it is no better than
+4.8 early in questions), and the 1.0 s delay is an assumption for the live API. Next: build it into the live bot, measure delay.

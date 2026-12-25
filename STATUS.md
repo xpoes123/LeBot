@@ -13,12 +13,10 @@
 - Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. Buzz BEFORE the end. `vod_pause.py`: a raw-audio pause spots the end at +0.6 s (was 1.4-2.2 s) but margin only moves
-   +7.3 -> +10.7; "?"/choice Z cues alone give +12.0, both +12.7. 19 of the 21 remaining knew-it losses are humans buzzing
-   before the reading ends; LeBot already had the right answer in 13 of the 21, at odds 40-92%.
-2. Guesser returns answer + own odds in one call; buzz at >= 80%. Replaces Jev's judgement of the guess.
-3. Keep the Y rule for fast opponents; drop it for slow ones (EV by opponent pace).
-4. Confirm on LADWP matches, then nationals.
+1. Build the frozen moonshot rule live (MOONSHOT.md, branch `moonshot`): Opus 5.6 returns answer + own odds + presets every
+   ~0.7 s; buzz at >= 85%, or at once when a preset (>= 90%) is heard. Simulated +44 vs -2 a match on two untouched matches.
+2. Measure its real delay (simulation assumes 1.0 s) and cost on one match before switching it on.
+3. Nationals benchmark (`rNc2Kflrm9k` audio is downloaded).
 
 ## Parked
 - The Anthropic key in the local `.env` is dead (401); the benchmark uses the VPS server instead.
