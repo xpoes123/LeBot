@@ -56,7 +56,7 @@ if __name__ == "__main__":
         MF = [E.Model(ssb + fours + iso(i)) for i in range(3)]
         MV = {v: E.Model(ssb + iso() + [x for u in E.FOUR if u != v for x in four[u].values()]) for v in E.FOUR}
         rows = []
-        grid = [(q, b, False, .6) for q in ((.88, .9, .92) if "o" in E.FAST else (.95,)) for b in (.92, .9, .88, .86, .84)]
+        grid = [(q, b, False, .6) for q in ((.9, .92, .95) if "o" in E.FAST else (.95,)) for b in (.92, .9, .88, .86, .84)]
         grid = [g + (.4, 1.5) for g in grid] if not ENDS else [(.92 if "o" in E.FAST else .95, .88, False, .6, a, b) for a in (0, .1, .2, .4) for b in (.4, .6, .8, 1.0, 1.5)]
         if len(sys.argv) > 4 and sys.argv[4] == "qbar":
             grid = [(.92, .88, False, .6, .4, 1.5, x) for x in (.88, .8, .7, .6, .5, .4, .3, .2, 0)]

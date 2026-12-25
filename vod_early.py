@@ -22,6 +22,7 @@ LV = Path.home() / "data/lebot/levels"
 API = json.load(open(C.HERE / "vods/api_latency.json"))      # real delays from the test copy (vod_latency.py), sorted
 FAST = os.environ.get("FAST", "ot")      # streams: o = Opus 5 without thinking (vod_opus5.py), s = answer-only Sonnet, t = thinking Sonnet
 SQSURE = .95
+DENSE = os.environ.get("DENSE", "0") == "1"      # Opus 5 at every new word instead of every 0.7 s: no gain, twice the cost
 _Q = np.linspace(0, 1, 101)
 
 
@@ -44,7 +45,7 @@ def merge(think, quick):
     """one list; at the same moment the thinking answer comes last, so it wins once it is back"""
     q = []
     if "o" in FAST:
-        q += [{**c, **c["o"], "lat": draw(c, "opus5"), "quick": True} for c in quick if "ok" in c.get("o", {})]
+        q += [{**c, **c["o"], "lat": draw(c, "opus5"), "quick": True} for c in quick if "ok" in c.get("o", {}) and (DENSE or "dense" not in c)]
     if "s" in FAST:              # with Opus next to it this one counts as a second slow opinion
         q += [{**c, **(c.get("x") or {}), "lat": draw(c, "quick"), "quick": "o" not in FAST, "sq": True} for c in quick if "lat" in c]
     k = [{**c, "lat": real(c)} for c in think if "lat" in c] if "t" in FAST else []
