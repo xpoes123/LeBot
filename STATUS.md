@@ -6,6 +6,10 @@
 - Simulated on NSBA 4 (49 games): 38 won; 26 if students answer the instant the question ends. Older "41 of 49" was graded too kindly.
 - It loses on speed: of 68 tossups a human won first, it had the right answer on 54.
 - `/duel`: 1v1 tossups page (space bar buzz, score, undo). Browser-tested with replayed server messages; not yet played by a person.
+- Since then on the test copy: hint words for Flux picked from the question bank as the reader talks (`ears.py`), and one-word multiple choice answers may buzz at 95%.
+  Two rooms replayed live: 104-80 vs 112-68 before, so no live gain shown. Everything runs without errors.
+- Where the 68 lost races go (final version, NSBA 1): right answer already back but not sure enough 34, on its way 19, right only later 9, never right 6.
+  The "waits for silence" losses were an artifact: the recording stops when the human buzzes.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next

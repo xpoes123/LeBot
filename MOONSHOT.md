@@ -210,3 +210,13 @@ matches the known answer does; nothing buzzes on "sure" before the words ask som
 Tried, no gain: Opus 5 at every new word instead of every 0.7 s (NSBA 4 38 -> 35 games, NSBA 1 +20 points, twice the calls); answering with an older, surer check; asking for a surer answer before the
 last-item buzz (much worse); Opus 5.6 or 5.5 as the slow stream (74% / 72% right vs 70% on 100 transcripts, within noise, median 1.51 / 2.17 s vs 1.26); shorter pauses at the end.
 Transcription: Flux shows a word 0.32 s after it is spoken (median), so it is not the main delay.
+
+## Dictionary, memorised questions, neural net, RL (2026-12-25, `ears.py`, `vod_hints.py`, `vod_recall.py`, `vod_brain.py`)
+The bank index leaves out every source a test match was read from (`vod_ref.py`, leaks list).
+- **Hint words** (Flux keyterms, swapped mid-question from the 40 most similar bank questions): rare science words heard 325/346 vs 326 (NSBA packet 1), 417/434 vs 408 (packet 2), 472/481 vs 470 (Nevada/LADWP). Kept.
+  Fixed list per category: 326, 413, 470. "multiple choice" itself heard equally often. Fix-by-sound skipped: about 5% of rare words are missed and the models read through many of them.
+- **Memorised answers:** the closest old question has the answer in 6-10% of cases near the end; right when Opus 5 is wrong: 0.4-2.6%. Not an answer source.
+  As a second opinion: Opus 80-92% sure is right 93-95% when a similar old question has the same answer, about 80% otherwise (both text sets). As a buzz rule (80% + agreement): October +52, four matches 0, NSBA 4 +0 to +8. Not used.
+- **Neural net** (five small MLPs) for the buzz decision: worse on the four matches at every bar (+160 to +188 vs +220). Rejected.
+- **RL** (fitted policy iteration on wait-or-buzz, opponents from October buzz times): October +268 to +620 over four seeds (90% ranges include 0), four matches -8; frozen, then NSBA 4 38 -> 35 games, 26 -> 22 with instant students. Rejected: it fitted the October opponents.
+- **One-word multiple choice answers before the choices at 95%:** NSBA 1 +20, NSBA 4 +16, October 0, four matches -8. Kept, small.
