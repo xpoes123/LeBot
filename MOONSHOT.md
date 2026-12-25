@@ -176,6 +176,9 @@ Weak spot: "identify all" and ordering questions, first against the field on 3 o
 Answer keys joined across rooms (majority ruling); "red" was Y in one room's labels and is Z, which moves SB vs ST to 44-48 (1.5 s) / 52-40 (2.2 s) from 48-40 / 56-32.
 Caveats: NSBA 1 buzz times assume 0.7 s from buzz to name call; NSBA 4 reads at an assumed 2.7 words/s without mis-hearing; both sets are public, so they may be in training data.
 
+> **Correction 2026-12-25:** multiple choice in the two sections around this note was graded too kindly (a paraphrase of a choice counted; rule 3-3 wants the letter or the choice as read),
+> and answer delays were simulated as 0.70 s when the API really takes 1.1-1.3 s. The strict, real-delay numbers are in the last section.
+
 ## List questions: buzz at the last item (`vod_lists.py`)
 "Identify all" and ordering questions have no "?", so LeBot used to wait for silence. New rule: buzz one word into the LAST item and answer from what has been heard. The
 "+1 word" was picked on 90 ISOBowl Oct 2026 lists at 1.5 s (1704-2848 before, 3436-1288 after; at 2.2 s "+0" was slightly better there), then used on NSBA:
@@ -191,3 +194,19 @@ Its usual miss is a true member that isn't on the list, or answering another par
 2027 rules: list answers may be names, numbers or positions ("the last one"), enough to tell the choices apart (appendix f); the rule speaks of "all choices that satisfy a
 property", ordering isn't mentioned. MULTIPLE CHOICE is stricter (3-3): the letter, or the choice exactly as read, so no paraphrased choice before it is read.
 After being recognised a player gets a natural pause of up to 2 s (5-3), so the 1.5 s window is on the safe side.
+
+## The player, strict grading, real delays, ten live games (2026-12-25 night; `player.py`, `/play`, `/duel`)
+Changes: quick stream is now Opus 5 with thinking off (0.46 s median, 65% right on 80 transcripts; Sonnet 5.6 quick was 1.28 s, 62%); words never buzz alone in multiple choice, a heard choice that
+matches the known answer does; nothing buzzes on "sure" before the words ask something; the early bar drops from 88% to 60% once the question is over; longer pause while choices or list items are still to come.
+
+**Live** (NSBA 1 recordings streamed through Flux and the real API on the test copy, 1.5 s window, strict grading, points vs both teams together, one frozen version, 409f8a2):
+48-56, 68-32, 68-28, 60-48, 64-24 (packet 1), 52-28, 56-32, 60-40, 52-48, 32-52 (packet 2) = **560-388, 8 of 10 games**, 206 tossups.
+- Of 68 tossups a human simply won first, LeBot had the right answer on 54, just later. 9 wrong interrupts.
+- The first six rooms were first played on earlier versions: 348-236 then, 344-236 on the final one. One room went from 60-40 to 48-56 between runs, so a single game says little.
+- NOT unseen: rooms of a packet share most questions, only two packets, and the fixes came from reading mistakes in the first six. Public since 2022. Buzz time assumes 0.7 s from buzz to name call.
+
+**Simulated** (1.5 s window, NSBA 4, 49 games, perfect text): 38 of 49 won, 3404-2228; if students answer 0.0 s after the last word: 26 of 49, 2864-2768. The final rule changes scored NSBA 4 before and after, so it is no longer untouched.
+
+Tried, no gain: Opus 5 at every new word instead of every 0.7 s (NSBA 4 38 -> 35 games, NSBA 1 +20 points, twice the calls); answering with an older, surer check; asking for a surer answer before the
+last-item buzz (much worse); Opus 5.6 or 5.5 as the slow stream (74% / 72% right vs 70% on 100 transcripts, within noise, median 1.51 / 2.17 s vs 1.26); shorter pauses at the end.
+Transcription: Flux shows a word 0.32 s after it is spoken (median), so it is not the main delay.

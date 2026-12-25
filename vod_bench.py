@@ -272,7 +272,7 @@ class Replay:
             while not limit.done() and self.now() < deadline:
                 await asyncio.wait([limit], timeout=0.5)
                 for t in bg:
-                    if t.done() and t.exception():
+                    if not limit.done() and t.done() and t.exception():      # /play hangs up once it has answered
                         raise t.exception()
             for t in [*bg, limit, *self.tasks]:
                 t.cancel()
