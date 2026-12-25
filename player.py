@@ -312,6 +312,7 @@ class Player:
     def __init__(self, model, window=1.5, lists=True, strong=False, bar=None):
         self.strong, self.voice = strong, -9.0          # voice: when the reader was last heard talking (raw audio only); the transcript can lag a second behind
         self.model, self.window, self.bar, self.lists = model, window, bar or BARS[window], lists
+        self.over, self.sure = min(OVER, self.bar), SURE if self.bar >= .75 else {q: self.bar + .1 for q in SURE}        # below 75 the models' own word counts for more too
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
 
@@ -333,7 +334,7 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
-        elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
+        elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= (self.over if over(x) else self.bar):
             self._buzz(t, "early")
         elif O.started(x) and steady(self.plan, x):
             self._buzz(t, "steady")
@@ -359,7 +360,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
+        if c["p"] >= self.sure[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
@@ -480,6 +481,7 @@ if __name__ == "__main__":
     assert B.is_mc(tidy("physics model choice, a rowboat")) and tidy("Toss-up math should answer. What") == "Toss-up math short answer. What" and tidy("Also seventeen master dancers, while the") == "Also seventeen math short answer, while the" and opening("You're very confident. Also seventeen math short answer, while") == 23 and pause("energy short answer. The gold lab at UC Berkeley") == 3 and pause("energy short answer. What is the gold lab") == 1.5 and tidy("What should answer the model") == "What should answer the model"
     q = "Physics, short answer. What is the unit of electrical resistance used in"
     for bar, buzz in ((None, False), (.75, True)):
+        assert Player(None).sure == SURE and Player(None, bar=.5).sure[True] == .6
         p = Player(lambda X: [.8], bar=bar); p.hear(1, q); p.result(2, {"t": 1, "lat": 1, "heard": q, "a": "ohm", "p": .8, "quick": False}); assert bool(p.buzz) == buzz
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")

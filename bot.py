@@ -533,7 +533,7 @@ def make_bot():
     async def duel(ctx, bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
                    strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
                    insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False),
-                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=60, max_value=95, required=False, default=None)):
+                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=30, max_value=95, required=False, default=None)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
