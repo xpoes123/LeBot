@@ -104,3 +104,13 @@ All four matches, Sonnet 5.6, tossups, margin a match, bar chosen on the other t
 **Preemptive buzz** (`vod_preempt.py`, Flux, Jev reads the words alone, Sonnet answers in the 2.2 s window): no gain. Best setting +65 vs +66
 without. 39 of 45 preemptive buzzes were right, but net it wins 3 new tossups and throws away 2, plus 1 extra wrong interrupt. None of the
 seven 2016 tossups still lost on speed changed except #33.
+
+## Interrupt value and equilibrium, 1 v 1 (`vod_interrupt.py`, `vod_equilibrium.py`)
+No bonuses: right +4, wrong interrupt about -7.4 to -8 against a student. With bonuses: +13.6 / about -12.5 to -15.
+Opponent = Opus's recorded guesses with human reaction time (a model, not real people). Both sides choose a bar; zero-sum equilibrium:
+| student | no bonuses: LeBot's bar, margin | with bonuses |
+|---|---|---|
+| knows 60%, 1 s slower | 92%, +35 | 92%, +135 |
+| knows 75%, 0.5 s slower | 85% (with 25% preemptive), 0 | 70%, +46 |
+| knows 90%, no thinking time | 60%, -49 | 50%, -67 |
+92% is within about 2 points of the best against the first two without bonuses. The bar matters less than speed.
