@@ -1,0 +1,1122 @@
+{
+ "1": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 27.19,
+   "heard": "Physics, multiple choice. A sixty kilogram man holding a 20 kilogram box rides on a skateboard at a speed of positive seven meters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to the ground. What is his velocity in meters per second after throwing the object? W eight x nine y 10 z 11.",
+   "a": "Z",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 21.51,
+   "heard": "Energy, multiple choice. The International Thermonuclear Experimental Reactor, commonly called ITER, 500,000,000 watts of output power and is currently scheduled to begin plasma experiments in 2020. What type of nuclear fusion method will ITER utilize once completed? W, magnetic",
+   "a": "W (magnetic confinement)",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 23.12,
+   "heard": "Energy, multiple choice. The International Thermonuclear Experimental Reactor, commonly called ITER, 500,000,000 watts of output power and is currently scheduled to begin plasma experiments in 2020. What type of nuclear fusion method will ITER utilize once completed? W, magnetic confinement. X, inert",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 26.32,
+   "heard": "Energy, multiple choice. The International Thermonuclear Experimental Reactor, commonly called ITER, 500,000,000 watts of output power and is currently scheduled to begin plasma experiments in 2020. What type of nuclear fusion method will ITER utilize once completed? W, magnetic confinement. X, inertial confinement. Y, magnetic pinch,",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 28.22,
+   "heard": "Energy, multiple choice. The International Thermonuclear Experimental Reactor, commonly called ITER, 500,000,000 watts of output power and is currently scheduled to begin plasma experiments in 2020. What type of nuclear fusion method will ITER utilize once completed? W, magnetic confinement. X, inertial confinement. Y, magnetic pinch. Z, inertial",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 31.31,
+   "heard": "Energy, multiple choice. The International Thermonuclear Experimental Reactor, commonly called ITER, 500,000,000 watts of output power and is currently scheduled to begin plasma experiments in 2020. What type of nuclear fusion method will ITER utilize once completed? W, magnetic confinement. X, inertial confinement. Y, magnetic pinch, z, inertial electrostatic confinement.",
+   "a": "W",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 15.63,
+   "heard": "Earth and space multiple choice. In a landlocked area, with multiple playas and sparse low lying vegetation, What type of research would best reveal how the local climate has changed over the past several thousand years? W, paleonology.",
+   "a": "W (paleoclimatology/paleolimnology)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 17.61,
+   "heard": "Earth and space multiple choice. In a landlocked area, with multiple playas and sparse low lying vegetation, What type of research would best reveal how the local climate has changed over the past several thousand years? W, paleonology. X, sclerocort",
+   "a": "W",
+   "p": 0.82,
+   "ok": true
+  },
+  {
+   "t": 20.63,
+   "heard": "Earth and space multiple choice. In a landlocked area, with multiple playas and sparse low lying vegetation, What type of research would best reveal how the local climate has changed over the past several thousand years? W, paleonology. X, sclerocoronology. Y, dendroclimatology.",
+   "a": "W",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 22.92,
+   "heard": "Earth and space multiple choice. In a landlocked area, with multiple playas and sparse low lying vegetation, What type of research would best reveal how the local climate has changed over the past several thousand years? W, paleonology. X, sclerocoronology. Y, dendroclimatology. Z, speliology.",
+   "a": "Y",
+   "p": 0.8,
+   "ok": false
+  },
+  {
+   "t": 24.98,
+   "heard": "Earth and space multiple choice. In a landlocked area, with multiple playas and sparse low lying vegetation, What type of research would best reveal how the local climate has changed over the past several thousand years? W, paleonology. X, sclerocoronology. Y, dendroclimatology. Z, speliology.",
+   "a": "X",
+   "p": 0.6,
+   "ok": false
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 10.59,
+   "heard": "Biology. Short answer. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction.",
+   "a": "tight junction, desmosome, gap junction, adherens junction",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 11.59,
+   "heard": "Biology. Short answer. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction two,",
+   "a": "tight junction, desmosome, gap junction, hemidesmosome",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 12.59,
+   "heard": "Biology. Short answer. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction two, desmosome",
+   "a": "tight junction, desmosome, gap junction, adherens junction",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 13.59,
+   "heard": "Biology. Short answer. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction two, desmosome three,",
+   "a": "all four: tight junction, desmosome, gap junction, hemidesmosome",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 16.04,
+   "heard": "Biology. Short answer. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction two, desmosome Three, plasmodesmata.",
+   "a": "1 and 2",
+   "p": 0.88,
+   "ok": false
+  },
+  null
+ ],
+ "5": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 9.65,
+   "heard": "Math, multiple choice. Which of the following is the contrapositive of the conditional statement if p then q",
+   "a": "if not q then not p",
+   "p": 0.72,
+   "ok": true
+  },
+  null
+ ],
+ "6": [
+  null,
+  null,
+  {
+   "t": 4.82,
+   "heard": "Chemistry short answer. What is the molecular geometry",
+   "a": "cannot determine - need molecule",
+   "p": 0.05,
+   "ok": false
+  },
+  {
+   "t": 5.82,
+   "heard": "Chemistry short answer. What is the molecular geometry of SO",
+   "a": "bent (for SO2)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 8.03,
+   "heard": "Chemistry short answer. What is the molecular geometry of SOCl2?",
+   "a": "trigonal pyramidal",
+   "p": 0.93,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 6.24,
+   "heard": "Math, short answer. If theta is an angle in the third quadrant, and the cosine of",
+   "a": "need the cosine value",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 7.24,
+   "heard": "Math, short answer. If theta is an angle in the third quadrant, and the cosine of theta equals",
+   "a": "cannot determine - need cosine value",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 8.24,
+   "heard": "Math, short answer. If theta is an angle in the third quadrant, and the cosine of theta equals negative",
+   "a": "insufficient info",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 9.24,
+   "heard": "Math, short answer. If theta is an angle in the third quadrant, and the cosine of theta equals negative five thirteenths,",
+   "a": "sin theta = -12/13",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 11.86,
+   "heard": "Math, short answer. If theta is an angle in the third quadrant, and the cosine of theta equals negative five thirteenths, what is the sine of",
+   "a": "-12/13",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 7.69,
+   "heard": "Physics short answer. What is the quantum mechanical property of electrons that causes a beam of silver atoms",
+   "a": "spin (electron spin)",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 8.69,
+   "heard": "Physics short answer. What is the quantum mechanical property of electrons that causes a beam of silver atoms to split into two",
+   "a": "spin (electron spin)",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 9.69,
+   "heard": "Physics short answer. What is the quantum mechanical property of electrons that causes a beam of silver atoms to split into two distinct beams",
+   "a": "electron spin",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 10.69,
+   "heard": "Physics short answer. What is the quantum mechanical property of electrons that causes a beam of silver atoms to split into two distinct beams as it passes through",
+   "a": "spin (electron spin / spin angular momentum)",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 13.19,
+   "heard": "Physics short answer. What is the quantum mechanical property of electrons that causes a beam of silver atoms to split into two distinct beams as it passes through a magnetic field",
+   "a": "electron spin",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 12.75,
+   "heard": "What is the quantum mechanical property of electrons that causes a beam of silver silver atoms to split into two distinct beams as it passes through a magnetic field gradient.",
+   "a": "electron spin",
+   "p": 0.97,
+   "ok": true
+  }
+ ],
+ "9": [
+  null,
+  {
+   "t": 6.26,
+   "heard": "Biology short answer. Dynean and kinesin are proteins",
+   "a": "motor proteins (associated with microtubules)",
+   "p": 0.85,
+   "ok": false
+  },
+  {
+   "t": 7.26,
+   "heard": "Biology short answer. Dynean and kinesin are proteins that bind to what",
+   "a": "microtubules",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 8.26,
+   "heard": "Biology short answer. Dynean and kinesin are proteins that bind to what",
+   "a": "microtubules",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 10.19,
+   "heard": "Biology short answer. Dynean and kinesin are proteins that bind to what cytoskeletal feature?",
+   "a": "microtubules",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 8.69,
+   "heard": "Energy, multiple choice. Biogas is comprised primarily of methane and what other gas?",
+   "a": "carbon dioxide",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 13.9,
+   "heard": "Biogas is primarily, is comprised primarily of methane, and what other gas? W, carbon dioxide. X, carbon monoxide. Y, nitrogen. Z, oxygen.",
+   "a": "W",
+   "p": 0.96,
+   "ok": true
+  }
+ ],
+ "11": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 14.44,
+   "heard": "Earth and space multiple choice. Saltwater desalinization is a very energy intensive process when practiced at large scale. What technology is predominantly used for salt",
+   "a": "reverse osmosis",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "12": [
+  {
+   "t": 7.16,
+   "heard": "Chemistry short answer. One of the most important industrial uses of vanadium vanadium",
+   "a": "catalyst in the contact process (sulfuric acid production)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 8.16,
+   "heard": "Chemistry short answer. One of the most important industrial uses of vanadium vanadium pentoxide,",
+   "a": "contact process (production of sulfuric acid / catalyst)",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 9.16,
+   "heard": "Chemistry short answer. One of the most important industrial uses of vanadium vanadium pentoxide, is as a catalyst",
+   "a": "sulfuric acid (contact process, SO2 to SO3)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 10.16,
+   "heard": "Chemistry short answer. One of the most important industrial uses of vanadium vanadium pentoxide, is as a catalyst for the production of what acid?",
+   "a": "sulfuric acid",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 11.4,
+   "heard": "Chemistry short answer. One of the most important industrial uses of vanadium vanadium pentoxide, is as a catalyst for the production of what acid?",
+   "a": "sulfuric acid",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "13": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 17.33,
+   "heard": "Earth and space multiple choice. What bright features extending from the sun's photosphere, often loop shaped, are composed of relatively cool plasma that emits visible light. W sunspots. X, flares. Y, prominent",
+   "a": "Y",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "14": [
+  null,
+  null,
+  {
+   "t": 4.3,
+   "heard": "Biology short answer. What is the term for malignant tumor",
+   "a": "cancer (carcinoma)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 5.3,
+   "heard": "Biology short answer. What is the term for malignant tumors of the connective",
+   "a": "sarcoma",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 7.0,
+   "heard": "Biology short answer. What is the term for malignant tumors of the connective tissues?",
+   "a": "sarcoma",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 8.3,
+   "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature",
+   "a": "Boltzmann constant",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 9.3,
+   "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature per mole,",
+   "a": "Boltzmann constant",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 10.3,
+   "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature per mole, rather than energy",
+   "a": "Boltzmann constant",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 11.3,
+   "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature per mole, rather than energy per unit temperature",
+   "a": "Boltzmann constant",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 14.21,
+   "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature per mole, rather than energy per unit temperature per particle.",
+   "a": "Boltzmann constant",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 9.91,
+   "heard": "Math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five,",
+   "a": "0.6 (constant of variation)",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 10.91,
+   "heard": "Math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y,",
+   "a": "y = 0.6xz (need values)",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 11.91,
+   "heard": "Math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals twenty",
+   "a": "insufficient info (z not given)",
+   "p": 0.15,
+   "ok": false
+  },
+  {
+   "t": 12.91,
+   "heard": "Math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals 20 and z equals four.",
+   "a": "48",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 14.7,
+   "heard": "Math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals 20 and z equals four.",
+   "a": "48",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "17": [
+  {
+   "t": 9.74,
+   "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focus the light. What is the name of the",
+   "a": "objective lens",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 10.74,
+   "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focus the light. What is the name of the distance between the",
+   "a": "focal length",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 11.74,
+   "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focus the light. What is the name of the distance between the specimen being viewed",
+   "a": "working distance",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 12.74,
+   "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focus the light. What is the name of the distance between the specimen being viewed and the front lens of the",
+   "a": "working distance",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 14.19,
+   "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focus the light. What is the name of the distance between the specimen being viewed and the front lens of the objective?",
+   "a": "working distance",
+   "p": 0.88,
+   "ok": true
+  },
+  null
+ ],
+ "18": [
+  {
+   "t": 11.14,
+   "heard": "Chemistry multiple choice. Which of the following statements best explain why triethylamine is more basic than ammonia? W, alkyl groups",
+   "a": "W (alkyl groups are electron-donating)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 16.94,
+   "heard": "Chemistry multiple choice. Which of the following statements best explain why triethylamine is more basic than ammonia? W, alkyl groups elevate the energy of nitrogen's nonbonding HOMO. X, alkyl groups",
+   "a": "W",
+   "p": 0.82,
+   "ok": true
+  },
+  {
+   "t": 22.38,
+   "heard": "Chemistry multiple choice. Which of the following statements best explain why triethylamine is more basic than ammonia? W, alkyl groups elevate the energy of nitrogen's nonbonding HOMO. X, alkyl groups lower the energy of nitrogen's nonbonding HOMO. Y, alkyl groups",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 28.05,
+   "heard": "Chemistry multiple choice. Which of the following statements best explain why triethylamine is more basic than ammonia? W, alkyl groups elevate the energy of nitrogen's nonbonding HOMO. X, alkyl groups lower the energy of nitrogen's nonbonding HOMO. Y, Alkyl groups elevate the energy of nitrogen's nonbonding LUMO. Z, alkyl groups lower the",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 33.26,
+   "heard": "Chemistry multiple choice. Which of the following statements best explain why triethylamine is more basic than ammonia? W, alkyl groups elevate the energy of nitrogen's nonbonding HOMO. X, alkyl groups lower the energy of nitrogen's nonbonding HOMO. Y, Alkyl groups elevate the energy of nitrogen's nonbonding LUMO. Z, alkyl groups lower the energy of nitrogen's nonbonding LUMO.",
+   "a": "W",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "19": [
+  {
+   "t": 9.58,
+   "heard": "Earth and space. I read the subject. We'll keep going. Earth and space, short answer. What type of rotating neutron stars are classified into",
+   "a": "pulsars",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 10.58,
+   "heard": "Earth and space. I read the subject. We'll keep going. Earth and space, short answer. What type of rotating neutron stars are classified into rotation powered",
+   "a": "pulsars",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 11.58,
+   "heard": "Earth and space. I read the subject. We'll keep going. Earth and space, short answer. What type of rotating neutron stars are classified into rotation powered accretion",
+   "a": "pulsars",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 12.58,
+   "heard": "Earth and space. I read the subject. We'll keep going. Earth and space, short answer. What type of rotating neutron stars are classified into rotation powered accretion powered,",
+   "a": "pulsars",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 14.81,
+   "heard": "Earth and space. I read the subject. We'll keep going. Earth and space, short answer. What type of rotating neutron stars are classified into rotation powered accretion powered, and magnetar.",
+   "a": "pulsars",
+   "p": 0.85,
+   "ok": true
+  },
+  null
+ ],
+ "20": [
+  {
+   "t": 5.56,
+   "heard": "Math. Short answer. What is the sum of the infinite geometric series",
+   "a": "need the terms",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 6.56,
+   "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one",
+   "a": "need ratio r; sum = 1/(1-r)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 7.56,
+   "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one fourth",
+   "a": "insufficient info",
+   "p": 0.15,
+   "ok": false
+  },
+  {
+   "t": 8.56,
+   "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one fourth and second term one",
+   "a": "1/3",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 10.02,
+   "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one fourth and second term one sixteenth?",
+   "a": "1/3",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "21": [
+  null,
+  {
+   "t": 5.04,
+   "heard": "Physics short answer. What law of electromagnetism states",
+   "a": "Faraday's law",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 6.04,
+   "heard": "Physics short answer. What law of electromagnetism states that the total",
+   "a": "Gauss's law",
+   "p": 0.75,
+   "ok": true
+  },
+  {
+   "t": 7.04,
+   "heard": "Physics short answer. What law of electromagnetism states that the total electric flux",
+   "a": "Gauss's law",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 8.89,
+   "heard": "Physics short answer. What law of electromagnetism states that the total electric flux through a closed surface",
+   "a": "Gauss's law",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ],
+ "22": [
+  {
+   "t": 9.48,
+   "heard": "Earth and space short answer. Identify all of the following three minerals that are formed by oxidative weathering. One, hematite.",
+   "a": "hematite, limonite/goethite, magnetite",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 10.48,
+   "heard": "Earth and space short answer. Identify all of the following three minerals that are formed by oxidative weathering. One, hematite. Two,",
+   "a": "hematite, goethite, limonite",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 11.48,
+   "heard": "Earth and space short answer. Identify all of the following three minerals that are formed by oxidative weathering. One, hematite. Two, limonite.",
+   "a": "hematite, limonite, goethite",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 12.48,
+   "heard": "Earth and space short answer. Identify all of the following three minerals that are formed by oxidative weathering. One, hematite. Two, limonite. Three, girthite.",
+   "a": "1 and 2 (hematite, limonite)",
+   "p": 0.8,
+   "ok": false
+  },
+  {
+   "t": 14.42,
+   "heard": "Earth and space short answer. Identify all of the following three minerals that are formed by oxidative weathering. One, hematite. Two, limonite. Three, girthite.",
+   "a": "1 and 2",
+   "p": 0.8,
+   "ok": false
+  },
+  null
+ ],
+ "23": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 7.52,
+   "heard": "Biology short answer. What cytoskeletal component is composed of actin?",
+   "a": "microfilaments",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "24": [
+  {
+   "t": 15.24,
+   "heard": "Chemistry multiple choice. According to VSEPR theory, which of the following could not be a molecular geometry of a compound with a trigonal bipyramidal electron pair geometry? W, trigonal",
+   "a": "W (trigonal pyramidal)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 17.97,
+   "heard": "Chemistry multiple choice. According to VSEPR theory, which of the following could not be a molecular geometry of a compound with a trigonal bipyramidal electron pair geometry? W, trigonal bipyramidal. X, trigonal",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 19.57,
+   "heard": "Chemistry multiple choice. According to VSEPR theory, which of the following could not be a molecular geometry of a compound with a trigonal bipyramidal electron pair geometry? W, trigonal bipyramidal, x, trigonal pyramidal. Y, linear",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  null,
+  {
+   "t": 21.9,
+   "heard": "Chemistry multiple choice. According to VSEPR theory, which of the following could not be a molecular geometry of a compound with a trigonal bipyramidal electron pair geometry? W, trigonal bipyramidal, x, trigonal pyramidal. Y, linear.",
+   "a": "X",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 19.7,
+   "heard": "According to VSEPR theory, which of the following could not be the molecular geometry of a compound with a trigonal bipyramidal electron pair geometry, w, trigonal bipyramidal. X, trigonal pyramidal. Y, linear. Z, seesaw.",
+   "a": "X",
+   "p": 0.8,
+   "ok": true
+  }
+ ],
+ "25": [
+  {
+   "t": 19.31,
+   "heard": "Energy multiple choice. Breeder reactors use uranium two thirty eight. Based on the abundance of this isotope, which of the the following best estimates how many years breeder reactors could operate with the Earth's supply of uranium two thirty eight? W, 500. X, 5,000. Y, five",
+   "a": "Y (five billion)",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 19.31,
+   "heard": "Energy multiple choice. Breeder reactors use uranium two thirty eight. Based on the abundance of this isotope, which of the the following best estimates how many years breeder reactors could operate with the Earth's supply of uranium two thirty eight? W, 500. X, 5,000. Y, five",
+   "a": "Y",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 19.31,
+   "heard": "Energy multiple choice. Breeder reactors use uranium two thirty eight. Based on the abundance of this isotope, which of the the following best estimates how many years breeder reactors could operate with the Earth's supply of uranium two thirty eight? W, 500. X, 5,000. Y, five",
+   "a": "X",
+   "p": 0.4,
+   "ok": false
+  },
+  null,
+  {
+   "t": 23.46,
+   "heard": "Energy multiple choice. Breeder reactors use uranium two thirty eight. Based on the abundance of this isotope, which of the the following best estimates how many years breeder reactors could operate with the Earth's supply of uranium two thirty eight? W 500, x 5,000, Y, 5,000,000. Z, 5,000,000,000.",
+   "a": "Z",
+   "p": 0.55,
+   "ok": true
+  },
+  null
+ ],
+ "26": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "t": 24.52,
+   "heard": "Math multiple choice. Consider a restaurant menu with nine meals. A table at the restaurant has n diners, all of whom order different meals. For which of the following values of n could the table add a diner without changing the number of combinations of meals the table can order? W one x two y four z eight.",
+   "a": "Y",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "27": [
+  {
+   "t": 8.7,
+   "heard": "Biology, multiple choice. Baker's yeast, is an example of what type of fungi, W, bacitomycin",
+   "a": "W... sac fungi (ascomycete)",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 12.21,
+   "heard": "Biology, multiple choice. Baker's yeast, is an example of what type of fungi, w, bacitomycete, X, ascomycete,",
+   "a": "X",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 13.52,
+   "heard": "Biology, multiple choice. Baker's yeast, is an example of what type of fungi, w, bacitomycin. X, ascomycete. Y, zygomycete.",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 16.9,
+   "heard": "Biology, multiple choice. Baker's yeast, is an example of what type of fungi, w, bacitomycin. X, ascomycete. Y, zygomycete. Z, imperfect fungus",
+   "a": "X",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 18.45,
+   "heard": "Biology, multiple choice. Baker's yeast, is an example of what type of fungi, w, bacitomycin. X, ascomycete. Y, zygomycete. Z, imperfect fungus",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "28": [
+  {
+   "t": 9.93,
+   "heard": "Energy multiple choice. Which of the following is a major concern introduced with demand response programs and smart grids in general? W, increased flow of",
+   "a": "W (increased flow of/cybersecurity vulnerability)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 13.93,
+   "heard": "Energy multiple choice. Which of the following is a major concern introduced with demand response programs and smart grids in general? W, increased flow of energy and distribution and power systems. X, decrease in",
+   "a": "W",
+   "p": 0.55,
+   "ok": false
+  },
+  null,
+  null,
+  {
+   "t": 19.06,
+   "heard": "Energy multiple choice. Which of the following is a major concern introduced with demand response programs and smart grids in general? W, increased flow of energy and distribution and power systems. X, decrease in system reliability due to intermittency of generation.",
+   "a": "X",
+   "p": 0.62,
+   "ok": false
+  },
+  {
+   "t": 24.9,
+   "heard": "Which of the following is a major concern introduced with demand response programs and smart grids in general? W, increase flow of energy and distribution in power systems. X, decrease in system reliability due to intermittency of generation of renewable energy sources. Y, increased rates of cost of electricity, z, hackers can gain access to smart grid control software.",
+   "a": "Z",
+   "p": 0.85,
+   "ok": true
+  }
+ ],
+ "29": [
+  {
+   "t": 9.71,
+   "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide,",
+   "a": "Z (not W; highest = barium/heaviest alkaline earth hydroxide)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 11.21,
+   "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide. X, calcium",
+   "a": "Z",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 13.22,
+   "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide. X, calcium hydroxide. Y, strontz",
+   "a": "Y (strontium hydroxide)",
+   "p": 0.85,
+   "ok": false
+  },
+  {
+   "t": 16.51,
+   "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide. X, calcium hydroxide. Y, strontium hydroxide, z, barium hydroxide.",
+   "a": "Z",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 18.04,
+   "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide. X, calcium hydroxide. Y, strontium hydroxide, z, barium hydroxide.",
+   "a": "Z",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 14.61,
+   "heard": "Which of the following alkaline metal hydroxides has the highest solubility in water? W, magnesium hydroxide. X, calcium hydroxide. Y, strontium hydroxide, z, barium hydroxide.",
+   "a": "Z",
+   "p": 0.9,
+   "ok": true
+  }
+ ],
+ "30": [
+  {
+   "t": 6.24,
+   "heard": "Earth and space short answer. The Kansan Nebraskan, Illinoian,",
+   "a": "glacial periods/stages (Pleistocene North American glaciations)",
+   "p": 0.8,
+   "ok": true
+  },
+  {
+   "t": 7.24,
+   "heard": "Earth and space short answer. The Kansan Nebraskan, Illinoisan, and Wisconsin",
+   "a": "glacial stages (Pleistocene glaciations of North America)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 8.24,
+   "heard": "Earth and space short answer. The Kansan Nebraskan, Illinoisan, and Wisconsinan glacial",
+   "a": "glacial stages/periods of the Pleistocene (North American glaciations)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 9.24,
+   "heard": "Earth and space short answer. The Kansan Nebraskan, Illinoisan, and Wisconsinan glacial events occurred",
+   "a": "Pleistocene (Quaternary ice age)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 11.66,
+   "heard": "Earth and space short answer. The Kansan Nebraskan, Illinoisan, and Wisconsinan glacial events occurred in what geological",
+   "a": "Pleistocene",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 9.39,
+   "heard": "The Kansan, Nebraskan, Illinoisan, and Wisconsinan glacial events occurred in what geological epoch?",
+   "a": "Pleistocene",
+   "p": 0.96,
+   "ok": true
+  }
+ ],
+ "31": [
+  {
+   "t": 9.84,
+   "heard": "Physics multiple choice. If all of the following objects are of equal mass, and equal radius, which will have the greatest rotational inertia? W, solid",
+   "a": "Z (hollow sphere/thin-walled hoop)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 13.64,
+   "heard": "Physics multiple choice. If all of the following objects are of equal mass, and equal radius, which will have the greatest rotational inertia? W, solid cylinder about a central axis. X, solid",
+   "a": "need options; likely hoop/thin ring but among listed solid cylinder highest so far",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 17.14,
+   "heard": "Physics multiple choice. If all of the following objects are of equal mass, and equal radius, which will have the greatest rotational inertia? W, solid cylinder about a central axis. X, solid sphere about any diameter. Y, thin",
+   "a": "Y (thin hoop/ring about central axis)",
+   "p": 0.7,
+   "ok": false
+  },
+  {
+   "t": 20.65,
+   "heard": "Physics multiple choice. If all of the following objects are of equal mass, and equal radius, which will have the greatest rotational inertia? W, solid cylinder about a central axis. X, solid sphere about any diameter. Y, thin spherical shell about any diameter. Z, hoop",
+   "a": "Z",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 23.12,
+   "heard": "Physics multiple choice. If all of the following objects are of equal mass, and equal radius, which will have the greatest rotational inertia? W, solid cylinder about a central axis. X, solid sphere about any diameter. Y, thin spherical shell about any diameter. Z, hoop about a",
+   "a": "Z",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "32": [
+  {
+   "t": 5.82,
+   "heard": "Math short answer. What is the lateral surface area of a cone",
+   "a": "pi r l (pi times radius times slant height)",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 6.82,
+   "heard": "Math short answer. What is the lateral surface area of a cone whose height is 12 centimeters",
+   "a": "need radius",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 7.82,
+   "heard": "Math short answer. What is the lateral surface area of a cone whose height is 12 centimeters",
+   "a": "insufficient info",
+   "p": 0.15,
+   "ok": false
+  },
+  {
+   "t": 8.82,
+   "heard": "Math short answer. What is the lateral surface area of a cone whose height is 12 centimeters and whose base diameter",
+   "a": "pi*r*sqrt(r^2+144)",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 10.9,
+   "heard": "Math short answer. What is the lateral surface area of a cone whose height is 12 centimeters and whose base diameter is 10 centimeters?",
+   "a": "65pi cm^2",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "33": [
+  {
+   "t": 14.1,
+   "heard": "Biology multiple choice, a deletion mutation that results in loss of the final three nucleotides of an organism's histidine tRNA gene. Will impair what function of the tRNA. W, fold",
+   "a": "W... aminoacylation/charging (attachment of amino acid)",
+   "p": 0.6,
+   "ok": false
+  },
+  {
+   "t": 17.97,
+   "heard": "Biology multiple choice, a deletion mutation that results in loss of the final three nucleotides of an organism's histidine tRNA gene. Will impair what function of the tRNA. W, folding into functional tertiary structure, X, codon,",
+   "a": "W",
+   "p": 0.55,
+   "ok": false
+  },
+  null,
+  null,
+  {
+   "t": 21.45,
+   "heard": "Biology multiple choice, a deletion mutation that results in loss of the final three nucleotides of an organism's histidine tRNA gene. Will impair what function of the tRNA. W, folding into functional tertiary structure, X, codon, anticodon base pairing.",
+   "a": "W",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 26.5,
+   "heard": "A deletion mutation that results in loss of the final three nucleotides of an organism's histidine tRNA gene will impair what function of the tRNA? W, folding into functional tertiary structure. X codon, anticodon base pairing with mRNA, Y, binding to histidine. Z, transcription of the gene encoding histidine.",
+   "a": "Y",
+   "p": 0.8,
+   "ok": true
+  }
+ ],
+ "34": [
+  {
+   "t": 16.3,
+   "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the following is not a third generation technology for energy production? W, by",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 19.12,
+   "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the following is not a third generation technology for energy production? W, biomass gasification. X, silver",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 20.9,
+   "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the following is not a third generation technology for energy production? W, biomass gasification. X, solar heating. Y, solar",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 24.01,
+   "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the following is not a third generation technology for energy production? W, biomass gasification. X, solar heating. Y, solar thermal stations. Z, ocean energy.",
+   "a": "X",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 25.5,
+   "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the following is not a third generation technology for energy production? W, biomass gasification. X, solar heating. Y, solar thermal stations. Z, ocean energy.",
+   "a": "X",
+   "p": 0.7,
+   "ok": true
+  },
+  null
+ ],
+ "35": [
+  null,
+  null,
+  {
+   "t": 4.99,
+   "heard": "Physics short answer. What equation explains why the pressure in a pipe",
+   "a": "Bernoulli's equation",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 5.99,
+   "heard": "Physics short answer. What equation explains why the pressure in a pipe decreases as",
+   "a": "Bernoulli's equation",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 8.43,
+   "heard": "Physics short answer. What equation explains why the pressure in a pipe decreases as the velocity of the",
+   "a": "Bernoulli's equation",
+   "p": 0.96,
+   "ok": true
+  },
+  null
+ ]
+}

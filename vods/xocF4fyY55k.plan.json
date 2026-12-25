@@ -1,0 +1,5332 @@
+{
+ "1": [
+  {
+   "t": 6.37,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's",
+   "a": "Moon's umbra/shadow",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "angular diameter",
+     "a": "the Moon and Sun appear the same size",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "located in the",
+     "a": "umbra",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "view of the Sun is",
+     "a": "totally blocked",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "corona",
+     "a": "corona",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.37,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun",
+   "a": "the corona",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "becomes blocked",
+     "a": "the photosphere is blocked",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "outermost layer",
+     "a": "corona",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "appears to",
+     "a": "corona",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.37,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked",
+   "a": "corona",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "faint outer",
+     "a": "corona",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "what is this",
+     "a": "corona",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "visible atmosphere",
+     "a": "corona",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "total solar",
+     "a": "corona",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.33,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon.",
+   "a": "total solar eclipse",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "what is the name",
+     "a": "total solar eclipse",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "outer atmosphere",
+     "a": "corona",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "faint outer",
+     "a": "corona",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "innermost region of the moon's shadow",
+     "a": "umbra",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "darkest part of the shadow",
+     "a": "umbra",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.36,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is",
+   "a": "in the umbra",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "located in the",
+     "a": "umbra",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "in the moon's",
+     "a": "umbra",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "distance from",
+     "a": "umbra",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.33,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing",
+   "a": "in the umbra",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "shadow",
+     "a": "umbra",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "darkest part",
+     "a": "umbra",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.31,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region",
+   "a": "umbra",
+   "p": 0.95,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 13.32,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region of the moon's",
+   "a": "umbra",
+   "p": 0.97,
+   "work": "",
+   "next": [
+    {
+     "hear": "shadow",
+     "a": "umbra",
+     "p": 0.96,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "The category is Earth and space. It is a short answer question. During a solar eclipse, an observer's view of the sun is completely blocked by the moon. The observer is therefore standing in what region of the moon's shadow?",
+   "a": "umbra",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "2": [
+  {
+   "t": 5.61,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms",
+   "a": "cannot determine yet",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "that describe the three",
+     "a": "cannot determine yet",
+     "p": 0.05,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.71,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "element sodium",
+     "a": "metal, solid, reactive",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "following three",
+     "a": "wait for subject",
+     "p": 0.1,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.71,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior",
+   "a": "",
+   "p": 0.0,
+   "work": "incomplete—need the three terms and the behavior",
+   "next": [
+    {
+     "hear": "of a buffer",
+     "a": "weak acid, conjugate base, resists pH change",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "of light",
+     "a": "wave, particle",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.91,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water.",
+   "a": "polar, cohesive, adhesive",
+   "p": 0.15,
+   "work": "Water: polar, universal solvent, high specific heat etc. Need to see the three terms before answering.",
+   "next": [
+    {
+     "hear": "polar covalent cohesive",
+     "a": "1, 2, 3",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "hydrophobic",
+     "a": "the ones excluding hydrophobic",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.93,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One,",
+   "a": "polar, cohesive, adhesive",
+   "p": 0.15,
+   "work": "water behavior: polar, cohesive, adhesive, amphoteric, etc. - need the three listed",
+   "next": [
+    {
+     "hear": "polar",
+     "a": "polar",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "nonpolar",
+     "a": "polar, cohesive, adhesive (NOT nonpolar)",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.42,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One, nucleophile,",
+   "a": "all three",
+   "p": 0.35,
+   "work": "Water can act as nucleophile (O lone pair), amphoteric (acid/base), and... the three terms likely nucleophile, amphoteric, polar/Lewis base. 'Identify all' - answer with which apply.",
+   "next": [
+    {
+     "hear": "electrophile",
+     "a": "2 and 3 (not electrophile)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "amphoteric",
+     "a": "all three",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.23,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One, nucleophile two,",
+   "a": "1, 2, 3",
+   "p": 0.45,
+   "work": "Water is amphoteric/amphiprotic: can be nucleophile, acid, base. 'Identify all' asks which of three terms apply; water acts as nucleophile, and as acid and base both apply.",
+   "next": [
+    {
+     "hear": "acid three base",
+     "a": "all three (1, 2, 3)",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "electrophile",
+     "a": "1 and 3",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.24,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. One, nucleophile, two, Lewis base,",
+   "a": "1, 2, 3 (all three)",
+   "p": 0.45,
+   "work": "Water acts as nucleophile, Lewis base, and Brønsted base/acid. The three listed likely all describe water; third term probably Brønsted base.",
+   "next": [
+    {
+     "hear": "three brønsted",
+     "a": "1, 2, 3",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "three electrophile",
+     "a": "1 and 2",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.41,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base, Three,",
+   "a": "nucleophile, Lewis base, and Bronsted base",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "Bronsted",
+     "a": "all three",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "acid",
+     "a": "all three",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "electrophile",
+     "a": "only nucleophile and Lewis base",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.42,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base, Three, Bronsted acid.",
+   "a": "all three (nucleophile, Lewis base, Bronsted acid)",
+   "p": 0.8,
+   "work": "Water as nucleophile: yes (lone pair attacks). Lewis base: yes (donates lone pair). Bronsted acid: yes (can donate H+). All three.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 17.0,
+   "heard": "Chemistry is the category, a short answer question. Identify all of the following three terms that can describe the behavior of water. Nucleophile, Lewis base, Three, acid.",
+   "a": "all three (nucleophile, Lewis base, acid)",
+   "p": 0.7,
+   "work": "Water is amphoteric: acts as Lewis base (lone pair donor), nucleophile, and can be an acid. All three terms apply.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "3": [
+  {
+   "t": 5.37,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "dark matter",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "dark energy",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the Dark Energy Survey at",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "Fermilab",
+     "a": "Fermilab",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "camera is called",
+     "a": "DECam",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.37,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab,",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 8.37,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitous",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "dark matter",
+     "a": "Vera Rubin",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "camera",
+     "a": "Dark Energy Camera",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.13,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab,",
+   "a": "Y",
+   "p": 0.35,
+   "work": "dark energy survey studies accelerating expansion / dark energy",
+   "next": [
+    {
+     "hear": "accelerating expansion",
+     "a": "dark energy",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "type ia supernova",
+     "a": "standard candle",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.16,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf",
+   "a": "Z",
+   "p": 0.4,
+   "work": "Dark energy survey, dwarf planet found at Fermilab",
+   "next": [
+    {
+     "hear": "planet",
+     "a": "dwarf planet",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "galaxy",
+     "a": "dwarf galaxy",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the",
+   "a": "the Sun",
+   "p": 0.8,
+   "work": "DES at Fermilab, DeeDee/2015 TG387 type objects orbiting the Sun in distant solar system",
+   "next": [
+    {
+     "hear": "sun",
+     "a": "the Sun",
+     "p": 0.92,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.14,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at ninety",
+   "a": "DeeDee (2014 UZ224)",
+   "p": 0.45,
+   "work": "Dark Energy Survey discovery, dwarf planet ~90 AU = 2015 TG387 / FarFarOut-type, famously 2012 VP113 'Biden' or DeeDee (2014 UZ224) found by DES",
+   "next": [
+    {
+     "hear": "au",
+     "a": "DeeDee (2014 UZ224)",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "astronomical units",
+     "a": "DeeDee",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.21,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90",
+   "a": "90 AU",
+   "p": 0.6,
+   "work": "2015-16 'Niku'/VP113-type object; DES/Fermilab find of a ~90 AU object",
+   "next": [
+    {
+     "hear": "a u",
+     "a": "90 AU",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "astronomical units",
+     "a": "90 AU",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.73,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two A. U. Which of the",
+   "a": "Sedna",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "following best",
+     "a": "Sedna",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.72,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two A. U. Which of the following is close",
+   "a": "Farfarout",
+   "p": 0.25,
+   "work": "90 AU, discovered by DES scientist at Fermilab, serendipitous dwarf planet candidate = FarFarOut / 'The Goblin' 2015 TG387 is ~80 AU; but DES Fermilab discovery of distant object = 2018 VG18 'Farout' or the DES object is 'Biden'? Actually DES scientist = this is 'Farfarout'. The named one at ~90 AU from DES is likely referencing a specific body; MC letter unknown until choices read.",
+   "next": [
+    {
+     "hear": "goblin",
+     "a": "The Goblin (2015 TG387)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "farout",
+     "a": "Farout (2018 VG18)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.72,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two Au. Which of the following is closest in Earth year",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Dwarf planet at 90.2 AU; orbital period P = a^1.5 = 90.2^1.5 ≈ 857 years. This is 2012 VP113 ('Biden') discovered at Fermilab DES. Closest choice likely ~860 years.",
+   "next": [
+    {
+     "hear": "eight hundred",
+     "a": "860 years",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "nine hundred",
+     "a": "900 years",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "four thousand",
+     "a": "4200 years",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 18.2,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Dwarf planet discovered at ~90 AU by DOE scientist on dark energy survey — this is 'The Goblin' (2015 TG387) or similar extreme TNO. Orbital period T = a^1.5; but 90 AU current distance, semi-major axis larger. For a=90 AU, T~854 yr. Question asks closest in Earth years to orbital period.",
+   "next": [
+    {
+     "hear": "period",
+     "a": "Z",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.2,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this",
+   "a": "Z",
+   "p": 0.55,
+   "work": "90.2 AU semi-major axis, period = a^1.5 = 90.2^1.5 ≈ 856 years",
+   "next": [
+    {
+     "hear": "eight hundred",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "thousand",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.02,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object?",
+   "a": "X",
+   "p": 0.55,
+   "work": "T = a^(3/2), a=90.2 AU, T = 90.2^1.5 ≈ 856 years",
+   "next": [
+    {
+     "hear": "860",
+     "a": "860",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "850",
+     "a": "850",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "900",
+     "a": "900",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "800",
+     "a": "800",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.02,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, one hundred",
+   "a": "Z",
+   "p": 0.55,
+   "work": "90.2 AU semimajor axis, period = a^1.5 = 90.2^1.5 ≈ 856 years",
+   "next": [
+    {
+     "hear": "eight hundred",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "nine hundred",
+     "a": "nine hundred",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "one thousand",
+     "a": "one thousand",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.22,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110.",
+   "a": "X",
+   "p": 0.45,
+   "work": "Dark energy survey scientist (David Gerdes) discovered 2015 TG387 / DeeDee (2014 UZ224) at ~92 AU. DeeDee: a~109 AU, period ~1140 yr. But 90.2 AU semi-major: T = a^1.5 = 90.2^1.5 = ~857 yr. The DES-discovered dwarf planet DeeDee at 92 AU has period ~1100 yr. Choices likely 110/1100/... W=110 too small; expect answer near ~860-1100 yr.",
+   "next": [
+    {
+     "hear": "X eleven hundred",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "eight hundred",
+     "a": "that choice",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 23.61,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, one thousand one",
+   "a": "X",
+   "p": 0.55,
+   "work": "Dark energy survey, DOE scientist at Fermilab, dwarf planet at 90.2 AU = this is the object 2015 TG387 ('The Goblin', discovered by Sheppard/Trujillo) — but 'dark energy survey/DES at Fermilab' points to 2014 UN271 or more likely the object found by DES is '2015 RR245' or the one at ~90 AU. Orbital period T = a^1.5 = 90.2^1.5 ≈ 856 years. Closest choice is X=1001.",
+   "next": [
+    {
+     "hear": "one thousand one",
+     "a": "X",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "eight hundred",
+     "a": "Y",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "eight fifty",
+     "a": "Y",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 24.32,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, one thousand one hundred",
+   "a": "X",
+   "p": 0.72,
+   "work": "Dark energy survey scientist (David Gerdes) found 2015 TG387 / similar; object at ~90 AU. Period = a^1.5 = 90^1.5 ≈ 854 years. Closest choice ~1100 (X) over 110 (W). Actually 90^1.5 = 90*9.49 ≈ 854, closer to 1100 than 110? 854 vs 1100 diff 246; vs 110 huge. So X=1100.",
+   "next": [
+    {
+     "hear": "eleven thousand",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "eighty five",
+     "a": "X",
+     "p": 0.68,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 25.31,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, 1,100 Y, eleven",
+   "a": "X",
+   "p": 0.62,
+   "work": "90 AU orbital distance (not 902 - '90 two AU' likely 'ninety-two AU'). Kepler's third law: T = a^(3/2). For a=90 AU: T = 90^1.5 ≈ 854 yr. For a=92: ~882 yr. Closest to 1,100 among W=110, X=1,100, Y=11. This is 'The Goblin' (2015 TG387), a ~84 AU perihelion object discovered in dark energy survey context; its orbital period is ~40,000 yr for the full orbit but semi-major axis differs. However taking a=90 AU gives ~850 yr, closest to 1,100.",
+   "next": [
+    {
+     "hear": "z eleven thousand",
+     "a": "X",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "z 11,000",
+     "a": "X",
+     "p": 0.65,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 27.51,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, 1,100, y, eleven thousand.",
+   "a": "X",
+   "p": 0.8,
+   "work": "Dwarf planet at 90.2 AU, period = a^(3/2) = 90.2^1.5 ≈ 857 years. Closest to X (1,100) vs W (110): 857 is closer to 1,100.",
+   "next": [
+    {
+     "hear": "z",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 28.5,
+   "heard": "Energy is the category, it's a multiple choice question. DOE scientist, working on the dark energy survey at Fermilab, serendipitously discovered a potential dwarf planet orbiting the sun at 90 two AU. Which of the following is closest in Earth years to the orbital period of this object? W, 110. X, 1,100, y, 11,000.",
+   "a": "X",
+   "p": 0.68,
+   "work": "90 AU ~ a=90, but object at 90.2 AU... orbital period P=a^1.5 = 90^1.5 ≈ 854 yr if a=90. But discovery 'at 90.2 AU' is current distance. The object is likely 2015 TG387 or similar extreme TNO with semi-major axis much larger. DES-discovered dwarf planet candidate ~90 AU: period = a^1.5. If a~90, P~854; closest to 1,100. But if highly eccentric with a~500, P~11,000. The DES object 'FarFarOut'/DeeDee (2014 UZ224) at ~92 AU, a~109 AU, P~1140 yr → 1,100.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 5.36,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities",
+   "a": "entropy",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "is a state function",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "has units of joules per kelvin",
+     "a": "entropy",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "is always increasing",
+     "a": "entropy",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "is not a state function",
+     "a": "heat",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.36,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a",
+   "a": "entropy",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "state function",
+     "a": "entropy",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "path dependent",
+     "a": "heat / work",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "not a state",
+     "a": "heat",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.71,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function?",
+   "a": "work (or heat)",
+   "p": 0.4,
+   "work": "path functions depend on route: heat and work. State functions: internal energy, enthalpy, entropy, Gibbs. Need which choice is heat or work.",
+   "next": [
+    {
+     "hear": "work",
+     "a": "W",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "heat",
+     "a": "the choice reading heat",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "entropy",
+     "a": "not entropy—look for work/heat",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.66,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path",
+   "a": "heat (or work)",
+   "p": 0.55,
+   "work": "Path functions: heat (q) and work (w). State functions: internal energy, enthalpy, entropy, Gibbs. Answer is whichever choice is q or w.",
+   "next": [
+    {
+     "hear": "entropy",
+     "a": "entropy is NOT path - skip",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "heat",
+     "a": "heat",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "enthalpy",
+     "a": "enthalpy is a state function - wrong choice",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "work",
+     "a": "work",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.42,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy.",
+   "a": "Y",
+   "p": 0.55,
+   "work": "path functions: heat and work. Not energy (state), not entropy, not enthalpy. Answer is work or heat.",
+   "next": [
+    {
+     "hear": "x heat",
+     "a": "X",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "x work",
+     "a": "X",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "y heat",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "y work",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "z work",
+     "a": "Z",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.06,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Path functions: heat and work. Energy, enthalpy, entropy are state functions. Expect Y or Z to be heat/work.",
+   "next": [
+    {
+     "hear": "heat",
+     "a": "heat",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "work",
+     "a": "work",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "entropy",
+     "a": "Z",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.13,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy Y,",
+   "a": "Z",
+   "p": 0.72,
+   "work": "Path functions: heat and work. Energy, enthalpy, entropy are state functions. Answer must be work (or heat). Letters W=energy X=enthalpy Y=?, likely Y=entropy Z=work.",
+   "next": [
+    {
+     "hear": "entropy Z work",
+     "a": "Z",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "work Z",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "heat",
+     "a": "that letter (heat)",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.12,
+   "heard": "Physics. The category is a multiple choice question. Which of the following thermodynamic quantities is a path function? W, energy X, enthalpy Y, entropy.",
+   "a": "Z",
+   "p": 0.6,
+   "work": "Path functions: heat and work. Of energy, enthalpy, entropy, all are state functions. The answer Z (likely work or heat) not yet read.",
+   "next": [
+    {
+     "hear": "z heat",
+     "a": "Z",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "z work",
+     "a": "Z",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "z internal energy",
+     "a": "Z",
+     "p": 0.3,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "5": [
+  {
+   "t": 4.32,
+   "heard": "Biology of the category, short answer question. Identify all of the following three",
+   "a": "identify all",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "are prokaryotes",
+     "a": "the bacteria/archaea ones",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "have membrane-bound",
+     "a": "eukaryotes listed",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes",
+   "a": "identify all",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "are prokaryotic",
+     "a": "the bacteria/archaea ones",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.22,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain",
+   "a": "unknown",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "vertebrates",
+     "a": "1, 2, 3",
+     "p": 0.25,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.22,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce",
+   "a": "mammals, birds, reptiles",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "produce milk",
+     "a": "Mammalia",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "endothermic",
+     "a": "Mammalia and Aves",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "amniotic egg",
+     "a": "reptiles, birds, mammals",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "lay eggs",
+     "a": "reptiles, birds",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.25,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic and",
+   "a": "Reptilia, Aves, Mammalia",
+   "p": 0.7,
+   "work": "amniotic egg: reptiles, birds, mammals",
+   "next": [
+    {
+     "hear": "following three",
+     "a": "Reptilia, Aves, Mammalia",
+     "p": 0.72,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.84,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs: One,",
+   "a": "reptiles, birds, mammals",
+   "p": 0.6,
+   "work": "Amniotes: reptiles, birds, mammals (Reptilia, Aves, Mammalia)",
+   "next": [
+    {
+     "hear": "amphibia",
+     "a": "no (amphibians lack amniotic eggs)",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "mammalia",
+     "a": "yes",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.63,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia",
+   "a": "reptilia, aves, mammalia (all three)",
+   "p": 0.88,
+   "work": "amniotes: reptilia, aves, mammalia",
+   "next": [
+    {
+     "hear": "aves",
+     "a": "all three (1, 2, 3)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "amphibia",
+     "a": "reptilia and the non-amphibian ones",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.13,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two, avies",
+   "a": "reptilia, avies, mammalia (1, 2, 3 — all amniotes)",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "mammalia",
+     "a": "1, 2, 3",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "amphibia",
+     "a": "exclude amphibia",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.15,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two, avies three, mammalia.",
+   "a": "1, 2, 3",
+   "p": 0.96,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 14.62,
+   "heard": "Biology of the category, short answer question. Identify all of the following three classes that contain organisms that produce amniotic eggs. One, reptilia two, aves three, mammalia.",
+   "a": "1, 2, 3",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 4.41,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest",
+   "a": "cannot determine yet",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "to the mass of",
+     "a": "cannot determine yet",
+     "p": 0.1,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.31,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "distance from the sun",
+     "a": "X (1 AU, Earth)",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "surface temperature",
+     "a": "appropriate value",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "age of the universe",
+     "a": "13.8 billion years",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "diameter of the moon",
+     "a": "3,474 km",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density",
+   "a": "",
+   "p": 0.0,
+   "work": "density question—need the body. Likely Earth, Sun, or a planet.",
+   "next": [
+    {
+     "hear": "of the sun",
+     "a": "X (~1.4 g/cm3 choice)",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "of the earth",
+     "a": "the ~5.5 g/cm3 choice",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "of jupiter",
+     "a": "the ~1.3 g/cm3 choice",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.3,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams",
+   "a": "5.5 g/cm3 (Earth)",
+   "p": 0.3,
+   "work": "Average density in g/cm3 of Earth ~5.5. Of Earth's crust ~2.7-3. Of the Sun ~1.4. Depends on object.",
+   "next": [
+    {
+     "hear": "earth",
+     "a": "5.5",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "sun",
+     "a": "1.4",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "moon",
+     "a": "3.3",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "crust",
+     "a": "2.7",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "water",
+     "a": "1.0",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.32,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic",
+   "a": "5.5",
+   "p": 0.35,
+   "work": "average density of Earth ~5.5 g/cm3; if a planet question, depends. 'average density' likely Earth",
+   "next": [
+    {
+     "hear": "earth",
+     "a": "5.5",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "centimeter of earth",
+     "a": "5.5",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "of the moon",
+     "a": "3.3",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.31,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter",
+   "a": "5.5",
+   "p": 0.3,
+   "work": "Average density of Earth ~5.5 g/cm3. Likely asking about a planet/body.",
+   "next": [
+    {
+     "hear": "earth",
+     "a": "5.5",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "moon",
+     "a": "3.3",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "sun",
+     "a": "1.4",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "mars",
+     "a": "3.9",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.99,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core.",
+   "a": "about 11 (closest choice near 10-13)",
+   "p": 0.55,
+   "work": "Earth's core density ~10-13 g/cm3 (inner ~13, outer ~10-12). Average core ~11.",
+   "next": [
+    {
+     "hear": "thirteen",
+     "a": "13",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "eleven",
+     "a": "11",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "ten",
+     "a": "10",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.99,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, five point",
+   "a": "a choice near 11",
+   "p": 0.4,
+   "work": "Earth's core avg density ~10-13 g/cm3; outer+inner core ~10-13. 'Five point' is too low for core — but closest answer among choices. Core density well above 5.",
+   "next": [
+    {
+     "hear": "z thirteen",
+     "a": "Z",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "y eleven",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "z eleven",
+     "a": "Z",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.91,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5.",
+   "a": "Z",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "11",
+     "a": "Z",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "13",
+     "a": "Z",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "10",
+     "a": "Z",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "3.3",
+     "a": "W",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.93,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, seven",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Earth's core (inner+outer) averages ~10-13 g/cm3. Whole Earth avg 5.5. Core alone much denser. Options W=5.5, X=7, likely Y or Z higher. Core density closest to ~11-13.",
+   "next": [
+    {
+     "hear": "eleven",
+     "a": "Z",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "thirteen",
+     "a": "Z",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "Y, nine",
+     "a": "Z",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.7,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1.",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Earth's core (iron-nickel) average density ~10-13 g/cm3. Inner ~13, outer ~10-12. 7.1 is too low; likely a higher choice comes. Of W=5.5 X=7.1, neither fits; expect Y or Z higher.",
+   "next": [
+    {
+     "hear": "10.7",
+     "a": "Z",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "12.8",
+     "a": "Z",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "13",
+     "a": "Z",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.8,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, eight point",
+   "a": "Y",
+   "p": 0.82,
+   "work": "",
+   "next": [
+    {
+     "hear": "eight point",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "z",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.6,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9,",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Earth's core avg density ~10-13 g/cm3; inner core ~13, outer ~10-12. Of choices given (5.5, 7.1, 8.9), none fit well; Z not yet read, likely higher value ~10.9 or 12.8",
+   "next": [
+    {
+     "hear": "z 10.9",
+     "a": "Z",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "z 12.8",
+     "a": "Z",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "z 10",
+     "a": "Z",
+     "p": 0.72,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.53,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9, Z, twelve",
+   "a": "Z",
+   "p": 0.88,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 19.7,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9, Z, twelve point eight",
+   "a": "Z",
+   "p": 0.82,
+   "work": "Earth's core (iron-nickel) average density ~10-13 g/cc; inner core ~13, outer ~10-12. Average of core closest to 12.8",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 20.7,
+   "heard": "This category, Earth and Space, multiple choice. Which of the following is closest to the average density in grams per cubic centimeter of Earth's core? W, 5.5. X, 7.1, y, 8.9, Z, 12.8",
+   "a": "Z",
+   "p": 0.93,
+   "work": "Earth's core (iron-nickel, mostly) averages ~11-13 g/cm³; inner core ~13, outer ~10-12, overall ~12. Closest is 12.8.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 2.31,
+   "heard": "Physics is the category. This is a short",
+   "a": "answer question",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "ball is dropped",
+     "a": "use kinematics",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down",
+   "a": "transformer",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "transformer",
+     "a": "transformer",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "number of turns",
+     "a": "transformer",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "secondary voltage",
+     "a": "step-down transformer",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.31,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer.",
+   "a": "step-down transformer",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "ratio of turns",
+     "a": "the voltage decreases",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "primary has",
+     "a": "calculate ratio",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "output voltage",
+     "a": "V_s = V_p (N_s/N_p)",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.41,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert two",
+   "a": "turns ratio",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "ratio of turns",
+     "a": "turns ratio = V_in/V_out",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "primary has",
+     "a": "turns ratio",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "how many turns",
+     "a": "turns ratio",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.31,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert",
+   "a": "120 V to a lower voltage",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "turns ratio",
+     "a": "voltage ratio equals turns ratio",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "the primary",
+     "a": "step-down reduces voltage",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.3,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s",
+   "a": "depends on turns ratio",
+   "p": 0.2,
+   "work": "Step down transformer 240 V rms input",
+   "next": [
+    {
+     "hear": "turns ratio",
+     "a": "V_out = 240/ratio",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "secondary",
+     "a": "lower voltage output",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.71,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to",
+   "a": "120 volts",
+   "p": 0.6,
+   "work": "step down to lower voltage, common answer 120 V",
+   "next": [
+    {
+     "hear": "12 volts",
+     "a": "12 volts",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "120 volts",
+     "a": "120 volts",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.7,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts",
+   "a": "12 (turns ratio Np:Ns = 12:1)",
+   "p": 0.55,
+   "work": "Step-down 240 to 20 Vrms, turns ratio Np/Ns = 12, likely asks turns ratio",
+   "next": [
+    {
+     "hear": "turns ratio",
+     "a": "12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "secondary",
+     "a": "depends on primary turns",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "current",
+     "a": "ratio 1/12",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.61,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS.",
+   "a": "12 (to 1)",
+   "p": 0.55,
+   "work": "turns ratio = 240/20 = 12:1",
+   "next": [
+    {
+     "hear": "turns ratio",
+     "a": "12 to 1",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "ratio of turns",
+     "a": "12 to 1",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "secondary if the primary",
+     "a": "proportional, scale by 1/12",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "current",
+     "a": "step up by 12",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.61,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary",
+   "a": "12 to 1 (turns ratio)",
+   "p": 0.45,
+   "work": "turns ratio 240:20 = 12:1",
+   "next": [
+    {
+     "hear": "has 1200",
+     "a": "100 turns",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "number of turns",
+     "a": "12 to 1",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "current",
+     "a": "12 A",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.61,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has",
+   "a": "turns ratio 12:1 (secondary = primary/12)",
+   "p": 0.45,
+   "work": "Step down 240 RMS to 20 RMS, ratio Np/Ns = 240/20 = 12. Need primary winding turns given to find secondary.",
+   "next": [
+    {
+     "hear": "1200 turns",
+     "a": "100 turns",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "2400 turns",
+     "a": "200 turns",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "600 turns",
+     "a": "50 turns",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "120 turns",
+     "a": "10 turns",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.5,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has six hundred",
+   "a": "50 turns",
+   "p": 0.72,
+   "work": "Step-down 240 to 20 RMS, turns ratio 240/20=12. Primary 600 turns -> secondary = 600/12 = 50 turns.",
+   "next": [
+    {
+     "hear": "turns how many",
+     "a": "50 turns",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "secondary",
+     "a": "50 turns",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "current",
+     "a": "ratio 12 to 1",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.82,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns,",
+   "a": "50 turns",
+   "p": 0.8,
+   "work": "Step-down 240 to 20 RMS, ratio 12:1. Primary 600 turns, so secondary = 50 turns.",
+   "next": [
+    {
+     "hear": "how many turns",
+     "a": "50 turns",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "secondary",
+     "a": "50 turns",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "current in the primary",
+     "a": "depends on load",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.82,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required",
+   "a": "50",
+   "p": 0.92,
+   "work": "Ns/Np = Vs/Vp, Ns = 600 * 20/240 = 50",
+   "next": [
+    {
+     "hear": "secondary",
+     "a": "50",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.81,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required on the secondary",
+   "a": "50 turns",
+   "p": 0.95,
+   "work": "Ns = Np * Vs/Vp = 600 * 20/240 = 50",
+   "next": [
+    {
+     "hear": "secondary",
+     "a": "50 turns",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.62,
+   "heard": "Physics is the category, and this is a short answer question. An engineer designs a step down transformer to convert 240 volts r m s down to 20 volts RMS. If the primary winding has 600 turns, how many turns are required on the secondary winding?",
+   "a": "50 turns",
+   "p": 0.97,
+   "work": "Ns/Np = Vs/Vp = 20/240 = 1/12, so 600/12 = 50",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 5.71,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on",
+   "a": "CRISPR",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "a guide rna",
+     "a": "CRISPR-Cas9",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "zinc finger",
+     "a": "zinc finger nucleases",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "a palindromic",
+     "a": "CRISPR",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "base pairing",
+     "a": "CRISPR",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.71,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide",
+   "a": "CRISPR",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "guide RNA",
+     "a": "CRISPR",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "guide RNAs",
+     "a": "CRISPR",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.51,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs",
+   "a": "CRISPR-Cas9",
+   "p": 0.92,
+   "work": "synthetic guide RNAs = CRISPR/Cas9",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 8.51,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas",
+   "a": "CRISPR-Cas9",
+   "p": 0.92,
+   "work": "Synthetic guide RNAs directing Cas = CRISPR / CRISPR-Cas9.",
+   "next": [
+    {
+     "hear": "nine",
+     "a": "CRISPR-Cas9",
+     "p": 0.93,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.5,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.96,
+   "work": "guide RNA + Cas nucleases = CRISPR",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 10.71,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases to target sites for",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.95,
+   "work": "Synthetic guide RNA + Cas nuclease = CRISPR.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 12.1,
+   "heard": "Biology the category, a short answer question. What gene editing method relies on synthetic guide RNAs to direct Cas nucleases to target sites for gene editing.",
+   "a": "CRISPR (CRISPR-Cas9)",
+   "p": 0.96,
+   "work": "Synthetic guide RNA directing Cas nuclease = CRISPR (CRISPR-Cas9).",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "9": [
+  {
+   "t": 4.81,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor",
+   "a": "largest prime factor",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "of 2020",
+     "a": "101",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "of 2021",
+     "a": "47",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "of 2022",
+     "a": "337",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "of 1001",
+     "a": "13",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "of 2024",
+     "a": "23",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of",
+   "a": "largest prime factor",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "of 2 to the",
+     "a": "compute",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.61,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of one hundred and",
+   "a": "unknown",
+   "p": 0.1,
+   "work": "need full number",
+   "next": [
+    {
+     "hear": "ninety one",
+     "a": "191 is prime, answer 191",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "twenty one",
+     "a": "largest prime factor",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.81,
+   "heard": "Math is your category, it's a short answer question. What is the largest prime factor of 165?",
+   "a": "11",
+   "p": 0.97,
+   "work": "165 = 3 × 5 × 11",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 5.71,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge are simulating",
+   "a": "cannot determine yet",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "the behavior of",
+     "a": "cannot determine yet",
+     "p": 0.1,
+     "ok": false
+    },
+    {
+     "hear": "nuclear reactors",
+     "a": "Z",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.7,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown",
+   "a": "cannot determine yet",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "of plastics",
+     "a": "Z",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "of lignin",
+     "a": "appropriate",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.7,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of ligno",
+   "a": "lignocellulose (cellulose/biomass for biofuels)",
+   "p": 0.6,
+   "work": "Oak Ridge simulating breakdown of lignocellulose—biomass/biofuel",
+   "next": [
+    {
+     "hear": "biofuel",
+     "a": "the biofuel/ethanol choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "enzyme",
+     "a": "the enzyme choice",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.71,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic bio",
+   "a": "cellulosic ethanol / biofuel",
+   "p": 0.25,
+   "work": "Lignocellulosic biomass breakdown - likely biofuel/cellulosic ethanol. MC answer probably cellulose or the enzyme/process. Need choices.",
+   "next": [
+    {
+     "hear": "ethanol",
+     "a": "ethanol",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "cellulase",
+     "a": "cellulase",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.71,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass",
+   "a": "Z",
+   "p": 0.3,
+   "work": "lignocellulosic biomass breakdown = biofuel/bioethanol production",
+   "next": [
+    {
+     "hear": "biofuel",
+     "a": "biofuel",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "ethanol",
+     "a": "ethanol",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.11,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran",
+   "a": "cellulose/biofuel production",
+   "p": 0.25,
+   "work": "Lignocellulosic biomass + THF solvent — this is about pretreatment/co-solvent for biofuel. MC answer unknown yet.",
+   "next": [
+    {
+     "hear": "ethanol",
+     "a": "ethanol",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "which solvent",
+     "a": "tetrahydrofuran",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.11,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF.",
+   "a": "lignin",
+   "p": 0.4,
+   "work": "THF + lignocellulosic biomass breakdown simulation — likely asking which component THF helps dissolve/extract (lignin) or co-solvent. MC not yet read.",
+   "next": [
+    {
+     "hear": "dissolve lignin",
+     "a": "lignin",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "co-solvent",
+     "a": "cellulose/lignin separation",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.12,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does",
+   "a": "it acts as a co-solvent (to dissolve/extract lignin)",
+   "p": 0.55,
+   "work": "THF as co-solvent helps dissolve/fractionate lignin from lignocellulosic biomass — a co-solvent for lignin extraction.",
+   "next": [
+    {
+     "hear": "serve as a solvent",
+     "a": "co-solvent for lignin",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "does it serve",
+     "a": "co-solvent to dissolve lignin",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.12,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF.",
+   "a": "cellulose",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "which solvent",
+     "a": "THF",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "which polymer",
+     "a": "cellulose",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "most abundant",
+     "a": "cellulose",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "renewable",
+     "a": "cellulose",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.1,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction?",
+   "a": "it acts as a co-solvent (to dissolve/separate lignin)",
+   "p": 0.5,
+   "work": "THF as co-solvent in lignocellulose breakdown helps dissolve/extract lignin; acts as solvent that improves conversion. Likely 'co-solvent'.",
+   "next": [
+    {
+     "hear": "W, solvent",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "dissolve lignin",
+     "a": "co-solvent dissolving lignin",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.61,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W,",
+   "a": "solvent (to dissolve/extract lignin)",
+   "p": 0.55,
+   "work": "THF as co-solvent in lignocellulosic biomass breakdown acts as a solvent to dissolve/extract lignin.",
+   "next": [
+    {
+     "hear": "solvent",
+     "a": "solvent",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "catalyst",
+     "a": "X (catalyst)",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.12,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent",
+   "a": "X",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "solvent",
+     "a": "X",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "reactant",
+     "a": "X",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.41,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant",
+   "a": "X",
+   "p": 0.85,
+   "work": "THF is a co-solvent used to dissolve/separate lignin in biomass pretreatment",
+   "next": [
+    {
+     "hear": "solvent",
+     "a": "X",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.14,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant Z,",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 21.1,
+   "heard": "Energy, it is a multiple choice question. Scientists at Oak Ridge National Lab are simulating the breakdown of lignocellulosic biomass in the presence of tetrahydrofuran or THF. What purpose does the THF serve in this reaction? W, catalyst. X, solvent Y, reactant Z, chaotropic agent",
+   "a": "X",
+   "p": 0.85,
+   "work": "THF is a co-solvent in biomass pretreatment/breakdown of lignocellulose",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 5.31,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "rate of reaction",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "solubility",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "band gap",
+     "a": "band gap",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.52,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "circularly polarized",
+     "a": "circular dichroism",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "rotate plane",
+     "a": "optical rotation",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules.",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "rotate plane of polarized light",
+     "a": "optical activity",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "which property",
+     "a": "optical activity",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she",
+   "a": "X",
+   "p": 0.35,
+   "work": "chiral molecules rotate plane-polarized light; optical rotation / polarimetry",
+   "next": [
+    {
+     "hear": "plane polarized light",
+     "a": "optical rotation (polarimetry)",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "rotates",
+     "a": "optical activity",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.31,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performed",
+   "a": "X",
+   "p": 0.35,
+   "work": "Chiral molecules, optical activity, polarimeter",
+   "next": [
+    {
+     "hear": "polarized light",
+     "a": "optical rotation",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "rotate",
+     "a": "optical rotation / polarimetry",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination",
+   "a": "X",
+   "p": 0.35,
+   "work": "chiral, optical activity; chlorination then... measuring optical rotation; answer likely the choice about optical rotation/polarized light",
+   "next": [
+    {
+     "hear": "polarimeter",
+     "a": "optical rotation of plane-polarized light",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "racemic",
+     "a": "racemic mixture (no optical activity)",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.7,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination, bromination,",
+   "a": "X",
+   "p": 0.3,
+   "work": "Chiral molecules optical properties, reactions producing stereocenters; question likely asks number of stereoisomers or optical activity",
+   "next": [
+    {
+     "hear": "stereoisomers",
+     "a": "number of stereoisomers",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "optically active",
+     "a": "optically active product",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane",
+   "a": "Y",
+   "p": 0.35,
+   "work": "CHBrClI is the chiral product; optical activity asks for the carbon that's a stereocenter",
+   "next": [
+    {
+     "hear": "plane polarized",
+     "a": "it rotates plane-polarized light",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "chiral",
+     "a": "CHFClBrI type — the asymmetric carbon",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.03,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she's",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "fluorination",
+     "a": "W",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "which of",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.53,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she's disappointed to find out that the resulting",
+   "a": "the product is a racemic mixture (no net optical activity)",
+   "p": 0.55,
+   "work": "Chlorination, bromination, iodination of methane gives CHClBrI - a carbon with four different groups (H, Cl, Br, I) would be chiral. Disappointed because... she expected optical activity but the molecule is actually chiral? Disappointment = it's NOT optically active because synthesis gives racemic mixture.",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "it is a racemic mixture",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "optically inactive",
+     "a": "racemic mixture",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "not chiral",
+     "a": "W",
+     "p": 0.3,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.52,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she's disappointed to find out that the resulting product demonstrates no",
+   "a": "optical activity (racemic mixture)",
+   "p": 0.62,
+   "work": "CHBrClI - a carbon with H, Br, Cl, I: four different groups = chiral, so it SHOULD be optically active. But as a racemic mixture it shows no optical activity. Product demonstrates no optical activity because racemic.",
+   "next": [
+    {
+     "hear": "optical activity",
+     "a": "it forms a racemic mixture",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "optical rotation",
+     "a": "racemic mixture",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "chirality",
+     "a": "it is a racemic mixture",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.53,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she's disappointed to find out that the resulting product demonstrates no optical rotation",
+   "a": "racemic mixture",
+   "p": 0.72,
+   "work": "Chlorination, bromination, iodination of methane gives CHClBrI — a carbon with H, Cl, Br, I: four different groups = chiral. But no optical rotation observed because product is a racemic mixture (equal R and S enantiomers from achiral synthesis).",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "racemic mixture (equal enantiomers)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "why",
+     "a": "it is a racemic mixture",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "which of the following",
+     "a": "racemic mixture",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.01,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light.",
+   "a": "it is produced as a racemic mixture",
+   "p": 0.6,
+   "work": "CHBrClI - carbon with four different groups (H, Cl, Br, I) IS chiral, so should show rotation; but product is racemic mixture, so no net rotation",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "W",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "why",
+     "a": "the product is a racemic mixture",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "which of the following",
+     "a": "the product is a racemic mixture of enantiomers",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 22.0,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the",
+   "a": "X",
+   "p": 0.45,
+   "work": "CHBrClI on a carbon with 4 different groups would be chiral, but wait: methane chlorinated+brominated+iodinated gives CHClBrI, which IS chiral — but no optical rotation means it's racemic (equal R and S formed). Question asks why no rotation: racemic mixture.",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "it is a racemic mixture",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "equal amounts",
+     "a": "racemic mixture",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "both enantiomers",
+     "a": "racemic mixture",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "not chiral",
+     "a": "Y",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.93,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best",
+   "a": "Z",
+   "p": 0.4,
+   "work": "CHFClBrI would be chiral with 4 different groups, but chlorination+bromination+iodination of methane giving one product with no optical rotation means the central carbon lacks 4 different substituents or product is achiral; likely answer about why no chirality",
+   "next": [
+    {
+     "hear": "lacks a stereocenter",
+     "a": "the carbon has only three different substituents",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "has a plane",
+     "a": "the molecule has a plane of symmetry",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 23.93,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this?",
+   "a": "The product is a racemic mixture (equal R and S enantiomers)",
+   "p": 0.8,
+   "work": "CHFClBrI... wait, chlorination+bromination+iodination of methane gives CHClBrI (one H left). That carbon has 4 different groups (H, Cl, Br, I) = chiral center, SHOULD be optically active. But no rotation observed -> product is a racemic mixture (equal R and S enantiomers), so rotations cancel.",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "W",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "equal amounts",
+     "a": "that choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 25.01,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she",
+   "a": "The product is a racemic mixture (equal amounts of both enantiomers cancel rotation)",
+   "p": 0.72,
+   "work": "CHBrClI: carbon bonded to H, Br, Cl, I — four different groups, so it IS chiral and should show optical rotation. No rotation observed → product is a racemic mixture (equal R and S enantiomers), which has net zero rotation.",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "W (racemic mixture)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "equal",
+     "a": "racemic mixture of enantiomers",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "both enantiomers",
+     "a": "racemic mixture",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "meso",
+     "a": "the molecule is not actually chiral",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.02,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a race",
+   "a": "W",
+   "p": 0.85,
+   "work": "CHBrClI — a carbon with four different groups (H, Br, Cl, I) IS chiral, so it should rotate light. No rotation means she made a racemic mixture (equal enantiomers). W = 'she prepared a racemic mixture'.",
+   "next": [
+    {
+     "hear": "racemic mixture",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "equal amounts",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 27.11,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture",
+   "a": "W",
+   "p": 0.85,
+   "work": "CHBrClI - a carbon with four different groups (H, Br, Cl, I) IS a chiral center, so it should be chiral. But any single synthesis from methane produces equal amounts of both enantiomers = racemic mixture, which shows no net optical rotation. W is correct.",
+   "next": [
+    {
+     "hear": "x the molecule",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "x it is achiral",
+     "a": "W",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 28.81,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture X, only certain",
+   "a": "W",
+   "p": 0.82,
+   "work": "CHFClBr-type: CHClBrI (iodo, bromo, chloro, hydrogen on carbon) is chiral, 4 different groups. No optical rotation => racemic mixture from non-stereoselective synthesis.",
+   "next": [
+    {
+     "hear": "enantiomers form",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "only certain wavelengths",
+     "a": "W",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "the molecule is achiral",
+     "a": "W",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 30.03,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrated",
+   "a": "W",
+   "p": 0.86,
+   "work": "CHBrClI has four different groups on one carbon → chiral, single enantiomer would show rotation. Successive halogenation of methane gives a statistical mix of both enantiomers equally → racemic mixture, no net rotation.",
+   "next": [
+    {
+     "hear": "optical activity but",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "equal amounts",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 31.02,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation.",
+   "a": "W",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "Y",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "the product is achiral",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "molecule is not chiral",
+     "a": "W",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 32.2,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric",
+   "a": "W",
+   "p": 0.9,
+   "work": "CHBrClI is chiral (four different groups: H, Cl, Br, I). Non-stereoselective radical halogenation produces equal R and S enantiomers = racemic mixture, no net optical rotation.",
+   "next": [
+    {
+     "hear": "Geometric isomers",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "Z",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 33.21,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "Z",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "racemic mixtures do not",
+     "a": "W",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "no chiral centers",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 34.21,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation,",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "Z",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "and Z",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 35.2,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "racemic",
+     "a": "W",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "she prepared a racemic",
+     "a": "W",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 36.4,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, only",
+   "a": "W",
+   "p": 0.9,
+   "work": "CHBrClI is a chiral molecule (four different substituents on carbon). A non-selective synthesis produces equal amounts of both enantiomers = racemic mixture, which shows no net optical rotation.",
+   "next": [
+    {
+     "hear": "z only achiral",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "racemic",
+     "a": "W",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 37.41,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers Z, only larger, more complex",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "molecules demonstrate",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 38.41,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, Only larger, more complex chiral molecules",
+   "a": "W",
+   "p": 0.9,
+   "work": "CHFClBr... wait: chlorination, bromination, iodination of methane gives CHClBrI, which has four different groups (H, Cl, Br, I) = chiral. No optical rotation because the synthesis is unselective, producing both enantiomers equally = racemic mixture.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 39.42,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, Only larger, more complex chiral molecules demonstrate optical",
+   "a": "W",
+   "p": 0.95,
+   "work": "CHBrClI is a chiral molecule (four different groups on carbon), but synthesized without a chiral influence it forms a 50/50 racemic mixture, which shows no net optical rotation.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 41.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. A student is interested in the optical properties of chiral molecules. So she successively performs a chlorination bromination, and an iodination of methane. However, she is disappointed to find out that the resulting product demonstrates no optical rotation of polarized light. Which of the following best explains this? W, she prepared a racemic mixture. X, only certain chiral molecules demonstrate optical rotation. Y, Geometric isomers demonstrate optical rotation, not stereo isomers z, Only larger, more complex chiral molecules demonstrate optical rotation.",
+   "a": "W",
+   "p": 0.94,
+   "work": "CHBrClI — a carbon with four different substituents (H, Cl, Br, I) is chiral. A single such product synthesized without a chiral influence forms as a 50:50 racemic mixture, which shows no net optical rotation.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 5.11,
+   "heard": "Biology, the category, choice. In the lac operon",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "when glucose is present",
+     "a": "lac repressor binds",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "lactose binds",
+     "a": "the repressor is released",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "allolactose",
+     "a": "it acts as an inducer",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.91,
+   "heard": "Biology, the category, multiple choice. In the lac operon atolactose can be",
+   "a": "an inducer",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "bound by",
+     "a": "an inducer",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "converted to",
+     "a": "allolactose/galactose",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "classified as",
+     "a": "an inducer",
+     "p": 0.65,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.91,
+   "heard": "Biology, the category, multiple choice. In the lac operon atolactose can be classified as",
+   "a": "an inducer",
+   "p": 0.85,
+   "work": "Allolactose in lac operon is an inducer",
+   "next": [
+    {
+     "hear": "inducer",
+     "a": "W",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.92,
+   "heard": "Biology, the category, multiple choice. In the lac operon allolactose can be classified as what? W",
+   "a": "an inducer",
+   "p": 0.85,
+   "work": "Allolactose is the inducer of the lac operon - it binds the repressor and inactivates it.",
+   "next": [
+    {
+     "hear": "inducer",
+     "a": "inducer",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.91,
+   "heard": "Biology, the category, multiple choice. In the lac operon can be classified as what? W repressor",
+   "a": "W",
+   "p": 0.35,
+   "work": "lac operon: the gene/element being classified - repressor is negative regulator. W repressor as a choice; lacI product is a repressor",
+   "next": [
+    {
+     "hear": "inducible",
+     "a": "inducible",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "negative",
+     "a": "negative",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.71,
+   "heard": "Biology, the category, multiple choice. In the lac operon can be classified as what? W repressor X, inducing",
+   "a": "X",
+   "p": 0.4,
+   "work": "The lac operon... the product of lacI gene is a repressor. Lactose/allolactose is an inducer. Question: a given element 'can be classified as what'. Likely answer inducer or repressor.",
+   "next": [
+    {
+     "hear": "allolactose",
+     "a": "inducer",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "laci",
+     "a": "repressor",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "lactose",
+     "a": "inducer",
+     "p": 0.65,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.5,
+   "heard": "Biology, the category, multiple choice. In the lac operon can be classified as what? W repressor X, inducer.",
+   "a": "X",
+   "p": 0.8,
+   "work": "In lac operon, lactose (allolactose) acts as an inducer. Question: 'lactose in the lac operon can be classified as what?' W repressor X inducer. Answer inducer.",
+   "next": [
+    {
+     "hear": "inducer",
+     "a": "X",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "lactose",
+     "a": "X (inducer)",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 5.31,
+   "heard": "Math, your category, short answer question. Point P is one of the",
+   "a": "point P",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "vertices of",
+     "a": "a vertex",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "unit circle",
+     "a": "coordinates on unit circle",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.1,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices",
+   "a": "point P vertex",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "of a cube",
+     "a": "cube geometry",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.1,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a forty",
+   "a": "unknown",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "regular polygon",
+     "a": "interior angle",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "sided polygon",
+     "a": "diagonals",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.1,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided",
+   "a": "regular 42-gon",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "regular polygon",
+     "a": "diagonals",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "how many diagonals",
+     "a": "819",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "interior angle",
+     "a": "1800/21 ≈ 171.4 degrees",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.0,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex",
+   "a": "diagonals from P",
+   "p": 0.2,
+   "work": "regular 42-gon diagonals/angles unknown yet",
+   "next": [
+    {
+     "hear": "how many diagonals",
+     "a": "39",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "interior angle",
+     "a": "(40·180)/42 ≈ 171.43 degrees",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.0,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon.",
+   "a": "39 diagonals from P",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "diagonals",
+     "a": "39",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "triangles",
+     "a": "40",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.0,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many",
+   "a": "39",
+   "p": 0.72,
+   "work": "42-gon, diagonals from one vertex = n-3 = 39",
+   "next": [
+    {
+     "hear": "diagonals",
+     "a": "39",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "triangles",
+     "a": "40",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "segments",
+     "a": "41",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.06,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals",
+   "a": "39",
+   "p": 0.9,
+   "work": "Diagonals from one vertex of n-gon = n-3 = 42-3 = 39",
+   "next": [
+    {
+     "hear": "from point",
+     "a": "39",
+     "p": 0.93,
+     "ok": true
+    },
+    {
+     "hear": "total",
+     "a": "819",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "contain",
+     "a": "39",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.0,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals of the polygon",
+   "a": "39",
+   "p": 0.9,
+   "work": "diagonals from one vertex = n-3 = 42-3 = 39",
+   "next": [
+    {
+     "hear": "contain point p",
+     "a": "39",
+     "p": 0.93,
+     "ok": true
+    },
+    {
+     "hear": "pass through p",
+     "a": "39",
+     "p": 0.93,
+     "ok": true
+    },
+    {
+     "hear": "total",
+     "a": "819",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "in all",
+     "a": "819",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.02,
+   "heard": "Math, your category, short answer question. Point P is one of the vertices of a 42 sided convex polygon. How many diagonals of the polygon have point",
+   "a": "39",
+   "p": 0.9,
+   "work": "diagonals from one vertex = n-3 = 42-3 = 39",
+   "next": [
+    {
+     "hear": "as an endpoint",
+     "a": "39",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "P as",
+     "a": "39",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "14": [
+  {
+   "t": 5.33,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "structure of",
+     "a": "cannot determine yet",
+     "p": 0.1,
+     "ok": false
+    },
+    {
+     "hear": "rare earth",
+     "a": "rare earth elements",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.22,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "of water",
+     "a": "ice / hydrogen bonding",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "of a catalyst",
+     "a": "appropriate",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.62,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum",
+   "a": "catalyst (catalysis)",
+   "p": 0.45,
+   "work": "Ames lab, platinum atomic-scale geometry—catalysis, nanoparticles",
+   "next": [
+    {
+     "hear": "nanoparticle",
+     "a": "catalysis / surface structure",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "catalyst",
+     "a": "catalysis",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.33,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions.",
+   "a": "single-atom catalyst",
+   "p": 0.2,
+   "work": "Platinum ions atomic scale geometry - likely catalysis, single-atom catalysts, coordination. Short answer unclear.",
+   "next": [
+    {
+     "hear": "catalyst",
+     "a": "single-atom catalyst",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "coordination number",
+     "a": "coordination number",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.32,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated",
+   "a": "single-atom catalyst",
+   "p": 0.35,
+   "work": "platinum single atoms incorporated into a support - catalysis, single-atom catalyst",
+   "next": [
+    {
+     "hear": "ceria",
+     "a": "single-atom catalyst",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "support",
+     "a": "single-atom catalyst",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.23,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large",
+   "a": "single-atom catalysts",
+   "p": 0.45,
+   "work": "Platinum single atoms/ions in catalysts — single-atom catalysis.",
+   "next": [
+    {
+     "hear": "zeolite",
+     "a": "zeolites",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "support",
+     "a": "single-atom catalyst",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "coordination",
+     "a": "coordination number",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.21,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.5,
+   "work": "Platinum ions in large porous materials — metal-organic frameworks (MOFs) or zeolites. 'large porous' most likely MOFs.",
+   "next": [
+    {
+     "hear": "metal organic",
+     "a": "metal-organic frameworks",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "zeolites",
+     "a": "zeolites",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "frameworks",
+     "a": "metal-organic frameworks",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.21,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.45,
+   "work": "Single-atom platinum catalysts in metal-organic frameworks (MOFs) — porous complexes.",
+   "next": [
+    {
+     "hear": "name this class",
+     "a": "metal-organic frameworks",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "organic frameworks",
+     "a": "metal-organic frameworks",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "zeolites",
+     "a": "zeolites",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.22,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "organic frameworks",
+     "a": "metal-organic frameworks",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "organic framework",
+     "a": "metal-organic frameworks",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.23,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and",
+   "a": "organic linkers (metal-organic frameworks, MOFs)",
+   "p": 0.7,
+   "work": "Metal-organic frameworks: MOFs consist of metal cations and organic linkers/ligands.",
+   "next": [
+    {
+     "hear": "organic",
+     "a": "organic linkers (MOFs)",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "ligands",
+     "a": "organic ligands/linkers (MOFs)",
+     "p": 0.78,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.23,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.6,
+   "work": "Platinum single atoms in metal-organic frameworks (MOFs) / porous coordination complexes with metal cations and organic linkers.",
+   "next": [
+    {
+     "hear": "organic linkers",
+     "a": "metal-organic frameworks",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "metal organic",
+     "a": "metal-organic frameworks",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.82,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for",
+   "a": "metal-organic framework",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "class of",
+     "a": "metal-organic framework",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "these complexes",
+     "a": "metal-organic framework",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "these materials",
+     "a": "metal-organic framework",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.82,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for this group of complexes",
+   "a": "metal-organic frameworks (MOFs)",
+   "p": 0.92,
+   "work": "Porous complexes of metal cations and organic ligands = metal-organic frameworks",
+   "next": [
+    {
+     "hear": "what is the name",
+     "a": "metal-organic frameworks",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.53,
+   "heard": "Category is energy. A short answer question. Ames lab researchers have been studying the atomic scale geometry of platinum ions when they're incorporated into large porous complexes consisting of metal cations and organic ligands. What is the name for this group of complexes?",
+   "a": "metal-organic frameworks",
+   "p": 0.93,
+   "work": "Metal cations + organic ligands, porous complexes = MOFs",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 2.3,
+   "heard": "Category is physics. This is a multiple",
+   "a": "choice question",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "ball is thrown",
+     "a": "projectile motion",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.83,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "between the valence",
+     "a": "between valence and conduction band",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "in the band gap",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "middle of the",
+     "a": "middle of the band gap",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.71,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which",
+   "a": "band gap",
+   "p": 0.7,
+   "work": "Fermi energy of intrinsic semiconductors lies in the band gap",
+   "next": [
+    {
+     "hear": "forbidden",
+     "a": "the band gap / forbidden gap",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "gap",
+     "a": "band gap",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "valence and conduction",
+     "a": "between them (band gap)",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.21,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions:",
+   "a": "Y",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "band gap",
+     "a": "in the band gap",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "forbidden",
+     "a": "in the forbidden gap",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "between the valence",
+     "a": "between valence and conduction band",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.2,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Fermi energy of intrinsic semiconductor lies in the band gap",
+   "next": [
+    {
+     "hear": "band gap",
+     "a": "band gap",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "forbidden",
+     "a": "band gap",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.63,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band",
+   "a": "band gap",
+   "p": 0.8,
+   "work": "Fermi energy of intrinsic semiconductor lies in the band gap",
+   "next": [
+    {
+     "hear": "gap",
+     "a": "Y (band gap)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "conduction band",
+     "a": "X or Y",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.59,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap",
+   "a": "X",
+   "p": 0.9,
+   "work": "intrinsic semiconductor Fermi level in band gap",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 13.62,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction",
+   "a": "X",
+   "p": 0.94,
+   "work": "",
+   "next": [
+    {
+     "hear": "band gap",
+     "a": "X",
+     "p": 0.94,
+     "ok": true
+    },
+    {
+     "hear": "conduction",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.32,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction band Z, ground",
+   "a": "X",
+   "p": 0.94,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 16.4,
+   "heard": "Category is physics. This is a multiple choice question. The Fermi energy of semiconductors lies in which of the following regions: W, valence band X, band gap Y, conduction band Z, ground state.",
+   "a": "X",
+   "p": 0.96,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "16": [
+  {
+   "t": 4.35,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end",
+   "a": "Permian",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "of the paleozoic",
+     "a": "Permian-Triassic extinction",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "of the cretaceous",
+     "a": "Cretaceous-Paleogene (K-Pg) extinction",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "mass extinction",
+     "a": "Permian-Triassic (Great Dying)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "of the last ice age",
+     "a": "Holocene",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.35,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that",
+   "a": "terminal moraine",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "farthest advance",
+     "a": "terminal moraine",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "marks the maximum",
+     "a": "terminal moraine",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "forms between two",
+     "a": "medial moraine",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.37,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farther",
+   "a": "terminal moraine",
+   "p": 0.9,
+   "work": "end moraine marking farthest glacial advance = terminal moraine",
+   "next": [
+    {
+     "hear": "farthest extent",
+     "a": "terminal moraine",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.37,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farthest advance of",
+   "a": "terminal moraine",
+   "p": 0.93,
+   "work": "End moraine at farthest advance of a glacier = terminal moraine.",
+   "next": [
+    {
+     "hear": "glacier",
+     "a": "terminal moraine",
+     "p": 0.94,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.37,
+   "heard": "Earth and Space, the category short answer question. What is the name given to the end moraine that denotes the farthest advance of glacial ice?",
+   "a": "terminal moraine",
+   "p": 0.93,
+   "work": "end moraine marking farthest advance = terminal moraine",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "17": [
+  {
+   "t": 4.5,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "largest atomic radius",
+     "a": "the one lowest-left in period/group",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "highest electronegativity",
+     "a": "fluorine among choices",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "largest first ionization",
+     "a": "the rightmost/top element",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "unpaired electrons",
+     "a": "the element with most unpaired e-",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.31,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "largest atomic radius",
+     "a": "largest radius choice",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "atomic radius",
+     "a": "largest atomic radius choice",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.91,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 7.92,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "sodium",
+     "a": "potassium",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "potassium",
+     "a": "argon",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.82,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium?",
+   "a": "lithium",
+   "p": 0.3,
+   "work": "Na atomic radius ~186 pm; closest among typical choices is Li or Mg; Mg ~160, Li ~152, K ~227; often answer is lithium or magnesium",
+   "next": [
+    {
+     "hear": "magnesium",
+     "a": "Y",
+     "p": 0.45,
+     "ok": true
+    },
+    {
+     "hear": "lithium",
+     "a": "lithium",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.82,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium",
+   "a": "X",
+   "p": 0.4,
+   "work": "Na radius ~186 pm; closest among options. Be ~112, Li ~152, Mg ~160, Al ~143. Likely answer is Li or Mg.",
+   "next": [
+    {
+     "hear": "lithium",
+     "a": "lithium",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "magnesium",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.11,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesia",
+   "a": "X",
+   "p": 0.7,
+   "work": "Na radius ~186 pm; closest is Mg (~160) or Li; among choices Mg magnesium",
+   "next": [
+    {
+     "hear": "lithium",
+     "a": "lithium",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "potassium",
+     "a": "magnesium (X)",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.11,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y,",
+   "a": "X",
+   "p": 0.78,
+   "work": "Na atomic radius ~186 pm; Mg ~160, Be ~112, Li ~152, K ~227. Closest is Mg (magnesium)",
+   "next": [
+    {
+     "hear": "lithium",
+     "a": "X",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "potassium",
+     "a": "X",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "calcium",
+     "a": "X",
+     "p": 0.72,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.62,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y, calcium",
+   "a": "X",
+   "p": 0.95,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 15.24,
+   "heard": "Chemistry is the category, multiple choice. Which of the following atoms has an atomic radius closest to the atomic radius of sodium? W, beryllium X, magnesium Y, calcium Z, strontium",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": false
+  }
+ ],
+ "18": [
+  {
+   "t": 4.92,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of",
+   "a": "cannot determine yet",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "vectors",
+     "a": "cannot determine yet",
+     "p": 0.1,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.21,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of four I",
+   "a": "cannot determine yet",
+   "p": 0.15,
+   "work": "4i·? — need second vector",
+   "next": [
+    {
+     "hear": "with four I",
+     "a": "16",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "plus three J",
+     "a": "pending second vector",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus seven",
+   "a": "",
+   "p": 0.0,
+   "work": "dot product of 4i-7j... with another vector—need second vector",
+   "next": [
+    {
+     "hear": "and three i",
+     "a": "compute 4*3 + (-7)*y",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "plus two j",
+     "a": "4i-7j well-defined first vector; need 2nd",
+     "p": 0.1,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.64,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus seven j",
+   "a": "need second vector",
+   "p": 0.05,
+   "work": "Dot product of (4i-7j) and (second vector not yet given). Need second vector.",
+   "next": [
+    {
+     "hear": "and 3i plus 2j",
+     "a": "12-14=-2",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "and 2i plus j",
+     "a": "8-7=1",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "and i plus j",
+     "a": "4-7=-3",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.43,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of four I minus seven j and",
+   "a": "need second vector",
+   "p": 0.05,
+   "work": "dot product of (4,-7) and unknown second vector not yet read",
+   "next": [
+    {
+     "hear": "two i plus three j",
+     "a": "8-21=-13",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "i plus j",
+     "a": "4-7=-3",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.22,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j",
+   "a": "need second vector",
+   "p": 0.1,
+   "work": "Dot product of (4i-7j) and another vector. Need second vector.",
+   "next": [
+    {
+     "hear": "and 2i",
+     "a": "compute 4*2 + (-7)*(coeff)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "3i plus",
+     "a": "12 + (-7)*j-coeff",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.12,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j and five I plus",
+   "a": "20 minus 7 times the j-coefficient",
+   "p": 0.3,
+   "work": "(4i-7j)·(5i+?j) = 4*5 + (-7)*(?) = 20 - 7b. Need j coefficient.",
+   "next": [
+    {
+     "hear": "plus 3",
+     "a": "20-21=-1",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "plus 2",
+     "a": "20-14=6",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "minus 3",
+     "a": "20+21=41",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "plus four",
+     "a": "20-28=-8",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.32,
+   "heard": "Math is your category. This is a short answer question. What is the dot product of 4i minus 7j and five I plus two j.",
+   "a": "6",
+   "p": 0.97,
+   "work": "(4)(5) + (-7)(2) = 20 - 14 = 6",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "19": [
+  {
+   "t": 5.23,
+   "heard": "Earth and space are your category. It's a short answer question. On the planet Jupiter, what term describes",
+   "a": "Great Red Spot",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "giant storm",
+     "a": "Great Red Spot",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "bands of clouds",
+     "a": "belts and zones",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "alternating light and dark",
+     "a": "belts and zones",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "lighter colored",
+     "a": "zones",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "darker colored",
+     "a": "belts",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler,",
+   "a": "zones",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "descending",
+     "a": "belts",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "darker bands",
+     "a": "belts",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "lighter bands",
+     "a": "zones",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "sinking",
+     "a": "belts",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.35,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of",
+   "a": "belts",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "clouds",
+     "a": "belts",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "sinking gas",
+     "a": "belts",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "atmosphere",
+     "a": "belts",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.33,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond",
+   "a": "belts",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "cooler dark bands",
+     "a": "belts",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "to sinking",
+     "a": "belts",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "lighter zones",
+     "a": "belts",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.12,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to",
+   "a": "belts",
+   "p": 0.88,
+   "work": "Jupiter: dark bands are belts, light are zones",
+   "next": [
+    {
+     "hear": "dark bands",
+     "a": "belts",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "sinking",
+     "a": "belts",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.03,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to atmospheric downwell",
+   "a": "belts",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "down",
+     "a": "belts",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.91,
+   "heard": "Earth and space your category is a short answer question. On the planet Jupiter, what term describes the cooler dark bands of latitude that correspond to atmospheric downwelling.",
+   "a": "belts",
+   "p": 0.88,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "20": [
+  {
+   "t": 2.3,
+   "heard": "The answer was belts. And the kind",
+   "a": "Van Allen belts",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "of radiation",
+     "a": "Van Allen belts",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "surrounding the sun",
+     "a": "radiation belts",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "asteroid",
+     "a": "asteroid belt",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 3.31,
+   "heard": "The answer was belts. And the category is physics. It's a short",
+   "a": "cannot determine yet",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "answer question",
+     "a": "wait",
+     "p": 0.1,
+     "ok": false
+    },
+    {
+     "hear": "Van Allen",
+     "a": "Van Allen belts",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.31,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics",
+   "a": "",
+   "p": 0.0,
+   "work": "incomplete—physics problem setup not yet specified",
+   "next": [
+    {
+     "hear": "free body diagram",
+     "a": "free body diagram",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "conservation of energy",
+     "a": "conservation of energy",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.91,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates",
+   "a": "unknown",
+   "p": 0.05,
+   "work": "Student calculates... in order to solve. Likely a derived quantity. Too little info.",
+   "next": [
+    {
+     "hear": "the acceleration",
+     "a": "acceleration",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "significant figures",
+     "a": "significant figures",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "units",
+     "a": "dimensional analysis",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.92,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface",
+   "a": "need more",
+   "p": 0.05,
+   "work": "calculates the surface... area/charge density - physics problem, incomplete",
+   "next": [
+    {
+     "hear": "charge density",
+     "a": "surface charge density",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "area of a sphere",
+     "a": "4 pi r squared",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.81,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of",
+   "a": "electric flux",
+   "p": 0.5,
+   "work": "Surface integral of E field / electric field = flux. Gauss's law context. Student calculates surface integral of the electric field — asking what quantity: electric flux.",
+   "next": [
+    {
+     "hear": "electric field",
+     "a": "electric flux",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "magnetic field",
+     "a": "magnetic flux (zero)",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "current density",
+     "a": "current",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.81,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component",
+   "a": "flux (electric flux)",
+   "p": 0.55,
+   "work": "Surface integral of normal component of a field over a closed surface = flux. Likely electric field -> Gauss's law. Answer: flux.",
+   "next": [
+    {
+     "hear": "of the electric field",
+     "a": "electric flux (Gauss's law)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "magnetic field",
+     "a": "magnetic flux",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "over a closed surface",
+     "a": "flux",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.81,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field",
+   "a": "electric flux (Φ = Q_enc/ε₀)",
+   "p": 0.7,
+   "work": "Surface integral of normal component of E field = electric flux; Gauss's law gives enclosed charge / epsilon_0.",
+   "next": [
+    {
+     "hear": "closed surface",
+     "a": "enclosed charge over epsilon-naught (Gauss's law)",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "what quantity",
+     "a": "electric flux",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "through a closed",
+     "a": "Q_enclosed / epsilon_0",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.82,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a",
+   "a": "Gauss's law",
+   "p": 0.7,
+   "work": "surface integral of normal component of E over a closed surface = Q_enc/epsilon_0 (Gauss's law)",
+   "next": [
+    {
+     "hear": "closed surface",
+     "a": "Gauss's law",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "closed surface, what law",
+     "a": "Gauss's law",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "open surface",
+     "a": "electric flux",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "what quantity",
+     "a": "electric flux",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.83,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field",
+   "a": "Gauss's law (electric flux to find enclosed charge)",
+   "p": 0.6,
+   "work": "Surface integral of normal component of E field = electric flux, used in Gauss's law to find enclosed charge.",
+   "next": [
+    {
+     "hear": "closed surface",
+     "a": "Gauss's law (enclosed charge)",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "enclosed",
+     "a": "enclosed charge (Gauss's law)",
+     "p": 0.82,
+     "ok": false
+    },
+    {
+     "hear": "what quantity",
+     "a": "electric flux",
+     "p": 0.72,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.01,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a particular surface area. What physical",
+   "a": "electric flux",
+   "p": 0.85,
+   "work": "Surface integral of normal component of E field = electric flux (Gauss's law gives enclosed charge/epsilon0).",
+   "next": [
+    {
+     "hear": "quantity is",
+     "a": "electric flux",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "charge enclosed",
+     "a": "electric flux (gives enclosed charge)",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.02,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a particular surface area. What physical quantity is the",
+   "a": "electric flux",
+   "p": 0.78,
+   "work": "",
+   "next": [
+    {
+     "hear": "student computing",
+     "a": "electric flux",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "being calculated",
+     "a": "electric flux",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "divided by",
+     "a": "charge enclosed",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "times epsilon",
+     "a": "charge enclosed",
+     "p": 0.68,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.61,
+   "heard": "The answer was belts. And the category is physics. It's a short answer question. In order to solve a physics problem, a student calculates the surface integral of the normal component of an electric field over a surface area. What physical quantity is the student determining?",
+   "a": "electric flux",
+   "p": 0.78,
+   "work": "Surface integral of normal component of E over closed surface = flux, and by Gauss's law relates to enclosed charge",
+   "next": [
+    {
+     "hear": "closed surface",
+     "a": "enclosed charge",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "over a closed",
+     "a": "enclosed charge",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "divided by",
+     "a": "enclosed charge",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  }
+ ]
+}

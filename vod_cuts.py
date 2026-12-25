@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).parent
-MODEL = "claude-opus-4-8"      # the live guesser
+MODEL = os.environ.get("VOD_MODEL", "claude-opus-4-8")      # default: the live guesser
 SEP = r"(?:^|[\s.,;:?])"
 
 

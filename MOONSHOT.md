@@ -19,3 +19,6 @@ between hearing words and having an answer. Budget: 3 hours or 15 iterations. No
 |---|---|---|---|---|
 | 0 | today's bot | +13.3 | +1.3 | |
 | 1 | end of question from audio pause + "?" / choice Z | +18.7 | +6.7 | |
+| 2 | odds every 0.7 s, buzz at >= 85% | +25.3 | +18.7 | |
+| 3 | + presets ("if I hear X next, the answer is Y") at >= 90% | +25.3 | +20.0 | |
+| 4 | one odds bar per stage of the question: REJECTED, +27 fitted but +12 on left-out matches vs +22 for one bar | | | |

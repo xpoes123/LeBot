@@ -1,0 +1,4200 @@
+{
+ "1": [
+  {
+   "t": 2.32,
+   "heard": "A toss-up question for both teams. The category",
+   "a": "the category is Earth and space",
+   "p": 0.2,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 3.35,
+   "heard": "Toss-up question for both teams. The category Earth and Space. The",
+   "a": "the Moon",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "red planet",
+     "a": "Mars",
+     "p": 0.85
+    },
+    {
+     "hear": "largest planet",
+     "a": "Jupiter",
+     "p": 0.9
+    },
+    {
+     "hear": "closest star",
+     "a": "the Sun",
+     "p": 0.8
+    },
+    {
+     "hear": "innermost planet",
+     "a": "Mercury",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 6.89,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is",
+   "a": "quartz",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "scratch glass",
+     "a": "quartz",
+     "p": 0.55
+    },
+    {
+     "hear": "hardest",
+     "a": "diamond",
+     "p": 0.7
+    },
+    {
+     "hear": "softest",
+     "a": "talc",
+     "p": 0.7
+    },
+    {
+     "hear": "carbonate",
+     "a": "calcite",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 8.38,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found",
+   "a": "quartz",
+   "p": 0.2,
+   "work": "Which mineral is NOT typically found... need the context (igneous rock, etc). Without context, common answer is quartz or olivine depending. Too open.",
+   "next": [
+    {
+     "hear": "in igneous rocks",
+     "a": "halite",
+     "p": 0.55
+    },
+    {
+     "hear": "in granite",
+     "a": "olivine",
+     "p": 0.55
+    },
+    {
+     "hear": "sedimentary",
+     "a": "olivine",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 9.39,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock,",
+   "a": "olivine",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "granite",
+     "a": "olivine",
+     "p": 0.55
+    },
+    {
+     "hear": "basalt",
+     "a": "quartz",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 10.73,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W",
+   "a": "W",
+   "p": 0.3,
+   "work": "Granite = quartz, feldspar, mica. Not olivine/calcite/etc.",
+   "next": [
+    {
+     "hear": "olivine",
+     "a": "W",
+     "p": 0.7
+    },
+    {
+     "hear": "calcite",
+     "a": "W",
+     "p": 0.7
+    },
+    {
+     "hear": "hornblende",
+     "a": "W",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 12.05,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine.",
+   "a": "W",
+   "p": 0.85,
+   "work": "Granite = quartz, feldspar, mica. Olivine is in mafic/ultramafic rocks (basalt, peridotite), not granite. So W (olivine) is the correct 'not found' answer.",
+   "next": [
+    {
+     "hear": "quartz",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "feldspar",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "mica",
+     "a": "W",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 12.95,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X,",
+   "a": "W",
+   "p": 0.85,
+   "work": "Granite = quartz, feldspar, mica. Olivine is in mafic rocks (basalt), not granite.",
+   "next": [
+    {
+     "hear": "quartz",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "feldspar",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "mica",
+     "a": "W",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 13.96,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X, plagioclase.",
+   "a": "olivine",
+   "p": 0.85,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 14.72,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x,",
+   "a": "W",
+   "p": 0.72,
+   "work": "Granite = quartz, feldspar, mica. Olivine is in mafic rocks, not granite. But olivine is W (already read).",
+   "next": [
+    {
+     "hear": "quartz",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "muscovite",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "feldspar",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "biotite",
+     "a": "W",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 15.83,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz.",
+   "a": "olivine",
+   "p": 0.97,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 16.83,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, horn",
+   "a": "Z (hornblende)",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "hornblende",
+     "a": "Z",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend.",
+   "a": "W",
+   "p": 0.95,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 20.71,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend. Blend.",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "next": []
+  }
+ ],
+ "2": [
+  {
+   "t": 6.19,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the",
+   "a": "hydrogen emission/absorption lines",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "Balmer series",
+     "a": "n=2",
+     "p": 0.7
+    },
+    {
+     "hear": "color of",
+     "a": "visible light",
+     "p": 0.4
+    },
+    {
+     "hear": "Lyman series",
+     "a": "ultraviolet",
+     "p": 0.7
+    },
+    {
+     "hear": "sodium D",
+     "a": "3p to 3s",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 7.22,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light",
+   "a": "LEDs",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "light emitting diodes",
+     "a": "W",
+     "p": 0.3
+    },
+    {
+     "hear": "fluorescent",
+     "a": "mercury vapor excitation",
+     "p": 0.25
+    }
+   ]
+  },
+  {
+   "t": 8.2,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "lowest energy",
+     "a": "Z",
+     "p": 0.35
+    },
+    {
+     "hear": "highest energy",
+     "a": "W",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 9.22,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order",
+   "a": "femtoseconds",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "of femtoseconds",
+     "a": "Z",
+     "p": 0.4
+    },
+    {
+     "hear": "nanoseconds",
+     "a": "nanoseconds",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 11.1,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10",
+   "a": "10^-8 seconds",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "to the minus eight",
+     "a": "Z",
+     "p": 0.5
+    },
+    {
+     "hear": "to the minus nine",
+     "a": "Y",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 12.8,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds.",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "spectral lines",
+     "a": "X",
+     "p": 0.35
+    },
+    {
+     "hear": "uncertainty",
+     "a": "X",
+     "p": 0.4
+    },
+    {
+     "hear": "natural line width",
+     "a": "X",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 13.8,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "spectral line width",
+     "a": "X",
+     "p": 0.45
+    },
+    {
+     "hear": "uncertainty",
+     "a": "line broadening / natural linewidth",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 14.8,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the",
+   "a": "about 10^8 Hz (natural linewidth ~16 MHz)",
+   "p": 0.35,
+   "work": "Natural linewidth from lifetime: Δν ~ 1/(2π·10⁻⁸) ~ 10⁷-10⁸ Hz. Likely asking linewidth/frequency spread.",
+   "next": [
+    {
+     "hear": "linewidth",
+     "a": "about 10^7 to 10^8 Hz",
+     "p": 0.5
+    },
+    {
+     "hear": "frequency uncertainty",
+     "a": "about 10^8 Hz",
+     "p": 0.5
+    },
+    {
+     "hear": "coherence length",
+     "a": "about 3 meters",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 15.52,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line",
+   "a": "natural linewidth ~ 1/(2π·τ) ≈ 16 MHz",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "width of the",
+     "a": "X",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 16.41,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width",
+   "a": "X",
+   "p": 0.45,
+   "work": "Natural linewidth ~ 1/(2πτ) = 1/(2π·10⁻⁸) ≈ 1.6×10⁷ Hz",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "ten to the seventh hertz",
+     "p": 0.7
+    },
+    {
+     "hear": "16 megahertz",
+     "a": "~16 MHz",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 17.3,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz?",
+   "a": "X",
+   "p": 0.55,
+   "work": "natural linewidth ~ 1/(2π·τ), τ=1e-8 s → ~1.6e7 Hz",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "the ~1.6e7 Hz choice",
+     "p": 0.7
+    },
+    {
+     "hear": "10 to the eight",
+     "a": "the ~1e8 choice",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 18.3,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light?",
+   "a": "X",
+   "p": 0.55,
+   "work": "Natural linewidth Δν ≈ 1/(2π·τ) = 1/(2π·10⁻⁸) ≈ 1.6×10⁷ Hz",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "ten to the seventh hertz",
+     "p": 0.7
+    },
+    {
+     "hear": "one point six",
+     "a": "1.6 times ten to the seventh",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 19.6,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W",
+   "a": "W",
+   "p": 0.55,
+   "work": "Natural line width Δν ≈ 1/(2π·τ) = 1/(2π·10^-8) ≈ 1.6×10^7 Hz",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "W",
+     "p": 0.7
+    },
+    {
+     "hear": "X",
+     "a": "X",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 20.6,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative",
+   "a": "X",
+   "p": 0.62,
+   "work": "Natural line width Δν ≈ 1/(2π·τ) ≈ 1/(2π·10^-8) ≈ 1.6×10^7 Hz, order 10^7",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "X",
+     "p": 0.78
+    },
+    {
+     "hear": "ten to the eighth",
+     "a": "Y",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 21.4,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight.",
+   "a": "X",
+   "p": 0.55,
+   "work": "Natural linewidth Δν ≈ 1/(2π·τ) ≈ 1/(2π·10⁻⁸) ≈ 1.6×10⁷ Hz, order 10⁸",
+   "next": [
+    {
+     "hear": "ten to the eight",
+     "a": "X",
+     "p": 0.75
+    },
+    {
+     "hear": "ten to the seven",
+     "a": "X",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 22.42,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X,",
+   "a": "10 to the eighth",
+   "p": 0.55,
+   "work": "Natural linewidth Δν ≈ 1/(2π·τ) with τ=1e-8 s → ~1.6e7 Hz, order 10^8. Choice matching 10^8.",
+   "next": [
+    {
+     "hear": "ten to the eight",
+     "a": "X",
+     "p": 0.6
+    },
+    {
+     "hear": "ten to the seventh",
+     "a": "ten to the seventh",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 23.4,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three.",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Natural linewidth Δν ≈ 1/(2π·τ) ≈ 1/(2π·1e-8) ≈ 1.6e7 Hz, order 10^7-10^8",
+   "next": [
+    {
+     "hear": "10 to the eight",
+     "a": "Z",
+     "p": 0.7
+    },
+    {
+     "hear": "ten to the seven",
+     "a": "ten to the seven",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 24.4,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, ten",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Natural linewidth Δν ≈ 1/(2π·τ) = 1/(2π·10^-8) ≈ 1.6×10^7 Hz, order 10^7-10^8",
+   "next": [
+    {
+     "hear": "ten to the eight",
+     "a": "Z",
+     "p": 0.7
+    },
+    {
+     "hear": "ten to the seven",
+     "a": "Z",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 25.72,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth.",
+   "a": "Y",
+   "p": 0.72,
+   "work": "natural linewidth Δν ~ 1/(2π·τ) ~ 1/(2π·1e-8) ~ 1.6e7 Hz; closest given order is 10^8",
+   "next": [
+    {
+     "hear": "ten to the seventh",
+     "a": "ten to the seventh",
+     "p": 0.8
+    },
+    {
+     "hear": "three times ten",
+     "a": "three times ten to the seventh",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 26.72,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the",
+   "a": "Y",
+   "p": 0.72,
+   "work": "Natural line width Δν ≈ 1/(2π·τ) ≈ 1/(2π·10^-8) ≈ 1.6×10^7 Hz, closest order to 10^8",
+   "next": [
+    {
+     "hear": "negative eight",
+     "a": "Y",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 29.0,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+   "a": "Y",
+   "p": 0.8,
+   "work": "Natural line width Δν ≈ 1/(2π·τ) ≈ 1/(2π·10^-8) ≈ 1.6×10^7 Hz. Closest order of magnitude is 10^8.",
+   "next": []
+  }
+ ],
+ "3": [
+  {
+   "t": 4.35,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to",
+   "a": "X",
+   "p": 0.25,
+   "work": "no expression read yet",
+   "next": []
+  },
+  {
+   "t": 5.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "two theta",
+     "a": "X",
+     "p": 0.4
+    },
+    {
+     "hear": "cosine",
+     "a": "X",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 7.11,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four",
+   "a": "X",
+   "p": 0.25,
+   "work": "sin(24) relations",
+   "next": [
+    {
+     "hear": "cosine of sixty six",
+     "a": "cosine of sixty six",
+     "p": 0.8
+    },
+    {
+     "hear": "cosine of 66",
+     "a": "cosine of 66",
+     "p": 0.8
+    },
+    {
+     "hear": "sine of 156",
+     "a": "sine of 156",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 8.4,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees",
+   "a": "cosine of 66 degrees",
+   "p": 0.55,
+   "work": "sine 24 = cos 66 = sin(180-24)=sin156. Equivalent forms.",
+   "next": [
+    {
+     "hear": "cosine of 66",
+     "a": "W",
+     "p": 0.85
+    },
+    {
+     "hear": "cosine of 24",
+     "a": "cosine of 66 degrees",
+     "p": 0.4
+    },
+    {
+     "hear": "sine of 156",
+     "a": "sine of 156 degrees",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 9.22,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times",
+   "a": "X",
+   "p": 0.2,
+   "work": "sine24*cosX form; could be product-to-sum",
+   "next": [
+    {
+     "hear": "cosine of 24",
+     "a": "one half sine of 48 degrees",
+     "p": 0.5
+    },
+    {
+     "hear": "cosine of 66",
+     "a": "sine of 24 cosine of 66 plus",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 10.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of seventeen",
+   "a": "X",
+   "p": 0.25,
+   "work": "sin24 cos17 = 1/2[sin41 + sin7]",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "one half sin41 plus one half sin7",
+     "p": 0.55
+    },
+    {
+     "hear": "one half",
+     "a": "X",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 12.0,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees",
+   "a": "(1/2)(sin 41° + sin 7°)",
+   "p": 0.45,
+   "work": "sin24·cos17 — product. Using product-to-sum: sin24·cos17 = (1/2)[sin41 + sin7]. Likely asking equivalent expression.",
+   "next": [
+    {
+     "hear": "one half",
+     "a": "(1/2)(sin 41° + sin 7°)",
+     "p": 0.55
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 12.92,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus",
+   "a": "sin(41 degrees)",
+   "p": 0.45,
+   "work": "sin24cos17 + cos24sin17 = sin(41). If instead minus, sin(7). Depends on second term sign.",
+   "next": [
+    {
+     "hear": "cosine of 24",
+     "a": "sin(41 degrees)",
+     "p": 0.8
+    },
+    {
+     "hear": "sine of 17",
+     "a": "sin(41 degrees)",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 13.69,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine",
+   "a": "sine of 41 degrees",
+   "p": 0.72,
+   "work": "sin24cos17+cos24sin17 = sin(41)",
+   "next": [
+    {
+     "hear": "sine of 24",
+     "a": "sine of 41 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "cosine of 24",
+     "a": "sine of 41 degrees",
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "t": 14.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of twenty four",
+   "a": "sine of 41 degrees",
+   "p": 0.7,
+   "work": "sin24cos17 + cos24sin17 = sin(24+17) = sin41. If pattern is cos24 sin17 -> sin41.",
+   "next": [
+    {
+     "hear": "sine of 17",
+     "a": "sine of 41 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "cosine of 17",
+     "a": "cosine of 41 degrees",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 15.6,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees",
+   "a": "sine of 41 degrees",
+   "p": 0.85,
+   "work": "sin24cos17+cos24sin17 = sin(41); if last term is sin17 it's sin(24+17)=sin41",
+   "next": [
+    {
+     "hear": "sine of 17",
+     "a": "sine of 41 degrees",
+     "p": 0.95
+    },
+    {
+     "hear": "times sine",
+     "a": "sine of 41 degrees",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 16.4,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times",
+   "a": "sine of 41 degrees",
+   "p": 0.9,
+   "work": "sin24cos17+cos24sin17 = sin(41)",
+   "next": [
+    {
+     "hear": "sine of 17",
+     "a": "sine of 41 degrees",
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "t": 17.4,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine",
+   "a": "sine of 41 degrees",
+   "p": 0.93,
+   "work": "sin(24)cos(17)+cos(24)sin(17)=sin(41)",
+   "next": [
+    {
+     "hear": "of 17 degrees",
+     "a": "sine of 41 degrees",
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "t": 18.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees.",
+   "a": "sin 41 degrees",
+   "p": 0.96,
+   "work": "sin(24)cos(17)+cos(24)sin(17)=sin(41)",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "W",
+     "p": 0.95
+    },
+    {
+     "hear": "cosine of 41",
+     "a": "answer with sin 41",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 20.12,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W,",
+   "a": "sin(41 degrees)",
+   "p": 0.7,
+   "work": "sin(24)cos(17)+cos(24)sin(17)=sin(41)",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "W",
+     "p": 0.95
+    },
+    {
+     "hear": "cosine of 49",
+     "a": "X",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 21.12,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W, sine of seven",
+   "a": "X",
+   "p": 0.55,
+   "work": "sin24·cos17 + cos24·sin17 = sin(24+17) = sin41. sin41 = cos49 = sin(180-41)=sin139. Options are sines; W=sin7. Need sin41 or equivalent cos49.",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "X",
+     "p": 0.9
+    },
+    {
+     "hear": "cosine of 49",
+     "a": "X",
+     "p": 0.85
+    },
+    {
+     "hear": "sine of 41 degrees",
+     "a": "X",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 22.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X,",
+   "a": "X",
+   "p": 0.9,
+   "work": "sin24·cos17 + cos24·sin17 = sin(24+17) = sin41°",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "X",
+     "p": 0.96
+    },
+    {
+     "hear": "cosine of 49",
+     "a": "the choice sin(41°)=cos(49°)",
+     "p": 0.85
+    },
+    {
+     "hear": "sine of 41 degrees",
+     "a": "X",
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "t": 23.82,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of forty",
+   "a": "Y",
+   "p": 0.9,
+   "work": "sin24cos17+cos24sin17 = sin(24+17) = sin41 = cos49",
+   "next": [
+    {
+     "hear": "cosine of forty nine",
+     "a": "Y",
+     "p": 0.97
+    },
+    {
+     "hear": "sine of forty one",
+     "a": "sine 41",
+     "p": 0.95
+    },
+    {
+     "hear": "sine of forty one degrees",
+     "a": "sine 41",
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "t": 24.92,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees.",
+   "a": "Y",
+   "p": 0.55,
+   "work": "sin24cos17+cos24sin17 = sin(24+17) = sin41 = cos49... but answer form: sin41 = cos(90-41)=cos49. Among choices W sin7, X cos41. Neither is sin41 yet. cos41 != sin41. Likely answer sin41 or cos49 among Y/Z unread.",
+   "next": [
+    {
+     "hear": "sine of 41",
+     "a": "sine of 41 degrees",
+     "p": 0.95
+    },
+    {
+     "hear": "cosine of 49",
+     "a": "cosine of 49 degrees",
+     "p": 0.95
+    },
+    {
+     "hear": "sine of 49",
+     "a": "cosine of 41 degrees",
+     "p": 0.2
+    }
+   ]
+  },
+  {
+   "t": 25.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y,",
+   "a": "Z",
+   "p": 0.72,
+   "work": "sin24cos17+cos24sin17 = sin(24+17) = sin(41). sin(41)=cos(49), not cos(41). But sin41=cos(90-41)=cos49. Given choices W sin7, X cos41, Y...; answer is sin(41) which equals cos49 — likely Z cos49",
+   "next": [
+    {
+     "hear": "cosine of 49",
+     "a": "Z",
+     "p": 0.95
+    },
+    {
+     "hear": "sine of 41",
+     "a": "Y",
+     "p": 0.95
+    },
+    {
+     "hear": "cosine of seven",
+     "a": "Z",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 26.7,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of forty",
+   "a": "Y",
+   "p": 0.97,
+   "work": "sin(24)cos(17)+cos(24)sin(17)=sin(41)",
+   "next": [
+    {
+     "hear": "sine of forty one",
+     "a": "Y",
+     "p": 0.98
+    },
+    {
+     "hear": "cosine of forty nine",
+     "a": "Z",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 27.82,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees.",
+   "a": "Y",
+   "p": 0.98,
+   "work": "sin24·cos17+cos24·sin17 = sin(24+17) = sin41",
+   "next": []
+  },
+  {
+   "t": 29.41,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of forty",
+   "a": "Y",
+   "p": 0.98,
+   "work": "sin A cos B + cos A sin B = sin(A+B) = sin(41)",
+   "next": []
+  },
+  {
+   "t": 30.61,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees.",
+   "a": "Y",
+   "p": 0.99,
+   "work": "sin24·cos17 + cos24·sin17 = sin(24+17) = sin41",
+   "next": []
+  }
+ ],
+ "4": [
+  {
+   "t": 5.48,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false?",
+   "a": "the false statement choice",
+   "p": 0.25,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 6.4,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction",
+   "a": "Z",
+   "p": 0.2,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 8.21,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 9.22,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in",
+   "a": "the reaction is spontaneous",
+   "p": 0.15,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 10.0,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens",
+   "a": "W",
+   "p": 0.2,
+   "work": "a_g = acceleration due to gravity context unclear; likely activity coefficient",
+   "next": []
+  },
+  {
+   "t": 11.02,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "equilibrium constant",
+     "a": "X",
+     "p": 0.25
+    },
+    {
+     "hear": "rate",
+     "a": "X",
+     "p": 0.25
+    }
+   ]
+  },
+  {
+   "t": 12.1,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "entropy decreases",
+     "a": "that statement (false one)",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 13.6,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to",
+   "a": "cannot determine yet",
+   "p": 0.25,
+   "work": "Need the reaction specifics; false statement about a(g)+b(s) equilibrium.",
+   "next": [
+    {
+     "hear": "pressure",
+     "a": "adding inert gas shifts equilibrium",
+     "p": 0.4
+    },
+    {
+     "hear": "solid",
+     "a": "amount of solid affects equilibrium",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 14.6,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub",
+   "a": "the statement that includes solid b in the equilibrium expression",
+   "p": 0.3,
+   "work": "a(g)+b(s)→c: gas+solid; false statement likely about entropy or Kp including solid",
+   "next": [
+    {
+     "hear": "entropy",
+     "a": "the statement that entropy increases",
+     "p": 0.35
+    },
+    {
+     "hear": "equilibrium expression",
+     "a": "the statement including [B] solid in K",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 15.7,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s.",
+   "a": "entropy increases",
+   "p": 0.3,
+   "work": "a(g)+b(s)→c(s): reaction forms solid from gas+solid; entropy decreases",
+   "next": [
+    {
+     "hear": "entropy increases",
+     "a": "entropy increases (the false statement)",
+     "p": 0.75
+    },
+    {
+     "hear": "delta s is positive",
+     "a": "that statement",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 16.41,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W.",
+   "a": "W",
+   "p": 0.25,
+   "work": "gas + solid -> solid reaction",
+   "next": [
+    {
+     "hear": "entropy increases",
+     "a": "the choice claiming entropy increases",
+     "p": 0.7
+    },
+    {
+     "hear": "delta s is positive",
+     "a": "that choice (false, gas consumed means entropy decreases)",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 17.42,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure",
+   "a": "X",
+   "p": 0.3,
+   "work": "a(g)+b(s)->c(s): gas consumed, moles gas decrease; increasing pressure favors forward",
+   "next": [
+    {
+     "hear": "increases rate",
+     "a": "X",
+     "p": 0.45
+    },
+    {
+     "hear": "equilibrium shifts left",
+     "a": "the false statement about shift direction",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 19.12,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate",
+   "a": "increases",
+   "p": 0.4,
+   "work": "Reaction with gas reactant: as pressure decreases, concentration of gas drops, so rate decreases. 'Rate increases' would be false.",
+   "next": [
+    {
+     "hear": "increases",
+     "a": "W",
+     "p": 0.7
+    },
+    {
+     "hear": "decreases",
+     "a": "X",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 19.92,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases.",
+   "a": "W",
+   "p": 0.3,
+   "work": "Reaction a(g)+b(s)->c(s). Only gas affects pressure. Decreasing pressure decreases [a], so rate decreases - that's TRUE, so W is a true statement, meaning W is NOT the false one unless... question asks which is false",
+   "next": [
+    {
+     "hear": "equilibrium does not shift",
+     "a": "equilibrium shifts statement",
+     "p": 0.45
+    },
+    {
+     "hear": "solid b",
+     "a": "changing amount of solid b changes rate",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 20.82,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as",
+   "a": "X",
+   "p": 0.35,
+   "work": "A(g)+B(s)->C(s). Rate depends on A pressure. As pressure decreases rate decreases is TRUE. The false one is something else.",
+   "next": [
+    {
+     "hear": "increasing amount of b",
+     "a": "X",
+     "p": 0.65
+    },
+    {
+     "hear": "solid b increases",
+     "a": "X",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 21.8,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature",
+   "a": "the one claiming temperature has no effect / equilibrium false statement",
+   "p": 0.3,
+   "work": "a(g)+b(s)->c(s). Only gas affects rate via pressure. 'Pressure decreases, rate decreases' is TRUE. False statement must be about something else.",
+   "next": [
+    {
+     "hear": "temperature decreases reaction rate increases",
+     "a": "X",
+     "p": 0.7
+    },
+    {
+     "hear": "increasing surface area",
+     "a": "the surface-area statement if it says no effect",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 22.8,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, react",
+   "a": "adding more B increases reaction rate",
+   "p": 0.35,
+   "work": "a gas + b solid -> c solid. False statement among choices; 'as pressure decreases, reaction rate decreases' is true for a gas reactant. Likely false is one about adding solid changing rate or equilibrium position with pressure.",
+   "next": [
+    {
+     "hear": "adding more b",
+     "a": "adding more solid B increases the reaction rate",
+     "p": 0.55
+    },
+    {
+     "hear": "surface area",
+     "a": "the false statement about surface area",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 23.8,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate",
+   "a": "Z",
+   "p": 0.4,
+   "work": "A(g)+B(s)->C(s). Pressure affects gas, so pressure down => rate down is TRUE. Need the FALSE one; temp up => rate up is true; likely false statement involves solids/surface area",
+   "next": [
+    {
+     "hear": "surface area",
+     "a": "Z",
+     "p": 0.55
+    },
+    {
+     "hear": "concentration of b",
+     "a": "concentration of B affects rate",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 24.81,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases.",
+   "a": "Z",
+   "p": 0.45,
+   "work": "a(g)+b(s)->c(s): decreasing pressure lowers rate (fewer gas collisions) is TRUE; the false one is the one contradicting Le Chatelier/kinetics",
+   "next": [
+    {
+     "hear": "adding c",
+     "a": "adding a solid C increases reaction rate",
+     "p": 0.7
+    },
+    {
+     "hear": "surface area",
+     "a": "decreasing surface area of B increases rate",
+     "p": 0.68
+    },
+    {
+     "hear": "catalyst",
+     "a": "a catalyst shifts equilibrium",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 26.22,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Reaction A(g)+B(s)->C(s). Surface area of solid affects rate (increases rate), temperature increases rate, pressure of gas decreases -> rate decreases. The false one is about surface area having no effect, or that rate independent of surface area.",
+   "next": [
+    {
+     "hear": "has no effect",
+     "a": "Y",
+     "p": 0.75
+    },
+    {
+     "hear": "increases reaction rate decreases",
+     "a": "Y",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 27.22,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases,",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Reaction A(g)+B(s)→C(s). Pressure of gas A: as pressure decreases, concentration decreases, rate decreases — that is TRUE. So W is a true statement, not the false one. Temp up → rate up, true. Surface area up → rate up (for solid), true. The false one is likely the choice stating a true relationship reversed; need the choice wording. Best guess among read: the false statement is the one claiming decreasing pressure decreases rate is actually true... so false answer is Z (unheard) or the surface-area one.",
+   "next": [
+    {
+     "hear": "reaction rate decreases",
+     "a": "Z",
+     "p": 0.55
+    },
+    {
+     "hear": "reaction rate increases",
+     "a": "Y",
+     "p": 0.6
+    },
+    {
+     "hear": "catalyst",
+     "a": "Z",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 28.21,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases.",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "surface area increases reaction rate decreases",
+     "a": "Y",
+     "p": 0.92
+    },
+    {
+     "hear": "z as concentration",
+     "a": "Y",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "surface area increases",
+     "a": "Y",
+     "p": 0.92
+    },
+    {
+     "hear": "catalyst is added",
+     "a": "Y",
+     "p": 0.88
+    },
+    {
+     "hear": "when a catalyst",
+     "a": "Y",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is at",
+   "a": "Y",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "catalyst is added",
+     "a": "Y",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 31.94,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate",
+   "a": "Y",
+   "p": 0.97,
+   "work": "Surface area increase of solid reactant increases reaction rate, so 'as surface area increases, reaction rate decreases' is false.",
+   "next": [
+    {
+     "hear": "reaction rate increases",
+     "a": "Y",
+     "p": 0.97
+    },
+    {
+     "hear": "reaction rate stays",
+     "a": "Y",
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "t": 33.23,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate increases.",
+   "a": "Y",
+   "p": 0.97,
+   "work": "",
+   "next": []
+  }
+ ],
+ "5": [
+  {
+   "t": 7.22,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed",
+   "a": "leaching",
+   "p": 0.3,
+   "work": "uranium ore crushed, then ground and leached with sulfuric acid",
+   "next": [
+    {
+     "hear": "dissolved",
+     "a": "leaching",
+     "p": 0.55
+    },
+    {
+     "hear": "ground",
+     "a": "grinding",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 8.21,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine",
+   "a": "powder",
+   "p": 0.55,
+   "work": "uranium milling: crush, grind, then leach with sulfuric acid",
+   "next": [
+    {
+     "hear": "then leached",
+     "a": "sulfuric acid",
+     "p": 0.7
+    },
+    {
+     "hear": "producing",
+     "a": "yellowcake",
+     "p": 0.65
+    },
+    {
+     "hear": "concentrated into",
+     "a": "yellowcake",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 9.31,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed",
+   "a": "yellowcake",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "sulfuric acid",
+     "a": "yellowcake",
+     "p": 0.65
+    },
+    {
+     "hear": "leaching",
+     "a": "yellowcake",
+     "p": 0.65
+    },
+    {
+     "hear": "to produce what",
+     "a": "yellowcake",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 10.3,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated",
+   "a": "sulfuric acid",
+   "p": 0.85,
+   "work": "Uranium ore crushed then leached with concentrated sulfuric acid (acid leaching).",
+   "next": [
+    {
+     "hear": "sulfuric acid",
+     "a": "sulfuric acid",
+     "p": 0.95
+    },
+    {
+     "hear": "acid",
+     "a": "sulfuric acid",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 11.11,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid",
+   "a": "yellowcake (U3O8)",
+   "p": 0.45,
+   "work": "acid leach of uranium -> uranyl sulfate / yellowcake",
+   "next": [
+    {
+     "hear": "to produce",
+     "a": "yellowcake",
+     "p": 0.55
+    },
+    {
+     "hear": "sulfuric acid",
+     "a": "leaching",
+     "p": 0.45
+    },
+    {
+     "hear": "yellow",
+     "a": "yellowcake",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 12.11,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or",
+   "a": "alkaline leach (solvent extraction / in-situ leaching)",
+   "p": 0.3,
+   "work": "Uranium leaching: acid or alkaline leach",
+   "next": [
+    {
+     "hear": "solutions",
+     "a": "alkaline leaching",
+     "p": 0.35
+    },
+    {
+     "hear": "in situ",
+     "a": "in-situ leaching",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 13.32,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to",
+   "a": "leach/dissolve the uranium (produce yellowcake)",
+   "p": 0.6,
+   "work": "Uranium ore crushed then leached with acid/alkaline/peroxide to dissolve/extract the uranium — leaching to produce yellowcake (U3O8).",
+   "next": [
+    {
+     "hear": "extract",
+     "a": "leach out the uranium",
+     "p": 0.65
+    },
+    {
+     "hear": "dissolve",
+     "a": "dissolve/leach the uranium",
+     "p": 0.65
+    },
+    {
+     "hear": "yellow",
+     "a": "yellowcake",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 14.32,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+   "a": "yellowcake (U3O8)",
+   "p": 0.55,
+   "work": "Leaching uranium ore; the solution produces yellowcake after precipitation.",
+   "next": [
+    {
+     "hear": "what is this product",
+     "a": "yellowcake",
+     "p": 0.65
+    },
+    {
+     "hear": "precipitate",
+     "a": "yellowcake",
+     "p": 0.65
+    },
+    {
+     "hear": "name of",
+     "a": "yellowcake",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 15.62,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common",
+   "a": "yellowcake",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "name of the",
+     "a": "yellowcake",
+     "p": 0.85
+    },
+    {
+     "hear": "product",
+     "a": "yellowcake",
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "t": 17.01,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining",
+   "a": "tailings (uranium mill tailings)",
+   "p": 0.78,
+   "work": "Leached uranium ore remaining material = tailings.",
+   "next": [
+    {
+     "hear": "material",
+     "a": "tailings",
+     "p": 0.8
+    },
+    {
+     "hear": "waste",
+     "a": "tailings",
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "t": 18.02,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+   "a": "yellowcake",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "tailings",
+     "a": "tailings",
+     "p": 0.88
+    }
+   ]
+  }
+ ],
+ "6": [
+  {
+   "t": 4.3,
+   "heard": "Category is biology. Short answer: Name the water soluble vitamin found",
+   "a": "vitamin C",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "in citrus",
+     "a": "vitamin C",
+     "p": 0.8
+    },
+    {
+     "hear": "scurvy",
+     "a": "vitamin C",
+     "p": 0.85
+    },
+    {
+     "hear": "beriberi",
+     "a": "thiamine (B1)",
+     "p": 0.8
+    },
+    {
+     "hear": "coenzyme in",
+     "a": "a B vitamin",
+     "p": 0.4
+    },
+    {
+     "hear": "collagen",
+     "a": "vitamin C",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 5.3,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts",
+   "a": "niacin (vitamin B3)",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "deficiency causes",
+     "a": "niacin (B3)",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 6.9,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in",
+   "a": "niacin (vitamin B3)",
+   "p": 0.45,
+   "work": "water soluble, nuts/grains/meats, enzyme cofactor",
+   "next": [
+    {
+     "hear": "energy metabolism",
+     "a": "niacin (B3)",
+     "p": 0.45
+    },
+    {
+     "hear": "carboxylase",
+     "a": "biotin",
+     "p": 0.55
+    },
+    {
+     "hear": "decarboxylation",
+     "a": "thiamine (B1)",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 8.51,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the",
+   "a": "niacin (vitamin B3)",
+   "p": 0.45,
+   "work": "water soluble, nuts/grains/meats, cofactor component",
+   "next": [
+    {
+     "hear": "coenzyme a",
+     "a": "pantothenic acid (B5)",
+     "p": 0.8
+    },
+    {
+     "hear": "nad",
+     "a": "niacin (B3)",
+     "p": 0.8
+    },
+    {
+     "hear": "fad",
+     "a": "riboflavin (B2)",
+     "p": 0.8
+    },
+    {
+     "hear": "transketolase",
+     "a": "thiamine (B1)",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 9.51,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme N",
+   "a": "niacin",
+   "p": 0.6,
+   "work": "coenzyme A? component is niacin/NAD. 'coenzyme N' misheard; NAD from niacin",
+   "next": [
+    {
+     "hear": "A D",
+     "a": "niacin",
+     "p": 0.7
+    },
+    {
+     "hear": "coenzyme A",
+     "a": "pantothenic acid",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 10.3,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD",
+   "a": "niacin",
+   "p": 0.92,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 11.31,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+   "a": "niacin",
+   "p": 0.96,
+   "work": "",
+   "next": []
+  }
+ ],
+ "7": [
+  {
+   "t": 5.33,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely",
+   "a": "position, velocity, and time (orbital state)",
+   "p": 0.15,
+   "work": "three quantities completely describing something in Earth/space - likely a vector or orbit; 'completely specify a planet's orbit' etc.",
+   "next": [
+    {
+     "hear": "describe a vector",
+     "a": "magnitude, direction",
+     "p": 0.3
+    },
+    {
+     "hear": "specify an air mass",
+     "a": "temperature, humidity, pressure",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 6.21,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe",
+   "a": "magnitude, direction, and sense/point of application",
+   "p": 0.25,
+   "work": "vector: magnitude and direction; or a point's motion",
+   "next": [
+    {
+     "hear": "motion of a wave",
+     "a": "amplitude, wavelength, and frequency",
+     "p": 0.4
+    },
+    {
+     "hear": "a planet's orbit",
+     "a": "semi-major axis, eccentricity, inclination",
+     "p": 0.3
+    },
+    {
+     "hear": "a vector",
+     "a": "magnitude, direction, and point of application",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 7.81,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+   "a": "mass, charge, angular momentum (spin)",
+   "p": 0.9,
+   "work": "",
+   "next": []
+  }
+ ],
+ "8": [
+  {
+   "t": 8.33,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a",
+   "a": "fringe shift / wavelength",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "fringe shift",
+     "a": "wavelength",
+     "p": 0.45
+    },
+    {
+     "hear": "index of refraction",
+     "a": "index of refraction",
+     "p": 0.55
+    },
+    {
+     "hear": "path length difference",
+     "a": "wavelength times fringe count",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 9.13,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity",
+   "a": "wavelength / path difference",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "find the wavelength",
+     "a": "calculate from path difference",
+     "p": 0.2
+    },
+    {
+     "hear": "path length difference",
+     "a": "half wavelength",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 10.11,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one",
+   "a": "need more info",
+   "p": 0.15,
+   "work": "I_min=1 given, likely asks visibility or I_max",
+   "next": [
+    {
+     "hear": "maximum intensity of",
+     "a": "visibility calculation",
+     "p": 0.25
+    },
+    {
+     "hear": "visibility",
+     "a": "(Imax-Imin)/(Imax+Imin)",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 11.71,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared",
+   "a": "the visibility of the fringes",
+   "p": 0.15,
+   "work": "interferometry min=1, need contrast/visibility or ratio",
+   "next": [
+    {
+     "hear": "maximum intensity",
+     "a": "fringe visibility (contrast)",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 13.1,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum",
+   "a": "9",
+   "p": 0.2,
+   "work": "I_min=1, need I_max for contrast/visibility",
+   "next": [
+    {
+     "hear": "nine watts",
+     "a": "0.5",
+     "p": 0.45
+    },
+    {
+     "hear": "visibility",
+     "a": "(Imax-Imin)/(Imax+Imin)",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 14.1,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nine",
+   "a": "2",
+   "p": 0.72,
+   "work": "V=(Imax^0.5+Imin^0.5)/(Imax^0.5-Imin^0.5)=(3+1)/(3-1)=2",
+   "next": [
+    {
+     "hear": "visibility",
+     "a": "0.8",
+     "p": 0.75
+    },
+    {
+     "hear": "ratio of the amplitudes",
+     "a": "2",
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "t": 15.11,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per",
+   "a": "0.63",
+   "p": 0.55,
+   "work": "V=(sqrt(Imax)-sqrt(Imin))/(sqrt(Imax)+sqrt(Imin))=(sqrt19-1)/(sqrt19+1)=(4.359-1)/(4.359+1)=3.359/5.359=0.627",
+   "next": [
+    {
+     "hear": "visibility",
+     "a": "0.63",
+     "p": 0.75
+    },
+    {
+     "hear": "amplitude ratio",
+     "a": "2.18",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 15.91,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared.",
+   "a": "visibility = 0.9",
+   "p": 0.55,
+   "work": "Visibility V=(Imax-Imin)/(Imax+Imin)=(19-1)/(19+1)=18/20=0.9. Amplitude ratio: Imax/Imin=19 so amp ratio=√19≈4.36; (r+1)/(r-1)... Likely asks visibility=0.9.",
+   "next": [
+    {
+     "hear": "visibility",
+     "a": "0.9",
+     "p": 0.85
+    },
+    {
+     "hear": "fringe contrast",
+     "a": "0.9",
+     "p": 0.85
+    },
+    {
+     "hear": "ratio of amplitudes",
+     "a": "about 1.43 (ratio of the two amplitudes)",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 16.93,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the",
+   "a": "visibility = 0.9",
+   "p": 0.55,
+   "work": "Imax/Imin=19, ratio of amplitudes sqrt(19/1), visibility=(19-1)/(19+1)=18/20=0.9",
+   "next": [
+    {
+     "hear": "visibility",
+     "a": "0.9",
+     "p": 0.85
+    },
+    {
+     "hear": "ratio of the amplitudes",
+     "a": "sqrt(19) ≈ 4.36",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 18.1,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?",
+   "a": "0.9",
+   "p": 0.94,
+   "work": "V=(Imax-Imin)/(Imax+Imin)=(19-1)/(19+1)=18/20=0.9",
+   "next": []
+  }
+ ],
+ "9": [
+  {
+   "t": 2.31,
+   "heard": "Toss-up for both teams. The category is Mass",
+   "a": "the category is math",
+   "p": 0.6,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 3.34,
+   "heard": "Toss-up for both teams. The category is math, and this is a",
+   "a": "short answer question",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "short answer",
+     "a": "short answer question",
+     "p": 0.5
+    },
+    {
+     "hear": "multiple choice",
+     "a": "multiple choice question",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 7.84,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base",
+   "a": "depends on angle given",
+   "p": 0.15,
+   "work": "regular polygon exterior angle fixes sides",
+   "next": [
+    {
+     "hear": "is thirty six",
+     "a": "ten (decagon)",
+     "p": 0.7
+    },
+    {
+     "hear": "is forty five",
+     "a": "eight (octagon)",
+     "p": 0.7
+    },
+    {
+     "hear": "is sixty",
+     "a": "six (hexagon)",
+     "p": 0.7
+    },
+    {
+     "hear": "is seventy two",
+     "a": "five (pentagon)",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 8.85,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an",
+   "a": "isosceles triangle",
+   "p": 0.2,
+   "work": "Exterior angle of a base angle of an isosceles triangle. Likely asking for angle measure given exterior.",
+   "next": [
+    {
+     "hear": "isosceles triangle is",
+     "a": "isosceles triangle",
+     "p": 0.15
+    }
+   ]
+  },
+  {
+   "t": 10.44,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one",
+   "a": "need measure",
+   "p": 0.15,
+   "work": "exterior angle of a base angle = 180 - base angle; isosceles",
+   "next": [
+    {
+     "hear": "degrees",
+     "a": "vertex angle",
+     "p": 0.25
+    },
+    {
+     "hear": "measures 100",
+     "a": "40 degrees",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 11.44,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one",
+   "a": "102 degrees",
+   "p": 0.55,
+   "work": "Exterior angle of base angle = 141, so base angle = 39, apex = 180-2*39 = 102",
+   "next": [
+    {
+     "hear": "what is the vertex",
+     "a": "102 degrees",
+     "p": 0.75
+    },
+    {
+     "hear": "measure of the vertex",
+     "a": "102 degrees",
+     "p": 0.75
+    },
+    {
+     "hear": "base",
+     "a": "39 degrees",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 12.53,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees,",
+   "a": "102 degrees",
+   "p": 0.55,
+   "work": "Exterior angle of base angle = 141°, so base angle = 39°. Isosceles has two equal base angles = 39° each, vertex = 180-78 = 102°. Likely asks for vertex angle.",
+   "next": [
+    {
+     "hear": "vertex",
+     "a": "102 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "base angle",
+     "a": "39 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "measure of each",
+     "a": "39 degrees (base)",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 13.32,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the",
+   "a": "vertex angle = 102 degrees",
+   "p": 0.5,
+   "work": "Exterior angle of base angle = 141, so base angle = 39. Isosceles base angles equal = 39 each, vertex = 180-78 = 102.",
+   "next": [
+    {
+     "hear": "vertex angle",
+     "a": "102 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "measure of the vertex",
+     "a": "102 degrees",
+     "p": 0.85
+    },
+    {
+     "hear": "other base",
+     "a": "39 degrees",
+     "p": 0.8
+    },
+    {
+     "hear": "measure of each base",
+     "a": "39 degrees",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 15.01,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure of the vertex",
+   "a": "102 degrees",
+   "p": 0.9,
+   "work": "exterior of base angle 141 so base angle=39, two base angles=78, vertex=180-78=102",
+   "next": []
+  },
+  {
+   "t": 15.93,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure of the vertex angle?",
+   "a": "102 degrees",
+   "p": 0.92,
+   "work": "Exterior angle of base = 141, so base angle = 39. Isosceles: two base angles = 39 each. Vertex = 180 - 78 = 102.",
+   "next": []
+  },
+  {
+   "t": 16.83,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, what is the measure of the vertex angle?",
+   "a": "102 degrees",
+   "p": 0.96,
+   "work": "base angle = 180-141 = 39; two base angles = 78; vertex = 180-78 = 102",
+   "next": []
+  }
+ ],
+ "10": [
+  {
+   "t": 4.34,
+   "heard": "And it's a chemistry question, multiple choice. Identify which of the following compounds",
+   "a": "the named compound",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "is aromatic",
+     "a": "benzene",
+     "p": 0.5
+    },
+    {
+     "hear": "is ionic",
+     "a": "the ionic compound",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 5.36,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "in water",
+     "a": "barium sulfate",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 6.37,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "nonpolar solvent",
+     "a": "ionic salt (e.g. NaCl)",
+     "p": 0.45
+    },
+    {
+     "hear": "aqueous",
+     "a": "nonpolar compound",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 7.38,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution?",
+   "a": "barium sulfate",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "silver chloride",
+     "a": "silver chloride",
+     "p": 0.85
+    },
+    {
+     "hear": "lead",
+     "a": "the lead compound",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 8.38,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution.",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "silver chloride",
+     "a": "silver chloride",
+     "p": 0.8
+    },
+    {
+     "hear": "barium sulfate",
+     "a": "barium sulfate",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 9.54,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "barium sulfate",
+     "a": "barium sulfate",
+     "p": 0.6
+    },
+    {
+     "hear": "silver chloride",
+     "a": "silver chloride",
+     "p": 0.55
+    },
+    {
+     "hear": "lead",
+     "a": "lead compound",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 11.04,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate. X, sodium",
+   "a": "W",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "barium sulfate",
+     "a": "barium sulfate (that choice)",
+     "p": 0.7
+    },
+    {
+     "hear": "carbonate",
+     "a": "that carbonate choice",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 12.06,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate,",
+   "a": "W (calcium sulfate)",
+   "p": 0.7,
+   "work": "Insoluble: calcium sulfate (CaSO4) is slightly/sparingly soluble; sodium nitrate soluble. CaSO4 is the insoluble one among typical choices.",
+   "next": [
+    {
+     "hear": "barium sulfate",
+     "a": "the barium sulfate choice",
+     "p": 0.8
+    },
+    {
+     "hear": "silver chloride",
+     "a": "the silver chloride choice",
+     "p": 0.8
+    },
+    {
+     "hear": "lead",
+     "a": "the lead compound choice",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 12.85,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y,",
+   "a": "W (calcium sulfate)",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "barium sulfate",
+     "a": "Z",
+     "p": 0.6
+    },
+    {
+     "hear": "silver chloride",
+     "a": "the silver chloride choice",
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "t": 13.87,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide.",
+   "a": "W",
+   "p": 0.88,
+   "work": "CaSO4 is insoluble; NaNO3 soluble; NH4OH soluble",
+   "next": []
+  },
+  {
+   "t": 15.15,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium",
+   "a": "W",
+   "p": 0.88,
+   "work": "CaSO4 is insoluble; NaNO3, NH4OH, K salts soluble",
+   "next": [
+    {
+     "hear": "potassium chloride",
+     "a": "W",
+     "p": 0.88
+    },
+    {
+     "hear": "potassium nitrate",
+     "a": "W",
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "t": 16.66,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate.",
+   "a": "W",
+   "p": 0.9,
+   "work": "CaSO4 is insoluble (sparingly soluble)",
+   "next": []
+  }
+ ],
+ "11": [
+  {
+   "t": 3.31,
+   "heard": "The category is energy, multiple choice. Which of the following was not",
+   "a": "Z",
+   "p": 0.25,
+   "work": "'not' - negative multiple choice, need the list",
+   "next": []
+  },
+  {
+   "t": 4.3,
+   "heard": "The category is energy. Multiple choice. Which of the following was not an effect",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "of the Chernobyl",
+     "a": "X",
+     "p": 0.3
+    },
+    {
+     "hear": "of global warming",
+     "a": "X",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 5.31,
+   "heard": "The category is energy, multiple choice. Which of the following was not",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 6.3,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel",
+   "a": "increased fuel economy",
+   "p": 0.3,
+   "work": "Removing sulfur from diesel (ULSD): reduced SO2/acid rain, reduced particulates, allowed catalytic converters/DPF. NOT an effect - lubricity decreased is a problem. The 'not an effect' answer likely 'increased fuel economy' or 'reduced CO2'.",
+   "next": [
+    {
+     "hear": "reduced sulfur dioxide",
+     "a": "increased fuel economy",
+     "p": 0.35
+    },
+    {
+     "hear": "greenhouse gas",
+     "a": "reduced carbon dioxide emissions",
+     "p": 0.4
+    },
+    {
+     "hear": "carbon dioxide",
+     "a": "reduced carbon dioxide emissions",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 7.31,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? Double",
+   "a": "X",
+   "p": 0.3,
+   "work": "ultra-low-sulfur diesel effects: reduced SOx, enabled DPF/catalysts, but increased engine wear due to lower lubricity",
+   "next": [
+    {
+     "hear": "lubricity",
+     "a": "improved lubricity",
+     "p": 0.55
+    },
+    {
+     "hear": "increased engine",
+     "a": "increased engine wear",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 8.31,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the",
+   "a": "W",
+   "p": 0.3,
+   "work": "Removing sulfur (ULSD): reduced lubricity, required additives; 'not an effect' - sulfur removal did not lower energy/mileage notably",
+   "next": [
+    {
+     "hear": "energy content",
+     "a": "W",
+     "p": 0.45
+    },
+    {
+     "hear": "lubricity",
+     "a": "W",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 9.51,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot",
+   "a": "it increased fuel energy content / it reduced lubricity (not W)",
+   "p": 0.3,
+   "work": "Removing sulfur (ultra-low sulfur diesel) enabled catalytic converters/particulate filters, lowering NOx and soot. The 'not an effect' — removing sulfur actually can reduce lubricity/energy content. W says lowered NOx and soot, which IS an effect, so W is wrong as the answer; need a choice that is NOT an effect.",
+   "next": [
+    {
+     "hear": "X it reduced",
+     "a": "X",
+     "p": 0.45
+    },
+    {
+     "hear": "increased the energy",
+     "a": "that choice (increased energy density)",
+     "p": 0.55
+    },
+    {
+     "hear": "lubricity",
+     "a": "reduced lubricity choice",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 10.23,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions.",
+   "a": "X (reduced lubricity / increased engine wear)",
+   "p": 0.35,
+   "work": "Removing sulfur enabled catalytic converters/particulate filters, lowered NOx and soot. The 'not an effect' is likely reduced fuel lubricity causing more wear, OR it did not lower CO2. Low-sulfur reduces lubrication.",
+   "next": [
+    {
+     "hear": "increased engine wear",
+     "a": "X",
+     "p": 0.65
+    },
+    {
+     "hear": "reduced lubrication",
+     "a": "X",
+     "p": 0.65
+    },
+    {
+     "hear": "reduced fuel economy",
+     "a": "fuel economy choice",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 11.21,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly",
+   "a": "X",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "raised",
+     "a": "X",
+     "p": 0.6
+    },
+    {
+     "hear": "increased carbon",
+     "a": "X",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 11.93,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas",
+   "a": "X",
+   "p": 0.55,
+   "work": "Removing sulfur lowered emissions but reduced lubricity; it did not increase gas mileage—actually slightly decreased it. The 'not an effect' is likely the one saying it increased mileage.",
+   "next": [
+    {
+     "hear": "increased gas mileage",
+     "a": "X",
+     "p": 0.7
+    },
+    {
+     "hear": "reduced lubricity",
+     "a": "W",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 12.93,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel",
+   "a": "it slightly increased gas mileage in diesel",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "it increased lubricity",
+     "a": "it increased lubricity",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 13.63,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines.",
+   "a": "Y (it increased emissions / worsened mileage — the false statement)",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "increased nitrous",
+     "a": "that choice",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 14.62,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed",
+   "a": "X",
+   "p": 0.6,
+   "work": "",
+   "next": [
+    {
+     "hear": "increased gas mileage",
+     "a": "X",
+     "p": 0.7
+    },
+    {
+     "hear": "allowed cleaner",
+     "a": "Y",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 16.02,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "increased gas mileage",
+     "a": "X",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 17.01,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems.",
+   "a": "X",
+   "p": 0.85,
+   "work": "Removing sulfur lowered emissions, enabled control systems; it did not increase gas mileage (low-sulfur slightly reduced energy content)",
+   "next": [
+    {
+     "hear": "it slightly increased",
+     "a": "X",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 18.41,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems z, it reduced",
+   "a": "X",
+   "p": 0.72,
+   "work": "Removing sulfur (ultra-low sulfur diesel) enabled emission control (catalysts, DPF), reduced emissions. It did NOT increase gas mileage—lowering sulfur/energy content slightly reduced mileage. X claims increased mileage = false = the 'not an effect'.",
+   "next": [
+    {
+     "hear": "reduced engine wear",
+     "a": "X",
+     "p": 0.6
+    },
+    {
+     "hear": "increased fuel economy",
+     "a": "X",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 19.51,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity...",
+   "a": "X",
+   "p": 0.55,
+   "work": "Removing sulfur reduced lubricity (a negative effect/problem), so Z is a real effect. The one that was NOT an effect: ultra-low sulfur enables advanced controls, lowers NOx/soot. Mileage change is minimal/none, so X (increased mileage) is the false one.",
+   "next": [
+    {
+     "hear": "it reduced the lubricity of the fuel",
+     "a": "X",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 20.51,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+   "a": "X",
+   "p": 0.78,
+   "work": "Removing sulfur reduced lubricity (Z true effect), lowered emissions (W true), enabled control systems (Y true). The 'not an effect' is the mileage increase claim.",
+   "next": []
+  },
+  {
+   "t": 21.72,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel,",
+   "a": "X",
+   "p": 0.72,
+   "work": "Removing sulfur: lowers lubricity (true effect, so not the 'not' answer unless... question asks which was NOT an effect). Low-sulfur reduced lubricity = real effect. Did NOT increase gas mileage—actually slightly decreased mileage. So X (increased mileage) is the false one = the 'not an effect'.",
+   "next": [
+    {
+     "hear": "it had no effect",
+     "a": "Z",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 23.11,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+   "a": "X",
+   "p": 0.8,
+   "work": "Removing sulfur reduced lubricity (Z true effect), lowered NOx/soot (W), allowed emission controls (Y). It did NOT increase gas mileage — actually slightly decreased. So X is the 'not an effect'.",
+   "next": []
+  }
+ ],
+ "12": [
+  {
+   "t": 5.31,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies",
+   "a": "the best-fitting example",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "convergent evolution",
+     "a": "convergent evolution example",
+     "p": 0.45
+    },
+    {
+     "hear": "genetic drift",
+     "a": "the drift example",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 6.2,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary",
+   "a": "secondary succession",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "succession",
+     "a": "forest regrowth after fire",
+     "p": 0.6
+    },
+    {
+     "hear": "active transport",
+     "a": "Z",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 7.2,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis?",
+   "a": "euglena/dinoflagellate chloroplast with multiple membranes",
+   "p": 0.45,
+   "work": "secondary endosymbiosis = eukaryote engulfs another eukaryote alga",
+   "next": [
+    {
+     "hear": "euglena",
+     "a": "W/X euglena choice",
+     "p": 0.6
+    },
+    {
+     "hear": "red alga",
+     "a": "that choice",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 8.91,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W,",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "chloroplast",
+     "a": "the organism with a secondary plastid",
+     "p": 0.4
+    }
+   ]
+  },
+  {
+   "t": 9.93,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white",
+   "a": "Z",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "dinoflagellate",
+     "a": "dinoflagellates",
+     "p": 0.7
+    },
+    {
+     "hear": "euglena",
+     "a": "euglena",
+     "p": 0.7
+    },
+    {
+     "hear": "chloroplast with",
+     "a": "euglenid/dinoflagellate chloroplast",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 11.21,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytoma.",
+   "a": "X",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "chloroplast",
+     "a": "a chloroplast derived from engulfing a photosynthetic eukaryote",
+     "p": 0.7
+    },
+    {
+     "hear": "euglena",
+     "a": "euglena acquiring a chloroplast",
+     "p": 0.75
+    },
+    {
+     "hear": "dinoflagellate",
+     "a": "dinoflagellate plastid",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 12.21,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a",
+   "a": "X",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "dinoflagellate",
+     "a": "that choice",
+     "p": 0.7
+    },
+    {
+     "hear": "euglena",
+     "a": "that euglena choice",
+     "p": 0.75
+    },
+    {
+     "hear": "engulfing a red alga",
+     "a": "that choice",
+     "p": 0.8
+    },
+    {
+     "hear": "engulfing a green alga",
+     "a": "that choice",
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "t": 13.21,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium.",
+   "a": "the choice describing a eukaryote engulfing another photosynthetic eukaryote (e.g. euglena/chlorophyte)",
+   "p": 0.55,
+   "work": "Secondary endosymbiosis = eukaryote engulfs another eukaryote that already had plastids (e.g., euglenids, dinoflagellates). Correct answer is the choice describing eukaryote engulfing a photosynthetic eukaryote.",
+   "next": [
+    {
+     "hear": "euglena",
+     "a": "the euglena choice",
+     "p": 0.85
+    },
+    {
+     "hear": "engulfing a green alga",
+     "a": "that choice (eukaryote engulfing a green alga)",
+     "p": 0.85
+    },
+    {
+     "hear": "dinoflagellate",
+     "a": "the dinoflagellate choice",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyano",
+   "a": "the choice describing a eukaryotic alga being engulfed by another eukaryote",
+   "p": 0.6,
+   "work": "secondary endosymbiosis = eukaryote engulfs another eukaryote that already had a plastid",
+   "next": [
+    {
+     "hear": "red alga",
+     "a": "the eukaryote engulfing a red alga",
+     "p": 0.8
+    },
+    {
+     "hear": "engulfs a green",
+     "a": "that choice",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 15.51,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is",
+   "a": "a eukaryotic alga engulfed by another eukaryote",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "engulfed by a eukaryote",
+     "a": "that choice (eukaryote engulfing a eukaryotic alga)",
+     "p": 0.8
+    },
+    {
+     "hear": "dinoflagellate",
+     "a": "that choice",
+     "p": 0.72
+    },
+    {
+     "hear": "euglena",
+     "a": "that choice",
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "t": 16.53,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a",
+   "a": "Y or Z",
+   "p": 0.3,
+   "work": "secondary endosymbiosis = eukaryote engulfs another eukaryote/alga",
+   "next": [
+    {
+     "hear": "engulfs a green alga",
+     "a": "that choice",
+     "p": 0.8
+    },
+    {
+     "hear": "engulfs another eukaryote",
+     "a": "that choice",
+     "p": 0.8
+    },
+    {
+     "hear": "eukaryotic alga",
+     "a": "that choice",
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "t": 17.91,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote.",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Secondary endosymbiosis = eukaryote engulfs another eukaryote that already has a plastid; primary = cyanobacterium engulfed by eukaryote. Right answer is a choice describing eukaryote engulfing a photosynthetic eukaryote",
+   "next": [
+    {
+     "hear": "eukaryotic alga",
+     "a": "the choice with a eukaryote engulfing a photosynthetic eukaryote/alga",
+     "p": 0.8
+    },
+    {
+     "hear": "red alga",
+     "a": "the choice describing engulfment of a red/green alga",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 19.52,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A",
+   "a": "eukaryote engulfs a photosynthetic eukaryote",
+   "p": 0.45,
+   "work": "Secondary endosymbiosis = a eukaryote engulfs another already-plastid-containing eukaryote. Cyanobacterium engulfed by eukaryote is PRIMARY. Correct answer is the choice describing a eukaryote engulfing a photosynthetic eukaryote.",
+   "next": [
+    {
+     "hear": "eukaryote engulfs",
+     "a": "Y",
+     "p": 0.55
+    },
+    {
+     "hear": "algae engulfed",
+     "a": "Y",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 20.52,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote",
+   "a": "A heterotrophic eukaryote engulfs another eukaryote that already contains a plastid",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "engulfs another",
+     "a": "a eukaryote engulfing another eukaryote with a plastid",
+     "p": 0.82
+    },
+    {
+     "hear": "engulfs a photosynthetic",
+     "a": "eukaryote engulfs a photosynthetic eukaryote",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 21.51,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green",
+   "a": "Y",
+   "p": 0.6,
+   "work": "Secondary endosymbiosis = eukaryote engulfs another eukaryote that already has a plastid (e.g. engulfs a green alga). Primary = engulf cyanobacterium.",
+   "next": [
+    {
+     "hear": "green alga",
+     "a": "Y",
+     "p": 0.85
+    },
+    {
+     "hear": "photosynthetic eukaryote",
+     "a": "Y",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 22.53,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs",
+   "a": "a heterotrophic eukaryote engulfs a photosynthetic eukaryote (eukaryotic alga)",
+   "p": 0.8,
+   "work": "Secondary endosymbiosis = a eukaryote engulfs another already-photosynthetic eukaryote (one that had done primary endosymbiosis).",
+   "next": [
+    {
+     "hear": "photosynthetic eukaryote",
+     "a": "that choice (heterotroph engulfs photosynthetic eukaryote)",
+     "p": 0.9
+    },
+    {
+     "hear": "engulfs a green alga",
+     "a": "that choice",
+     "p": 0.88
+    },
+    {
+     "hear": "engulfs a red alga",
+     "a": "that choice",
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "t": 24.03,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z,",
+   "a": "Y",
+   "p": 0.88,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 25.01,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 25.82,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+   "a": "Y",
+   "p": 0.9,
+   "work": "secondary endosymbiosis = a eukaryote engulfs another eukaryote that already had a plastid (e.g. green/red alga)",
+   "next": []
+  }
+ ],
+ "13": [
+  {
+   "t": 5.31,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun",
+   "a": "analemma",
+   "p": 0.8,
+   "work": "curve traced by the sun's position in the sky over a year at a fixed time = analemma",
+   "next": [
+    {
+     "hear": "over the course of a year",
+     "a": "analemma",
+     "p": 0.88
+    },
+    {
+     "hear": "figure eight",
+     "a": "analemma",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 6.24,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon",
+   "a": "analemma",
+   "p": 0.7,
+   "work": "position of sun at noon over a year traces a figure-eight = analemma",
+   "next": [
+    {
+     "hear": "traces out",
+     "a": "analemma",
+     "p": 0.85
+    },
+    {
+     "hear": "throughout the year",
+     "a": "analemma",
+     "p": 0.85
+    },
+    {
+     "hear": "figure eight",
+     "a": "analemma",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 7.2,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky",
+   "a": "analemma",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "analemma",
+     "p": 0.92
+    },
+    {
+     "hear": "over the course of a year",
+     "a": "analemma",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 8.21,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a",
+   "a": "analemma",
+   "p": 0.88,
+   "work": "Position of sun at noon over a year traces an analemma (figure-8).",
+   "next": [
+    {
+     "hear": "analemma",
+     "a": "W",
+     "p": 0.9
+    },
+    {
+     "hear": "figure eight",
+     "a": "analemma",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 9.4,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year",
+   "a": "analemma",
+   "p": 0.92,
+   "work": "sun position at noon over a year -> figure-eight",
+   "next": [
+    {
+     "hear": "is called",
+     "a": "analemma",
+     "p": 0.95
+    },
+    {
+     "hear": "is known as",
+     "a": "analemma",
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "t": 10.23,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely",
+   "a": "analemma (figure-eight)",
+   "p": 0.85,
+   "work": "Sun position at noon over year traces a figure-eight = analemma",
+   "next": [
+    {
+     "hear": "resembles",
+     "a": "figure eight (analemma)",
+     "p": 0.88
+    },
+    {
+     "hear": "figure",
+     "a": "figure eight",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 11.2,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which",
+   "a": "a figure-eight (analemma)",
+   "p": 0.88,
+   "work": "Sun's position at noon over a year traces a figure-eight: the analemma.",
+   "next": [
+    {
+     "hear": "figure",
+     "a": "figure-eight (analemma)",
+     "p": 0.92
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.5
+    },
+    {
+     "hear": "X",
+     "a": "X",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 12.2,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following?",
+   "a": "figure-eight (analemma)",
+   "p": 0.8,
+   "work": "Sun's position at noon over a year traces a figure-eight: analemma.",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "W",
+     "p": 0.88
+    },
+    {
+     "hear": "W",
+     "a": "figure eight",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 13.11,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W,",
+   "a": "figure eight (analemma)",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "W",
+     "p": 0.9
+    },
+    {
+     "hear": "figure 8",
+     "a": "W",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 14.12,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line,",
+   "a": "figure eight",
+   "p": 0.8,
+   "work": "Sun's position at noon over a year traces a figure-eight (analemma).",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "figure eight (analemma)",
+     "p": 0.92
+    },
+    {
+     "hear": "figure 8",
+     "a": "figure eight",
+     "p": 0.92
+    },
+    {
+     "hear": "line",
+     "a": "figure eight",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 14.9,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X,",
+   "a": "figure eight",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "figure eight",
+     "p": 0.96
+    },
+    {
+     "hear": "figure 8",
+     "a": "figure eight",
+     "p": 0.96
+    },
+    {
+     "hear": "analemma",
+     "a": "figure eight",
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "t": 16.0,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight",
+   "a": "X (figure eight / analemma)",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "figure eight",
+     "a": "X",
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "t": 17.02,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight y, ellipse",
+   "a": "X",
+   "p": 0.96,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 18.6,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle",
+   "a": "X",
+   "p": 0.94,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 19.4,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle.",
+   "a": "X",
+   "p": 0.96,
+   "work": "Sun's noon position over a year traces an analemma = figure eight",
+   "next": []
+  }
+ ],
+ "14": [
+  {
+   "t": 6.2,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the follow",
+   "a": "the correct Maxwell statement",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "changing magnetic",
+     "a": "induces electric field",
+     "p": 0.55
+    },
+    {
+     "hear": "no magnetic monopoles",
+     "a": "magnetic monopoles do not exist",
+     "p": 0.55
+    },
+    {
+     "hear": "divergence of B",
+     "a": "is zero",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 7.22,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does",
+   "a": "no magnetic monopoles",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "not allow",
+     "a": "magnetic monopoles",
+     "p": 0.55
+    },
+    {
+     "hear": "divergence of B",
+     "a": "zero / no monopoles",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 8.21,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+   "a": "magnetic monopole",
+   "p": 0.8,
+   "work": "Maxwell: no magnetic monopoles (div B = 0)",
+   "next": [
+    {
+     "hear": "monopole",
+     "a": "magnetic monopoles",
+     "p": 0.85
+    },
+    {
+     "hear": "magnetic",
+     "a": "magnetic monopole choice",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 9.7,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W infinite",
+   "a": "magnetic monopole",
+   "p": 0.55,
+   "work": "Maxwell: no magnetic monopoles; infinite... line of charge exists",
+   "next": [
+    {
+     "hear": "magnetic monopole",
+     "a": "magnetic monopole",
+     "p": 0.9
+    },
+    {
+     "hear": "isolated magnetic",
+     "a": "magnetic monopole",
+     "p": 0.88
+    },
+    {
+     "hear": "single magnetic pole",
+     "a": "magnetic monopole",
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "t": 11.2,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges.",
+   "a": "X",
+   "p": 0.45,
+   "work": "Maxwell: no magnetic monopoles",
+   "next": [
+    {
+     "hear": "magnetic monopole",
+     "a": "magnetic monopoles",
+     "p": 0.85
+    },
+    {
+     "hear": "monopole",
+     "a": "magnetic monopole",
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "t": 12.21,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges x,",
+   "a": "magnetic monopoles",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "magnetic monopole",
+     "a": "magnetic monopoles",
+     "p": 0.85
+    },
+    {
+     "hear": "monopole",
+     "a": "magnetic monopoles",
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "t": 13.22,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges x, magnetic",
+   "a": "X",
+   "p": 0.6,
+   "work": "",
+   "next": [
+    {
+     "hear": "monopole",
+     "a": "X",
+     "p": 0.9
+    },
+    {
+     "hear": "magnetic monopole",
+     "a": "X",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 14.9,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically",
+   "a": "X (magnetic monopoles)",
+   "p": 0.88,
+   "work": "Maxwell's equations: magnetic monopoles do not exist (∇·B=0). Answer is magnetic monopoles = X.",
+   "next": [
+    {
+     "hear": "magnetically isolated",
+     "a": "X",
+     "p": 0.8
+    },
+    {
+     "hear": "field lines that end",
+     "a": "X",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 15.9,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained",
+   "a": "X (magnetic monopoles)",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "monopoles",
+     "a": "X",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 16.6,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma.",
+   "a": "X",
+   "p": 0.9,
+   "work": "Maxwell's eqs: no magnetic monopoles (div B = 0)",
+   "next": []
+  },
+  {
+   "t": 17.41,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, super",
+   "a": "X",
+   "p": 0.92,
+   "work": "Maxwell's eqs: no magnetic monopoles (div B = 0)",
+   "next": [
+    {
+     "hear": "superconductor",
+     "a": "X",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 18.4,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+   "a": "X",
+   "p": 0.9,
+   "work": "Maxwell's equations imply no magnetic monopoles (div B = 0)",
+   "next": []
+  }
+ ],
+ "15": [
+  {
+   "t": 5.32,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction",
+   "a": "answer as a fraction",
+   "p": 0.1,
+   "work": "",
+   "next": []
+  },
+  {
+   "t": 6.2,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms",
+   "a": "fraction",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "probability",
+     "a": "probability fraction",
+     "p": 0.15
+    }
+   ]
+  },
+  {
+   "t": 7.2,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family",
+   "a": "depends on family setup",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "two children",
+     "a": "1/3",
+     "p": 0.4
+    },
+    {
+     "hear": "boy girl",
+     "a": "1/3",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 8.22,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly",
+   "a": "need more",
+   "p": 0.15,
+   "work": "Family has exactly N children, probability question as fraction. Insufficient.",
+   "next": [
+    {
+     "hear": "three children",
+     "a": "1/2",
+     "p": 0.3
+    },
+    {
+     "hear": "all boys",
+     "a": "1/8",
+     "p": 0.35
+    }
+   ]
+  },
+  {
+   "t": 9.51,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children",
+   "a": "need event",
+   "p": 0.12,
+   "work": "four children, prob all same gender or some event; need the event",
+   "next": [
+    {
+     "hear": "all the same",
+     "a": "1/8",
+     "p": 0.6
+    },
+    {
+     "hear": "two boys and two girls",
+     "a": "3/8",
+     "p": 0.7
+    },
+    {
+     "hear": "at least one",
+     "a": "15/16",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 10.7,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is",
+   "a": "3/8",
+   "p": 0.25,
+   "work": "4 children, P(2 boys 2 girls) = 6/16 = 3/8; or P(at least one of each)=14/16=7/8",
+   "next": [
+    {
+     "hear": "two boys and two girls",
+     "a": "3/8",
+     "p": 0.8
+    },
+    {
+     "hear": "at least one",
+     "a": "7/8",
+     "p": 0.7
+    },
+    {
+     "hear": "all the same",
+     "a": "1/8",
+     "p": 0.75
+    },
+    {
+     "hear": "equal number",
+     "a": "3/8",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 11.69,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of",
+   "a": "3/8",
+   "p": 0.4,
+   "work": "Family of 4 children, probability of some specific gender outcome. Common: exactly two boys and two girls = C(4,2)/16 = 6/16 = 3/8. Or all same gender, etc.",
+   "next": [
+    {
+     "hear": "two boys and two girls",
+     "a": "3/8",
+     "p": 0.75
+    },
+    {
+     "hear": "all",
+     "a": "1/8",
+     "p": 0.6
+    },
+    {
+     "hear": "at least",
+     "a": "depends",
+     "p": 0.25
+    },
+    {
+     "hear": "three",
+     "a": "1/4",
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "t": 12.71,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three",
+   "a": "1/4",
+   "p": 0.55,
+   "work": "4 children, exactly three of one sex (three boys): C(4,3)/16 = 4/16 = 1/4. But 'three girls' or 'three of same'? P(exactly 3 boys)=4/16=1/4.",
+   "next": [
+    {
+     "hear": "three boys",
+     "a": "1/4",
+     "p": 0.8
+    },
+    {
+     "hear": "three girls",
+     "a": "1/4",
+     "p": 0.8
+    },
+    {
+     "hear": "at least three",
+     "a": "5/16",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 13.7,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and",
+   "a": "1/4",
+   "p": 0.88,
+   "work": "C(4,3)(1/2)^4 = 4/16 = 1/4",
+   "next": [
+    {
+     "hear": "one boy",
+     "a": "1/4",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "t": 14.7,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and one boy?",
+   "a": "1/4",
+   "p": 0.95,
+   "work": "4 children, exactly 3 girls 1 boy: C(4,3)/2^4 = 4/16 = 1/4.",
+   "next": []
+  }
+ ],
+ "16": [
+  {
+   "t": 3.3,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the",
+   "a": "the asked property's choice",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "strongest acid",
+     "a": "the strongest acid",
+     "p": 0.45
+    },
+    {
+     "hear": "most electronegative",
+     "a": "fluorine",
+     "p": 0.6
+    },
+    {
+     "hear": "largest atomic radius",
+     "a": "the largest-radius element",
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "t": 4.31,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of",
+   "a": "Z",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "grams of",
+     "a": "moles divided by liters",
+     "p": 0.25
+    }
+   ]
+  },
+  {
+   "t": 6.21,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point",
+   "a": "need completion",
+   "p": 0.1,
+   "work": "molarity of a 3.something solution",
+   "next": [
+    {
+     "hear": "grams",
+     "a": "compute mol/L",
+     "p": 0.3
+    },
+    {
+     "hear": "percent",
+     "a": "compute from density",
+     "p": 0.25
+    }
+   ]
+  },
+  {
+   "t": 7.21,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains",
+   "a": "need mass/moles",
+   "p": 0.1,
+   "work": "M = mol/3.0 L, need moles",
+   "next": [
+    {
+     "hear": "moles",
+     "a": "moles divided by 3.0",
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "t": 8.61,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one",
+   "a": "unknown",
+   "p": 0.1,
+   "work": "molarity = mol/3.0 L; need grams and MW",
+   "next": [
+    {
+     "hear": "grams of",
+     "a": "compute mol/3.0",
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "t": 9.61,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of",
+   "a": "X",
+   "p": 0.15,
+   "work": "need mass/MW then mol/3L",
+   "next": [
+    {
+     "hear": "sodium chloride",
+     "a": "0.12 M",
+     "p": 0.5
+    },
+    {
+     "hear": "sodium hydroxide",
+     "a": "0.175 M",
+     "p": 0.5
+    },
+    {
+     "hear": "potassium nitrate",
+     "a": "0.069 M",
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "t": 10.6,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane.",
+   "a": "0.44 M",
+   "p": 0.8,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M",
+   "next": [
+    {
+     "hear": "point four four",
+     "a": "0.44 M",
+     "p": 0.85
+    },
+    {
+     "hear": "point four three",
+     "a": "0.44 M",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 11.6,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, zero",
+   "a": "about 0.44 M (0.4375 M)",
+   "p": 0.7,
+   "work": "CH4 MW=16 g/mol. 21/16=1.3125 mol. M=1.3125/3.0=0.4375 M ≈ 0.44 M.",
+   "next": [
+    {
+     "hear": "point four four",
+     "a": "0.44 M",
+     "p": 0.85
+    },
+    {
+     "hear": "point four three",
+     "a": "0.4375 M",
+     "p": 0.85
+    },
+    {
+     "hear": "zero point four",
+     "a": "the ~0.44 M choice",
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "t": 12.61,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15.",
+   "a": "0.44 M",
+   "p": 0.7,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol / 3.0 L = 0.4375 M",
+   "next": [
+    {
+     "hear": "0.44",
+     "a": "that choice (~0.44)",
+     "p": 0.8
+    },
+    {
+     "hear": "0.4375",
+     "a": "that choice",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 13.81,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X,",
+   "a": "0.44",
+   "p": 0.72,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M",
+   "next": [
+    {
+     "hear": "0.44",
+     "a": "0.44",
+     "p": 0.85
+    },
+    {
+     "hear": "0.4",
+     "a": "that choice (~0.44)",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 14.61,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15.",
+   "a": "the 0.44 choice",
+   "p": 0.7,
+   "work": "21 g CH4 /16 = 1.3125 mol; /3.0 L = 0.4375 M",
+   "next": [
+    {
+     "hear": "zero point four four",
+     "a": "that 0.44 choice",
+     "p": 0.85
+    },
+    {
+     "hear": "0.44",
+     "a": "that choice",
+     "p": 0.85
+    },
+    {
+     "hear": "0.4",
+     "a": "that choice",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 15.42,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32.",
+   "a": "Z",
+   "p": 0.55,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M",
+   "next": [
+    {
+     "hear": "point four four",
+     "a": "0.44",
+     "p": 0.85
+    },
+    {
+     "hear": "zero point four",
+     "a": "Z",
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "t": 16.62,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, zero",
+   "a": "0.44",
+   "p": 0.6,
+   "work": "21 g methane (CH4, M=16) = 1.31 mol; /3.0 L = 0.44 M",
+   "next": [
+    {
+     "hear": "zero point four",
+     "a": "Z",
+     "p": 0.8
+    },
+    {
+     "hear": "0.44",
+     "a": "Z",
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "t": 17.72,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44.",
+   "a": "Y",
+   "p": 0.88,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44",
+   "next": [
+    {
+     "hear": "Z",
+     "a": "Y",
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "t": 18.91,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, zero",
+   "a": "Y",
+   "p": 0.92,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44",
+   "next": [
+    {
+     "hear": "zero point four",
+     "a": "Y",
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "t": 19.91,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, zero point five",
+   "a": "Y",
+   "p": 0.92,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44.",
+   "next": []
+  },
+  {
+   "t": 20.92,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56.",
+   "a": "Y",
+   "p": 0.96,
+   "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44",
+   "next": []
+  }
+ ]
+}

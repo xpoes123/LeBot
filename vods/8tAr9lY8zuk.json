@@ -1,0 +1,281 @@
+{
+ "title": "2012 Nevada final",
+ "url": "https://www.youtube.com/watch?v=8tAr9lY8zuk",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 238.44,
+   "end": 255.54,
+   "gold": "W) olivine",
+   "buzzes": [
+    [
+     255.5,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 304.8,
+   "end": 332.06,
+   "gold": "Y) 10^8",
+   "buzzes": [
+    [
+     332.55,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "MATH",
+   "mc": true,
+   "start": 371.9,
+   "end": 401.91,
+   "gold": "Y) sine of 41 degrees",
+   "buzzes": [
+    [
+     401.62,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 445.56,
+   "end": 477.59,
+   "gold": "Y) as surface area increases, reaction rate decreases",
+   "buzzes": [
+    [
+     480.2,
+     "?",
+     false
+    ],
+    [
+     483.98,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 515.41,
+   "end": 533.0,
+   "gold": "yellowcake",
+   "buzzes": [
+    [
+     533.05,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 581.1,
+   "end": 591.64,
+   "gold": "vitamin B3 (niacin)",
+   "buzzes": [
+    [
+     593.27,
+     "?",
+     false
+    ],
+    [
+     599.9,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 606.91,
+   "end": 614.13,
+   "gold": "mass, charge, spin (angular momentum)",
+   "buzzes": [
+    [
+     614.35,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 658.19,
+   "end": 676.13,
+   "gold": "0.9",
+   "buzzes": [
+    [
+     682.2,
+     "?",
+     false
+    ],
+    [
+     687.98,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "MATH",
+   "mc": false,
+   "start": 871.84,
+   "end": 887.35,
+   "gold": "102 degrees",
+   "buzzes": [
+    [
+     887.83,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 937.19,
+   "end": 953.19,
+   "gold": "W) calcium sulfate",
+   "buzzes": [
+    [
+     953.08,
+     "?",
+     false
+    ],
+    [
+     956.42,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 1022.29,
+   "end": 1042.96,
+   "gold": "X) it slightly increased gas mileage in diesel engines",
+   "buzzes": [
+    [
+     1044.05,
+     "?",
+     false
+    ],
+    [
+     1047.9,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 1093.82,
+   "end": 1119.29,
+   "gold": "Y) a heterotrophic eukaryote engulfs a green algal eukaryote",
+   "buzzes": [
+    [
+     1119.42,
+     "?",
+     false
+    ],
+    [
+     1123.65,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1131.6,
+   "end": 1150.29,
+   "gold": "X) figure eight",
+   "buzzes": [
+    [
+     1150.03,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 1184.83,
+   "end": 1202.71,
+   "gold": "X) magnetic monopoles",
+   "buzzes": [
+    [
+     1203.12,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1263.73,
+   "end": 1278.16,
+   "gold": "1/4",
+   "buzzes": [
+    [
+     1278.9,
+     "?",
+     false
+    ],
+    [
+     1283.22,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1334.14,
+   "end": 1353.56,
+   "gold": "Y) 0.44",
+   "buzzes": [
+    [
+     1357.25,
+     "?",
+     true
+    ]
+   ]
+  }
+ ]
+}

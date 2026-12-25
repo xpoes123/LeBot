@@ -1,11 +1,13 @@
 """Presets: at each recorded moment LeBot also writes down what it expects to hear next and the answer that settles.
 A plain text match then buzzes with no model wait.   python3 vod_plan.py ask|grade <ids> -> vods/<id>.plan.json"""
 import json
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 import vod_cuts as C
 
+TAG = os.environ.get("PLAN_TAG", "")
 PLAN = C.ASK.replace('Reply with ONLY a JSON object {id: {"work": "...", "a": "answer", "p": 0-100}} covering every id.', '''
 ALSO plan ahead. You will not get to think again before the next words arrive, so list up to 5 "next" presets: a short distinctive phrase (1-4 words, as a speech transcript would write it) that has NOT been read yet but plausibly comes next, the answer you would buzz with the instant you hear it, and the probability (0-100) that this answer is judged correct given that you heard it at that point. Good presets: the word that fixes what is being asked (heard so far "...the element with atomic number", next "79" -> gold); for multiple choice, the wording of the choice you expect to be RIGHT (answer with that content, not a letter); a unit or quantity word that fixes which calculation is wanted, with the number already worked out. Never list a phrase that could be read without settling the answer. An empty list is fine.
 Reply with ONLY a JSON object {id: {"work": "...", "a": "answer", "p": 0-100, "next": [{"hear": "phrase", "a": "answer", "p": 0-100}]}} covering every id.''')
@@ -14,8 +16,10 @@ assert '"next"' in PLAN
 
 def ask(v, pool):
     qs, _ = C.data(v)
-    f = C.HERE / f"vods/{v}.plan.json"
-    src = json.load(open(f if f.exists() else C.HERE / f"vods/{v}.dense.json"))
+    f = C.HERE / f"vods/{v}.plan{TAG}.json"
+    from vod_dense import grid
+    ears = json.load(open(C.HERE / f"vods/{v}.ears.results.json"))
+    src = json.load(open(f)) if f.exists() else {str(q["n"]): [{"t": t, "heard": w} for t, w in grid(ears[str(q["n"])]["first"])] for q in qs}
     res = {n: [c if "next" in c else {"t": c["t"], "heard": c["heard"]} for c in r] for n, r in src.items()}
 
     def level(job):
@@ -41,7 +45,7 @@ def ask(v, pool):
 
 def grade(v, pool):
     qs, _ = C.data(v)
-    f = C.HERE / f"vods/{v}.plan.json"
+    f = C.HERE / f"vods/{v}.plan{TAG}.json"
     res, todo = json.load(open(f)), {}
 
     def each():

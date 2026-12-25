@@ -1,0 +1,5169 @@
+{
+ "1": [
+  {
+   "t": 2.3,
+   "heard": "The category is energy. This is a multiple",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 6.31,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "dark matter",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "muon",
+     "a": "X",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.33,
+   "heard": "The category is energy. This is a multiple choice question. SLAC National Accelerator Lab scientists are studying the electrocyclic",
+   "a": "Z",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "ring opening",
+     "a": "Z",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "4 pi electron",
+     "a": "conrotatory",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "6 pi electron",
+     "a": "disrotatory",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.33,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "convert visible light",
+     "a": "Y",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "ring opening",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.13,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six",
+   "a": "X",
+   "p": 0.25,
+   "work": "SLAC studying electrocyclic reactions of C6 - conjugated triene/cyclohexadiene ring closure. Need choices.",
+   "next": [
+    {
+     "hear": "ring closing",
+     "a": "disrotatory",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "thermal",
+     "a": "disrotatory",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "photochemical",
+     "a": "conrotatory",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.18,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight",
+   "a": "X",
+   "p": 0.25,
+   "work": "C6H8 electrocyclic, likely cyclohexadiene photochemistry; waiting for choices",
+   "next": [
+    {
+     "hear": "conrotatory",
+     "a": "conrotatory",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "disrotatory",
+     "a": "disrotatory",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo.",
+   "a": "cyclohexadiene",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "conrotatory",
+     "a": "Z",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "disrotatory",
+     "a": "W",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "photochemical",
+     "a": "conrotatory",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "thermal",
+     "a": "disrotatory",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.22,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that C6H8 can undergo. Which of the",
+   "a": "cyclohexadiene (thermal conrotatory, photochemical disrotatory)",
+   "p": 0.2,
+   "work": "C6H8 is 1,3,5-hexatriene; electrocyclic reactions. MC asking which statement is true, but no choices read yet.",
+   "next": [
+    {
+     "hear": "thermal",
+     "a": "Z",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "disrotatory",
+     "a": "Y",
+     "p": 0.35,
+     "ok": true
+    },
+    {
+     "hear": "six pi electrons",
+     "a": "W",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.11,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo.",
+   "a": "1,3-cyclohexadiene",
+   "p": 0.25,
+   "work": "C6H8 is cyclohexadiene; electrocyclic reactions. Likely asking about product or number of pi electrons/ring. Multiple choice, no choices read yet.",
+   "next": [
+    {
+     "hear": "1 3 cyclohexadiene",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "hextriene",
+     "a": "1,3,5-hexatriene",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.11,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the",
+   "a": "X",
+   "p": 0.25,
+   "work": "C6H8 is 1,3,5-hexatriene; electrocyclic reactions. 'Could not be the' product/photochemical vs thermal outcome. Need choices.",
+   "next": [
+    {
+     "hear": "cyclohexadiene",
+     "a": "cyclohexadiene",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.13,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this",
+   "a": "W",
+   "p": 0.3,
+   "work": "C6H8 electrocyclic; isomers like cyclohexadiene, hexatriene. 'Could not be' asks which structure can't undergo electrocyclic reaction — likely one without the right number of double bonds (degrees of unsaturation). C6H8 has 3 degrees of unsaturation.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "Y",
+     "p": 0.35,
+     "ok": true
+    },
+    {
+     "hear": "no double bonds",
+     "a": "the fully saturated/aromatic option",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.92,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule?",
+   "a": "Z",
+   "p": 0.3,
+   "work": "C6H8 for electrocyclic reactions; 1,3,5-hexatriene is C6H8 and undergoes electrocyclization to cyclohexadiene. The molecule must be a triene/polyene capable of electrocyclic reactions. Degrees of unsaturation for C6H8 = (2*6+2-8)/2 = 3. A molecule that could NOT be C6H8 would have wrong formula/unsaturation. Choices not read yet.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "benzene",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "hexatriene",
+     "a": "the one that is not hexatriene/cyclohexadiene",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.72,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W,",
+   "a": "W",
+   "p": 0.3,
+   "work": "C6H8 has 3 degrees of unsaturation. Electrocyclic reactions need conjugated polyenes. Cyclohexadiene (C6H8) is the classic one; 1,3,5-hexatriene also C6H8. The one that 'could not be' this molecule would be something not matching C6H8 formula or not capable of electrocyclic.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "W",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "hexatriene",
+     "a": "the other choice",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.71,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, one three",
+   "a": "W",
+   "p": 0.3,
+   "work": "C6H8 electrocyclic reactions; 1,3,5-hexatriene undergoes electrocyclization to cyclohexadiene. C6H8 is cyclohexadiene (degrees of unsaturation=3). Candidates: 1,3-cyclohexadiene, 1,4-cyclohexadiene, 1,3,5-hexatriene all C6H8. Something that cannot be C6H8 or cannot do electrocyclic. Can't tell which choice yet.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "benzene",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "cyclohexene",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "three five hexadiene",
+     "a": "that choice (not a triene)",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 18.73,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, one three cyclohexadine",
+   "a": "Z",
+   "p": 0.35,
+   "work": "C6H8 electrocyclic; which cannot be the identity. W = 1,3-cyclohexadiene is C6H8 (valid). Molecule must be C6H8 with conjugated system for electrocyclic. Ask for one that is NOT C6H8 or cannot undergo. Likely answer a molecule with wrong formula like benzene (C6H6) or 1,3,5-hexatriene (C6H8, valid). Need the odd one out.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "benzene",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexane",
+     "a": "cyclohexane",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "one three five hexatriene",
+     "a": "Z",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.11,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, one, three cyclohexadiene X,",
+   "a": "X",
+   "p": 0.35,
+   "work": "C6H8 has 3 degrees of unsaturation; electrocyclic reactions need conjugated polyenes. 1,3-cyclohexadiene is C6H8 (2 double bonds + ring = 3 DoU). The one that CANNOT be C6H8 or cannot undergo electrocyclic. Benzene is C6H6. A fully conjugated triene like 1,3,5-hexatriene is C6H8 and undergoes electrocyclization. The wrong one is likely a structure that isn't C6H8 or can't do electrocyclic reaction.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "X",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "X",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "hexatriene",
+     "a": "the choice that is not a conjugated C6H8",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.92,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene X, one,",
+   "a": "X",
+   "p": 0.4,
+   "work": "C6H8 has 3 degrees of unsaturation. 1,3-cyclohexadiene is C6H8 (ring + 2 double bonds = 3 DoU), valid. An electrocyclic reaction candidate. The one that CANNOT be C6H8 would be a molecule not matching formula.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "benzene",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "hexatriene",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "cyclohexene",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 21.9,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene x, one, four",
+   "a": "the choice that is not C6H8 / wrong degrees of unsaturation (e.g. benzene or a cyclohexene)",
+   "p": 0.3,
+   "work": "C6H8 has 3 degrees of unsaturation. Cyclohexadiene (1,3 or 1,4) = ring + 2 double bonds = 3 DoU, valid. A valid electrocyclic-capable C6H8 is a diene/triene. Hexatriene C6H8 has 3 double bonds = 3 DoU, valid and is the classic electrocyclic substrate. The 'could NOT be' answer is the one with wrong formula or wrong DoU.",
+   "next": [
+    {
+     "hear": "cyclohexadiene",
+     "a": "X",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "benzene",
+     "a": "benzene choice",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "cyclohexene choice",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "hexatriene",
+     "a": "the non-triene/non-diene choice",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 23.01,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene X, one, four cyclohexadiene",
+   "a": "Z",
+   "p": 0.45,
+   "work": "C6H8 has 3 degrees of unsaturation. 1,3-cyclohexadiene and 1,4-cyclohexadiene are C6H8 (ring + 2 double bonds = 3 DoU). An electrocyclic reaction converts a triene to a cyclohexadiene; the open-chain form of C6H8 would be a triene (hexatriene). Question asks which CANNOT be C6H8. Need the choice that is not C6H8 or cannot undergo electrocyclic. Benzene is C6H6, not C6H8.",
+   "next": [
+    {
+     "hear": "benzene",
+     "a": "Z",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "Z",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "one three five hexatriene",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 24.02,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene X, one, four cyclohexadiene Y, one,",
+   "a": "Y",
+   "p": 0.4,
+   "work": "C6H8 = cyclohexadiene. Electrocyclic needs conjugated (1,3). 'Could not be' = invalid isomer/degree-of-unsaturation mismatch.",
+   "next": [
+    {
+     "hear": "two cyclohexadiene",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "benzene",
+     "a": "benzene choice",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "three cyclohexadiene",
+     "a": "that choice",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "one three five",
+     "a": "that choice",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.8,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene X, one, four cyclohexadiene, Y, one, five five",
+   "a": "Y",
+   "p": 0.55,
+   "work": "C6H8 has degree of unsaturation 3. A cyclohexadiene (ring + 2 double bonds) is C6H8 — valid. 1,3- and 1,4-cyclohexadiene are both C6H8. A linear/other diene with wrong count would not fit. The answer is the choice whose formula isn't C6H8 or can't do electrocyclic ring-opening/closing.",
+   "next": [
+    {
+     "hear": "hexatriene",
+     "a": "Z",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "benzene",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "cyclohexene",
+     "a": "Z",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 29.8,
+   "heard": "The category is energy. This is a multiple choice question. Slack National Accelerator Lab scientists are studying the electrocyclic reactions that c six h eight can undergo. Which of the following could not be the identity of this molecule? W, 13 cyclohexadiene X, one, four cyclohexadiene, Y, one, five",
+   "a": "Y",
+   "p": 0.62,
+   "work": "C6H8 has 3 degrees of unsaturation. 1,3-cyclohexadiene and 1,4-cyclohexadiene are both C6H8 (ring + 2 double bonds = 3 DoU). 1,5-hexadiene would be C6H10 (only 2 double bonds, no ring = C6H10, not C6H8). Electrocyclic reactions involve conjugated dienes; the one that CANNOT be C6H8 is the acyclic diene with wrong formula.",
+   "next": [
+    {
+     "hear": "hexadiene",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "hexatriene",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "2": [
+  {
+   "t": 6.41,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wire",
+   "a": "attract if currents are in the same direction (repel if opposite)",
+   "p": 0.35,
+   "work": "Two parallel current-carrying wires exert force on each other",
+   "next": [
+    {
+     "hear": "same direction",
+     "a": "attract",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "opposite direction",
+     "a": "repel",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "force per unit length",
+     "a": "mu-zero I1 I2 over 2 pi d",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.42,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are",
+   "a": "they attract (force per unit length is mu0 I1 I2 / 2 pi d)",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "carrying current in the same",
+     "a": "they attract",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "opposite directions",
+     "a": "they repel",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "force per unit length",
+     "a": "mu0*I1*I2/(2*pi*d)",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "magnetic field at the midpoint",
+     "a": "zero (same direction) / double (opposite)",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.43,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic",
+   "a": "force per unit length",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "force per unit length",
+     "a": "mu-zero I-one I-two over 2 pi d",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "force on each wire",
+     "a": "attractive if currents same direction",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "repulsive or attractive",
+     "a": "attractive",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force",
+   "a": "they repel each other",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "currents in opposite",
+     "a": "repel",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "currents in the same",
+     "a": "attract",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "force per unit length",
+     "a": "mu-0 I1 I2 over 2 pi d",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "doubled the distance",
+     "a": "halved",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "in parallel",
+     "a": "attract",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.18,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another.",
+   "a": "they carry current in the same direction (attract) / opposite (repel)",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "same direction",
+     "a": "they attract",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "opposite direction",
+     "a": "they repel",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "double the current",
+     "a": "force quadruples / force doubles",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "double the distance",
+     "a": "force is halved",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "force per unit length",
+     "a": "mu-naught I1 I2 over 2 pi d",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another. If the current in",
+   "a": "it stays attractive / the force doubles",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "one of the wires is reversed",
+     "a": "the force becomes repulsive",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "is doubled",
+     "a": "the force doubles",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "distance between",
+     "a": "the force is halved",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "is reversed",
+     "a": "repulsive",
+     "p": 0.82,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.11,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another. If the current in each wire were",
+   "a": "it would quadruple (increase by factor of 4)",
+   "p": 0.35,
+   "work": "Force between parallel wires F/L = μ0·I1·I2/(2πd). If current in each doubled, force ×4; question likely 'doubled' or 'halved'",
+   "next": [
+    {
+     "hear": "doubled",
+     "a": "quadruple (factor of 4)",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "halved",
+     "a": "one quarter (factor of 1/4)",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "tripled",
+     "a": "factor of 9",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.03,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another. If the current in each wire were tripled,",
+   "a": "the force increases by a factor of 9",
+   "p": 0.92,
+   "work": "F proportional to I1*I2, so 3*3 = 9x",
+   "next": [
+    {
+     "hear": "by what factor",
+     "a": "9",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "distance between",
+     "a": "the force increases by a factor of 9",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.94,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another. If the current in each wire were tripled, by what factor would",
+   "a": "9 (factor of 9)",
+   "p": 0.92,
+   "work": "Force per length F/L = μ0 I1 I2 / (2πd). Each current tripled: 3×3 = 9",
+   "next": [
+    {
+     "hear": "force per",
+     "a": "9",
+     "p": 0.93,
+     "ok": true
+    },
+    {
+     "hear": "would the force",
+     "a": "9",
+     "p": 0.93,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.72,
+   "heard": "The category is physics. This is a short answer question. Consider two parallel current carrying wires that are exerting a magnetic force on one another. If the current in each wire were tripled, by what factor would the",
+   "a": "9",
+   "p": 0.82,
+   "work": "Force per unit length F/L = μ₀I₁I₂/(2πd). Tripling each current: 3×3 = 9",
+   "next": [
+    {
+     "hear": "force per unit",
+     "a": "9",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "magnetic field",
+     "a": "9",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "distance between",
+     "a": "9",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "3": [
+  {
+   "t": 5.81,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X",
+   "a": "X",
+   "p": 0.2,
+   "work": "12x^3+... need roots/coefficients",
+   "next": [
+    {
+     "hear": "sum of the roots",
+     "a": "the sum equals -b/a coefficient ratio",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "product of the roots",
+     "a": "product = constant over leading coefficient",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.81,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus",
+   "a": "X",
+   "p": 0.2,
+   "work": "12x^3 - ... polynomial roots question, too early",
+   "next": [
+    {
+     "hear": "sum of the roots",
+     "a": "X",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "product of the roots",
+     "a": "X",
+     "p": 0.4,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.81,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X",
+   "a": "X",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "sum of the roots",
+     "a": "11/12",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "product of the roots",
+     "a": "-5/12",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "rational root",
+     "a": "X",
+     "p": 0.3,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.83,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "sum of the roots",
+     "a": "11/12",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "product of the roots",
+     "a": "X",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.85,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X",
+   "a": "X",
+   "p": 0.25,
+   "work": "12x^3 - 11x^2 ... need full poly to find roots/sum.",
+   "next": [
+    {
+     "hear": "sum of the roots",
+     "a": "11/12",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "product of the roots",
+     "a": "depends on constant",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.82,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero.",
+   "a": "X",
+   "p": 0.2,
+   "work": "12x^3-11x^2+18=0; rational root test p/q, likely asks sum/product of roots or number of real roots. Sum of roots = 11/12, product = -18/12=-3/2",
+   "next": [
+    {
+     "hear": "sum of",
+     "a": "11/12",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "product of",
+     "a": "-3/2",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "how many real",
+     "a": "1",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.81,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the",
+   "a": "sum of roots is 11/12",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "rational root",
+     "a": "no rational roots",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "sum of the roots",
+     "a": "11/12",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "product of the roots",
+     "a": "-3/2",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "complex",
+     "a": "two complex roots",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.82,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root",
+   "a": "±1,±2,±3,±6,±9,±18 over ±1,±2,±3,±4,±6,±12",
+   "p": 0.2,
+   "work": "Rational root theorem: p/q, p divides 18, q divides 12. Question likely asks number of possible rational roots or which is a candidate.",
+   "next": [
+    {
+     "hear": "how many possible",
+     "a": "the count of distinct p/q candidates",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "which of the following is a possible",
+     "a": "the fraction with numerator dividing 18 and denominator dividing 12",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "two thirds",
+     "a": "Y",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.81,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following",
+   "a": "a ratio p/q where p|18 and q|12",
+   "p": 0.3,
+   "work": "Rational root theorem: roots are ±(factors of 18)/(factors of 12). Which could be a root. 18 factors: 1,2,3,6,9,18; 12 factors:1,2,3,4,6,12.",
+   "next": [
+    {
+     "hear": "three halves",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "two thirds",
+     "a": "Y",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.82,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a",
+   "a": "W",
+   "p": 0.3,
+   "work": "12x^3-11x^2+18=0. Rational root p/q: p divides 18, q divides 12. 'Which is not a possible rational root'. p: 1,2,3,6,9,18; q:1,2,3,4,6,12. A value with denominator not dividing 12 or numerator not dividing 18 is invalid.",
+   "next": [
+    {
+     "hear": "one fifth",
+     "a": "one fifth",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "five",
+     "a": "five",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.84,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational",
+   "a": "X",
+   "p": 0.3,
+   "work": "12x^3-11x^2+18=0. Rational root p/q: p divides 18, q divides 12. Possible roots are ±(factors of 18)/(factors of 12). A value is NOT possible if numerator doesn't divide 18 or denom doesn't divide 12. Need the choice that violates this.",
+   "next": [
+    {
+     "hear": "one third",
+     "a": "a root whose form p/q fails",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "two thirds",
+     "a": "the choice violating divisibility",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.71,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational root of this",
+   "a": "Z",
+   "p": 0.3,
+   "work": "12x^3-11x^2+18=0. Rational roots p/q: p divides 18 (1,2,3,6,9,18), q divides 12 (1,2,3,4,6,12). A non-possible root has denominator not dividing 12 or numerator not dividing 18, e.g. 1/5, or 18/... something. Need the choice.",
+   "next": [
+    {
+     "hear": "one fifth",
+     "a": "1/5",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "two thirds",
+     "a": "2/3",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 18.32,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational root of this this equation? W, negative",
+   "a": "W",
+   "p": 0.3,
+   "work": "12X^3-11X^2+18=0. Rational roots p/q: p divides 18 (1,2,3,6,9,18), q divides 12 (1,2,3,4,6,12). Not possible means a fraction whose numerator doesn't divide 18 or denom doesn't divide 12, e.g. 1/5, 5/..., or 2/9, 9/4.",
+   "next": [
+    {
+     "hear": "one fifth",
+     "a": "W",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "one half",
+     "a": "a later choice",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "two thirds",
+     "a": "a later choice",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "nine fourths",
+     "a": "W",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.33,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational root of this this equation? W, negative nine X,",
+   "a": "the choice with a denominator not dividing 12 or numerator not dividing 18",
+   "p": 0.35,
+   "work": "12x^3-11x^2+18=0. Rational roots p/q, p|18, q|12. Not possible if p not divisor of 18 or q not divisor of 12. -9 is p=9 (divides 18), q=1, so -9 IS possible. Need a choice that fails. Heard W=-9 (possible, so not the answer). Looking for impossible one like 1/5 or 2/7.",
+   "next": [
+    {
+     "hear": "one fifth",
+     "a": "X (1/5)",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "two sevenths",
+     "a": "2/7 choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "three eighths",
+     "a": "3/8 choice",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.34,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational root of this this equation? W, negative nine X, one ninth",
+   "a": "X",
+   "p": 0.8,
+   "work": "12x^3-11x^2+18=0. Rational roots p/q, p|18, q|12. Possible: ±(factors of 18)/(factors of 12). 18 factors:1,2,3,6,9,18. 12 factors:1,2,3,4,6,12. -9 = -9/1, 9|18 yes, 1|12 yes, so -9 IS possible. 1/9: 9 not a factor of 12, so 1/9 NOT possible.",
+   "next": [
+    {
+     "hear": "one twelfth",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "two thirds",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.42,
+   "heard": "Category is Math. It's a multiple choice question. Consider the polynomial equation 12 X cubed minus 11 X squared plus 18 equals zero. According to the rational root theorem, which of the following is not a possible rational root of this this equation? W, negative nine X, one ninth Y,",
+   "a": "X",
+   "p": 0.8,
+   "work": "Rational root theorem: roots are ±(factor of 18)/(factor of 12). 18 factors: 1,2,3,6,9,18. 12 factors: 1,2,3,4,6,12. 1/9 is NOT possible since 9 is not a factor of 12. -9 = -9/1, 9 divides 18, 1 divides 12, so possible.",
+   "next": [
+    {
+     "hear": "two thirds",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "one fifth",
+     "a": "the 1/5 choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "nine halves",
+     "a": "the 9/2 choice",
+     "p": 0.78,
+     "ok": false
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 6.32,
+   "heard": "Question four, category is biology, a short answer question. What type of enzyme facilitates joining",
+   "a": "DNA ligase",
+   "p": 0.55,
+   "work": "Enzyme that joins fragments",
+   "next": [
+    {
+     "hear": "Okazaki",
+     "a": "DNA ligase",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "two DNA",
+     "a": "DNA ligase",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "amino acids",
+     "a": "ribosome (peptidyl transferase)",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "nucleotides to the growing",
+     "a": "DNA polymerase",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.32,
+   "heard": "Question four, category is biology, a short answer question. What type of enzyme facilitates joining of DNA",
+   "a": "DNA ligase",
+   "p": 0.94,
+   "work": "",
+   "next": [
+    {
+     "hear": "fragments",
+     "a": "DNA ligase",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "during replication",
+     "a": "DNA ligase",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.32,
+   "heard": "Question four, category is biology, a short answer question. What type of enzyme facilitates joining of DNA fragments whose",
+   "a": "DNA ligase",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "sugar phosphate backbone",
+     "a": "DNA ligase",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "ends do not match",
+     "a": "DNA ligase",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.51,
+   "heard": "Question four, category is biology, a short answer question. What type of enzyme facilitates joining of DNA fragments whose phospholipids fossil",
+   "a": "DNA ligase",
+   "p": 0.97,
+   "work": "",
+   "next": [
+    {
+     "hear": "phosphodiester",
+     "a": "DNA ligase",
+     "p": 0.98,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.52,
+   "heard": "Question four, category is biology, a short answer question. What type of enzyme facilitates joining of DNA fragments whose phospholipids",
+   "a": "DNA ligase",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "backbone",
+     "a": "DNA ligase",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "nick",
+     "a": "DNA ligase",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 6.0,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's",
+   "a": "depends on quantity",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "absolute magnitude",
+     "a": "compute via distance modulus",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "apparent magnitude",
+     "a": "compute from flux/distance",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "luminosity doubles",
+     "a": "0.75 magnitude decrease",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "parallax",
+     "a": "distance = 1/parallax in parsecs",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.0,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude",
+   "a": "100",
+   "p": 0.2,
+   "work": "magnitude to brightness/distance ratio",
+   "next": [
+    {
+     "hear": "increases by 5",
+     "a": "100",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "differ by 5",
+     "a": "100",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "decreases by 1",
+     "a": "2.5",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.0,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude decreases by",
+   "a": "2.5",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "brightness",
+     "a": "2.5",
+     "p": 0.5,
+     "ok": true
+    },
+    {
+     "hear": "by one",
+     "a": "2.5",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "by 5",
+     "a": "100",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.03,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude decreases by one unit,",
+   "a": "2.5",
+   "p": 0.8,
+   "work": "magnitude decrease of 1 = brighter by factor 10^0.4 = 2.512",
+   "next": [
+    {
+     "hear": "brighter by a factor",
+     "a": "2.5",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "times brighter",
+     "a": "2.5",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.02,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude decreases by one unit, by what number has",
+   "a": "2.5",
+   "p": 0.88,
+   "work": "Magnitude decreases by 1 -> brightness increases by factor 100^(1/5)=2.512.",
+   "next": [
+    {
+     "hear": "brightness increase",
+     "a": "2.5",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "flux",
+     "a": "2.5",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "has it increased",
+     "a": "2.5",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.01,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude decreases by one unit, by what number has its brightness",
+   "a": "2.5",
+   "p": 0.88,
+   "work": "magnitude decreases by 1 => brightness increases by factor 10^0.4 = 2.512 ~ 2.5",
+   "next": [
+    {
+     "hear": "increase",
+     "a": "2.5",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "change",
+     "a": "2.5",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.0,
+   "heard": "The category is earth and space. A short answer question. To two significant figures, if a star's magnitude decreases by one unit, by what number has its brightness been multiplied?",
+   "a": "2.5",
+   "p": 0.9,
+   "work": "2.512^1 for one magnitude",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "23": [
+  {
+   "t": 3.3,
+   "heard": "The answer 2.5. We move to question",
+   "a": "pass",
+   "p": 0.0,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 4.3,
+   "heard": "The answer 2.5. We move to question seven. It's also for both",
+   "a": "0",
+   "p": 0.1,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 5.31,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams.",
+   "a": "",
+   "p": 0.0,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 9.61,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the",
+   "a": "Relativistic Heavy Ion Collider",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "heavy ion",
+     "a": "Relativistic Heavy Ion Collider (RHIC)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "quark gluon",
+     "a": "RHIC",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "national synchrotron",
+     "a": "NSLS-II",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.32,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector",
+   "a": "quark-gluon plasma",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "gold ions",
+     "a": "quark-gluon plasma",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "state of matter",
+     "a": "quark-gluon plasma",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "early universe",
+     "a": "quark-gluon plasma",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.31,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track",
+   "a": "quark-gluon plasma",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "collisions of",
+     "a": "quark-gluon plasma",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "heavy ions",
+     "a": "quark-gluon plasma",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "gold ions",
+     "a": "quark-gluon plasma",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "early universe",
+     "a": "quark-gluon plasma",
+     "p": 0.78,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.31,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of",
+   "a": "gold nuclei (heavy ions)",
+   "p": 0.72,
+   "work": "STAR detector at RHIC/Brookhaven collides heavy ions (gold nuclei) to produce quark-gluon plasma",
+   "next": [
+    {
+     "hear": "gold",
+     "a": "gold nuclei",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "heavy ions",
+     "a": "gold nuclei",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "quark gluon",
+     "a": "quark-gluon plasma",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.31,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei.",
+   "a": "quark-gluon plasma",
+   "p": 0.72,
+   "work": "STAR at RHIC studies quark-gluon plasma",
+   "next": [
+    {
+     "hear": "state of matter",
+     "a": "quark-gluon plasma",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "what collider",
+     "a": "RHIC (Relativistic Heavy Ion Collider)",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "temperature",
+     "a": "quark-gluon plasma",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.41,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase",
+   "a": "quark-gluon plasma",
+   "p": 0.94,
+   "work": "STAR at RHIC, heavy ion collisions produce quark-gluon plasma",
+   "next": [
+    {
+     "hear": "of matter",
+     "a": "quark-gluon plasma",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.4,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter",
+   "a": "quark-gluon plasma",
+   "p": 0.92,
+   "work": "STAR detector at RHIC, heavy ion collisions produce quark-gluon plasma",
+   "next": [
+    {
+     "hear": "do they",
+     "a": "quark-gluon plasma",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "are they trying",
+     "a": "quark-gluon plasma",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.41,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter involving particles",
+   "a": "quark-gluon plasma",
+   "p": 0.95,
+   "work": "",
+   "next": [
+    {
+     "hear": "deconfined",
+     "a": "quark-gluon plasma",
+     "p": 0.97,
+     "ok": true
+    },
+    {
+     "hear": "free to move",
+     "a": "quark-gluon plasma",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.41,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter involving particles of subunit",
+   "a": "quark-gluon plasma",
+   "p": 0.97,
+   "work": "",
+   "next": [
+    {
+     "hear": "subatomic",
+     "a": "quark-gluon plasma",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.41,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter involving particles of subunit charge is",
+   "a": "quark-gluon plasma",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 20.02,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter involving particles of subunit charge is formed when these nuclei collide",
+   "a": "quark-gluon plasma",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 21.01,
+   "heard": "The answer 2.5. We move to question seven. It's also for both teams. The category is energy, a short answer question. Researchers at Brookhaven National Lab are using the star detector to track particles in collisions of heavy nuclei. What phase of matter involving particles of subunit charge is formed when these nuclei collide at high energies?",
+   "a": "quark-gluon plasma",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 5.33,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice",
+   "a": "depends on event asked",
+   "p": 0.1,
+   "work": "two 12-sided dice",
+   "next": [
+    {
+     "hear": "sum of",
+     "a": "most likely sum is 13 (prob 12/144 = 1/12)",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "probability that the sum is 13",
+     "a": "1/12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "most likely sum",
+     "a": "13",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "expected value of the sum",
+     "a": "13",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the",
+   "a": "1/144",
+   "p": 0.15,
+   "work": "12-sided dice, likely probability of sum",
+   "next": [
+    {
+     "hear": "sum is 24",
+     "a": "1/144",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "sum of 13",
+     "a": "1/12",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "same number",
+     "a": "1/12",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.32,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through",
+   "a": "1/8",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "sum of 13",
+     "a": "1/12",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "probability the sum",
+     "a": "1/12",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "both show",
+     "a": "1/144",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.32,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the face",
+   "a": "1/12",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "sum of 13",
+     "a": "1/12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "probability they are equal",
+     "a": "1/12",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "same number",
+     "a": "1/12",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.72,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the faces is rolled.",
+   "a": "need more",
+   "p": 0.1,
+   "work": "Two 12-sided dice, numbers 1-12. Likely probability of sum or of a specific value.",
+   "next": [
+    {
+     "hear": "probability that the sum",
+     "a": "depends on target",
+     "p": 0.15,
+     "ok": false
+    },
+    {
+     "hear": "sum is 13",
+     "a": "1/12",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "both show",
+     "a": "1/144",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "product is",
+     "a": "depends",
+     "p": 0.15,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.81,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the faces is rolled. What's the probability",
+   "a": "need condition",
+   "p": 0.15,
+   "work": "pair of 12-sided dice; probability of some sum/condition. Can't fix without condition",
+   "next": [
+    {
+     "hear": "sum of",
+     "a": "depends on target sum",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "doubles",
+     "a": "1/12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "same number",
+     "a": "1/12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "sum is 13",
+     "a": "1/12",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "both even",
+     "a": "1/4",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.81,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the faces is rolled. What's the probability that the two",
+   "a": "depends on condition",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "sum to",
+     "a": "varies by target sum",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "same number",
+     "a": "1/12",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "differ by",
+     "a": "depends",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "both even",
+     "a": "1/4",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.81,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the faces is rolled. What's the probability that the two numbers rolled are",
+   "a": "1/12",
+   "p": 0.45,
+   "work": "Two 12-sided dice. Likely 'equal' => P=12/144=1/12. Or 'differ by' etc.",
+   "next": [
+    {
+     "hear": "the same",
+     "a": "1/12",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "equal",
+     "a": "1/12",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "sum to",
+     "a": "compute from the stated sum",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "differ by one",
+     "a": "22/144 = 11/72",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "both even",
+     "a": "1/4",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.63,
+   "heard": "The category is math. It's a short answer question. A pair of 12 sided dice, each with the numbers one through 12 printed on the faces is rolled. What's the probability that the two numbers rolled are different?",
+   "a": "11/12",
+   "p": 0.96,
+   "work": "P(different) = 1 - P(same) = 1 - 12/144 = 1 - 1/12 = 11/12.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 5.36,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes",
+   "a": "X",
+   "p": 0.25,
+   "work": "Rock composition changes question, MC",
+   "next": [
+    {
+     "hear": "fractional crystallization",
+     "a": "fractional crystallization",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "partial melting",
+     "a": "partial melting",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.34,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "a metamorphic",
+     "a": "melting of a sedimentary rock to form igneous",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.35,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "felsic to mafic",
+     "a": "fractional crystallization increasing silica",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "assimilation",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.46,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "increasing silica",
+     "a": "increasing silica content",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "basalt to rhyolite",
+     "a": "basalt to rhyolite",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.32,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing",
+   "a": "Y",
+   "p": 0.35,
+   "work": "fractional crystallization increases SiO2; cannot decrease silica if becoming more felsic",
+   "next": [
+    {
+     "hear": "increase in silica",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "decrease in silica",
+     "a": "W",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.32,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation.",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "felsic to mafic",
+     "a": "felsic to mafic",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "mafic to felsic",
+     "a": "mafic to felsic",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "increasing silica",
+     "a": "decreasing silica content",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "basaltic to",
+     "a": "basaltic to rhyolitic",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.64,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W,",
+   "a": "Y",
+   "p": 0.35,
+   "work": "Magma differentiation / fractional crystallization: mafic magma evolves toward felsic (silica increases). A change that could NOT occur is one going felsic to mafic (silica decreasing)",
+   "next": [
+    {
+     "hear": "basaltic to rhyolitic",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "rhyolitic to basaltic",
+     "a": "that choice (felsic to mafic)",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "felsic to mafic",
+     "a": "that choice",
+     "p": 0.72,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.67,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro.",
+   "a": "X",
+   "p": 0.4,
+   "work": "Differentiation: mafic crystallizes first, melt becomes more felsic. Peridotite (ultramafic) to gabbro (mafic) is wrong direction / both are the same early stage; the one that CANNOT happen is going toward more mafic. Need to pick the reverse-direction option.",
+   "next": [
+    {
+     "hear": "granite to",
+     "a": "the option going from felsic to mafic",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "to peridotite",
+     "a": "the option ending in peridotite",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "diorite to gabbro",
+     "a": "Y",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.96,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite",
+   "a": "X",
+   "p": 0.45,
+   "work": "Differentiation makes magma more felsic (fractional crystallization removes mafic minerals). Peridotite->gabbro both ultramafic/mafic, going more mafic is NOT possible by differentiation. Gabbro is more mafic than... actually peridotite (ultramafic) to gabbro (mafic) is getting LESS mafic, possible. The one that CANNOT = going more mafic. Need to see choices; likely gabbro->peridotite.",
+   "next": [
+    {
+     "hear": "gabbro to peridotite",
+     "a": "X",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "granite to",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.96,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite to diorite.",
+   "a": "Y",
+   "p": 0.5,
+   "work": "Differentiation makes magma more felsic (silicic) as it cools, not more mafic. Peridotite→gabbro is ultramafic→mafic, still progressing felsic-ward but the reverse direction (becoming more mafic) is impossible. Peridotite is the most mafic starting point; differentiation moves toward diorite/granite. Peridotite→gabbro goes ultramafic to mafic = toward more felsic, OK. The impossible one is going backward toward more mafic, e.g. diorite→gabbro or gabbro→peridotite.",
+   "next": [
+    {
+     "hear": "diorite to gabbro",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "gabbro to peridotite",
+     "a": "the gabbro to peridotite choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "diorite to granite",
+     "a": "the mafic-becoming choice",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.27,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite to diorite. Y, granite to",
+   "a": "Z",
+   "p": 0.72,
+   "work": "Differentiation makes magma more felsic (silicic) over time; it cannot go from felsic granite back to mafic. Granite to gabbro/basalt is the impossible one.",
+   "next": [
+    {
+     "hear": "granite to gabbro",
+     "a": "Z",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "granite to basalt",
+     "a": "Z",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "granite to peridotite",
+     "a": "Z",
+     "p": 0.88,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.07,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite to diorite. Y, granite to gabbro.",
+   "a": "Y",
+   "p": 0.92,
+   "work": "Differentiation = fractional crystallization, magma gets MORE felsic (silica-rich) over time: peridotite(ultramafic)->gabbro/basalt->diorite/andesite->granite/rhyolite. Granite to gabbro reverses this (felsic to mafic), impossible.",
+   "next": [
+    {
+     "hear": "granite to diorite",
+     "a": "Y",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.99,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite to diorite. Y, granite to gabbro. Z, diorite",
+   "a": "Y",
+   "p": 0.9,
+   "work": "Peridotite is ultramafic (early crystallization); differentiation moves magma from mafic/ultramafic toward felsic (more silica). Granite (felsic) to gabbro (mafic) reverses the trend and cannot happen in a cooling, differentiating magma.",
+   "next": [
+    {
+     "hear": "to peridotite",
+     "a": "Z",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.36,
+   "heard": "Category, earth and space, a multiple choice question. Which of the following rock, composition changes could not describe a magma that is cooling and undergoing differentiation. W, peridotite to gabbro. X, peridotite to diorite. Y, granite to gabbro. Z, diorite to granite.",
+   "a": "Y",
+   "p": 0.92,
+   "work": "Differentiation: magma crystallizes mafic minerals first, melt becomes more felsic/silicic over time. So progression goes mafic->felsic (peridotite->gabbro->diorite->granite). A change that REVERSES this (felsic to mafic) cannot occur. Granite to gabbro = felsic to mafic = impossible.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "9": [
+  {
+   "t": 5.4,
+   "heard": "Category is biology. This is a short answer question. Aside from ATP, what other high",
+   "a": "GTP",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "energy currency",
+     "a": "GTP",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "nucleotide",
+     "a": "GTP",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "used in the citric acid",
+     "a": "GTP",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.41,
+   "heard": "Category is biology. This is a short answer question. Aside from ATP, what other high energy",
+   "a": "GTP",
+   "p": 0.45,
+   "work": "high energy molecule aside from ATP",
+   "next": [
+    {
+     "hear": "phosphate compound",
+     "a": "GTP",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "molecule is used",
+     "a": "GTP",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.4,
+   "heard": "Category is biology. This is a short answer question. Aside from ATP, what other high energy intermediate is produced",
+   "a": "GTP",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "citric acid cycle",
+     "a": "GTP",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "glycolysis",
+     "a": "NADH",
+     "p": 0.45,
+     "ok": true
+    },
+    {
+     "hear": "Krebs",
+     "a": "GTP",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "1,3-bisphosphoglycerate",
+     "a": "1,3-bisphosphoglycerate",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.91,
+   "heard": "Category is biology. This is a short answer question. Aside from ATP, what other high energy intermediate is produced through glycolysis?",
+   "a": "NADH",
+   "p": 0.85,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 7.31,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of",
+   "a": "nuclear medicine imaging (beta-plus/positron decay)",
+   "p": 0.55,
+   "work": "PET is a type of nuclear medicine imaging using positron (beta-plus) decay",
+   "next": [
+    {
+     "hear": "radioactive decay",
+     "a": "beta-plus (positron) decay",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "medical imaging",
+     "a": "nuclear medicine imaging",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "annihilation",
+     "a": "positron annihilation (produces two gamma photons)",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.31,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies",
+   "a": "gamma rays / annihilation photons",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "on the detection of",
+     "a": "gamma rays (annihilation photons)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "emission of",
+     "a": "positrons",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "pair of photons",
+     "a": "511 keV gamma rays",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.32,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on",
+   "a": "positrons annihilating with electrons",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "annihilation",
+     "a": "gamma rays from positron-electron annihilation",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "emitted by",
+     "a": "positron-emitting radionuclide",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "pairs of",
+     "a": "gamma photons (511 keV)",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.51,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on two gamma rays being emitted in",
+   "a": "opposite directions",
+   "p": 0.5,
+   "work": "",
+   "next": [
+    {
+     "hear": "opposite direction",
+     "a": "positron annihilation (back-to-back)",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "positron and electron",
+     "a": "annihilation",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "511",
+     "a": "511 keV",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "coincidence",
+     "a": "coincidence detection",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.51,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on two gamma rays being emitted in opposite directions",
+   "a": "positron-electron annihilation",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "what particle",
+     "a": "positron",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "process",
+     "a": "electron-positron annihilation",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "energy of each",
+     "a": "0.511 MeV",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.52,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on two gamma rays being emitted in opposite directions. This is generated",
+   "a": "by positron-electron annihilation",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "by what process",
+     "a": "positron-electron annihilation",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "positron encounters",
+     "a": "annihilation",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "when a positron",
+     "a": "annihilation with an electron",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "half life",
+     "a": "fluorine-18",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.31,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on two gamma rays being emitted in opposite directions. This is generated through",
+   "a": "positron-electron annihilation (annihilation of a positron with an electron)",
+   "p": 0.85,
+   "work": "PET: positron from radiotracer annihilates with electron, producing two 511 keV gamma rays in opposite directions",
+   "next": [
+    {
+     "hear": "annihilation",
+     "a": "positron-electron annihilation",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "decay",
+     "a": "positron emission then annihilation",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.0,
+   "heard": "Category is physics. It's a short answer question. PET or positron emission tomography is a type of imaging that relies on two gamma rays being emitted in opposite directions. This is generated through what?",
+   "a": "electron-positron annihilation",
+   "p": 0.88,
+   "work": "Positron annihilation with electron produces two 511 keV gammas in opposite directions",
+   "next": [
+    {
+     "hear": "process",
+     "a": "positron-electron annihilation",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "interaction",
+     "a": "annihilation",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 5.32,
+   "heard": "The category is chemistry, a short answer question. What's the IUPAC name for the simplest",
+   "a": "depends",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "alkene",
+     "a": "ethene",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "alkyne",
+     "a": "ethyne",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "carboxylic acid",
+     "a": "methanoic acid",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "aldehyde",
+     "a": "methanal",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "ketone",
+     "a": "propanone",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.42,
+   "heard": "The category is chemistry, a short answer question. What's the IUPAC name for the simplest alkyne?",
+   "a": "ethyne",
+   "p": 0.93,
+   "work": "simplest alkyne = acetylene = ethyne",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 5.31,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model",
+   "a": "C. elegans (Caenorhabditis elegans)",
+   "p": 0.9,
+   "work": "Nematode model organism",
+   "next": [
+    {
+     "hear": "model organism",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "apoptosis",
+     "a": "C. elegans",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.3,
+   "heard": "The category's biology is a short answer question. What nematode commonly used as a model organism, is",
+   "a": "Caenorhabditis elegans",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "roundworm",
+     "a": "C. elegans",
+     "p": 0.94,
+     "ok": true
+    },
+    {
+     "hear": "about one millimeter",
+     "a": "C. elegans",
+     "p": 0.94,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.31,
+   "heard": "The category's biology is a short answer question. What nematode commonly used as a model organism is characterized by a current",
+   "a": "C. elegans",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "exactly",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "959 cells",
+     "a": "C. elegans",
+     "p": 0.97,
+     "ok": true
+    },
+    {
+     "hear": "hermaphrodite",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.3,
+   "heard": "The category's biology is a short answer question. What nematode commonly used as a model organism is characterized by occurrence of exactly",
+   "a": "Caenorhabditis elegans",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "959",
+     "a": "C. elegans",
+     "p": 0.97,
+     "ok": true
+    },
+    {
+     "hear": "cells",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.3,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model organism is characterized by occurrence of exactly one hundredth",
+   "a": "Caenorhabditis elegans",
+   "p": 0.85,
+   "work": "C. elegans has 1090 somatic cells; 'exactly one hundredth' likely mis-heard for fixed cell number/lineage",
+   "next": [
+    {
+     "hear": "cells",
+     "a": "C. elegans",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "lineage",
+     "a": "C. elegans",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.3,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model organism is characterized by occurrence of exactly one hundred thirty one",
+   "a": "C. elegans (Caenorhabditis elegans)",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "somatic cells",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "cell deaths",
+     "a": "C. elegans",
+     "p": 0.93,
+     "ok": true
+    },
+    {
+     "hear": "apoptosis",
+     "a": "C. elegans",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.31,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model organism is characterized by occurrence of exactly 131 instances of a pop",
+   "a": "Caenorhabditis elegans (C. elegans)",
+   "p": 0.93,
+   "work": "131 apoptotic cell deaths in development of C. elegans",
+   "next": [
+    {
+     "hear": "apoptosis",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "programmed cell",
+     "a": "C. elegans",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.32,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model organism is characterized by occurrence of exactly 131 instances of apoptosis during its",
+   "a": "Caenorhabditis elegans (C. elegans)",
+   "p": 0.96,
+   "work": "C. elegans, 131 programmed cell deaths",
+   "next": [
+    {
+     "hear": "development",
+     "a": "C. elegans",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.33,
+   "heard": "The category's biology is a short answer question. What nematode toad commonly used as a model organism is characterized by occurrence of exactly 131 instances of apoptosis during its development.",
+   "a": "Caenorhabditis elegans",
+   "p": 0.97,
+   "work": "C. elegans, nematode, exactly 131 apoptosis events in development",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 5.31,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using",
+   "a": "depends",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "isotope",
+     "a": "an isotope such as plutonium-238",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "molten salt",
+     "a": "molten salt reactor",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "to produce",
+     "a": "medical isotopes",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.2,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron",
+   "a": "neutron scattering",
+   "p": 0.3,
+   "work": "neutron scattering/imaging at Oak Ridge",
+   "next": [
+    {
+     "hear": "to study",
+     "a": "neutron scattering",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "diffraction",
+     "a": "neutron diffraction",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.22,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study",
+   "a": "hydrogen",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "hydrogen storage",
+     "a": "hydrogen",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "lithium",
+     "a": "lithium batteries",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "dynamics of",
+     "a": "hydrogen",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.22,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of law",
+   "a": "water",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "lithium",
+     "a": "lithium ion batteries",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "lithium ion",
+     "a": "lithium ion batteries",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.22,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous",
+   "a": "amyloid fibrils",
+   "p": 0.25,
+   "work": "Neutron scattering of long filamentous structures/proteins - likely amyloid fibrils or actin/tobacco mosaic virus.",
+   "next": [
+    {
+     "hear": "viruses",
+     "a": "tobacco mosaic virus",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "proteins",
+     "a": "amyloid fibrils",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "actin",
+     "a": "actin filaments",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "bacteriophage",
+     "a": "bacteriophage",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.3,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous structures",
+   "a": "amyloid fibrils",
+   "p": 0.35,
+   "work": "neutron scattering, long filamentous structures -> amyloid fibrils or protein filaments; likely amyloid",
+   "next": [
+    {
+     "hear": "in the brain",
+     "a": "amyloid fibrils",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "muscle",
+     "a": "actin",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "proteins called",
+     "a": "amyloid",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.22,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous structures that compose most",
+   "a": "amyloid fibrils",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "muscle",
+     "a": "actin",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "amyloid",
+     "a": "amyloid fibrils",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "protein in",
+     "a": "collagen",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "cytoskeleton",
+     "a": "microtubules",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.21,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous structures that compose most of the fungal",
+   "a": "hyphae",
+   "p": 0.8,
+   "work": "Filamentous structures composing most of fungal body = hyphae (collectively mycelium).",
+   "next": [
+    {
+     "hear": "body",
+     "a": "hyphae",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "cell walls",
+     "a": "chitin",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "mycelium",
+     "a": "hyphae",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.21,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous structures that compose most of the fungal body. What's",
+   "a": "hyphae",
+   "p": 0.88,
+   "work": "Filamentous structures composing most of fungal body = hyphae (collectively mycelium).",
+   "next": [
+    {
+     "hear": "network",
+     "a": "mycelium",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "collectively called",
+     "a": "mycelium",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.23,
+   "heard": "The category is energy. It's a short answer question. Scientists at Oak Ridge National Lab are using neutron scattering to study the structure of long filamentous structures that compose most of the fungal body. What's the term for these structures?",
+   "a": "hyphae",
+   "p": 0.92,
+   "work": "Filamentous structures composing most of the fungal body = hyphae (collectively mycelium). Question asks the structures themselves.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "14": [
+  {
+   "t": 6.24,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result,",
+   "a": "it fuses oxygen next (advances toward silicon/iron core)",
+   "p": 0.3,
+   "work": "Star burning neon -> advanced fusion stage, next burns oxygen; implies massive star, late evolution",
+   "next": [
+    {
+     "hear": "core will",
+     "a": "fuse oxygen next",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "produce heavier",
+     "a": "oxygen and magnesium",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "lifetime",
+     "a": "the star is massive and nearing the end of its life",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.21,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of",
+   "a": "Y",
+   "p": 0.28,
+   "work": "",
+   "next": [
+    {
+     "hear": "iron core",
+     "a": "it forms an iron core / collapses",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "what element",
+     "a": "silicon (burns neon to form oxygen/magnesium then...)",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "produces",
+     "a": "oxygen and magnesium",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.24,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements",
+   "a": "oxygen",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "will be produced",
+     "a": "oxygen and magnesium",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "is produced next",
+     "a": "oxygen",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "fuses next",
+     "a": "oxygen",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star",
+   "a": "oxygen",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "producing",
+     "a": "oxygen",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "fusing",
+     "a": "oxygen",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "Y",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.22,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most",
+   "a": "oxygen",
+   "p": 0.45,
+   "work": "Neon burning produces oxygen and magnesium",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "silicon",
+     "a": "silicon",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.3,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing?",
+   "a": "Z",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "oxygen",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "magnesium",
+     "p": 0.45,
+     "ok": true
+    },
+    {
+     "hear": "silicon",
+     "a": "silicon",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "iron",
+     "a": "iron",
+     "p": 0.15,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.31,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing? W, helium",
+   "a": "oxygen (and magnesium)",
+   "p": 0.55,
+   "work": "Neon burning produces oxygen and magnesium",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "that choice (oxygen)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "that choice (magnesium)",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "carbon",
+     "a": "oxygen choice",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.35,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing? W, helium X,",
+   "a": "oxygen or magnesium",
+   "p": 0.45,
+   "work": "Neon burning produces oxygen and magnesium",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "magnesium",
+     "a": "the magnesium choice",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "carbon",
+     "a": "the oxygen or magnesium choice, not carbon",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.52,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing? W, helium",
+   "a": "oxygen (or magnesium)",
+   "p": 0.7,
+   "work": "Neon burning produces oxygen and magnesium",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "oxygen",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "magnesium",
+     "a": "magnesium",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "iron",
+     "a": "oxygen",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.53,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing? W, helium X, magnesium Y, iron Z,",
+   "a": "X",
+   "p": 0.88,
+   "work": "Neon burning produces oxygen and magnesium (via photodisintegration and alpha capture)",
+   "next": [
+    {
+     "hear": "oxygen",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "silicon",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.73,
+   "heard": "The category is earth and space. It's a multiple choice question. A star is burning neon. As a result, which of the following elements is this star most likely to be producing? W, helium X, magnesium Y, iron Z, carbon.",
+   "a": "X",
+   "p": 0.9,
+   "work": "Neon burning produces oxygen and magnesium (via Ne photodisintegration to O + alpha, alpha capture to Mg).",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 5.6,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an",
+   "a": "X",
+   "p": 0.2,
+   "work": "conditions describing a system/process",
+   "next": [
+    {
+     "hear": "equilibrium",
+     "a": "net force and net torque both zero",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "adiabatic",
+     "a": "no heat transfer",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.61,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable",
+   "a": "X",
+   "p": 0.25,
+   "work": "unstable equilibrium condition",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "X",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "maximum",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.6,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "potential energy is a maximum",
+     "a": "local maximum of potential energy",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "second derivative",
+     "a": "second derivative negative",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "concave down",
+     "a": "concave down",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.4,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "second derivative is negative",
+     "a": "second derivative negative",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "local maximum",
+     "a": "local maximum of potential",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not a stable",
+   "a": "X",
+   "p": 0.25,
+   "work": "Unstable equilibrium: potential energy at a local maximum. Stable: local minimum. Condition describing unstable but not stable: second derivative of U negative / U at maximum.",
+   "next": [
+    {
+     "hear": "maximum",
+     "a": "potential energy at a maximum",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "second derivative",
+     "a": "negative second derivative of potential",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "net force is zero",
+     "a": "net force zero (both)",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.6,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W",
+   "a": "W",
+   "p": 0.3,
+   "work": "unstable but not stable equilibrium: potential energy at local maximum / second derivative negative",
+   "next": [
+    {
+     "hear": "second derivative is negative",
+     "a": "second derivative of PE negative",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "maximum",
+     "a": "PE at a maximum",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "potential energy is a maximum",
+     "a": "PE maximum",
+     "p": 0.65,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.6,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy",
+   "a": "second derivative of potential energy",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "is at a maximum",
+     "a": "W",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "is at a minimum",
+     "a": "X",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "second derivative is negative",
+     "a": "that choice",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.6,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero.",
+   "a": "the second derivative of potential energy is negative",
+   "p": 0.35,
+   "work": "Unstable equilibrium: potential energy at a local maximum; second derivative negative. Stable: local min. Want condition true for unstable but not stable.",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "X",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "maximum",
+     "a": "the PE is at a local maximum",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "net force is zero",
+     "a": "W (true for both, so wrong)",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first",
+   "a": "the potential energy is at a maximum",
+   "p": 0.55,
+   "work": "Unstable equilibrium: potential energy at a local maximum. Stable: local minimum. The condition true for unstable but not stable: second derivative of PE negative, or PE at maximum.",
+   "next": [
+    {
+     "hear": "second derivative is negative",
+     "a": "the answer stating d2U/dx2 < 0",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "maximum",
+     "a": "the choice saying PE is a maximum",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "first derivative",
+     "a": "the choice with max/negative second derivative",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.71,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of",
+   "a": "X",
+   "p": 0.4,
+   "work": "Unstable equilibrium: PE is at a maximum, first derivative zero, second derivative negative. Stable: second derivative positive. Condition describing unstable but NOT stable: second derivative of PE is negative.",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "second derivative of potential energy is negative",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Unstable equilibrium: first derivative of PE is zero AND second derivative negative (PE maximum). Stable: first deriv zero, second deriv positive (minimum). The condition true for unstable but NOT stable is: second derivative of PE is negative.",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "is negative",
+     "a": "the negative-second-derivative choice",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "is positive",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero.",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Unstable eq: PE max, first derivative zero, SECOND derivative negative. Stable: second derivative positive. Both have first derivative zero. The condition for unstable but not stable: second derivative of PE is negative (concave down).",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "the second derivative is negative",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "negative",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "positive",
+     "a": "the second derivative is negative choice",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero. Y,",
+   "a": "the second derivative of potential energy is negative",
+   "p": 0.6,
+   "work": "Unstable equilibrium: first derivative of PE=0 AND second derivative <0 (local max). Stable: second derivative >0 (local min). Both have first derivative zero, so X is shared. The distinguishing condition is second derivative of PE is negative.",
+   "next": [
+    {
+     "hear": "second derivative",
+     "a": "the one saying second derivative is negative/less than zero",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "is negative",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "is positive",
+     "a": "a later choice (negative one)",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero. Y, The second",
+   "a": "Y",
+   "p": 0.7,
+   "work": "Unstable equilibrium: U'=0 and U''<0 (local max). Stable: U'=0 and U''>0 (local min). Both have U'=0. The distinguishing condition: second derivative negative. So answer = 'the second derivative of PE is negative'.",
+   "next": [
+    {
+     "hear": "derivative is negative",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "derivative is positive",
+     "a": "Z",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "is a maximum",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.71,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero. Y, The second derivative of potential",
+   "a": "Y",
+   "p": 0.72,
+   "work": "Unstable equilibrium: PE is local max, so first derivative zero (true for both stable and unstable), second derivative negative (unstable) vs positive (stable). Condition describing unstable but NOT stable: second derivative of PE is negative (<0).",
+   "next": [
+    {
+     "hear": "energy is negative",
+     "a": "Y",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "energy is a maximum",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "less than zero",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.7,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero. Y, The second derivative of potential energy with position",
+   "a": "Y",
+   "p": 0.72,
+   "work": "Unstable equilibrium: PE is a local max, so first derivative = 0 and second derivative < 0 (or =0). Stable: first derivative=0, second derivative>0. Both have first derivative zero (X true for both). The distinguishing condition is the second derivative: for unstable it's negative/non-positive, for stable positive. The condition describing unstable but NOT stable: second derivative of PE is negative.",
+   "next": [
+    {
+     "hear": "is negative",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "is positive",
+     "a": "the negative-second-derivative choice",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "is zero",
+     "a": "the negative-second-derivative choice",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.1,
+   "heard": "The category is physics. It's a multiple choice question. Which of the following conditions could describe an unstable equilibrium but not? A stable equilibrium. W, the potential energy is zero. X, the first derivative of potential energy with position is zero. Y, The second derivative of potential energy with position is pos",
+   "a": "Y",
+   "p": 0.35,
+   "work": "Unstable equilibrium: first derivative of PE = 0 (equilibrium) and second derivative < 0 (max). Stable: second deriv > 0. Y says second deriv positive = stable, not unstable. The condition that describes unstable but NOT stable: second derivative negative. X (first deriv zero) is true for BOTH. W (PE zero) is for neither necessarily.",
+   "next": [
+    {
+     "hear": "is negative",
+     "a": "the second derivative of potential energy is negative",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "is zero",
+     "a": "the second derivative of potential energy is zero",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  }
+ ],
+ "16": [
+  {
+   "t": 3.34,
+   "heard": "The category is chemistry. This is question 17.",
+   "a": "pass",
+   "p": 0.0,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 7.44,
+   "heard": "The category is chemistry. This is question 17, a short answer question What molecule is the acid anhydride",
+   "a": "CO2 (anhydride of carbonic acid)",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "of carbonic acid",
+     "a": "CO2",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "of nitric acid",
+     "a": "N2O5",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "of sulfuric acid",
+     "a": "SO3",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "of phosphoric acid",
+     "a": "P4O10",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "of nitrous acid",
+     "a": "N2O3",
+     "p": 0.82,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.45,
+   "heard": "The category is chemistry. This is question 17, a short answer question What molecule is the acid anhydride of",
+   "a": "acetic anhydride",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "carbonic acid",
+     "a": "carbon dioxide",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "nitric acid",
+     "a": "dinitrogen pentoxide",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "sulfuric acid",
+     "a": "sulfur trioxide",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "phosphoric acid",
+     "a": "phosphorus pentoxide (P4O10)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "acetic acid",
+     "a": "acetic anhydride",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.48,
+   "heard": "The category is chemistry. This is question 17, a short answer question What molecule is the acid anhydride of carbonic acid?",
+   "a": "carbon dioxide",
+   "p": 0.96,
+   "work": "",
+   "next": [
+    {
+     "hear": "carbonic",
+     "a": "carbon dioxide (CO2)",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "17": [
+  {
+   "t": 5.33,
+   "heard": "Math is the category. Short answer question. What's the partial derivative with respect",
+   "a": "depends on function and variable",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "to x of x squared y",
+     "a": "2xy",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "respect to x",
+     "a": "differentiate treating others constant",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.72,
+   "heard": "Math is the category. Short answer question. What's the partial derivative with respect to Y of the expression?",
+   "a": "X",
+   "p": 0.1,
+   "work": "partial derivative wrt Y, need expression",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 8.23,
+   "heard": "Math is the category. Short answer question. What's the partial derivative with respect to Y of the expression X to the fifth",
+   "a": "x^5",
+   "p": 0.45,
+   "work": "d/dy of x^5 y = x^5",
+   "next": [
+    {
+     "hear": "times Y",
+     "a": "x^5",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "Y squared",
+     "a": "2 x^5 y",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "plus Y",
+     "a": "1",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "Y cubed",
+     "a": "3 x^5 y^2",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.72,
+   "heard": "Math is the category. Short answer question. What's the partial derivative with respect to Y of the expression X to the fifth, Y to the eighth?",
+   "a": "8 x^5 y^7",
+   "p": 0.92,
+   "work": "d/dy of x^5 y^8 = 8 x^5 y^7",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "18": [
+  {
+   "t": 5.35,
+   "heard": "Biology, the category short answer question. Damaged organelles can be broken down in",
+   "a": "lysosomes (autophagy)",
+   "p": 0.8,
+   "work": "Damaged organelles broken down in lysosomes via autophagy",
+   "next": [
+    {
+     "hear": "process called",
+     "a": "autophagy",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "organelle called",
+     "a": "lysosome",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.35,
+   "heard": "Biology, the category short answer question. Damaged organelles can be broken down in vesicles through what lysis",
+   "a": "autophagy",
+   "p": 0.85,
+   "work": "",
+   "next": [
+    {
+     "hear": "process",
+     "a": "autophagy",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "called",
+     "a": "autophagy",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.36,
+   "heard": "Biology, the category short answer question. Damaged organelles can be broken down in vesicles through what lysosomal process?",
+   "a": "autophagy",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "self",
+     "a": "autophagy",
+     "p": 0.93,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "19": [
+  {
+   "t": 5.31,
+   "heard": "Category is chemistry, a short answer question. What's the electrochemical quantity used to measure the",
+   "a": "cell potential (EMF)",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "spontaneity",
+     "a": "cell potential / Gibbs free energy",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "tendency to be reduced",
+     "a": "reduction potential",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "driving force",
+     "a": "cell potential (EMF)",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "amount of charge",
+     "a": "coulomb / Faraday",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.2,
+   "heard": "Category is chemistry, a short answer question. What's the electrochemical quantity used to measure the tendency of a",
+   "a": "reduction potential",
+   "p": 0.7,
+   "work": "electrochemical quantity measuring tendency to be reduced/gain electrons",
+   "next": [
+    {
+     "hear": "species to be reduced",
+     "a": "reduction potential",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "to gain electrons",
+     "a": "reduction potential",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "lose electrons",
+     "a": "oxidation potential",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.23,
+   "heard": "Category is chemistry, a short answer question. What's the electrochemical quantity used to measure the tendency of a substance to gain",
+   "a": "reduction potential",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "gain electrons",
+     "a": "reduction potential",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "standard reduction",
+     "a": "reduction potential",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "electrons",
+     "a": "reduction potential",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.41,
+   "heard": "Category is chemistry, a short answer question. What's the electrochemical quantity used to measure the tendency of a substance to gain electrons?",
+   "a": "reduction potential",
+   "p": 0.88,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "20": [
+  {
+   "t": 4.31,
+   "heard": "Categories earth and space, a multiple choice question. Which of the following best describe",
+   "a": "X",
+   "p": 0.25,
+   "work": "Earth-space MC, incomplete",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 5.34,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like",
+   "a": "X",
+   "p": 0.28,
+   "work": "",
+   "next": [
+    {
+     "hear": "deviate from ideal",
+     "a": "intermolecular forces/finite molecular volume",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "greenhouse",
+     "a": "they absorb infrared radiation",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.31,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium",
+   "a": "X",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "escaped",
+     "a": "low molecular mass, high thermal velocity exceeds escape velocity",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "terrestrial planets",
+     "a": "X",
+     "p": 0.45,
+     "ok": true
+    },
+    {
+     "hear": "atmosphere",
+     "a": "X",
+     "p": 0.4,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.32,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth",
+   "a": "they have low enough mass that their thermal velocity exceeds escape velocity",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "thermal velocit",
+     "a": "their thermal speeds exceed escape velocity",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "escape velocit",
+     "a": "light gases reach escape velocity",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "low molecular",
+     "a": "low mass means high thermal speed",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.32,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere",
+   "a": "their low mass gives them high thermal speeds (Jeans escape)",
+   "p": 0.55,
+   "work": "Light gases have high thermal velocities exceeding escape velocity",
+   "next": [
+    {
+     "hear": "thermal",
+     "a": "high thermal velocity due to low mass",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "low mass",
+     "a": "low mass means higher average speed",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "average speed",
+     "a": "high average molecular speed",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.32,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like",
+   "a": "they are lighter / lower molecular mass so reach escape velocity more easily",
+   "p": 0.6,
+   "work": "",
+   "next": [
+    {
+     "hear": "nitrogen and oxygen",
+     "a": "hydrogen and helium are less massive, reach escape velocity",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "cannot",
+     "a": "their lower mass gives higher thermal speeds",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "lower mass",
+     "a": "lower mass gives higher thermal velocity",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.31,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen",
+   "a": "lighter gases have higher average molecular speeds (exceeding escape velocity)",
+   "p": 0.55,
+   "work": "Lighter gases (H, He) have higher thermal speeds exceeding escape velocity; molar mass / molecular speed",
+   "next": [
+    {
+     "hear": "lower mass",
+     "a": "that choice (lower mass, higher speed)",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "higher speed",
+     "a": "that choice",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "lighter",
+     "a": "that choice",
+     "p": 0.72,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.91,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W,",
+   "a": "hydrogen and helium are lighter/less massive so they reach higher thermal speeds exceeding escape velocity",
+   "p": 0.55,
+   "work": "Lighter gases have higher thermal velocity, exceed escape velocity",
+   "next": [
+    {
+     "hear": "lower molar mass",
+     "a": "W",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "higher speeds",
+     "a": "the lighter-gas-higher-speed choice",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "escape velocity",
+     "a": "W",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.93,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W, hydrogen and helium are",
+   "a": "W (hydrogen and helium are lighter/less massive, higher thermal speeds)",
+   "p": 0.8,
+   "work": "H and He escape because they are lighter, higher thermal velocity exceeding escape velocity",
+   "next": [
+    {
+     "hear": "lighter",
+     "a": "W",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "lower molecular",
+     "a": "W",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "move faster",
+     "a": "W",
+     "p": 0.83,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.31,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper",
+   "a": "the lighter/lower molecular mass choice",
+   "p": 0.8,
+   "work": "Lighter gases (H, He) have higher thermal velocities, exceeding escape velocity more easily than heavier O2/N2",
+   "next": [
+    {
+     "hear": "lighter",
+     "a": "the lighter molecular mass choice",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "lower molecular",
+     "a": "the lower molecular mass choice",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "move faster",
+     "a": "the higher-velocity choice",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "escape velocity",
+     "a": "the exceed-escape-velocity choice",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.33,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper atmosphere. X,",
+   "a": "they are lighter and reach escape velocity",
+   "p": 0.6,
+   "work": "Lighter gases H and He have higher thermal velocities exceeding escape velocity.",
+   "next": [
+    {
+     "hear": "lower molar mass",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "higher speeds",
+     "a": "X",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "escape velocity",
+     "a": "X",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "less massive",
+     "a": "X",
+     "p": 0.78,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.31,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper atmosphere. X, hydrogen and",
+   "a": "X",
+   "p": 0.8,
+   "work": "Lighter gases H/He have higher thermal velocities, exceed escape velocity more easily; heavier O2/N2 move too slowly to escape.",
+   "next": [
+    {
+     "hear": "helium are lighter",
+     "a": "X",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "helium move faster",
+     "a": "X",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "helium have greater",
+     "a": "X",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.61,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper atmosphere. X, hydrogen and helium have a higher average",
+   "a": "X",
+   "p": 0.9,
+   "work": "H and He have higher average thermal velocity (lower mass), so they reach escape velocity.",
+   "next": [
+    {
+     "hear": "lower molecular",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "thermal",
+     "a": "X",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.62,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper atmosphere. X, hydrogen and helium have a higher average velocity Y,",
+   "a": "X",
+   "p": 0.9,
+   "work": "Lighter gases (H, He) have higher average thermal velocity, exceeding escape velocity. X states this.",
+   "next": [
+    {
+     "hear": "lower molecular",
+     "a": "X",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "heavier",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.61,
+   "heard": "Categories, earth and space, a multiple choice question. Which of the following best describes why gases like hydrogen and helium can escape Earth's atmosphere while gases like oxygen and nitrogen do not. W hydrogen and helium are primarily produced in the upper atmosphere. X, hydrogen and helium have a higher average velocity Y, hydrogen",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "and helium have a higher",
+     "a": "X",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "escape velocity",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "21": [
+  {
+   "t": 4.31,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle",
+   "a": "depends on given data",
+   "p": 0.1,
+   "work": "triangle area needs vertices or sides",
+   "next": [
+    {
+     "hear": "with vertices",
+     "a": "use shoelace formula on coordinates",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "with sides",
+     "a": "Heron's formula",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.34,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with",
+   "a": "",
+   "p": 0.05,
+   "work": "area of triangle, need dimensions",
+   "next": [
+    {
+     "hear": "vertices",
+     "a": "use shoelace",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "sides",
+     "a": "use Heron",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.34,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three",
+   "a": "area by coordinates",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "origin",
+     "a": "0",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "cube roots of unity",
+     "a": "3√3/4",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "points",
+     "a": "shoelace formula",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.33,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three points with coordinates?",
+   "a": "area via shoelace formula",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "0, 0",
+     "a": "shoelace with given points",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.96,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three points with coordinates? One four.",
+   "a": "need all three points",
+   "p": 0.08,
+   "work": "Triangle vertices, first point (1,4). Need other two points. Use area = 1/2|x1(y2-y3)+...|.",
+   "next": [
+    {
+     "hear": "zero zero",
+     "a": "compute shoelace",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "origin",
+     "a": "compute shoelace",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.51,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three points with coordinates? One four. One",
+   "a": "need all vertices",
+   "p": 0.1,
+   "work": "triangle vertices, need all three coords; have (1,4),(1,...). Area = 1/2|x_A(y_B-y_C)+...|. Insufficient",
+   "next": [
+    {
+     "hear": "one one",
+     "a": "compute once third point known",
+     "p": 0.15,
+     "ok": false
+    },
+    {
+     "hear": "five four",
+     "a": "6",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.01,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three points with coordinates? One four. One, seven and",
+   "a": "incomplete",
+   "p": 0.15,
+   "work": "need third point; pending",
+   "next": [
+    {
+     "hear": "four seven",
+     "a": "compute via shoelace",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "and seven",
+     "a": "shoelace formula",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.01,
+   "heard": "Category is math. It's a short answer question. What's the area of a triangle with vertices at the three points with coordinates? One four. One, seven and nine, eight.",
+   "a": "12",
+   "p": 0.9,
+   "work": "Vertices (1,4),(1,7),(9,8). Area = ½|x1(y2-y3)+x2(y3-y1)+x3(y1-y2)| = ½|1(7-8)+1(8-4)+9(4-7)| = ½|-1+4-27| = ½·24 = 12.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "22": [
+  {
+   "t": 4.31,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best",
+   "a": "X",
+   "p": 0.25,
+   "work": "Physics MC, incomplete",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 5.33,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 6.32,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of Bremsstra",
+   "a": "radiation from decelerating charged particles",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "deceleration",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "charged particle",
+     "a": "braking radiation from decelerated charged particle",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "accelerated",
+     "a": "radiation from accelerating/decelerating charged particles",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.04,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of bremsstrahlung?",
+   "a": "radiation from decelerating charged particles",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "deceleration",
+     "a": "radiation emitted by a decelerating charged particle",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "charged particle",
+     "a": "radiation from accelerating/decelerating charged particles",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "deflected",
+     "a": "braking radiation from deflected electrons",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.03,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of bremsstrahlung? W, split",
+   "a": "radiation emitted when a charged particle is decelerated/deflected",
+   "p": 0.75,
+   "work": "Bremsstrahlung = braking radiation from decelerating charged particle",
+   "next": [
+    {
+     "hear": "decelerat",
+     "a": "W",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "braking",
+     "a": "W",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "deflected by a nucleus",
+     "a": "radiation from a charged particle decelerating near a nucleus",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.01,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of bremsstrahlung? W, splitting of atomic energy",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "radiation emitted",
+     "a": "radiation from a decelerating charged particle",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "deceleration",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "charged particle is decelerated",
+     "a": "X",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "braking radiation",
+     "a": "radiation emitted by a decelerating charge",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.21,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of brem's straw lung? W, splitting of atomic energy levels in the presence of a",
+   "a": "radiation emitted by a decelerating/deflected charged particle",
+   "p": 0.55,
+   "work": "Bremsstrahlung = braking radiation, EM radiation from decelerating charged particle. 'Splitting of atomic energy levels' = Zeeman/Stark, wrong. Correct choice: radiation from decelerating charged particle",
+   "next": [
+    {
+     "hear": "deceleration of a charged",
+     "a": "that choice",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "decelerating charged",
+     "a": "that choice",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "braking",
+     "a": "that choice",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "slowing of",
+     "a": "that choice",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.23,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of brem's straw lung? W, splitting of atomic energy levels in the presence of a magnetic field.",
+   "a": "the choice describing radiation emitted by a decelerating/deflected charged particle",
+   "p": 0.6,
+   "work": "Bremsstrahlung = braking radiation, EM emitted by decelerating charged particle. W describes Zeeman effect (wrong). Pick the deceleration-radiation choice.",
+   "next": [
+    {
+     "hear": "decelerating",
+     "a": "the decelerating-charge choice",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "charged particle is decelerated",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "slowed down",
+     "a": "the braking-radiation choice",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.31,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of brem's straw lung? W, splitting of atomic energy levels in the presence of a magnetic field. X,",
+   "a": "radiation emitted when a charged particle is decelerated/deflected",
+   "p": 0.72,
+   "work": "Bremsstrahlung = braking radiation, EM radiation from decelerating charged particle. W is Zeeman effect (wrong). Need the correct choice for bremsstrahlung.",
+   "next": [
+    {
+     "hear": "decelerated",
+     "a": "that choice (deceleration radiation)",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "deflected by a nucleus",
+     "a": "that choice",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "braking",
+     "a": "that choice",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.32,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of brem's straw lung? W, splitting of atomic energy levels in the presence of a magnetic field. X, radiation emitted due to",
+   "a": "X",
+   "p": 0.9,
+   "work": "Bremsstrahlung = radiation emitted by decelerating charged particle",
+   "next": [
+    {
+     "hear": "deceleration",
+     "a": "X",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "charged particle",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "slowing of",
+     "a": "X",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.5,
+   "heard": "The category is physics, a multiple choice question. Which of the following is the best description of brem's straw lung? W, splitting of atomic energy levels in the presence of a magnetic field. X, radiation emitted due to the decelerate",
+   "a": "X",
+   "p": 0.96,
+   "work": "Bremsstrahlung = radiation from decelerating charged particle.",
+   "next": [
+    {
+     "hear": "deceleration of a charged",
+     "a": "X",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,3842 @@
+{
+ "1": {
+  "first": {
+   "buzz": {
+    "t": 19.73,
+    "word": 37,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.35,
+     "Toss-up question for",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.32,
+     "A toss-up question for both teams. The category",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.35,
+     "Toss-up question for both teams. The category Earth and Space. The",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.47,
+     "-Toss-up question for both teams. The category Earth and Space. This is a multiple choice",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.48,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question.",
+     false,
+     true,
+     4.52,
+     4.24
+    ],
+    [
+     5.9,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following",
+     false,
+     false,
+     5.53,
+     5.4
+    ],
+    [
+     6.89,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is",
+     false,
+     false,
+     6.53,
+     6.3599997
+    ],
+    [
+     7.35,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not",
+     false,
+     false,
+     7.03,
+     6.76
+    ],
+    [
+     8.38,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found",
+     false,
+     false,
+     8.03,
+     7.72
+    ],
+    [
+     9.39,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock,",
+     false,
+     false,
+     9.03,
+     8.6
+    ],
+    [
+     9.89,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite?",
+     false,
+     true,
+     9.43,
+     9.16
+    ],
+    [
+     10.73,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W",
+     false,
+     false,
+     10.43,
+     10.2300005
+    ],
+    [
+     11.05,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W,",
+     false,
+     false,
+     10.77,
+     10.31
+    ],
+    [
+     12.05,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine.",
+     false,
+     false,
+     11.77,
+     11.35
+    ],
+    [
+     12.95,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X,",
+     false,
+     false,
+     12.67,
+     12.150001
+    ],
+    [
+     13.96,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X, plagioclase.",
+     false,
+     false,
+     13.67,
+     13.43
+    ],
+    [
+     14.25,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X, plagioclase.",
+     false,
+     false,
+     13.93,
+     13.51
+    ],
+    [
+     14.72,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x,",
+     false,
+     true,
+     12.45,
+     12.150001
+    ],
+    [
+     14.75,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y,",
+     false,
+     false,
+     14.43,
+     14.21
+    ],
+    [
+     14.92,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y,",
+     false,
+     false,
+     14.65,
+     14.21
+    ],
+    [
+     15.83,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz.",
+     false,
+     false,
+     15.53,
+     15.17
+    ],
+    [
+     16.83,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, horn",
+     false,
+     false,
+     16.53,
+     16.369999
+    ],
+    [
+     17.75,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend.",
+     false,
+     true,
+     17.42,
+     16.93
+    ],
+    [
+     18.73,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend.",
+     false,
+     false,
+     18.43,
+     null
+    ],
+    [
+     19.73,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend.",
+     false,
+     false,
+     19.43,
+     null
+    ],
+    [
+     20.71,
+     "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend. Blend.",
+     false,
+     false,
+     20.43,
+     19.26
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "2": {
+  "first": {
+   "buzz": {
+    "t": 30.01,
+    "word": 65,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "The category is physics",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.29,
+     "The category is physics. This is a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "The category is physics. This is a multiple choice question. The",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.35,
+     "The category is physics. This is a multiple choice question. The electron",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.39,
+     "The category is physics. This is a multiple choice question. The electron transitions",
+     false,
+     true,
+     4.97,
+     4.64
+    ],
+    [
+     6.19,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the",
+     false,
+     false,
+     5.97,
+     5.7699995
+    ],
+    [
+     7.22,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light",
+     false,
+     false,
+     6.97,
+     6.8099995
+    ],
+    [
+     8.2,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have",
+     false,
+     false,
+     7.97,
+     7.5299997
+    ],
+    [
+     9.22,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order",
+     false,
+     false,
+     8.97,
+     8.809999
+    ],
+    [
+     11.1,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10",
+     false,
+     true,
+     9.85,
+     9.53
+    ],
+    [
+     11.12,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative",
+     false,
+     false,
+     10.85,
+     10.570001
+    ],
+    [
+     11.7,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth",
+     false,
+     false,
+     11.41,
+     10.97
+    ],
+    [
+     12.8,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds.",
+     false,
+     false,
+     12.55,
+     11.93
+    ],
+    [
+     13.8,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following",
+     false,
+     false,
+     13.55,
+     13.450001
+    ],
+    [
+     14.8,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the",
+     false,
+     false,
+     14.57,
+     14.41
+    ],
+    [
+     15.1,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents",
+     false,
+     true,
+     14.25,
+     14.09
+    ],
+    [
+     15.52,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line",
+     false,
+     false,
+     15.25,
+     15.21
+    ],
+    [
+     16.41,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width",
+     false,
+     false,
+     16.17,
+     15.77
+    ],
+    [
+     17.3,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz?",
+     false,
+     false,
+     17.05,
+     16.73
+    ],
+    [
+     18.3,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light?",
+     false,
+     false,
+     18.05,
+     17.93
+    ],
+    [
+     18.72,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light?",
+     false,
+     false,
+     18.41,
+     18.01
+    ],
+    [
+     19.52,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light?",
+     false,
+     true,
+     18.26,
+     18.01
+    ],
+    [
+     19.6,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W",
+     false,
+     false,
+     19.29,
+     18.9
+    ],
+    [
+     20.6,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative",
+     false,
+     false,
+     20.29,
+     20.1
+    ],
+    [
+     21.4,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight.",
+     true,
+     true,
+     21.12,
+     20.42
+    ],
+    [
+     22.42,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X,",
+     false,
+     false,
+     22.13,
+     21.68
+    ],
+    [
+     23.4,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three.",
+     true,
+     true,
+     23.09,
+     22.320002
+    ],
+    [
+     24.4,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, ten",
+     false,
+     false,
+     24.09,
+     23.97
+    ],
+    [
+     25.72,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth.",
+     false,
+     false,
+     25.41,
+     24.77
+    ],
+    [
+     26.72,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the",
+     false,
+     false,
+     26.41,
+     26.37
+    ],
+    [
+     29.0,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+     false,
+     false,
+     28.69,
+     26.93
+    ],
+    [
+     30.0,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+     true,
+     true,
+     27.69,
+     26.93
+    ],
+    [
+     30.01,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+     false,
+     false,
+     29.69,
+     null
+    ],
+    [
+     31.01,
+     "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+     false,
+     false,
+     30.69,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "3": {
+  "first": {
+   "buzz": {
+    "t": 32.13,
+    "word": 56,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.34,
+     "The category is math. This",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "The category is Math. This is a multiple choice question.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.32,
+     "The category is Math. This is a multiple choice question. Which of the following is",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.35,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.09,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to",
+     false,
+     false,
+     4.69,
+     4.0
+    ],
+    [
+     5.39,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to",
+     false,
+     true,
+     4.4,
+     4.0
+    ],
+    [
+     5.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine",
+     false,
+     false,
+     5.41,
+     5.28
+    ],
+    [
+     6.1,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine",
+     false,
+     false,
+     5.83,
+     5.44
+    ],
+    [
+     7.11,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four",
+     false,
+     false,
+     6.83,
+     6.6400003
+    ],
+    [
+     8.4,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees",
+     false,
+     false,
+     8.09,
+     7.2799997
+    ],
+    [
+     9.22,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times",
+     false,
+     false,
+     8.91,
+     8.48
+    ],
+    [
+     9.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees",
+     false,
+     true,
+     7.81,
+     7.2799997
+    ],
+    [
+     9.72,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine",
+     false,
+     false,
+     9.41,
+     9.33
+    ],
+    [
+     10.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of seventeen",
+     false,
+     false,
+     10.43,
+     10.29
+    ],
+    [
+     12.0,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees",
+     false,
+     false,
+     11.69,
+     11.09
+    ],
+    [
+     12.92,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus",
+     false,
+     false,
+     12.67,
+     12.049999
+    ],
+    [
+     13.1,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus",
+     false,
+     true,
+     12.39,
+     12.049999
+    ],
+    [
+     13.69,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine",
+     false,
+     false,
+     13.39,
+     13.190001
+    ],
+    [
+     14.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of twenty four",
+     false,
+     false,
+     14.39,
+     14.2300005
+    ],
+    [
+     15.6,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees",
+     false,
+     false,
+     15.35,
+     14.71
+    ],
+    [
+     16.4,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times",
+     false,
+     false,
+     16.17,
+     15.83
+    ],
+    [
+     17.4,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine",
+     false,
+     false,
+     17.11,
+     16.630001
+    ],
+    [
+     17.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times",
+     false,
+     true,
+     16.07,
+     15.75
+    ],
+    [
+     17.73,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of",
+     false,
+     false,
+     17.39,
+     17.27
+    ],
+    [
+     18.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees.",
+     false,
+     false,
+     18.41,
+     18.23
+    ],
+    [
+     19.12,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees.",
+     false,
+     false,
+     18.79,
+     18.31
+    ],
+    [
+     20.12,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W,",
+     false,
+     false,
+     19.85,
+     19.35
+    ],
+    [
+     21.12,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W, sine of seven",
+     false,
+     false,
+     20.85,
+     20.63
+    ],
+    [
+     21.3,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W",
+     false,
+     true,
+     19.69,
+     19.27
+    ],
+    [
+     21.32,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees.",
+     false,
+     false,
+     21.07,
+     20.970001
+    ],
+    [
+     21.82,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees.",
+     false,
+     false,
+     21.55,
+     21.050001
+    ],
+    [
+     22.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X,",
+     false,
+     false,
+     22.39,
+     21.93
+    ],
+    [
+     22.82,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X,",
+     false,
+     false,
+     22.49,
+     21.93
+    ],
+    [
+     23.82,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of forty",
+     false,
+     false,
+     23.49,
+     23.45
+    ],
+    [
+     24.92,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees.",
+     false,
+     false,
+     24.65,
+     24.09
+    ],
+    [
+     25.03,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees.",
+     false,
+     true,
+     24.42,
+     24.09
+    ],
+    [
+     25.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y,",
+     false,
+     false,
+     25.43,
+     24.9
+    ],
+    [
+     26.7,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of forty",
+     false,
+     false,
+     26.43,
+     26.34
+    ],
+    [
+     27.82,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees.",
+     false,
+     false,
+     27.55,
+     27.06
+    ],
+    [
+     28.4,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z,",
+     false,
+     false,
+     28.11,
+     27.86
+    ],
+    [
+     29.41,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of forty",
+     false,
+     false,
+     29.11,
+     28.98
+    ],
+    [
+     29.71,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees.",
+     false,
+     true,
+     27.44,
+     27.06
+    ],
+    [
+     29.73,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of forty one",
+     false,
+     false,
+     29.43,
+     29.2
+    ],
+    [
+     30.61,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees.",
+     true,
+     true,
+     30.32,
+     29.6
+    ],
+    [
+     31.59,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees.",
+     false,
+     false,
+     31.33,
+     null
+    ],
+    [
+     32.6,
+     "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees.",
+     false,
+     false,
+     32.33,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "4": {
+  "first": {
+   "buzz": {
+    "t": 34.19,
+    "word": 62,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate increases."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "The category is",
+     false,
+     false,
+     1.01,
+     0.71999997
+    ],
+    [
+     2.39,
+     "The category is chemistry.",
+     true,
+     true,
+     2.14,
+     1.36
+    ],
+    [
+     3.4,
+     "The category is chemistry. Multi",
+     false,
+     false,
+     3.15,
+     3.1000001
+    ],
+    [
+     4.46,
+     "The category is chemistry. Multiple choice. Which of the",
+     false,
+     false,
+     4.15,
+     4.06
+    ],
+    [
+     5.48,
+     "The category is chemistry. Multiple choice. Which of the following is false?",
+     false,
+     false,
+     5.15,
+     4.94
+    ],
+    [
+     6.4,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction",
+     false,
+     false,
+     6.15,
+     6.06
+    ],
+    [
+     7.2,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction",
+     false,
+     false,
+     6.93,
+     6.3
+    ],
+    [
+     7.4,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction",
+     false,
+     true,
+     6.72,
+     6.3
+    ],
+    [
+     8.21,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a",
+     false,
+     false,
+     7.97,
+     7.2
+    ],
+    [
+     9.22,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in",
+     false,
+     false,
+     8.97,
+     8.799999
+    ],
+    [
+     10.0,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens",
+     false,
+     false,
+     9.77,
+     9.36
+    ],
+    [
+     11.02,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b",
+     false,
+     false,
+     10.77,
+     10.48
+    ],
+    [
+     11.2,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b",
+     false,
+     false,
+     10.97,
+     10.48
+    ],
+    [
+     12.01,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b",
+     false,
+     true,
+     10.82,
+     10.48
+    ],
+    [
+     12.1,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in",
+     false,
+     false,
+     11.83,
+     11.62
+    ],
+    [
+     12.62,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens",
+     false,
+     false,
+     12.35,
+     12.099999
+    ],
+    [
+     13.6,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to",
+     false,
+     false,
+     13.37,
+     12.9
+    ],
+    [
+     14.6,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub",
+     false,
+     false,
+     14.37,
+     14.34
+    ],
+    [
+     15.7,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s.",
+     false,
+     false,
+     15.39,
+     14.82
+    ],
+    [
+     16.1,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s.",
+     false,
+     true,
+     15.16,
+     14.74
+    ],
+    [
+     16.41,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W.",
+     false,
+     false,
+     16.17,
+     15.8
+    ],
+    [
+     17.42,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure",
+     false,
+     false,
+     17.17,
+     16.76
+    ],
+    [
+     18.12,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases,",
+     false,
+     false,
+     17.83,
+     17.4
+    ],
+    [
+     19.12,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate",
+     false,
+     false,
+     18.83,
+     18.52
+    ],
+    [
+     19.92,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases.",
+     false,
+     false,
+     19.65,
+     19.16
+    ],
+    [
+     20.4,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases.",
+     false,
+     true,
+     19.56,
+     19.16
+    ],
+    [
+     20.82,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as",
+     false,
+     false,
+     20.57,
+     20.439999
+    ],
+    [
+     21.8,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature",
+     false,
+     false,
+     21.57,
+     21.08
+    ],
+    [
+     22.8,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, react",
+     false,
+     false,
+     22.57,
+     22.439999
+    ],
+    [
+     23.8,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate",
+     false,
+     false,
+     23.57,
+     23.0
+    ],
+    [
+     24.81,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases.",
+     false,
+     true,
+     23.93,
+     23.64
+    ],
+    [
+     25.2,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As",
+     false,
+     false,
+     24.93,
+     24.65
+    ],
+    [
+     26.22,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area",
+     false,
+     false,
+     25.93,
+     25.69
+    ],
+    [
+     27.22,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases,",
+     false,
+     false,
+     26.93,
+     26.33
+    ],
+    [
+     28.21,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases.",
+     false,
+     false,
+     27.93,
+     27.77
+    ],
+    [
+     28.62,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases.",
+     false,
+     false,
+     28.31,
+     27.85
+    ],
+    [
+     29.21,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases.",
+     false,
+     true,
+     28.21,
+     27.85
+    ],
+    [
+     29.5,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a",
+     false,
+     false,
+     29.21,
+     29.169998
+    ],
+    [
+     30.5,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is at",
+     false,
+     false,
+     30.21,
+     30.13
+    ],
+    [
+     30.9,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added,",
+     false,
+     false,
+     30.59,
+     30.289999
+    ],
+    [
+     31.94,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate",
+     false,
+     false,
+     31.59,
+     31.329998
+    ],
+    [
+     33.23,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate increases.",
+     true,
+     true,
+     32.88,
+     31.97
+    ],
+    [
+     34.19,
+     "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate increases.",
+     false,
+     false,
+     33.89,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "5": {
+  "first": {
+   "buzz": {
+    "t": 18.62,
+    "word": 46,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "This category is energy,",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.31,
+     "Category is energy. This is a short answer",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.31,
+     "Category is energy. This is a short answer question. When",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.35,
+     "Category is energy. This is a short answer question. When processing",
+     false,
+     false,
+     4.01,
+     3.6
+    ],
+    [
+     5.41,
+     "Category is energy. This is a short answer question. When",
+     false,
+     true,
+     3.05,
+     2.8799999
+    ],
+    [
+     5.41,
+     "Category is energy. This is a short answer question. When processing mined uranium",
+     false,
+     false,
+     5.01,
+     4.97
+    ],
+    [
+     6.22,
+     "Category is energy. This is a short answer question. When processing mined uranium ore,",
+     false,
+     false,
+     5.97,
+     5.6099997
+    ],
+    [
+     7.22,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed",
+     false,
+     false,
+     6.97,
+     6.81
+    ],
+    [
+     8.21,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine",
+     false,
+     false,
+     7.97,
+     7.6899996
+    ],
+    [
+     8.31,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed",
+     false,
+     true,
+     7.0,
+     6.89
+    ],
+    [
+     8.32,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder",
+     false,
+     false,
+     8.05,
+     11.0
+    ],
+    [
+     9.31,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed",
+     false,
+     false,
+     9.07,
+     8.92
+    ],
+    [
+     10.3,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated",
+     false,
+     false,
+     10.07,
+     9.96
+    ],
+    [
+     11.11,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid",
+     false,
+     false,
+     10.85,
+     10.44
+    ],
+    [
+     12.11,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or",
+     false,
+     false,
+     11.85,
+     11.639999
+    ],
+    [
+     12.31,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid",
+     false,
+     true,
+     10.71,
+     10.44
+    ],
+    [
+     12.32,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or",
+     false,
+     false,
+     12.01,
+     11.67
+    ],
+    [
+     13.32,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to",
+     false,
+     false,
+     13.03,
+     12.87
+    ],
+    [
+     14.32,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+     false,
+     false,
+     14.03,
+     13.83
+    ],
+    [
+     14.62,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+     false,
+     false,
+     14.33,
+     13.91
+    ],
+    [
+     15.62,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common",
+     false,
+     false,
+     15.35,
+     15.190001
+    ],
+    [
+     16.02,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+     false,
+     true,
+     14.21,
+     13.91
+    ],
+    [
+     16.03,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term",
+     false,
+     false,
+     15.71,
+     15.57
+    ],
+    [
+     17.01,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining",
+     false,
+     false,
+     16.71,
+     16.45
+    ],
+    [
+     18.02,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+     false,
+     false,
+     17.71,
+     17.49
+    ],
+    [
+     18.62,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+     true,
+     true,
+     18.28,
+     17.57
+    ],
+    [
+     19.62,
+     "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+     false,
+     false,
+     19.29,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "6": {
+  "first": {
+   "buzz": {
+    "t": 12.82,
+    "word": 29,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "This category is biology.",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.3,
+     "This category is biology. Short answer. Name",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "Category is biology. Short answer. Name the water",
+     false,
+     false,
+     3.01,
+     2.56
+    ],
+    [
+     4.3,
+     "Category is biology. Short answer: Name the water soluble vitamin found",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.3,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts",
+     false,
+     true,
+     4.58,
+     4.48
+    ],
+    [
+     5.91,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats",
+     false,
+     false,
+     5.59,
+     5.38
+    ],
+    [
+     6.9,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in",
+     false,
+     false,
+     6.59,
+     6.2599998
+    ],
+    [
+     7.5,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates",
+     false,
+     false,
+     7.21,
+     6.8199997
+    ],
+    [
+     8.51,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the",
+     false,
+     false,
+     8.21,
+     8.18
+    ],
+    [
+     9.51,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme N",
+     false,
+     false,
+     9.21,
+     9.139999
+    ],
+    [
+     9.9,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme",
+     false,
+     true,
+     9.01,
+     8.82
+    ],
+    [
+     10.3,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD",
+     false,
+     false,
+     10.01,
+     9.7300005
+    ],
+    [
+     11.31,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+     true,
+     true,
+     10.98,
+     10.21
+    ],
+    [
+     12.3,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+     false,
+     false,
+     11.99,
+     null
+    ],
+    [
+     13.33,
+     "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+     false,
+     false,
+     12.99,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "7": {
+  "first": {
+   "buzz": {
+    "t": 9.82,
+    "word": 18,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.32,
+     "Category, Earth and",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.31,
+     "Category, Earth and space. Short answer",
+     false,
+     false,
+     2.01,
+     1.76
+    ],
+    [
+     3.3,
+     "Category, Earth and space. Short answer question. Name the",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.3,
+     "Category, Earth and space. Short answer question. Name the three quantities",
+     false,
+     false,
+     4.01,
+     3.84
+    ],
+    [
+     5.33,
+     "Category, Earth and space. Short answer question. Name the three",
+     false,
+     true,
+     3.8,
+     3.28
+    ],
+    [
+     5.33,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely",
+     false,
+     false,
+     5.01,
+     4.92
+    ],
+    [
+     6.21,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe",
+     false,
+     false,
+     5.89,
+     5.48
+    ],
+    [
+     6.82,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any",
+     false,
+     false,
+     6.49,
+     6.12
+    ],
+    [
+     7.81,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+     false,
+     false,
+     7.49,
+     7.16
+    ],
+    [
+     8.31,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+     true,
+     true,
+     8.0,
+     7.24
+    ],
+    [
+     9.3,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+     false,
+     false,
+     9.01,
+     null
+    ],
+    [
+     10.31,
+     "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+     false,
+     false,
+     10.01,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "8": {
+  "first": {
+   "buzz": {
+    "t": 18.92,
+    "word": 43,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is physics",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is physics, and this is a short answer.",
+     false,
+     false,
+     2.01,
+     1.8399999
+    ],
+    [
+     3.2,
+     "The category is physics, and this is a short answer question.",
+     false,
+     false,
+     2.91,
+     2.3999999
+    ],
+    [
+     4.13,
+     "The category is physics, and this is a short answer question.",
+     true,
+     true,
+     3.78,
+     2.3999999
+    ],
+    [
+     5.12,
+     "The category is physics, and this is a short answer question. In your",
+     false,
+     false,
+     4.79,
+     4.2599998
+    ],
+    [
+     6.12,
+     "The category is physics, and this is a short answer question. In your interferometry",
+     false,
+     false,
+     5.79,
+     5.54
+    ],
+    [
+     7.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment,",
+     false,
+     false,
+     6.79,
+     6.42
+    ],
+    [
+     7.31,
+     "The category is physics, and this is a short answer question. In your interferometry experiment,",
+     false,
+     false,
+     7.05,
+     6.5
+    ],
+    [
+     8.33,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a",
+     false,
+     false,
+     8.05,
+     7.7799997
+    ],
+    [
+     9.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment,",
+     false,
+     true,
+     6.86,
+     6.5
+    ],
+    [
+     9.13,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity",
+     false,
+     false,
+     8.79,
+     8.7
+    ],
+    [
+     10.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one",
+     false,
+     false,
+     9.79,
+     9.58
+    ],
+    [
+     10.71,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt",
+     false,
+     false,
+     10.47,
+     10.14
+    ],
+    [
+     11.71,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared",
+     false,
+     false,
+     11.47,
+     11.34
+    ],
+    [
+     12.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared",
+     false,
+     true,
+     11.83,
+     11.5
+    ],
+    [
+     13.1,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum",
+     false,
+     false,
+     12.83,
+     12.71
+    ],
+    [
+     14.1,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nine",
+     false,
+     false,
+     13.83,
+     13.67
+    ],
+    [
+     15.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per",
+     false,
+     false,
+     14.83,
+     14.63
+    ],
+    [
+     15.91,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared.",
+     false,
+     false,
+     15.67,
+     15.2699995
+    ],
+    [
+     16.93,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the",
+     false,
+     false,
+     16.67,
+     16.39
+    ],
+    [
+     17.11,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared.",
+     false,
+     true,
+     15.6,
+     15.2699995
+    ],
+    [
+     17.13,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the",
+     false,
+     false,
+     16.83,
+     16.4
+    ],
+    [
+     18.1,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?",
+     false,
+     false,
+     17.83,
+     17.68
+    ],
+    [
+     18.92,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?",
+     true,
+     true,
+     18.66,
+     17.84
+    ],
+    [
+     19.9,
+     "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?",
+     false,
+     false,
+     19.67,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "9": {
+  "first": {
+   "buzz": {
+    "t": 16.83,
+    "word": 38,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, what is the measure of the vertex angle?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "Toss-up for both teams.",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.31,
+     "Toss-up for both teams. The category is Mass",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.34,
+     "Toss-up for both teams. The category is math, and this is a",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.34,
+     "Toss-up for both teams. The category is math, and this is a short answer question.",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     4.53,
+     "Toss-up for both teams. The category is math, and this is a short answer question.",
+     false,
+     false,
+     4.19,
+     3.9199998
+    ],
+    [
+     5.32,
+     "Toss-up for both teams. The category is math, and this is a short answer question.",
+     false,
+     true,
+     4.16,
+     3.84
+    ],
+    [
+     5.42,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the X",
+     false,
+     false,
+     5.17,
+     5.04
+    ],
+    [
+     6.44,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle",
+     false,
+     false,
+     6.17,
+     5.92
+    ],
+    [
+     6.83,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle",
+     false,
+     false,
+     6.51,
+     6.08
+    ],
+    [
+     7.84,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base",
+     false,
+     false,
+     7.51,
+     7.2
+    ],
+    [
+     8.85,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an",
+     false,
+     false,
+     8.51,
+     8.08
+    ],
+    [
+     9.42,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base",
+     false,
+     true,
+     7.3,
+     7.2
+    ],
+    [
+     9.44,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle",
+     false,
+     false,
+     9.17,
+     9.06
+    ],
+    [
+     10.44,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one",
+     false,
+     false,
+     10.17,
+     9.940001
+    ],
+    [
+     11.44,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one",
+     false,
+     false,
+     11.17,
+     11.06
+    ],
+    [
+     12.53,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees,",
+     false,
+     false,
+     12.21,
+     11.700001
+    ],
+    [
+     12.62,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees,",
+     false,
+     true,
+     12.06,
+     11.700001
+    ],
+    [
+     13.32,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the",
+     false,
+     false,
+     13.07,
+     12.940001
+    ],
+    [
+     14.01,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure?",
+     false,
+     false,
+     13.77,
+     13.34
+    ],
+    [
+     15.01,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure of the vertex",
+     false,
+     false,
+     14.77,
+     14.620001
+    ],
+    [
+     15.93,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure of the vertex angle?",
+     false,
+     false,
+     15.65,
+     15.18
+    ],
+    [
+     16.83,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, what is the measure of the vertex angle?",
+     true,
+     true,
+     16.53,
+     15.18
+    ],
+    [
+     17.82,
+     "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, what is the measure of the vertex angle?",
+     false,
+     false,
+     17.53,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "10": {
+  "first": {
+   "buzz": {
+    "t": 18.21,
+    "word": 33,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.33,
+     "And it's a chemistry",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.34,
+     "Zenn, it's a chemistry question, multiple choice.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.34,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.34,
+     "And it's a chemistry question, multiple choice. Identify which of the following compounds",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.36,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the",
+     false,
+     true,
+     3.02,
+     2.96
+    ],
+    [
+     5.36,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble",
+     false,
+     false,
+     5.01,
+     4.94
+    ],
+    [
+     6.37,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an",
+     false,
+     false,
+     6.01,
+     5.66
+    ],
+    [
+     7.38,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution?",
+     false,
+     false,
+     7.01,
+     6.7
+    ],
+    [
+     7.77,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution.",
+     false,
+     false,
+     7.39,
+     6.7799997
+    ],
+    [
+     8.38,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution.",
+     false,
+     true,
+     7.27,
+     6.7799997
+    ],
+    [
+     8.56,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W,",
+     false,
+     false,
+     8.27,
+     7.99
+    ],
+    [
+     9.54,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate",
+     false,
+     false,
+     9.27,
+     9.19
+    ],
+    [
+     9.94,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate.",
+     false,
+     false,
+     9.59,
+     9.35
+    ],
+    [
+     10.05,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate,",
+     false,
+     false,
+     9.71,
+     9.35
+    ],
+    [
+     11.04,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate. X, sodium",
+     false,
+     false,
+     10.71,
+     10.55
+    ],
+    [
+     12.06,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate,",
+     false,
+     false,
+     11.77,
+     11.27
+    ],
+    [
+     12.57,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate,",
+     false,
+     true,
+     11.49,
+     11.19
+    ],
+    [
+     12.85,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y,",
+     false,
+     false,
+     12.49,
+     12.05
+    ],
+    [
+     13.87,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide.",
+     false,
+     false,
+     13.49,
+     13.25
+    ],
+    [
+     14.14,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide.",
+     false,
+     false,
+     13.87,
+     13.33
+    ],
+    [
+     15.15,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium",
+     false,
+     false,
+     14.87,
+     14.7699995
+    ],
+    [
+     16.66,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate.",
+     true,
+     true,
+     16.3,
+     15.65
+    ],
+    [
+     17.65,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate.",
+     false,
+     false,
+     17.31,
+     null
+    ],
+    [
+     18.64,
+     "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate.",
+     false,
+     false,
+     18.31,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ },
+ "11": {
+  "first": {
+   "buzz": {
+    "t": 23.11,
+    "word": 56,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is energy",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.29,
+     "The category is energy, multiple choice. Which",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "The category is energy, multiple choice. Which of the following was not",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.3,
+     "The category is energy. Multiple choice. Which of the following was not an effect",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     5.31,
+     "The category is energy, multiple choice. Which of the following was not",
+     false,
+     true,
+     3.2,
+     3.04
+    ],
+    [
+     5.34,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing",
+     false,
+     false,
+     5.01,
+     4.56
+    ],
+    [
+     6.3,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel",
+     false,
+     false,
+     6.03,
+     5.92
+    ],
+    [
+     7.31,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? Double",
+     false,
+     false,
+     7.03,
+     6.96
+    ],
+    [
+     8.31,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the",
+     false,
+     false,
+     8.03,
+     7.84
+    ],
+    [
+     8.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel?",
+     false,
+     true,
+     6.67,
+     6.3999996
+    ],
+    [
+     8.53,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous",
+     false,
+     false,
+     8.21,
+     8.190001
+    ],
+    [
+     9.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot",
+     false,
+     false,
+     9.21,
+     9.07
+    ],
+    [
+     10.23,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions.",
+     false,
+     false,
+     9.93,
+     9.55
+    ],
+    [
+     11.21,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly",
+     false,
+     false,
+     10.93,
+     10.83
+    ],
+    [
+     11.91,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions.",
+     false,
+     true,
+     9.69,
+     9.47
+    ],
+    [
+     11.93,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas",
+     false,
+     false,
+     11.67,
+     11.61
+    ],
+    [
+     12.93,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel",
+     false,
+     false,
+     12.67,
+     12.57
+    ],
+    [
+     13.63,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines.",
+     false,
+     false,
+     13.33,
+     13.129999
+    ],
+    [
+     14.62,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed",
+     false,
+     false,
+     14.35,
+     14.33
+    ],
+    [
+     15.01,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines.",
+     false,
+     true,
+     13.25,
+     13.049999
+    ],
+    [
+     15.05,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use",
+     false,
+     false,
+     14.69,
+     14.61
+    ],
+    [
+     16.02,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced",
+     false,
+     false,
+     15.69,
+     15.33
+    ],
+    [
+     17.01,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems.",
+     false,
+     false,
+     16.69,
+     16.53
+    ],
+    [
+     17.41,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems.",
+     false,
+     false,
+     17.09,
+     16.69
+    ],
+    [
+     18.41,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems z, it reduced",
+     false,
+     false,
+     18.09,
+     17.89
+    ],
+    [
+     18.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems.",
+     false,
+     true,
+     16.9,
+     16.61
+    ],
+    [
+     18.53,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the",
+     false,
+     false,
+     18.25,
+     18.1
+    ],
+    [
+     19.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity...",
+     false,
+     false,
+     19.27,
+     18.74
+    ],
+    [
+     20.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     20.27,
+     20.18
+    ],
+    [
+     21.31,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     20.99,
+     20.34
+    ],
+    [
+     21.51,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     21.25,
+     20.34
+    ],
+    [
+     21.72,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel,",
+     false,
+     false,
+     21.39,
+     20.34
+    ],
+    [
+     21.95,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     21.67,
+     20.34
+    ],
+    [
+     22.23,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     true,
+     21.87,
+     20.34
+    ],
+    [
+     23.11,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     22.87,
+     null
+    ],
+    [
+     24.1,
+     "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+     false,
+     false,
+     23.87,
+     null
+    ]
+   ],
+   "cat": "ENERGY"
+  }
+ },
+ "12": {
+  "first": {
+   "buzz": {
+    "t": 27.83,
+    "word": 48,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.29,
+     "The category is biology",
+     false,
+     false,
+     1.01,
+     0.96
+    ],
+    [
+     2.3,
+     "The category is biology. This is a multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "The category is biology. This is a multiple choice question.",
+     false,
+     false,
+     3.01,
+     2.56
+    ],
+    [
+     4.3,
+     "The category is biology. This is a multiple choice question. Which of the following best",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies",
+     false,
+     true,
+     4.97,
+     4.7999997
+    ],
+    [
+     6.2,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary",
+     false,
+     false,
+     5.97,
+     5.7699995
+    ],
+    [
+     7.2,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis?",
+     false,
+     false,
+     6.97,
+     6.89
+    ],
+    [
+     8.21,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis?",
+     false,
+     false,
+     7.91,
+     7.21
+    ],
+    [
+     8.91,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W,",
+     false,
+     false,
+     8.65,
+     8.25
+    ],
+    [
+     9.93,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white",
+     false,
+     false,
+     9.67,
+     9.37
+    ],
+    [
+     10.22,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W,",
+     false,
+     true,
+     8.53,
+     8.25
+    ],
+    [
+     10.23,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood",
+     false,
+     false,
+     9.97,
+     9.809999
+    ],
+    [
+     11.21,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytoma.",
+     false,
+     false,
+     10.97,
+     10.929999
+    ],
+    [
+     12.21,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a",
+     false,
+     false,
+     11.97,
+     11.65
+    ],
+    [
+     13.21,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium.",
+     false,
+     false,
+     12.97,
+     12.7699995
+    ],
+    [
+     13.52,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium.",
+     false,
+     false,
+     13.23,
+     12.849999
+    ],
+    [
+     13.61,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium",
+     false,
+     false,
+     13.35,
+     12.849999
+    ],
+    [
+     13.81,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium.",
+     false,
+     true,
+     13.2,
+     12.849999
+    ],
+    [
+     14.5,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyano",
+     false,
+     false,
+     14.21,
+     14.08
+    ],
+    [
+     15.51,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is",
+     false,
+     false,
+     15.21,
+     14.88
+    ],
+    [
+     16.53,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a",
+     false,
+     false,
+     16.21,
+     15.68
+    ],
+    [
+     17.91,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote.",
+     false,
+     false,
+     17.65,
+     17.039999
+    ],
+    [
+     18.52,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote.",
+     false,
+     true,
+     17.27,
+     17.039999
+    ],
+    [
+     18.55,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why?",
+     false,
+     false,
+     18.27,
+     18.07
+    ],
+    [
+     19.52,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A",
+     false,
+     false,
+     19.27,
+     18.710001
+    ],
+    [
+     20.52,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote",
+     false,
+     false,
+     20.27,
+     19.99
+    ],
+    [
+     21.51,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green",
+     false,
+     false,
+     21.27,
+     20.95
+    ],
+    [
+     22.53,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs",
+     false,
+     true,
+     20.53,
+     20.470001
+    ],
+    [
+     22.53,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote.",
+     false,
+     false,
+     22.27,
+     22.210001
+    ],
+    [
+     23.01,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote.",
+     false,
+     false,
+     22.73,
+     22.37
+    ],
+    [
+     24.03,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z,",
+     false,
+     false,
+     23.73,
+     23.17
+    ],
+    [
+     25.01,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated",
+     false,
+     false,
+     24.75,
+     24.29
+    ],
+    [
+     25.82,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+     false,
+     true,
+     25.5,
+     25.17
+    ],
+    [
+     26.8,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+     false,
+     false,
+     26.51,
+     null
+    ],
+    [
+     27.83,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+     false,
+     false,
+     27.51,
+     null
+    ],
+    [
+     28.82,
+     "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+     false,
+     false,
+     28.51,
+     null
+    ]
+   ],
+   "cat": "BIOLOGY"
+  }
+ },
+ "13": {
+  "first": {
+   "buzz": {
+    "t": 20.94,
+    "word": 42,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Category, earth",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.3,
+     "Category, Earth and Space, multiple choice",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.31,
+     "Category, Earth and Space, multiple choice. The",
+     false,
+     false,
+     3.01,
+     2.8
+    ],
+    [
+     4.3,
+     "Category, Earth and Space, multiple choice. The curve that the position",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     5.31,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun",
+     false,
+     true,
+     4.94,
+     4.72
+    ],
+    [
+     6.24,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon",
+     false,
+     false,
+     5.95,
+     5.5
+    ],
+    [
+     7.2,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky",
+     false,
+     false,
+     6.95,
+     6.7799997
+    ],
+    [
+     8.21,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a",
+     false,
+     false,
+     7.95,
+     7.9
+    ],
+    [
+     9.4,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year",
+     false,
+     false,
+     9.09,
+     8.3
+    ],
+    [
+     10.2,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year",
+     false,
+     true,
+     8.89,
+     8.3
+    ],
+    [
+     10.23,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely",
+     false,
+     false,
+     9.95,
+     9.77
+    ],
+    [
+     11.2,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which",
+     false,
+     false,
+     10.97,
+     10.650001
+    ],
+    [
+     12.2,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following?",
+     false,
+     false,
+     11.89,
+     11.530001
+    ],
+    [
+     13.11,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W,",
+     false,
+     false,
+     12.87,
+     12.41
+    ],
+    [
+     14.12,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line,",
+     false,
+     false,
+     13.87,
+     13.290001
+    ],
+    [
+     14.2,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line.",
+     false,
+     true,
+     13.62,
+     13.290001
+    ],
+    [
+     14.9,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X,",
+     false,
+     false,
+     14.63,
+     14.18
+    ],
+    [
+     16.0,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight",
+     false,
+     false,
+     15.71,
+     15.139999
+    ],
+    [
+     17.02,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight y, ellipse",
+     false,
+     false,
+     16.71,
+     16.66
+    ],
+    [
+     17.62,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse.",
+     false,
+     false,
+     17.31,
+     16.9
+    ],
+    [
+     18.6,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle",
+     false,
+     false,
+     18.31,
+     18.18
+    ],
+    [
+     18.9,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse.",
+     false,
+     true,
+     17.15,
+     16.82
+    ],
+    [
+     19.4,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle.",
+     true,
+     true,
+     19.07,
+     18.35
+    ],
+    [
+     20.3,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle.",
+     false,
+     false,
+     20.07,
+     null
+    ],
+    [
+     21.31,
+     "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle.",
+     false,
+     false,
+     21.07,
+     null
+    ]
+   ],
+   "cat": "EARTH_SPACE"
+  }
+ },
+ "14": {
+  "first": {
+   "buzz": {
+    "t": 19.9,
+    "word": 34,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "The category is physics. The",
+     false,
+     false,
+     1.01,
+     1.04
+    ],
+    [
+     2.3,
+     "The category is physics. This is a multiple choice question.",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "The category is physics. This is a multiple choice question. According to",
+     false,
+     false,
+     3.01,
+     2.96
+    ],
+    [
+     4.3,
+     "The category is physics. This is a multiple choice question. According to Maxwell's",
+     false,
+     false,
+     4.01,
+     3.76
+    ],
+    [
+     4.44,
+     "The category is physics. This is a multiple choice question. According to Maxwell's",
+     false,
+     false,
+     4.13,
+     3.84
+    ],
+    [
+     5.3,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations,",
+     false,
+     true,
+     4.97,
+     4.64
+    ],
+    [
+     6.2,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the follow",
+     false,
+     false,
+     5.97,
+     5.85
+    ],
+    [
+     7.22,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does",
+     false,
+     false,
+     6.97,
+     6.6499996
+    ],
+    [
+     8.21,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+     false,
+     false,
+     7.97,
+     7.6899996
+    ],
+    [
+     8.51,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+     false,
+     false,
+     8.25,
+     7.6899996
+    ],
+    [
+     8.7,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+     false,
+     false,
+     8.47,
+     7.7699995
+    ],
+    [
+     9.7,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W infinite",
+     false,
+     false,
+     9.47,
+     9.37
+    ],
+    [
+     10.2,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+     false,
+     true,
+     8.29,
+     7.6899996
+    ],
+    [
+     10.22,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W infinitely",
+     false,
+     false,
+     9.97,
+     9.57
+    ],
+    [
+     11.2,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges.",
+     false,
+     false,
+     10.97,
+     10.77
+    ],
+    [
+     11.62,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges,",
+     false,
+     false,
+     11.31,
+     10.85
+    ],
+    [
+     12.21,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges x,",
+     false,
+     false,
+     11.93,
+     11.65
+    ],
+    [
+     13.22,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges x, magnetic",
+     false,
+     false,
+     12.95,
+     12.45
+    ],
+    [
+     13.6,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x,",
+     false,
+     true,
+     11.76,
+     11.65
+    ],
+    [
+     13.62,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles.",
+     false,
+     false,
+     13.29,
+     13.12
+    ],
+    [
+     13.89,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles.",
+     false,
+     false,
+     13.67,
+     13.2
+    ],
+    [
+     14.9,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically",
+     false,
+     false,
+     14.67,
+     14.56
+    ],
+    [
+     15.9,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained",
+     false,
+     false,
+     15.67,
+     15.2
+    ],
+    [
+     16.6,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma.",
+     false,
+     false,
+     16.37,
+     15.76
+    ],
+    [
+     17.01,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma.",
+     false,
+     true,
+     16.1,
+     15.76
+    ],
+    [
+     17.41,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, super",
+     false,
+     false,
+     17.11,
+     17.06
+    ],
+    [
+     18.4,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+     false,
+     false,
+     18.11,
+     17.78
+    ],
+    [
+     18.9,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+     true,
+     true,
+     18.66,
+     17.86
+    ],
+    [
+     19.9,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+     false,
+     false,
+     19.67,
+     null
+    ],
+    [
+     20.9,
+     "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+     false,
+     false,
+     20.67,
+     null
+    ]
+   ],
+   "cat": "PHYSICS"
+  }
+ },
+ "15": {
+  "first": {
+   "buzz": {
+    "t": 15.69,
+    "word": 35,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and one boy?"
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.31,
+     "The category is math",
+     false,
+     false,
+     1.01,
+     0.88
+    ],
+    [
+     2.31,
+     "The category is math. It's a short answer",
+     false,
+     false,
+     2.01,
+     1.68
+    ],
+    [
+     3.3,
+     "The category is math. It's a short answer question. Providing your",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.3,
+     "The category is math. It's a short answer question. Providing your answer as a",
+     false,
+     false,
+     4.01,
+     3.6799998
+    ],
+    [
+     5.32,
+     "Category is math. It's a short answer question. Providing your answer as a fraction",
+     false,
+     true,
+     4.46,
+     4.16
+    ],
+    [
+     5.71,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest term",
+     false,
+     false,
+     5.47,
+     5.34
+    ],
+    [
+     6.2,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms",
+     false,
+     false,
+     5.97,
+     5.5
+    ],
+    [
+     7.2,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family",
+     false,
+     false,
+     6.97,
+     6.7799997
+    ],
+    [
+     8.22,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly",
+     false,
+     false,
+     7.97,
+     7.74
+    ],
+    [
+     8.5,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly",
+     false,
+     false,
+     8.27,
+     7.8199997
+    ],
+    [
+     9.51,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children",
+     false,
+     false,
+     9.27,
+     9.02
+    ],
+    [
+     9.7,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children",
+     false,
+     true,
+     9.43,
+     9.02
+    ],
+    [
+     10.7,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is",
+     false,
+     false,
+     10.43,
+     10.39
+    ],
+    [
+     11.69,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of",
+     false,
+     false,
+     11.43,
+     11.35
+    ],
+    [
+     12.71,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three",
+     false,
+     false,
+     12.43,
+     12.2300005
+    ],
+    [
+     13.7,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and",
+     false,
+     false,
+     13.43,
+     13.190001
+    ],
+    [
+     14.7,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and one boy?",
+     false,
+     true,
+     14.4,
+     13.99
+    ],
+    [
+     15.69,
+     "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and one boy?",
+     false,
+     false,
+     15.41,
+     null
+    ]
+   ],
+   "cat": "MATH"
+  }
+ },
+ "16": {
+  "first": {
+   "buzz": {
+    "t": 21.82,
+    "word": 32,
+    "kind": "end",
+    "guess": "UNKNOWN",
+    "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56."
+   },
+   "answers": [],
+   "ticks": [],
+   "heard": [
+    [
+     1.3,
+     "Category chemistry,",
+     false,
+     false,
+     1.01,
+     0.79999995
+    ],
+    [
+     2.3,
+     "Category, chemistry, multiple choice. Which",
+     false,
+     false,
+     2.01,
+     1.92
+    ],
+    [
+     3.3,
+     "Category, chemistry, multiple choice. Which of the following is the",
+     false,
+     false,
+     3.01,
+     2.8799999
+    ],
+    [
+     4.31,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of",
+     false,
+     false,
+     4.01,
+     3.9199998
+    ],
+    [
+     6.21,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point",
+     false,
+     true,
+     4.88,
+     4.72
+    ],
+    [
+     6.23,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution",
+     false,
+     false,
+     5.89,
+     5.84
+    ],
+    [
+     7.21,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains",
+     false,
+     false,
+     6.89,
+     6.6400003
+    ],
+    [
+     7.61,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains",
+     false,
+     false,
+     7.29,
+     6.7200003
+    ],
+    [
+     8.61,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one",
+     false,
+     false,
+     8.29,
+     7.84
+    ],
+    [
+     9.61,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of",
+     false,
+     false,
+     9.31,
+     9.12
+    ],
+    [
+     10.23,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of",
+     false,
+     true,
+     9.31,
+     9.12
+    ],
+    [
+     10.6,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane.",
+     false,
+     false,
+     10.31,
+     9.870001
+    ],
+    [
+     11.6,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, zero",
+     false,
+     false,
+     11.31,
+     11.2300005
+    ],
+    [
+     12.61,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15.",
+     false,
+     false,
+     12.31,
+     12.030001
+    ],
+    [
+     13.11,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15.",
+     false,
+     false,
+     12.85,
+     12.110001
+    ],
+    [
+     13.81,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X,",
+     false,
+     false,
+     13.49,
+     13.150001
+    ],
+    [
+     14.61,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15.",
+     false,
+     true,
+     12.69,
+     12.110001
+    ],
+    [
+     14.62,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, zero point",
+     false,
+     false,
+     14.31,
+     14.049999
+    ],
+    [
+     15.42,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32.",
+     false,
+     false,
+     15.11,
+     14.69
+    ],
+    [
+     15.62,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32.",
+     false,
+     false,
+     15.37,
+     14.69
+    ],
+    [
+     16.62,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, zero",
+     false,
+     false,
+     16.37,
+     16.13
+    ],
+    [
+     17.72,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44.",
+     false,
+     false,
+     17.39,
+     17.09
+    ],
+    [
+     18.03,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44.",
+     false,
+     true,
+     17.63,
+     17.17
+    ],
+    [
+     18.91,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, zero",
+     false,
+     false,
+     18.63,
+     18.509998
+    ],
+    [
+     19.91,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, zero point five",
+     false,
+     false,
+     19.63,
+     19.23
+    ],
+    [
+     20.92,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56.",
+     true,
+     true,
+     20.57,
+     19.71
+    ],
+    [
+     21.82,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56.",
+     false,
+     false,
+     21.57,
+     null
+    ],
+    [
+     22.82,
+     "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56.",
+     false,
+     false,
+     22.57,
+     null
+    ]
+   ],
+   "cat": "CHEMISTRY"
+  }
+ }
+}

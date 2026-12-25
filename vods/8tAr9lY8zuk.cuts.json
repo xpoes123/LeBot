@@ -1,0 +1,562 @@
+{
+ "1": [
+  {
+   "t": 12.05,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine.",
+   "a": "W (olivine)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 13.96,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine. X, plagioclase.",
+   "a": "W (olivine)",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.83,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz.",
+   "a": "W",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 16.83,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, horn",
+   "a": "Z (hornblende/olivine) — W olivine",
+   "p": 0.82,
+   "ok": false
+  },
+  {
+   "t": 19.73,
+   "heard": "Toss-up question for both teams. The category Earth and Space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? W, olivine x, plagioclase. Y, quartz. Z, hornblend. Blend.",
+   "a": "W",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "2": [
+  {
+   "t": 20.6,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative",
+   "a": "W (10^8, i.e. ~10^7-10^8)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 23.4,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three.",
+   "a": "Y (around 10⁷)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 24.4,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, ten",
+   "a": "W",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 26.72,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the",
+   "a": "Y",
+   "p": 0.78,
+   "ok": true
+  },
+  {
+   "t": 30.01,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of 10 to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? W, 10 to the negative eight. X, three. Y, 10 to the eighth z, 10 to the sixteenth",
+   "a": "Y",
+   "p": 0.8,
+   "ok": true
+  },
+  null
+ ],
+ "3": [
+  {
+   "t": 21.12,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W, sine of seven",
+   "a": "sine of 41 degrees",
+   "p": 0.82,
+   "ok": true
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 32.13,
+   "heard": "The category is math. This is a multiple choice question. Which of the following is equivalent to sine of 24 degrees times cosine of 17 degrees plus cosine of 24 degrees times sine of 17 degrees. W sine of seven degrees. X, cosine of 41 degrees. Y, sine of 41 degrees. Z, tangent of 41 degrees.",
+   "a": "Y",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "4": [
+  {
+   "t": 17.42,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure",
+   "a": "W",
+   "p": 0.3,
+   "ok": false
+  },
+  {
+   "t": 20.82,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as",
+   "a": "W (as pressure decreases, reaction rate decreases)",
+   "p": 0.45,
+   "ok": false
+  },
+  null,
+  null,
+  {
+   "t": 34.19,
+   "heard": "The category is chemistry. Multiple choice. Which of the following is false regarding the reaction a sub g in parens plus b sub s in parens, goes to c sub s. W. As pressure decreases, reaction rate decreases. X, as temperature increases, reaction rate increases. Why? As surface area increases, reaction rate decreases. Z, when a catalyst is added, reaction rate increases.",
+   "a": "Y",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ],
+ "5": [
+  {
+   "t": 14.59,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+   "a": "Uranium leaching / milling (yellowcake production)",
+   "p": 0.5,
+   "ok": false
+  },
+  {
+   "t": 15.59,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium.",
+   "a": "Yellowcake",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 16.59,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term",
+   "a": "leaching / yellowcake (leachate)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 17.59,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining",
+   "a": "yellowcake",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 18.62,
+   "heard": "Category is energy. This is a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+   "a": "tailings",
+   "p": 0.6,
+   "ok": false
+  },
+  null
+ ],
+ "6": [
+  {
+   "t": 7.54,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 8.54,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 9.54,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme N",
+   "a": "niacin (vitamin B3)",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 10.54,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD",
+   "a": "niacin (vitamin B3)",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 12.82,
+   "heard": "This category is biology. Short answer: Name the water soluble vitamin found in nuts grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+   "a": "niacin (vitamin B3)",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "7": [
+  {
+   "t": 4.22,
+   "heard": "Category, Earth and space. Short answer question. Name the",
+   "a": "mineral",
+   "p": 0.1,
+   "ok": false
+  },
+  {
+   "t": 5.22,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities",
+   "a": "Three quantities (magnitude, azimuth, altitude)",
+   "p": 0.2,
+   "ok": false
+  },
+  {
+   "t": 6.22,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe",
+   "a": "color (hue, saturation, brightness) — three quantities describing a star/light; or magnitude, position... likely color: hue, value, chroma",
+   "p": 0.25,
+   "ok": false
+  },
+  {
+   "t": 7.22,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any",
+   "a": "a vector (magnitude, direction... three quantities to describe any vector: likely x, y, z components)",
+   "p": 0.35,
+   "ok": false
+  },
+  {
+   "t": 9.82,
+   "heard": "Category, Earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+   "a": "mass, charge, angular momentum (spin)",
+   "p": 0.97,
+   "ok": true
+  },
+  null
+ ],
+ "8": [
+  {
+   "t": 14.94,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nine",
+   "a": "0.8",
+   "p": 0.7,
+   "ok": false
+  },
+  {
+   "t": 15.94,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared.",
+   "a": "0.9 (fringe visibility)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 16.94,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the",
+   "a": "0.9 (fringe visibility/contrast)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 17.94,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the",
+   "a": "visibility/fringe contrast = 0.9",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 18.92,
+   "heard": "The category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of 19 watts per meter squared. What is the visibility of your fringes?",
+   "a": "0.9",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "9": [
+  {
+   "t": 12.51,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one",
+   "a": "102 degrees (vertex angle)",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 13.51,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the",
+   "a": "102 degrees",
+   "p": 0.45,
+   "ok": true
+  },
+  {
+   "t": 14.51,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure?",
+   "a": "102 degrees",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 15.51,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, What is the measure of the vertex",
+   "a": "102 degrees",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 16.83,
+   "heard": "Toss-up for both teams. The category is math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures 141 degrees, what is the measure of the vertex angle?",
+   "a": "102 degrees",
+   "p": 0.94,
+   "ok": true
+  },
+  null
+ ],
+ "10": [
+  {
+   "t": 9.54,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate",
+   "a": "W (calcium sulfate)",
+   "p": 0.6,
+   "ok": true
+  },
+  {
+   "t": 11.04,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate. X, sodium",
+   "a": "W (calcium sulfate)",
+   "p": 0.78,
+   "ok": true
+  },
+  {
+   "t": 13.87,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide.",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.15,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium",
+   "a": "W",
+   "p": 0.85,
+   "ok": true
+  },
+  {
+   "t": 18.21,
+   "heard": "Zenn, it's a chemistry question, multiple choice. Identify which of the the following compounds would be insoluble in an aqueous solution. W, calcium sulfate, x, sodium nitrate, Y, ammonium hydroxide. Z, potassium perchlorate.",
+   "a": "W",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "11": [
+  {
+   "t": 8.31,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the",
+   "a": "W",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 11.21,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly",
+   "a": "X",
+   "p": 0.4,
+   "ok": true
+  },
+  {
+   "t": 14.62,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed",
+   "a": "X",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 18.41,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems z, it reduced",
+   "a": "X (increased gas mileage) — removing sulfur decreased mileage",
+   "p": 0.55,
+   "ok": true
+  },
+  {
+   "t": 23.11,
+   "heard": "The category is energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? W, it lowered the nitrous oxides and soot emissions. X, it slightly increased gas mileage in diesel engines. Y, it allowed the use of advanced emission control systems. Z, it reduced the lubricity of the fuel.",
+   "a": "Y",
+   "p": 0.7,
+   "ok": false
+  },
+  null
+ ],
+ "12": [
+  {
+   "t": 9.93,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white",
+   "a": "dinoflagellate/euglena chloroplast (answer giving a plastid from engulfing another eukaryote)",
+   "p": 0.45,
+   "ok": false
+  },
+  null,
+  null,
+  null,
+  {
+   "t": 27.83,
+   "heard": "The category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? W, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. Z, receptor mediated endocytosis.",
+   "a": "Y",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "13": [
+  {
+   "t": 14.12,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line,",
+   "a": "X (figure-eight / analemma)",
+   "p": 0.72,
+   "ok": true
+  },
+  {
+   "t": 16.0,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight",
+   "a": "X (figure eight / analemma)",
+   "p": 0.93,
+   "ok": true
+  },
+  {
+   "t": 17.02,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight y, ellipse",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  {
+   "t": 18.6,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle",
+   "a": "X",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 20.94,
+   "heard": "Category, Earth and Space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following? W, line. X, figure eight. Y, ellipse. Z, circle.",
+   "a": "X",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "14": [
+  {
+   "t": 11.2,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges.",
+   "a": "magnetic monopoles",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 13.22,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges x, magnetic",
+   "a": "X (magnetic monopole)",
+   "p": 0.88,
+   "ok": true
+  },
+  {
+   "t": 14.9,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically",
+   "a": "X",
+   "p": 0.97,
+   "ok": true
+  },
+  {
+   "t": 17.41,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, super",
+   "a": "X",
+   "p": 0.96,
+   "ok": true
+  },
+  {
+   "t": 19.9,
+   "heard": "The category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? W, infinitely separated charges, x, magnetic monopoles. Y, magnetically contained plasma. Z, superconductivity.",
+   "a": "X",
+   "p": 0.9,
+   "ok": true
+  },
+  null
+ ],
+ "15": [
+  {
+   "t": 11.43,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is",
+   "a": "3/8",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 12.43,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of",
+   "a": "3/8",
+   "p": 0.4,
+   "ok": false
+  },
+  {
+   "t": 13.43,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three",
+   "a": "1/4",
+   "p": 0.7,
+   "ok": true
+  },
+  {
+   "t": 14.43,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and",
+   "a": "1/4",
+   "p": 0.9,
+   "ok": true
+  },
+  {
+   "t": 15.69,
+   "heard": "Category is math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family has exactly four children what is the probability of having three girls and one boy?",
+   "a": "1/4",
+   "p": 0.95,
+   "ok": true
+  },
+  null
+ ],
+ "16": [
+  {
+   "t": 11.6,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, zero",
+   "a": "W (0.44 M)",
+   "p": 0.7,
+   "ok": false
+  },
+  {
+   "t": 14.62,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, zero point",
+   "a": "X (0.44)",
+   "p": 0.55,
+   "ok": false
+  },
+  {
+   "t": 16.62,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, zero",
+   "a": "X",
+   "p": 0.45,
+   "ok": false
+  },
+  {
+   "t": 18.91,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, zero",
+   "a": "Y",
+   "p": 0.92,
+   "ok": true
+  },
+  {
+   "t": 21.82,
+   "heard": "Category, chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains 21 grams of methane. W, 0.15. X, 0.32. Y, 0.44. Z, 0.56.",
+   "a": "Y",
+   "p": 0.92,
+   "ok": true
+  },
+  null
+ ]
+}

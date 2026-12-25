@@ -1,0 +1,5725 @@
+{
+ "2": [
+  {
+   "t": 6.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "epithelial cells",
+     "a": "tight junctions",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "electrical signals",
+     "a": "gap junctions",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "cardiac muscle",
+     "a": "gap junctions",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "anchor",
+     "a": "desmosomes",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells and",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "gap junctions",
+     "a": "gap junctions",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "communication",
+     "a": "gap junctions",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "allow the passage",
+     "a": "gap junctions",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.32,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their",
+   "a": "X",
+   "p": 0.25,
+   "work": "Cell junctions connect cells as needed for their function/tissue type - answer depends on choices not yet read",
+   "next": [
+    {
+     "hear": "communication",
+     "a": "gap junctions",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "mechanical strength",
+     "a": "desmosomes",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.34,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions.",
+   "a": "gap junctions (communication)",
+   "p": 0.25,
+   "work": "MC, no choices read yet; question about cell junction functions",
+   "next": [
+    {
+     "hear": "allow small molecules",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "mechanical strength",
+     "a": "desmosomes",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "waterproof seal",
+     "a": "tight junctions",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.35,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "tight junction",
+     "a": "Z",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "gap junction",
+     "a": "W",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "gap junctions",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "tight junctions",
+     "a": "W",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describes a situation that",
+   "a": "the junction that allows direct cell-to-cell communication (gap junction)",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "small molecules to pass",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "waterproof seal",
+     "a": "tight junction",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.32,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe",
+   "a": "gap junctions",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "small molecules",
+     "a": "gap junctions",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "communicate",
+     "a": "gap junctions",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "anchor",
+     "a": "desmosomes",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "tight",
+     "a": "tight junctions",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "water-tight",
+     "a": "tight junction",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "sealing",
+     "a": "tight junction",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "communicate",
+     "a": "gap junction",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "anchoring",
+     "a": "desmosome",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "electrical signal",
+     "a": "gap junction",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.21,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes?",
+   "a": "X",
+   "p": 0.4,
+   "work": "Desmosomes anchor cells for mechanical stress resistance in tissues like skin/epithelium under tension",
+   "next": [
+    {
+     "hear": "skin cells",
+     "a": "the option describing skin/epidermal cells resisting mechanical stress",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "mechanical stress",
+     "a": "the option describing cells resisting mechanical stress",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "stretching",
+     "a": "the option about tissue resisting stretching/mechanical stress",
+     "p": 0.68,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.24,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in",
+   "a": "X",
+   "p": 0.4,
+   "work": "Desmosomes anchor cells mechanically in tissues under stress; the choice describing mechanical/structural anchoring in e.g. skin/epithelium is right. Only W read.",
+   "next": [
+    {
+     "hear": "skin",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "epithelial cells withstand",
+     "a": "X",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "mechanical stress",
+     "a": "X",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryo",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Desmosomes anchor cells in tissues under mechanical stress (skin, cardiac muscle). 'Developing embryo' is not the classic desmosome use; but need to see choices.",
+   "next": [
+    {
+     "hear": "skin",
+     "a": "skin epithelium under mechanical stress",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "cardiac muscle",
+     "a": "cardiac muscle",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "heart muscle",
+     "a": "heart muscle",
+     "p": 0.72,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 18.73,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W: In developing embryos, ions can travel",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "skin cells",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "muscle",
+     "a": "Y",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "heart muscle",
+     "a": "Y",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "anchor",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "tissues that experience",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.73,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a poor",
+   "a": "Z",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "sheets of cells",
+     "a": "Z",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "resist mechanical stress",
+     "a": "Z",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "anchor cells together",
+     "a": "Z",
+     "p": 0.82,
+     "ok": false
+    },
+    {
+     "hear": "muscle tissue",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "skin cells",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 21.12,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of a",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "intermediate filaments",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "anchor two cells",
+     "a": "X",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "strong adhesion",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.12,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to",
+   "a": "Z",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "in muscle tissue",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "to withstand",
+     "a": "Z",
+     "p": 0.82,
+     "ok": false
+    },
+    {
+     "hear": "mechanical stress",
+     "a": "Z",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "skin cells",
+     "a": "Z",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 23.11,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell",
+   "a": "Y",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "skin cells",
+     "a": "Y",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "epithelial",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "muscle tissue",
+     "a": "Y",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "mechanical stress",
+     "a": "Y",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 23.83,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication.",
+   "a": "X",
+   "p": 0.45,
+   "work": "Desmosomes = anchoring junctions (mechanical strength). W describes gap junctions (ions through pore, rapid communication). The desmosome answer is a later choice about mechanical attachment/stress-bearing tissue like skin.",
+   "next": [
+    {
+     "hear": "skin",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "mechanical stress",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "anchor",
+     "a": "X",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "intermediate filaments",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 25.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle",
+   "a": "X",
+   "p": 0.78,
+   "work": "Desmosomes anchor cells for mechanical strength, e.g. in muscle/skin tissue under stress. W describes gap junctions, so the muscle option (X) is desmosomes.",
+   "next": [
+    {
+     "hear": "muscle cells",
+     "a": "X",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "skin cells",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "epithelial sheets",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.32,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined",
+   "a": "X",
+   "p": 0.8,
+   "work": "Desmosomes anchor cells under mechanical stress (muscle, skin). W describes gap junctions, so answer is the muscle cell option.",
+   "next": [
+    {
+     "hear": "to resist",
+     "a": "X",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "skin cells",
+     "a": "the skin/epithelial option",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 27.31,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a",
+   "a": "X",
+   "p": 0.78,
+   "work": "Desmosomes anchor cells under mechanical stress (muscle, skin). W describes gap junctions. X 'muscle cells joined to form a...' tissue under tension is desmosome.",
+   "next": [
+    {
+     "hear": "to form a sheet",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "skin cells",
+     "a": "Y",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "tight seal",
+     "a": "Y",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "no fluid pass",
+     "a": "Y",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 28.21,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet.",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 29.62,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "skin cells",
+     "a": "X",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "nerve cells",
+     "a": "X",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 30.63,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to",
+   "a": "X",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "form a sheet",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "waterproof",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 31.63,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "z",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 33.23,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water.",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "intestinal",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "cardiac",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 34.42,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z: In a plant",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 35.42,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small",
+   "a": "X",
+   "p": 0.94,
+   "work": "",
+   "next": [
+    {
+     "hear": "sturdy sheet",
+     "a": "X",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "impervious",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 36.42,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the",
+   "a": "X",
+   "p": 0.92,
+   "work": "Desmosomes anchor cells into sturdy sheets (muscle, skin against mechanical stress). W=gap junctions, Y=tight junctions, Z=plasmodesmata. X (muscle cells joined into sturdy sheet) is desmosomes.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 37.22,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes",
+   "a": "X",
+   "p": 0.92,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 38.22,
+   "heard": "The category is biology. It's multiple choice, Different cell junctions are used to connect neighboring cells as needed for their functions. Which of the following options describe a situation that is utilizing desmosomes? W, in developing embryos, ions can travel through a pore connecting the two membranes of adjacent cells to permit rapid cell communication. X, muscle cells are joined to form a sturdy sheet. Y, skin cells are joined to make a barrier impervious to even water. Z, in a plant cell, small solutes in the cytoplasm will travel from cell to cell.",
+   "a": "X",
+   "p": 0.92,
+   "work": "Desmosomes anchor cells into sturdy sheets resisting mechanical stress (e.g. muscle, skin). W=gap junctions, Z=plasmodesmata, Y=tight junctions (impervious barrier). X=muscle cells joined into sturdy sheet = desmosomes.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "3": [
+  {
+   "t": 2.31,
+   "heard": "The category is chemistry. This is a",
+   "a": "an acid",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "strong acid",
+     "a": "strong acid",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "noble gas",
+     "a": "noble gas",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "element that",
+     "a": "element",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard",
+   "a": "X",
+   "p": 0.25,
+   "work": "Gases at STP - likely asking which has highest/lowest density or which behaves most ideally",
+   "next": [
+    {
+     "hear": "temperature and pressure which",
+     "a": "X",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "greatest density",
+     "a": "the gas with highest molar mass",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "most ideally",
+     "a": "the gas with lowest molar mass/smallest molecule",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.62,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure.",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "same volume",
+     "a": "same number of molecules",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "greatest density",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "greatest mass",
+     "a": "the heaviest gas",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "average kinetic energy",
+     "a": "all have the same",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "root mean square",
+     "a": "lightest gas is fastest",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.51,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "most dense",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "greatest number of moles",
+     "a": "W",
+     "p": 0.5,
+     "ok": true
+    },
+    {
+     "hear": "lowest density",
+     "a": "W",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.54,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "effuse the fastest",
+     "a": "hydrogen",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "greatest density",
+     "a": "the gas with highest molar mass",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "deviate most",
+     "a": "the gas with strongest intermolecular forces",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.52,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the",
+   "a": "X",
+   "p": 0.25,
+   "work": "Question cut off at 'will have the'—could be highest/lowest density, rate of effusion, etc. Answer unknown without the property and choices.",
+   "next": [
+    {
+     "hear": "highest density",
+     "a": "the gas with the largest molar mass",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "greatest rate of effusion",
+     "a": "the gas with the smallest molar mass",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "lowest density",
+     "a": "the gas with the smallest molar mass",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.71,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root",
+   "a": "the gas with the lowest molar mass",
+   "p": 0.55,
+   "work": "fastest root-mean-square speed = lowest molar mass gas",
+   "next": [
+    {
+     "hear": "hydrogen",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "helium",
+     "a": "helium",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "W, hydrogen",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.54,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean",
+   "a": "the lightest gas (lowest molar mass, e.g. He/H2)",
+   "p": 0.7,
+   "work": "Fastest RMS speed = lowest molar mass gas",
+   "next": [
+    {
+     "hear": "helium",
+     "a": "W (helium)",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "hydrogen",
+     "a": "hydrogen",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "neon",
+     "a": "the lightest of the listed gases",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.51,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed?",
+   "a": "the gas with the lowest molar mass (H2)",
+   "p": 0.55,
+   "work": "RMS speed inversely proportional to sqrt(molar mass); lightest gas fastest. Likely choices include H2 or He; H2 lightest if present.",
+   "next": [
+    {
+     "hear": "helium",
+     "a": "W",
+     "p": 0.5,
+     "ok": true
+    },
+    {
+     "hear": "hydrogen",
+     "a": "the choice that is hydrogen",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "W, helium",
+     "a": "the choice that is hydrogen",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.01,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W",
+   "a": "the lowest molar mass gas",
+   "p": 0.4,
+   "work": "Fastest RMS speed = lowest molar mass gas; W is first choice",
+   "next": [
+    {
+     "hear": "hydrogen",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "helium",
+     "a": "helium",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "W hydrogen",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.72,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium.",
+   "a": "W",
+   "p": 0.85,
+   "work": "RMS speed inversely proportional to sqrt(molar mass); lightest gas = fastest. Helium is lightest common option.",
+   "next": [
+    {
+     "hear": "hydrogen",
+     "a": "the hydrogen choice",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "x hydrogen",
+     "a": "X",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.71,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X,",
+   "a": "W (helium)",
+   "p": 0.8,
+   "work": "RMS speed inversely proportional to sqrt(molar mass); lightest gas fastest. Helium is lightest common choice.",
+   "next": [
+    {
+     "hear": "neon",
+     "a": "W (helium)",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "hydrogen",
+     "a": "that choice (hydrogen)",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "nitrogen",
+     "a": "W (helium)",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.73,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen.",
+   "a": "W",
+   "p": 0.95,
+   "work": "",
+   "next": [
+    {
+     "hear": "molecular hydrogen",
+     "a": "W",
+     "p": 0.5,
+     "ok": true
+    },
+    {
+     "hear": "H2",
+     "a": "W",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.01,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular",
+   "a": "W",
+   "p": 0.97,
+   "work": "RMS speed inversely proportional to sqrt(molar mass); helium lightest (4 g/mol)",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 20.23,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen.",
+   "a": "W",
+   "p": 0.99,
+   "work": "RMS speed ∝ 1/√M; lightest = fastest. He is lightest.",
+   "next": [
+    {
+     "hear": "z neon",
+     "a": "W",
+     "p": 0.99,
+     "ok": true
+    },
+    {
+     "hear": "z hydrogen",
+     "a": "Z",
+     "p": 0.97,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.0,
+   "heard": "The category is chemistry. This is a multiple choice question. The following gases are all at standard temperature and pressure. Which of the following gases will have the fastest root mean square speed? W, helium. X, molecular nitrogen. Y, molecular oxygen. Z, sulfur",
+   "a": "W",
+   "p": 0.98,
+   "work": "RMS speed inversely proportional to sqrt(molar mass); lightest gas = helium (4) is fastest",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 4.91,
+   "heard": "Category is math. Short answer question: Find the sum of the infinite",
+   "a": "need more",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "geometric series",
+     "a": "need ratio",
+     "p": 0.15,
+     "ok": false
+    },
+    {
+     "hear": "one half",
+     "a": "depends on first term",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.23,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series",
+   "a": "need terms",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "one half plus one fourth",
+     "a": "1",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "first term",
+     "a": "need ratio",
+     "p": 0.15,
+     "ok": false
+    },
+    {
+     "hear": "two thirds",
+     "a": "need first term",
+     "p": 0.1,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.23,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms",
+   "a": "depends on terms",
+   "p": 0.15,
+   "work": "Need the terms to find ratio",
+   "next": [
+    {
+     "hear": "twelve six three",
+     "a": "24",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "nine three one",
+     "a": "13.5",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "eight four two",
+     "a": "16",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "sixteen eight four",
+     "a": "32",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "four two one",
+     "a": "8",
+     "p": 0.85,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.83,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter.",
+   "a": "1/3",
+   "p": 0.45,
+   "work": "First term 1/4; need ratio. If terms 1/4, 1/16, 1/64 then r=1/4, sum=(1/4)/(3/4)=1/3",
+   "next": [
+    {
+     "hear": "one sixteenth",
+     "a": "1/3",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "one eighth",
+     "a": "1/2",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "one twelfth",
+     "a": "3/8",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.74,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One",
+   "a": "1/3",
+   "p": 0.8,
+   "work": "terms 1/4, 1/16, ... ratio 1/4; sum = (1/4)/(1-1/4) = (1/4)/(3/4) = 1/3",
+   "next": [
+    {
+     "hear": "sixteenth",
+     "a": "1/3",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "and one ninth",
+     "a": "ratio changes - recompute",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.93,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth,",
+   "a": "1/3",
+   "p": 0.95,
+   "work": "geometric with r=1/4, a=1/4; sum=a/(1-r)=(1/4)/(3/4)=1/3",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 11.93,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. Onesixteen, and onesixteen.",
+   "a": "1/3",
+   "p": 0.9,
+   "work": "a=1/4, r=(1/16)/(1/4)=1/4; sum=a/(1-r)=(1/4)/(3/4)=1/3",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 13.33,
+   "heard": "Category is math. Short answer question. Find the sum of the infinite geometric series with the first three terms one quarter. One sixteenth, and one sixty fourth.",
+   "a": "1/3",
+   "p": 0.96,
+   "work": "a=1/4, r=1/4, sum=a/(1-r)=(1/4)/(3/4)=1/3",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "5": [
+  {
+   "t": 5.34,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low",
+   "a": "W",
+   "p": 0.3,
+   "work": "volatile fossil fuels (like natural gas / methane) have low molecular weight, low boiling point, low carbon content",
+   "next": [
+    {
+     "hear": "boiling point",
+     "a": "boiling point",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "molecular weight",
+     "a": "molecular weight",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "carbon content",
+     "a": "carbon content",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen",
+   "a": "X",
+   "p": 0.2,
+   "work": "Volatile fossil fuels (like methane/natural gas) have low C:H ratio, so they produce more energy per carbon / more water",
+   "next": [
+    {
+     "hear": "ratios which",
+     "a": "X",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "higher energy",
+     "a": "produce more energy per unit carbon dioxide",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.13,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios.",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "methane",
+     "a": "methane",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "natural gas",
+     "a": "natural gas",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "which of the following",
+     "a": "methane has the lowest ratio",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.15,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil",
+   "a": "Z",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "natural gas",
+     "a": "natural gas",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "methane",
+     "a": "methane",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "has the lowest",
+     "a": "Z",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.18,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most",
+   "a": "methane/natural gas",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "volatile",
+     "a": "natural gas",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "lowest carbon",
+     "a": "natural gas",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "most volatile",
+     "a": "natural gas",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.05,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile?",
+   "a": "natural gas",
+   "p": 0.82,
+   "work": "Most volatile fossil fuel = lowest C:H ratio = natural gas/methane.",
+   "next": [
+    {
+     "hear": "natural gas",
+     "a": "natural gas",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "methane",
+     "a": "methane",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "coal",
+     "a": "natural gas",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.32,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal.",
+   "a": "natural gas",
+   "p": 0.7,
+   "work": "most volatile fossil fuel = natural gas (lowest C:H)",
+   "next": [
+    {
+     "hear": "natural gas",
+     "a": "natural gas",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "X, natural gas",
+     "a": "X",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "Z, natural gas",
+     "a": "Z",
+     "p": 0.88,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane",
+   "a": "the lightest hydrocarbon (methane / natural gas)",
+   "p": 0.55,
+   "work": "Most volatile = lowest C:H, lightest hydrocarbon; methane/natural gas most volatile, ethane next",
+   "next": [
+    {
+     "hear": "methane",
+     "a": "methane / natural gas",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "natural gas",
+     "a": "natural gas",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "ethane",
+     "a": "X (ethane)",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.76,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane",
+   "a": "Y",
+   "p": 0.9,
+   "work": "Most volatile = lowest C:H ratio, lowest boiling point. Methane (CH4) most volatile among coal, ethane, methane.",
+   "next": [
+    {
+     "hear": "Z",
+     "a": "Y",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.62,
+   "heard": "The category is energy. Multiple choice. Volatile fossil fuels tend to have low carbon to hydrogen ratios. Which of the following fossil fuels is the most volatile? W, coal X, ethane Y, methane. Z, petroleum.",
+   "a": "Y",
+   "p": 0.9,
+   "work": "Most volatile = lowest C:H ratio = methane",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 2.3,
+   "heard": "Category, Earth and space. This is a",
+   "a": "unknown",
+   "p": 0.05,
+   "work": "",
+   "next": [
+    {
+     "hear": "multiple choice",
+     "a": "unknown",
+     "p": 0.05,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf of",
+   "a": "X",
+   "p": 0.25,
+   "work": "NOT true about Gulf of... likely Mexico or California",
+   "next": [
+    {
+     "hear": "Mexico",
+     "a": "X",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "California",
+     "a": "X",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.2,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine?",
+   "a": "Z",
+   "p": 0.3,
+   "work": "MC 'not true', Gulf of Maine facts unknown until choices",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 8.2,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 9.3,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile.",
+   "a": "it is highly fertile",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "shallow",
+     "a": "W",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "warm water",
+     "a": "warm water option",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "tropical",
+     "a": "it is tropical",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.61,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X,",
+   "a": "X",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "it is shallow",
+     "a": "X",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "deep ocean basin",
+     "a": "deep ocean basin statement",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.62,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre",
+   "a": "W (it is highly fertile)",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "low nutrient",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "clockwise",
+     "a": "X",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.11,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Gulf of Maine IS highly fertile (true), gyre circulates (true). The false one likely about temperature/warming or stratification.",
+   "next": [
+    {
+     "hear": "one of the fastest warming",
+     "a": "W",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "cold water",
+     "a": "Z",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "does not",
+     "a": "Z",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.81,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf.",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Gulf of Maine IS highly fertile (true), gyre circulates (true). The false one likely claims it's connected openly or warm/low productivity",
+   "next": [
+    {
+     "hear": "warm",
+     "a": "the statement calling the Gulf warm",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "low in nutrients",
+     "a": "the statement saying it is low in nutrients",
+     "p": 0.62,
+     "ok": false
+    },
+    {
+     "hear": "no exchange",
+     "a": "the statement denying water exchange",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.0,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the gulf. Y, it is among",
+   "a": "Z",
+   "p": 0.35,
+   "work": "Gulf of Maine IS highly fertile (true), gyre does circulate (true). The 'not true' is likely the one about it being among the warmest/fastest-warming or shallow claim stated falsely.",
+   "next": [
+    {
+     "hear": "deepest",
+     "a": "Y",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "warming the fastest",
+     "a": "Z",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "shallow",
+     "a": "Z",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.41,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Gulf of Maine is highly fertile (true), has a gyre (true). Likely false: it is among the deepest gulfs. Also it is actually fairly shallow/was once dry land.",
+   "next": [
+    {
+     "hear": "deepest gulfs in the world",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "formed by glacier",
+     "a": "Z",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.5,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z,",
+   "a": "Y",
+   "p": 0.6,
+   "work": "",
+   "next": [
+    {
+     "hear": "among the deepest",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "it is shallow",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.51,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is sub",
+   "a": "Y",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "it is relatively shallow",
+     "a": "Y",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "deepest gulfs",
+     "a": "Y",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.72,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide",
+   "a": "Y",
+   "p": 0.78,
+   "work": "",
+   "next": [
+    {
+     "hear": "deepest gulfs",
+     "a": "Y",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "temperature range",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.72,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water",
+   "a": "Y",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "temperature",
+     "a": "Y",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.72,
+   "heard": "Category, Earth and space. This is a multiple choice question. Which of the following statements is not true about the Gulf Of Maine? W, it is highly fertile. X, a gyre circulates nutrients and pollution through the Gulf. Y, it is among the deepest gulfs in the world. Z, it is subarctic but has a wide range in water temperature.",
+   "a": "Y",
+   "p": 0.8,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 4.2,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "glycolysis",
+     "a": "glycolysis step not in process",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "citric acid",
+     "a": "citric acid cycle",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.21,
+   "heard": "Category, chemistry, multiple choice. Which of the following is not a step in balancing a",
+   "a": "change the subscripts",
+   "p": 0.55,
+   "work": "Steps in balancing a chemical equation - NOT changing subscripts",
+   "next": [
+    {
+     "hear": "chemical equation",
+     "a": "change the subscripts",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "subscript",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "coefficient",
+     "a": "change the subscripts",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "balance the mass",
+     "a": "balancing the mass",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "add catalyst",
+     "a": "adding a catalyst",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "temperature",
+     "a": "adjusting the temperature",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "half reaction",
+     "a": "splitting into half-reactions",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.32,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add hydroxide ions",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "balance oxygen with water",
+     "a": "balance oxygen using water",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "add oh",
+     "a": "add hydroxide",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.23,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution?",
+   "a": "add hydroxide ions",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "adding hydroxide",
+     "a": "adding hydroxide ions",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "add OH",
+     "a": "Y",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "balance oxygen",
+     "a": "balancing oxygen with water",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.13,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W,",
+   "a": "adding hydroxide ions",
+   "p": 0.55,
+   "work": "Steps in balancing redox in acidic: split half-reactions, balance atoms, balance O with H2O, balance H with H+, balance charge with e-, add. NOT a step = adding OH- (that's basic solution).",
+   "next": [
+    {
+     "hear": "hydroxide",
+     "a": "Y",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "add OH",
+     "a": "Y",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "balance oxygen with water",
+     "a": "the option about adding hydroxide",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the",
+   "a": "add hydroxide ions / add OH-",
+   "p": 0.45,
+   "work": "redox balancing in acid: NOT adding OH- (that's basic). The non-step is adding hydroxide.",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add hydroxide ions",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "balance hydrogen",
+     "a": "add hydroxide ions",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net",
+   "a": "add hydroxide ions (OH-)",
+   "p": 0.55,
+   "work": "Redox balancing steps: half-reactions, balance O with H2O, H with H+, balance charge with e-. Not a step = adding OH- (that's basic solution)",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add hydroxide ions (basic-solution step)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "balance with hydroxide",
+     "a": "balance using OH-",
+     "p": 0.82,
+     "ok": true
+    },
+    {
+     "hear": "add water to the oxygen poor",
+     "a": "that IS a step (so a different choice is the answer)",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation.",
+   "a": "the choice mentioning adding OH-/hydroxide (basic-solution step)",
+   "p": 0.45,
+   "work": "Steps in balancing acidic redox: write net ionic, split half-reactions, balance atoms, balance O with H2O, H with H+, charge with electrons. 'Not a step' would be something like adding OH- (that's basic solution).",
+   "next": [
+    {
+     "hear": "hydroxide",
+     "a": "the hydroxide/OH- choice",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "add",
+     "a": "the add hydroxide choice",
+     "p": 0.4,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.21,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X,",
+   "a": "add hydroxide ions",
+   "p": 0.45,
+   "work": "Standard steps: write net ionic, balance atoms except O/H, add H2O/H+, balance charge with electrons. 'Not a step' is likely a distractor like adding OH- (that's basic)",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add hydroxide ions (basic solution step)",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "add OH",
+     "a": "add hydroxide ions",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which",
+   "a": "the step that adds hydroxide ions / OH-",
+   "p": 0.55,
+   "work": "All of WXYZ except one are real steps in acidic redox balancing. The odd one out is typically 'add OH-' (basic step). Not enough read to pick letter.",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "that choice (add OH-)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "balance oxygen with water",
+     "a": "not this (it's a real step)",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are",
+   "a": "the choice about adding OH- / hydroxide",
+   "p": 0.55,
+   "work": "All listed steps (write net ionic eqn, determine oxidation states, balance O with water, H with H+) are real steps. The 'not a step' is usually adding OH- (that's basic solution).",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "that choice (add OH-)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "balance the oxygen",
+     "a": "the OH- / hydroxide choice",
+     "p": 0.5,
+     "ok": true
+    },
+    {
+     "hear": "add water to",
+     "a": "the OH- choice",
+     "p": 0.5,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Standard steps: write unbalanced ionic eq, assign oxidation states, balance atoms/O with H2O/H+, balance charge with electrons. A non-step would be something like 'add OH-' (that's basic solution) or an incorrect action.",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add hydroxide ions",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "balance the oxygen by adding",
+     "a": "that choice",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 16.93,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are oxidized and which atoms are reduced.",
+   "a": "Z",
+   "p": 0.55,
+   "work": "All of W, X are real steps; the fake step is the one not in the procedure. Likely a distractor like 'balance O before H' reversed, or adding something nonsensical.",
+   "next": [
+    {
+     "hear": "balance charge by adding electrons",
+     "a": "Y",
+     "p": 0.4,
+     "ok": true
+    },
+    {
+     "hear": "add water to balance",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.91,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, determine which atoms are oxidized and which atoms are reduced. Y, balance",
+   "a": "W",
+   "p": 0.35,
+   "work": "Standard redox balancing in acid: write unbalanced net ionic eqn, split into half-reactions, balance atoms, O with H2O, H with H+, charge with e-, then combine. 'Add OH-' is the basic-solution step, not acidic.",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "add OH-/hydroxide ions",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "balance oxygen",
+     "a": "balance oxygen by adding water",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "z add",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Why? Balance each half react",
+   "a": "Y",
+   "p": 0.42,
+   "work": "Standard steps: write unbalanced net ionic, identify oxidized/reduced, balance half-reactions, balance O with H2O, H with H+, charge with electrons. The 'not a step' is typically adding OH- (that's for basic solutions)",
+   "next": [
+    {
+     "hear": "hydroxide",
+     "a": "Y",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "basic",
+     "a": "Y",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.11,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for O",
+   "a": "Y",
+   "p": 0.82,
+   "work": "",
+   "next": [
+    {
+     "hear": "balance each half reaction for H by adding",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "z add",
+     "a": "Z",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 21.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for O by adding",
+   "a": "Z",
+   "p": 0.55,
+   "work": "Balancing redox in acidic solution: write unbalanced equation, split into half reactions, balance atoms other than O/H, balance O by adding H2O, balance H by adding H+, balance charge with electrons. O is balanced by adding H2O, not by adding O2 or OH-. The 'not a step' is likely the choice that says balance O by adding something wrong, OR balancing H by adding OH- (that's basic solution). Y as read cuts off 'balance each half reaction for O by adding' — if it ends 'H2O' that IS a valid step. The false step is probably balancing H with OH- (basic method) in a later choice Z.",
+   "next": [
+    {
+     "hear": "adding oh",
+     "a": "Y",
+     "p": 0.78,
+     "ok": true
+    },
+    {
+     "hear": "adding water",
+     "a": "Z",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "balance each half reaction for h by adding oh",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 21.81,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o",
+   "a": "Z",
+   "p": 0.72,
+   "work": "Balancing redox in acidic solution: write unbalanced net ionic eq, identify oxidized/reduced atoms, split into half-reactions, balance O with H2O, balance H with H+, balance charge with electrons. Adding OH- is the BASIC-solution step, not acidic. All W/X/Y listed are legitimate acidic steps, so the not-a-step choice is Z (add OH-/neutralize).",
+   "next": [
+    {
+     "hear": "add hydroxide",
+     "a": "Z",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "basic",
+     "a": "Z",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "balance oxygen by adding water",
+     "a": "Z",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.8,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less",
+   "a": "Y",
+   "p": 0.9,
+   "work": "Balancing redox in acidic solution: balance O by adding H2O, then H by adding H+. Adding hydroxide is for basic solution, so Y is wrong/not a step.",
+   "next": [
+    {
+     "hear": "add water",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 24.41,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each",
+   "a": "Y",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "adding water",
+     "a": "Y",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.0,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H",
+   "a": "Y",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 27.04,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H",
+   "a": "Y",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 28.01,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with",
+   "a": "Y",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 29.1,
+   "heard": "Category chemistry, multiple choice. Which of the following is not a step in balancing a redox reaction in an acidic solution? W, write the unbalanced net ionic equation. X, Determine which atoms are oxidized and which atoms are reduced. Y, balance each half reaction for o by adding hydroxide to the side with less oxygen. Z, balance each half reaction for H by adding H plus to the side with less h.",
+   "a": "Y",
+   "p": 0.97,
+   "work": "",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 4.2,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of",
+   "a": "unknown",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "positive feedback",
+     "a": "Z",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "symbiosis",
+     "a": "unknown",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.22,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "glycolysis",
+     "a": "need choices",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "citric acid cycle",
+     "a": "need choices",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "oxidative phosphorylation",
+     "a": "oxidative phosphorylation",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "electron transport",
+     "a": "oxidative phosphorylation",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.21,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation",
+   "a": "oxidative phosphorylation",
+   "p": 0.55,
+   "work": "Substrate-level phosphorylation examples: glycolysis, citric acid cycle steps. NOT = oxidative phosphorylation / electron transport chain",
+   "next": [
+    {
+     "hear": "electron transport",
+     "a": "Y",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "oxidative phosphorylation",
+     "a": "that choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "ATP synthase",
+     "a": "that choice",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.21,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration?",
+   "a": "ATP synthase / oxidative phosphorylation step",
+   "p": 0.55,
+   "work": "Substrate-level phosphorylation examples: glycolysis steps, Krebs (succinyl-CoA). NOT = oxidative phosphorylation / electron transport / ATP synthase",
+   "next": [
+    {
+     "hear": "electron transport",
+     "a": "electron transport chain",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "ATP synthase",
+     "a": "ATP synthase",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "oxidative phosphorylation",
+     "a": "oxidative phosphorylation",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.83,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W",
+   "a": "oxidative phosphorylation / ETC",
+   "p": 0.55,
+   "work": "substrate-level phosphorylation examples: glycolysis steps, Krebs (succinyl-CoA synthetase). Oxidative phosphorylation is NOT substrate-level.",
+   "next": [
+    {
+     "hear": "electron transport",
+     "a": "that choice (ETC/oxidative phosphorylation)",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "ATP synthase",
+     "a": "that choice",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.1,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W, ATP",
+   "a": "W",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "oxidative phosphorylation",
+     "a": "oxidative phosphorylation",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "electron transport",
+     "a": "electron transport chain option",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "citric acid",
+     "a": "W",
+     "p": 0.4,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.1,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase",
+   "a": "W",
+   "p": 0.8,
+   "work": "ATP synthase does oxidative phosphorylation, not substrate-level",
+   "next": [
+    {
+     "hear": "ATP synthase",
+     "a": "W",
+     "p": 0.82,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.1,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates",
+   "a": "W (ATP synthase)",
+   "p": 0.82,
+   "work": "",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "oxidative",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.12,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP",
+   "a": "W",
+   "p": 0.85,
+   "work": "Substrate-level phosphorylation = direct transfer from substrate to ADP. ATP synthase (oxidative phosphorylation) is NOT substrate-level. W describes ATP synthase phosphorylating ADP.",
+   "next": [
+    {
+     "hear": "ATP synthase",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "chemiosmotic",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "electron transport",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.91,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates",
+   "a": "W",
+   "p": 0.85,
+   "work": "ATP synthase does oxidative phosphorylation (chemiosmosis), NOT substrate-level phosphorylation. So W is the correct 'not an example' answer",
+   "next": [
+    {
+     "hear": "ADP",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.63,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosus.",
+   "a": "W",
+   "p": 0.88,
+   "work": "Substrate-level phosphorylation = direct transfer of phosphate to ADP (glycolysis, Krebs). ATP synthase (oxidative phosphorylation, chemiosmosis) is NOT substrate-level. W describes ATP synthase during chemiosmosis = the 'not' answer.",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "electron transport",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.61,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis.",
+   "a": "W",
+   "p": 0.85,
+   "work": "Substrate-level phosphorylation is direct transfer, not ATP synthase/chemiosmosis. W describes ATP synthase via chemiosmosis = NOT substrate-level = the answer to 'which is not'.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 16.71,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during chemiosmosis. X, g",
+   "a": "W",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "ATP synthase",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.9,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated",
+   "a": "W",
+   "p": 0.85,
+   "work": "ATP synthase is chemiosmosis/oxidative phosphorylation, NOT substrate-level. That is the 'not an example' answer.",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.01,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol,",
+   "a": "W",
+   "p": 0.86,
+   "work": "",
+   "next": [
+    {
+     "hear": "synthase",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.0,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA",
+   "a": "W",
+   "p": 0.82,
+   "work": "",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "glycolysis",
+     "a": "W",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.72,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol,",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 21.71,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate.",
+   "a": "W",
+   "p": 0.85,
+   "work": "Substrate-level phosphorylation: direct transfer (succinyl-CoA->succinate, glycolysis). W = ATP synthase/chemiosmosis = oxidative phosphorylation, NOT substrate-level. So W is the answer (not an example).",
+   "next": [
+    {
+     "hear": "chemiosmosis",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "electron transport",
+     "a": "W",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 22.71,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y,",
+   "a": "W",
+   "p": 0.85,
+   "work": "ATP synthase during chemiosmosis is oxidative phosphorylation, NOT substrate-level. That is W. X (succinyl-CoA to succinate) IS substrate-level. So the answer 'not an example' is W.",
+   "next": [
+    {
+     "hear": "electron transport",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "glucose to glucose",
+     "a": "W",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "pyruvate kinase",
+     "a": "W",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 23.81,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinin",
+   "a": "W",
+   "p": 0.88,
+   "work": "ATP synthase during chemiosmosis is oxidative phosphorylation, NOT substrate-level. That's W. Succinyl-CoA->succinate (GDP->GTP) and glycolysis steps ARE substrate-level.",
+   "next": [
+    {
+     "hear": "phosphofructokinase",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 25.5,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates aid",
+   "a": "W",
+   "p": 0.88,
+   "work": "ATP synthase in chemiosmosis is oxidative phosphorylation, NOT substrate-level. That is the exception.",
+   "next": [
+    {
+     "hear": "phosphorylates aldolase",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "glyceraldehyde",
+     "a": "W",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.3,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP.",
+   "a": "W",
+   "p": 0.88,
+   "work": "ATP synthase in chemiosmosis is oxidative phosphorylation, not substrate-level. That's the 'not' answer.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 27.41,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate",
+   "a": "W",
+   "p": 0.88,
+   "work": "Substrate-level phosphorylation = ADP/GDP phosphorylated directly by a substrate. ATP synthase via chemiosmosis is NOT substrate-level.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 28.41,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z pyruvate kinase",
+   "a": "W",
+   "p": 0.9,
+   "work": "ATP synthase during chemiosmosis is oxidative phosphorylation, not substrate-level",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 29.41,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z pyruvate kinase phosphorylates ADP,",
+   "a": "Y",
+   "p": 0.88,
+   "work": "",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 30.21,
+   "heard": "The category is biology, multiple choice. Which of the following is not an example of substrate level phosphorylation in cellular respiration? W ATP synthase phosphorylates ADP during cameosmosis. X, GDP is phosphorylated as succinol, and COA is converted to succinate. Y, Phosphofructokinase phosphorylates ADP. Z, pyruvate kinase phosphorylates ADP.",
+   "a": "W",
+   "p": 0.95,
+   "work": "Substrate-level phosphorylation = direct transfer; ATP synthase/chemiosmosis is oxidative phosphorylation, so W is NOT substrate-level",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 5.34,
+   "heard": "And the category is math. It's a short answer question. What is the area of a",
+   "a": "area of a circle",
+   "p": 0.15,
+   "work": "",
+   "next": [
+    {
+     "hear": "triangle with",
+     "a": "triangle area",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "sector",
+     "a": "sector area",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "circle with radius",
+     "a": "pi r squared",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.04,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus",
+   "a": "half the product of the diagonals",
+   "p": 0.3,
+   "work": "Area of rhombus = (d1*d2)/2, need diagonals",
+   "next": [
+    {
+     "hear": "diagonals of length",
+     "a": "half the product of the diagonals",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "side length",
+     "a": "s squared times sine of angle",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals",
+   "a": "half the product of the diagonals",
+   "p": 0.55,
+   "work": "area = d1*d2/2",
+   "next": [
+    {
+     "hear": "6 and 8",
+     "a": "24",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "10 and 12",
+     "a": "60",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "8 and 10",
+     "a": "40",
+     "p": 0.92,
+     "ok": false
+    },
+    {
+     "hear": "5 and 12",
+     "a": "30",
+     "p": 0.92,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths",
+   "a": "half the product of the diagonals",
+   "p": 0.25,
+   "work": "area = d1*d2/2",
+   "next": [
+    {
+     "hear": "6 and 8",
+     "a": "24",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "10 and 12",
+     "a": "60",
+     "p": 0.95,
+     "ok": false
+    },
+    {
+     "hear": "8 and 10",
+     "a": "40",
+     "p": 0.95,
+     "ok": false
+    },
+    {
+     "hear": "12 and 16",
+     "a": "96",
+     "p": 0.95,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.9,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six",
+   "a": "24",
+   "p": 0.55,
+   "work": "area = d1*d2/2; likely 6 and 8 -> 24",
+   "next": [
+    {
+     "hear": "and eight",
+     "a": "24",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "and ten",
+     "a": "30",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "and four",
+     "a": "12",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.4,
+   "heard": "And the category is math. It's a short answer question. What is the area of a rhombus with diagonals of lengths six and eight.",
+   "a": "24",
+   "p": 0.96,
+   "work": "Area of rhombus = (d1*d2)/2 = (6*8)/2 = 24.",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 7.3,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water",
+   "a": "from the stroma to the thylakoid lumen",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "across the thylakoid",
+     "a": "into the lumen",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "ATP synthase",
+     "a": "from high to low concentration (lumen to stroma)",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "electron transport",
+     "a": "from stroma into thylakoid lumen",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.3,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer",
+   "a": "from the anode to the cathode",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "electrolyte membrane",
+     "a": "anode to cathode",
+     "p": 0.45,
+     "ok": true
+    },
+    {
+     "hear": "fuel cell",
+     "a": "anode to cathode",
+     "p": 0.45,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.59,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane",
+   "a": "from anode to cathode",
+   "p": 0.7,
+   "work": "In PEM fuel cell, protons move from anode to cathode, dragging water via electro-osmotic drag anode to cathode",
+   "next": [
+    {
+     "hear": "fuel cell",
+     "a": "from anode to cathode",
+     "p": 0.72,
+     "ok": true
+    },
+    {
+     "hear": "electrolyzer",
+     "a": "from cathode to anode",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.6,
+   "heard": "The category is energy, and it is a short answer question. In which direction do protons drag water in a polymer electrolyte membrane fuel cell?",
+   "a": "from anode to cathode",
+   "p": 0.78,
+   "work": "PEM fuel cell: protons move anode to cathode, electro-osmotic drag pulls water the same way",
+   "next": [
+    {
+     "hear": "anode to the cathode",
+     "a": "anode to cathode",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 5.0,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "true",
+     "a": "the false statement",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about",
+   "a": "X",
+   "p": 0.2,
+   "work": "Earth/space NOT true statement - too open",
+   "next": [],
+   "ok": false
+  },
+  {
+   "t": 6.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "nutrient",
+     "a": "upwelling brings nutrients to surface (true)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "warm water",
+     "a": "upwelling brings warm water (false)",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "coast",
+     "a": "occurs along coasts (true)",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "deep water",
+     "a": "cold deep water rises",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.5,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is a",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "it is a downwelling",
+     "a": "W",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "nutrient-poor water (false, it's nutrient-rich)",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "warm water",
+     "a": "warm surface water",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "sinking",
+     "a": "sinking of surface water",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.51,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good",
+   "a": "W",
+   "p": 0.4,
+   "work": "",
+   "next": [
+    {
+     "hear": "good fishing",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "nutrient rich",
+     "a": "the statement calling it nutrient poor",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "warm water",
+     "a": "the statement that upwelling brings warm water",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.9,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X,",
+   "a": "the statement that it brings warm water",
+   "p": 0.4,
+   "work": "Upwelling brings cold nutrient-rich water up; associated with good fishing (true), cold surface temps. NOT true would be something like 'warm water' or 'low productivity'.",
+   "next": [
+    {
+     "hear": "warm",
+     "a": "X",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "the statement about nutrient-poor water",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "low productivity",
+     "a": "the low productivity statement",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.9,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises",
+   "a": "the statement that upwelled water is warm/nutrient-poor",
+   "p": 0.45,
+   "work": "upwelling brings cold, nutrient-rich deep water up; NOT true = water that rises is warm/nutrient-poor",
+   "next": [
+    {
+     "hear": "water that rises is warm",
+     "a": "X",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "water that rises is nutrient",
+     "a": "X",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "deep water",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result",
+   "a": "the upwelled water is warm (false statement)",
+   "p": 0.55,
+   "work": "Upwelling brings cold nutrient-rich deep water up; it is NOT warm. Good fishing is true. The false one: upwelling water is warm",
+   "next": [
+    {
+     "hear": "warm",
+     "a": "the statement calling upwelled water warm",
+     "p": 0.82,
+     "ok": false
+    },
+    {
+     "hear": "nutrient",
+     "a": "the false option (not the nutrient-rich one)",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "deep",
+     "a": "the false statement about depth/temperature",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is",
+   "a": "the statement that the water is warm (or nutrient-poor)",
+   "p": 0.55,
+   "work": "Upwelling: brings cold, nutrient-rich deep water up; good fishing; water is cold and nutrient-rich. 'Not true' likely that water is warm / nutrient-poor.",
+   "next": [
+    {
+     "hear": "warm",
+     "a": "the 'water is warm' choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "nutrient-poor",
+     "a": "the nutrient-poor choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "the nutrient-poor choice",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.93,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically cold",
+   "a": "it brings warm water to the surface",
+   "p": 0.4,
+   "work": "Upwelling: cold nutrient-rich water rises, good fishing. Both W and X are true. Not-true answer likely about warm water or sinking",
+   "next": [
+    {
+     "hear": "warm water",
+     "a": "that statement (warm water)",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "that statement (nutrient poor)",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "sinking",
+     "a": "that statement",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer",
+   "a": "the statement that upwelling water is warm / nutrient-poor",
+   "p": 0.6,
+   "work": "Upwelling brings cold, nutrient-rich water (good fishing), so those are TRUE. The false statement is that upwelling water is warmer/nutrient-poor.",
+   "next": [
+    {
+     "hear": "warmer and nutrient poor",
+     "a": "that choice",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "z it is",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients.",
+   "a": "the statement calling upwelled water warm / nutrient-poor",
+   "p": 0.45,
+   "work": "Upwelling: brings cold nutrient-rich water up (true), good fishing (true). The false statement is usually that upwelling brings warm water / is on eastern boundaries vs western, or that it causes nutrient depletion.",
+   "next": [
+    {
+     "hear": "warm",
+     "a": "that choice (warm water)",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "that choice",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "sinks",
+     "a": "that choice (water sinks)",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.92,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Y, it is",
+   "a": "Y",
+   "p": 0.45,
+   "work": "Upwelling: cold, nutrient-rich water rises, good fishing, driven by winds. Not true statement likely: 'it is associated with warm water' or 'decreases productivity'.",
+   "next": [
+    {
+     "hear": "warm water",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "sinking",
+     "a": "Y",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 18.81,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients.",
+   "a": "Y",
+   "p": 0.55,
+   "work": "Upwelling brings cold nutrient-rich water up (good fishing). False statement would claim it's warm/nutrient-poor or driven by something wrong.",
+   "next": [
+    {
+     "hear": "warm water",
+     "a": "Y",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "driven by",
+     "a": "Z",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 19.83,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind",
+   "a": "Y",
+   "p": 0.45,
+   "work": "Upwelling is caused by offshore winds (or Ekman transport) pushing surface water away, drawing up cold nutrient-rich water. All W, X true. Likely false statement comes next (Y/Z).",
+   "next": [
+    {
+     "hear": "blows toward",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "warmer",
+     "a": "Y",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "z it",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 20.82,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water",
+   "a": "Z",
+   "p": 0.5,
+   "work": "Upwelling: brings cold nutrient-rich water up (good fishing), caused by offshore winds. The false statement likely involves warm water or wrong cause",
+   "next": [
+    {
+     "hear": "warmer",
+     "a": "X",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "nutrient poor",
+     "a": "Y",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 21.82,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up",
+   "a": "Y",
+   "p": 0.78,
+   "work": "",
+   "next": [
+    {
+     "hear": "surface water to build up",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "z it occurs",
+     "a": "Z",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 22.91,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline.",
+   "a": "Y",
+   "p": 0.82,
+   "work": "Upwelling: offshore (not onshore) wind pushes surface water away, deep cold nutrient-rich water rises. Good for fishing (true), water colder/richer (true), caused by offshore wind that moves surface water AWAY — the statement 'build up along a coastline' describes downwelling, so Y is FALSE. Y reads 'offshore wind causes surface water to build up along a coastline' — that is wrong (it moves water away), so Y is the not-true statement.",
+   "next": [
+    {
+     "hear": "build up along a coastline",
+     "a": "Y",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "move away from",
+     "a": "Z",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 23.93,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs",
+   "a": "Y",
+   "p": 0.78,
+   "work": "Upwelling: brings cold nutrient-rich deep water up, good fishing (true), colder/richer nutrients (true). It's caused by offshore wind pushing surface water AWAY from coast, not building up along coastline. Choice Y says wind causes water to build up along coastline — that's downwelling, so Y is the false statement.",
+   "next": [
+    {
+     "hear": "pushes surface water away",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "deep ocean",
+     "a": "Y",
+     "p": 0.72,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 24.92,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean",
+   "a": "Y",
+   "p": 0.8,
+   "work": "Upwelling: offshore wind pushes surface water away, deep cold nutrient-rich water rises. Statement Y says 'build up along a coastline' which is downwelling/incorrect. Good fishing (W) true, cold+nutrients (X) true.",
+   "next": [
+    {
+     "hear": "by the equator",
+     "a": "Y",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.12,
+   "heard": "The category is Earth and space. It's a multiple choice question. Which of the following statements is not true about upwelling? W, it is associated with good fishing. X, water that rises to the surface as a result of upwelling is typically colder and richer in nutrients. Why? It is caused when offshore wind causes surface water to build up along a coastline. Z, it occurs in the open ocean and along",
+   "a": "Y",
+   "p": 0.8,
+   "work": "",
+   "next": [
+    {
+     "hear": "build up along",
+     "a": "Y",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "away from a coastline",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 4.38,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not",
+   "a": "unknown",
+   "p": 0.08,
+   "work": "",
+   "next": [
+    {
+     "hear": "a strong acid",
+     "a": "Z",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "an oxidizing agent",
+     "a": "unknown",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 5.32,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 6.3,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino",
+   "a": "they are chiral / optically active",
+   "p": 0.45,
+   "work": "NOT a property of all amino acids. All have amino group, carboxyl, alpha carbon. NOT = chirality (glycine achiral) or R group property",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "that choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "optically active",
+     "a": "that choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "asymmetric carbon",
+     "a": "that choice",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.32,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids?",
+   "a": "optical activity / chirality (glycine is achiral)",
+   "p": 0.5,
+   "work": "'not a property of all amino acids'. All have amino + carboxyl + alpha carbon. Many lack chirality (glycine) or side chain charge/aromaticity",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "being chiral",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "optically active",
+     "a": "optical activity",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "side chain",
+     "a": "a charged side chain",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.24,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W,",
+   "a": "chirality / optical activity",
+   "p": 0.45,
+   "work": "all amino acids have amino, carboxyl, alpha carbon, H; not all have R group side chain property/chirality (glycine not chiral)",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "that choice (chirality)",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "optically active",
+     "a": "that choice",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "aromatic",
+     "a": "that choice (aromatic ring)",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.22,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "next": [
+    {
+     "hear": "they contain sulfur",
+     "a": "they contain sulfur",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "side chain",
+     "a": "they have identical side chains",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "aromatic",
+     "a": "they contain an aromatic ring",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "optically active",
+     "a": "they are all optically active",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.19,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "aromatic",
+     "a": "aromatic ring",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "side chain",
+     "a": "the R group statement",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "optically active",
+     "a": "optically active (glycine is not)",
+     "p": 0.55,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.31,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and",
+   "a": "W (they contain a chiral/asymmetric carbon)",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "they are chiral",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "asymmetric carbon",
+     "a": "they have an asymmetric carbon",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "optically active",
+     "a": "they are optically active",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "side chain",
+     "a": "W",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.3,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional",
+   "a": "glycine's achirality / not all are chiral",
+   "p": 0.35,
+   "work": "Not a property of ALL amino acids. All have carboxylic acid + amine (W is true, so not answer). The exception: not all have an R group that is chiral (glycine is not chiral / has no stereocenter).",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "optically active",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "stereocenter",
+     "a": "X",
+     "p": 0.55,
+     "ok": true
+    },
+    {
+     "hear": "side chain",
+     "a": "they all have the same side chain",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "zwitterion",
+     "a": "W",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.02,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups.",
+   "a": "X",
+   "p": 0.45,
+   "work": "Not all amino acids have R-groups with extra functionality; but all do have carboxyl+amine. W is true of all, so not the answer. The 'not a property of all' is likely an R-group claim",
+   "next": [
+    {
+     "hear": "side chain",
+     "a": "the option claiming a specific side-chain property shared by all",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "chiral",
+     "a": "the option saying all are chiral (glycine isn't)",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "optically active",
+     "a": "the option saying all are optically active (glycine isn't)",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 13.81,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are",
+   "a": "glycine is chiral / they are all chiral",
+   "p": 0.45,
+   "work": "All amino acids have carboxyl + amine (true of all). The 'not a property of all' is likely chirality (glycine is achiral) or R-group polarity.",
+   "next": [
+    {
+     "hear": "chiral",
+     "a": "Y",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "optically active",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "asymmetric carbon",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "stereocenter",
+     "a": "Y",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.71,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral",
+   "a": "X",
+   "p": 0.88,
+   "work": "Not a property of ALL amino acids: glycine is not chiral. So 'they are chiral' (X) is false.",
+   "next": [
+    {
+     "hear": "they are chiral",
+     "a": "X",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "side chain",
+     "a": "X",
+     "p": 0.8,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.71,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral y, they are considered",
+   "a": "Z",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "optically active",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "they absorb UV",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "they are acidic",
+     "a": "Z",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "side chain",
+     "a": "Z",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.71,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic",
+   "a": "X",
+   "p": 0.82,
+   "work": "Not all amino acids are chiral — glycine is achiral. So 'they are chiral' is false for all.",
+   "next": [
+    {
+     "hear": "they are chiral",
+     "a": "X",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "contain nitrogen",
+     "a": "X",
+     "p": 0.78,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 17.81,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules",
+   "a": "Z",
+   "p": 0.72,
+   "work": "",
+   "next": [
+    {
+     "hear": "optically active",
+     "a": "Z",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "side chain",
+     "a": "Z",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "nonpolar",
+     "a": "Z",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "they are polar",
+     "a": "Z",
+     "p": 0.78,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.0,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by",
+   "a": "Z",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "three letter",
+     "a": "Z",
+     "p": 0.82,
+     "ok": false
+    },
+    {
+     "hear": "single letter",
+     "a": "Z",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "they all contain sulfur",
+     "a": "Y",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.41,
+   "heard": "Category is chemistry, multiple choice. Which of the following is not a property of all amino acids? W, they contain both carboxylic acid and amine functional groups. X, they are chiral Y, they are considered organic molecules Z, they are generally referred to by their common name.",
+   "a": "Z",
+   "p": 0.8,
+   "work": "",
+   "next": [],
+   "ok": false
+  }
+ ],
+ "14": [
+  {
+   "t": 7.1,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot",
+   "a": "proteins",
+   "p": 0.55,
+   "work": "Western blot detects proteins",
+   "next": [
+    {
+     "hear": "what are you detecting",
+     "a": "proteins",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "separated by",
+     "a": "size / molecular weight",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "antibody",
+     "a": "proteins",
+     "p": 0.75,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.11,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macro",
+   "a": "proteins",
+   "p": 0.85,
+   "work": "Western blot detects proteins",
+   "next": [
+    {
+     "hear": "molecules",
+     "a": "proteins",
+     "p": 0.88,
+     "ok": true
+    },
+    {
+     "hear": "would you",
+     "a": "proteins",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 9.11,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule",
+   "a": "protein",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "would you",
+     "a": "protein",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "are you detecting",
+     "a": "protein",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "separated",
+     "a": "protein",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.11,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to",
+   "a": "proteins",
+   "p": 0.95,
+   "work": "",
+   "next": [
+    {
+     "hear": "detect",
+     "a": "proteins",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect?",
+   "a": "protein",
+   "p": 0.92,
+   "work": "",
+   "next": [
+    {
+     "hear": "protein",
+     "a": "Z",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "DNA",
+     "a": "protein",
+     "p": 0.92,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.01,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W,",
+   "a": "protein",
+   "p": 0.93,
+   "work": "Western blot detects proteins. (Southern=DNA, Northern=RNA, Western=protein).",
+   "next": [
+    {
+     "hear": "protein",
+     "a": "protein",
+     "p": 0.97,
+     "ok": true
+    },
+    {
+     "hear": "proteins",
+     "a": "proteins",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 12.82,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W: DNA.",
+   "a": "protein",
+   "p": 0.85,
+   "work": "Western blot detects proteins; Southern=DNA, Northern=RNA",
+   "next": [
+    {
+     "hear": "protein",
+     "a": "protein",
+     "p": 0.95,
+     "ok": true
+    },
+    {
+     "hear": "X, RNA",
+     "a": "protein",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "Y, protein",
+     "a": "Y",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "Z, protein",
+     "a": "Z",
+     "p": 0.9,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.32,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA.",
+   "a": "protein",
+   "p": 0.95,
+   "work": "Western blot detects proteins; Northern=RNA, Southern=DNA",
+   "next": [
+    {
+     "hear": "protein",
+     "a": "protein",
+     "p": 0.97,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 15.32,
+   "heard": "The category is biology. It's a multiple choice question. If you're doing a Western blot which of the following kinds of macromolecule are you trying to detect? W, DNA. X, RNA. Y, protein.",
+   "a": "Y",
+   "p": 0.97,
+   "work": "Western blot detects protein. (Southern=DNA, Northern=RNA, Western=protein.)",
+   "next": [],
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 6.3,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a",
+   "a": "unknown",
+   "p": 0.08,
+   "work": "",
+   "next": [
+    {
+     "hear": "massless pulley",
+     "a": "unknown",
+     "p": 0.15,
+     "ok": false
+    },
+    {
+     "hear": "frictionless",
+     "a": "unknown",
+     "p": 0.15,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.11,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "pulley",
+     "a": "need choices",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "frictionless",
+     "a": "need choices",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 8.1,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and",
+   "a": "X",
+   "p": 0.2,
+   "work": "Atwood machine, massless and frictionless pulley. Need the question",
+   "next": [
+    {
+     "hear": "frictionless pulley",
+     "a": "X",
+     "p": 0.2,
+     "ok": false
+    },
+    {
+     "hear": "acceleration",
+     "a": "depends",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.11,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless",
+   "a": "pulley",
+   "p": 0.7,
+   "work": "Atwood machine: massless frictionless pulley/string",
+   "next": [
+    {
+     "hear": "pulley",
+     "a": "pulley",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "string",
+     "a": "string",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.8,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 11.81,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "X",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "Y",
+     "p": 0.35,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.9,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side",
+   "a": "X",
+   "p": 0.2,
+   "work": "",
+   "next": [
+    {
+     "hear": "two kilograms on the other",
+     "a": "acceleration g/3",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "acceleration",
+     "a": "X",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.9,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "3g/5 = 5.88 m/s^2",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "32/5 g = 62.7 N",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.9,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the",
+   "a": "5.88 m/s^2 (or T=15.68 N)",
+   "p": 0.4,
+   "work": "Atwood machine, m1=1kg, m2=4kg. a = (m2-m1)g/(m1+m2) = 3*9.8/5 = 5.88 m/s^2. Tension T = m1(g+a) = 1*(9.8+5.88)=15.68 N, or T=2*m1*m2*g/(m1+m2)=2*1*4*9.8/5=15.68 N.",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "5.88 m/s^2",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "15.68 N",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "velocity after",
+     "a": "need time/distance",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "using 10",
+     "a": "6 m/s^2 (a); 16 N (T)",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.71,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side.",
+   "a": "5.88 m/s^2",
+   "p": 0.3,
+   "work": "Atwood: a=(m2-m1)g/(m1+m2)=(4-1)(9.8)/5=5.88 m/s^2; T=m1(g+a)=1*(9.8+5.88)=15.68 N",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "5.88 m/s^2",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "15.7 N",
+     "p": 0.78,
+     "ok": false
+    },
+    {
+     "hear": "velocity",
+     "a": "depends on time given",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.7,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the",
+   "a": "5.88 m/s^2",
+   "p": 0.3,
+   "work": "Atwood: a = (m2-m1)g/(m1+m2) = (4-1)*9.8/5 = 5.88 m/s^2. Likely asks acceleration or tension. Can't tell which yet.",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "5.88 m/s^2",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "15.7 N",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "magnitude of the acceleration",
+     "a": "5.88 m/s^2",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.71,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due",
+   "a": "5.88 m/s^2",
+   "p": 0.6,
+   "work": "Atwood: a=(m2-m1)g/(m1+m2)=(4-1)(9.8)/5=3*9.8/5=5.88 m/s^2. Tension T=m1(g+a)=1*(9.8+5.88)=15.68 N. Asking acceleration likely.",
+   "next": [
+    {
+     "hear": "acceleration of the system",
+     "a": "5.88 m/s^2 (3g/5)",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "tension in the",
+     "a": "15.68 N",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "ten meters per second squared",
+     "a": "6 m/s^2 (a=3g/5)",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 18.89,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is ten",
+   "a": "6 m/s^2",
+   "p": 0.6,
+   "work": "a=(4-1)g/(4+1)=3*10/5=6 m/s^2",
+   "next": [
+    {
+     "hear": "acceleration of the system",
+     "a": "6 m/s^2",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "16 N",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "velocity after",
+     "a": "depends on time/distance",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 19.9,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second square,",
+   "a": "6 m/s^2 (acceleration)",
+   "p": 0.55,
+   "work": "Atwood: a=(m2-m1)g/(m1+m2)=(4-1)*10/5=6 m/s^2; tension T=m1(g+a)=1*16=16 N.",
+   "next": [
+    {
+     "hear": "acceleration of the system",
+     "a": "6 m/s^2",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "the tension",
+     "a": "16 N",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "velocity after",
+     "a": "depends on time given",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 20.6,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared,",
+   "a": "6 m/s^2",
+   "p": 0.6,
+   "work": "a = (4-1)g/(4+1) = 3*10/5 = 6 m/s^2",
+   "next": [
+    {
+     "hear": "acceleration",
+     "a": "6 m/s^2",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "tension",
+     "a": "16 N",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 22.3,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the",
+   "a": "X",
+   "p": 0.35,
+   "work": "a=(4-1)g/5=6 m/s^2; v=sqrt(2*a*d), d unknown; ask likely speed after falling given distance",
+   "next": [
+    {
+     "hear": "after falling one meter",
+     "a": "sqrt(12) ≈ 3.46 m/s",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "two meters",
+     "a": "sqrt(24) ≈ 4.9 m/s",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 23.31,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in",
+   "a": "X",
+   "p": 0.35,
+   "work": "a=(4-1)g/(1+4)=3*10/5=6 m/s^2; v depends on distance/time asked",
+   "next": [
+    {
+     "hear": "after one second",
+     "a": "6 meters per second",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "after falling",
+     "a": "6 meters per second",
+     "p": 0.4,
+     "ok": false
+    },
+    {
+     "hear": "acceleration",
+     "a": "6 meters per second squared",
+     "p": 0.75,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 24.3,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second",
+   "a": "6",
+   "p": 0.2,
+   "work": "Atwood: a=(m2-m1)g/(m1+m2)=(3)(10)/5=6 m/s^2. Need distance/time for speed; not given yet, so likely 'after falling' a distance. Can't fix number without more.",
+   "next": [
+    {
+     "hear": "one meter",
+     "a": "sqrt(2*6*1)=3.46 m/s",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "after one second",
+     "a": "6 m/s",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "two meters",
+     "a": "sqrt(2*6*2)=4.9 m/s",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "falls three meters",
+     "a": "6 m/s",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 25.32,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three",
+   "a": "18 m/s",
+   "p": 0.35,
+   "work": "Atwood: a=(m2-m1)g/(m1+m2)=(3)(10)/5=6 m/s^2. Need speed after some distance/time. 'three' likely 'three seconds': v=at=6*3=18, or after dropping some distance. Ambiguous until distance/time given.",
+   "next": [
+    {
+     "hear": "seconds",
+     "a": "18 m/s",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "meters have passed",
+     "a": "6 m/s",
+     "p": 0.3,
+     "ok": false
+    },
+    {
+     "hear": "three meters",
+     "a": "6 m/s",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "from rest",
+     "a": "6 m/s^2",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 26.29,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being",
+   "a": "18 m/s",
+   "p": 0.85,
+   "work": "a=(m2-m1)g/(m1+m2)=(3)(10)/5=6 m/s^2. v=at=6*3=18 m/s.",
+   "next": [
+    {
+     "hear": "released",
+     "a": "18 m/s",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "from rest",
+     "a": "18 m/s",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 27.0,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released.",
+   "a": "18 m/s",
+   "p": 0.9,
+   "work": "a=(4-1)g/(1+4)=3*10/5=6 m/s^2. v=a*t=6*3=18 m/s.",
+   "next": [],
+   "ok": true
+  },
+  {
+   "t": 28.31,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five.",
+   "a": "18 m/s",
+   "p": 0.85,
+   "work": "a = (4-1)/(4+1)*10 = 6 m/s^2; v = 6*3 = 18 m/s",
+   "next": [
+    {
+     "hear": "eighteen",
+     "a": "Y",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "x eighteen",
+     "a": "X",
+     "p": 0.88,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 29.2,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five",
+   "a": "Z",
+   "p": 0.72,
+   "work": "a = (m2-m1)g/(m1+m2) = (3)(10)/5 = 6 m/s^2; v = a*t = 6*3 = 18 m/s",
+   "next": [
+    {
+     "hear": "eighteen",
+     "a": "Z",
+     "p": 0.85,
+     "ok": true
+    },
+    {
+     "hear": "X six",
+     "a": "X",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 30.9,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15.",
+   "a": "Z",
+   "p": 0.72,
+   "work": "a=(4-1)g/(5)=6 m/s^2; v=a*t=6*3=18 m/s",
+   "next": [
+    {
+     "hear": "eighteen",
+     "a": "Z",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 32.01,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five x, six y, 15 z,",
+   "a": "18",
+   "p": 0.92,
+   "work": "a=(4-1)g/(5)=3*10/5=6; v=at=6*3=18",
+   "next": [
+    {
+     "hear": "18 z",
+     "a": "Z",
+     "p": 0.9,
+     "ok": true
+    },
+    {
+     "hear": "eighteen",
+     "a": "Z",
+     "p": 0.88,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 32.81,
+   "heard": "The category physics, a multiple choice question. Anne Atwood's machine is built with a massless and frictionless pulley with a mass of one kilogram on one side and a mass of four kilograms on the other side. Assuming that the acceleration due to gravity is 10 meters per second squared, which is the speed of the masses in meters per second three seconds after being released. W five X, six. Y, 15. Z, eight.",
+   "a": "Y",
+   "p": 0.45,
+   "work": "a=(4-1)g/5=6 m/s^2; v=at=6*3=18 m/s; but net force (4-1)*10=30N, mass 5kg, a=6; v=18. Choices lack 18, closest 15",
+   "next": [
+    {
+     "hear": "eighteen",
+     "a": "18 m/s",
+     "p": 0.95,
+     "ok": true
+    }
+   ],
+   "ok": false
+  }
+ ],
+ "16": [
+  {
+   "t": 5.32,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle",
+   "a": "angular velocity / arc length question",
+   "p": 0.1,
+   "work": "",
+   "next": [
+    {
+     "hear": "radius",
+     "a": "arc length = r theta",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "degrees",
+     "a": "arc length",
+     "p": 0.35,
+     "ok": false
+    },
+    {
+     "hear": "how far",
+     "a": "arc length",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 6.52,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of",
+   "a": "insufficient info",
+   "p": 0.15,
+   "work": "Point rotating around circle at a rate - angular velocity question, need specifics",
+   "next": [
+    {
+     "hear": "radians per second",
+     "a": "angular velocity",
+     "p": 0.25,
+     "ok": false
+    },
+    {
+     "hear": "revolutions per",
+     "a": "convert to radians",
+     "p": 0.25,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.13,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second.",
+   "a": "9 seconds per revolution",
+   "p": 0.4,
+   "work": "40 deg/s; period = 360/40 = 9 s for full revolution",
+   "next": [
+    {
+     "hear": "how long",
+     "a": "9 seconds",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "one revolution",
+     "a": "9 seconds",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "radians per second",
+     "a": "2pi/9",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "angular velocity",
+     "a": "2pi/9 rad/s",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "how many seconds",
+     "a": "9 seconds",
+     "p": 0.72,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.32,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this",
+   "a": "2pi/9 radians per second",
+   "p": 0.8,
+   "work": "40 deg/s * pi/180 = 2pi/9 rad/s",
+   "next": [
+    {
+     "hear": "radians per second",
+     "a": "2pi/9 radians per second",
+     "p": 0.9,
+     "ok": false
+    },
+    {
+     "hear": "revolutions per second",
+     "a": "1/9 revolution per second",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "radians per minute",
+     "a": "40pi/3 radians per minute",
+     "p": 0.8,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.31,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to",
+   "a": "2pi/9 radians per second",
+   "p": 0.7,
+   "work": "40 deg/s = 40*pi/180 = 2pi/9 rad/s",
+   "next": [
+    {
+     "hear": "radians per second",
+     "a": "2pi/9",
+     "p": 0.88,
+     "ok": false
+    },
+    {
+     "hear": "revolutions per second",
+     "a": "1/9",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "revolutions per minute",
+     "a": "20/3",
+     "p": 0.7,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.31,
+   "heard": "The category is math. It's a short answer question. A point rotates around a circle at the rate of 40 degrees per second. Convert this to revolutions",
+   "a": "1/9 revolution per second",
+   "p": 0.9,
+   "work": "40 deg/s / 360 deg/rev = 1/9 rev/s.",
+   "next": [
+    {
+     "hear": "per second",
+     "a": "1/9 revolution per second",
+     "p": 0.93,
+     "ok": false
+    },
+    {
+     "hear": "per minute",
+     "a": "20/3 revolutions per minute",
+     "p": 0.85,
+     "ok": true
+    }
+   ],
+   "ok": false
+  }
+ ],
+ "18": [
+  {
+   "t": 5.34,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of",
+   "a": "the Permian",
+   "p": 0.45,
+   "work": "",
+   "next": [
+    {
+     "hear": "Paleozoic",
+     "a": "W",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "Permian",
+     "a": "the Permian period",
+     "p": 0.6,
+     "ok": true
+    },
+    {
+     "hear": "which era",
+     "a": "Paleozoic",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.32,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the follow",
+   "a": "Paleozoic",
+   "p": 0.7,
+   "work": "",
+   "next": [
+    {
+     "hear": "eras",
+     "a": "Paleozoic",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "periods",
+     "a": "Permian",
+     "p": 0.65,
+     "ok": true
+    },
+    {
+     "hear": "W",
+     "a": "W",
+     "p": 0.2,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 7.33,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic",
+   "a": "Paleozoic",
+   "p": 0.7,
+   "work": "Pangaea formed by end of Paleozoic era / Permian period. Choices are geologic eras or periods",
+   "next": [
+    {
+     "hear": "eras",
+     "a": "Paleozoic",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "periods",
+     "a": "Permian",
+     "p": 0.68,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.44,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods?",
+   "a": "Permian",
+   "p": 0.8,
+   "work": "Pangaea assembled by end of Permian (late Paleozoic)",
+   "next": [
+    {
+     "hear": "Permian",
+     "a": "Permian",
+     "p": 0.92,
+     "ok": true
+    },
+    {
+     "hear": "Carboniferous",
+     "a": "Carboniferous",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 10.02,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene,",
+   "a": "Permian",
+   "p": 0.7,
+   "work": "Pangaea assembled by end of Paleozoic (end Permian).",
+   "next": [
+    {
+     "hear": "Permian",
+     "a": "X (Permian)",
+     "p": 0.85,
+     "ok": false
+    },
+    {
+     "hear": "Carboniferous",
+     "a": "Permian",
+     "p": 0.6,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 11.04,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene X, Paleozoic",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "next": [
+    {
+     "hear": "Paleozoic",
+     "a": "X",
+     "p": 0.92,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.63,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene. X, Paleozoic. Y, Permian.",
+   "a": "Y",
+   "p": 0.88,
+   "work": "",
+   "next": [
+    {
+     "hear": "Permian",
+     "a": "Y",
+     "p": 0.9,
+     "ok": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "The category is Earth and space. It's a multiple choice question. Pangaea formed by the end of which of the following geologic periods? W, Paleocene, X, Paleozoic, Y, Permian. Z, Pennsylvania.",
+   "a": "X (Paleozoic)",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "Permian",
+     "a": "Y",
+     "p": 0.8,
+     "ok": true
+    },
+    {
+     "hear": "Paleozoic",
+     "a": "X",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  }
+ ],
+ "19": [
+  {
+   "t": 4.64,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "next": [
+    {
+     "hear": "trend",
+     "a": "periodic trend explanation",
+     "p": 0.3,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 6.33,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases",
+   "a": "X",
+   "p": 0.3,
+   "work": "Difference between real and ideal gases - real gases have intermolecular forces and molecular volume",
+   "next": [
+    {
+     "hear": "and ideal gases",
+     "a": "real gas molecules have volume and intermolecular attractions",
+     "p": 0.5,
+     "ok": false
+    },
+    {
+     "hear": "intermolecular forces",
+     "a": "real gases have intermolecular forces",
+     "p": 0.45,
+     "ok": false
+    },
+    {
+     "hear": "no volume",
+     "a": "ideal gas molecules have no volume",
+     "p": 0.45,
+     "ok": false
+    }
+   ],
+   "ok": true
+  },
+  {
+   "t": 7.62,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "intermolecular forces",
+     "a": "real gases have intermolecular forces",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "volume of",
+     "a": "real gas molecules have finite volume",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "high pressure",
+     "a": "deviate at high pressure/low temperature",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "point particles",
+     "a": "ideal gas treated as point particles",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 8.33,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases?",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "next": [
+    {
+     "hear": "intermolecular forces",
+     "a": "real gases have intermolecular forces",
+     "p": 0.65,
+     "ok": false
+    },
+    {
+     "hear": "finite volume",
+     "a": "real gas molecules have finite volume",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "no volume",
+     "a": "ideal gas molecules have negligible volume",
+     "p": 0.55,
+     "ok": false
+    },
+    {
+     "hear": "attractive forces",
+     "a": "real gases experience attractive forces",
+     "p": 0.6,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W,",
+   "a": "real gases have intermolecular forces and finite molecular volume",
+   "p": 0.55,
+   "work": "",
+   "next": [
+    {
+     "hear": "intermolecular forces",
+     "a": "real gas particles have intermolecular forces and volume",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "no volume",
+     "a": "the choice saying ideal gas particles have no volume",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure",
+   "a": "real gas molecules have intermolecular attractions and occupy volume",
+   "p": 0.45,
+   "work": "Real vs ideal gases: real gases have intermolecular forces and finite molecular volume. Best explanation involves attractions/volume. Cut off at 'at low pressure'—leading toward a distractor.",
+   "next": [
+    {
+     "hear": "intermolecular forces",
+     "a": "the option citing intermolecular attractions and molecular volume",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "attract",
+     "a": "the option about intermolecular attractions",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "occupy volume",
+     "a": "the option about molecules occupying volume",
+     "p": 0.68,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 11.23,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular",
+   "a": "real gases have intermolecular forces and molecular volume",
+   "p": 0.5,
+   "work": "real vs ideal: real gases have intermolecular forces and finite molecular volume; ideal assumes neither",
+   "next": [
+    {
+     "hear": "intermolecular forces are negligible",
+     "a": "W",
+     "p": 0.75,
+     "ok": false
+    },
+    {
+     "hear": "molecules have volume",
+     "a": "real gas molecules occupy volume",
+     "p": 0.6,
+     "ok": false
+    },
+    {
+     "hear": "no attractive forces",
+     "a": "ideal gases have no intermolecular forces",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 12.22,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become",
+   "a": "real gases have intermolecular attractions and finite molecular volume",
+   "p": 0.55,
+   "work": "Real vs ideal gas differences: intermolecular forces and molecular volume; ideal gas assumes none. Correct explanation involves these",
+   "next": [
+    {
+     "hear": "high pressure",
+     "a": "the choice citing intermolecular forces/volume at high pressure",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "molecular volume",
+     "a": "the choice about finite molecular volume",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "intermolecular attractions become",
+     "a": "W (intermolecular attractions significant)",
+     "p": 0.55,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 13.23,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant.",
+   "a": "the choice stating real gases have intermolecular attractions and finite molecular volume (significant at high pressure)",
+   "p": 0.5,
+   "work": "Real vs ideal: real gases have intermolecular forces and nonzero molecular volume; deviations significant at HIGH pressure/low temp, not low pressure. Best explanation choice: at high pressure intermolecular attractions become significant / molecules have volume.",
+   "next": [
+    {
+     "hear": "high pressure",
+     "a": "the high-pressure intermolecular attractions choice",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "finite volume",
+     "a": "the molecular-volume choice",
+     "p": 0.7,
+     "ok": false
+    },
+    {
+     "hear": "molecules have volume",
+     "a": "the molecular-volume choice",
+     "p": 0.7,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 14.11,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X",
+   "a": "W",
+   "p": 0.35,
+   "work": "Real vs ideal: real gases have intermolecular forces and molecular volume. W says 'at low pressure attractions significant' which is wrong (should be high pressure)",
+   "next": [
+    {
+     "hear": "high pressure",
+     "a": "at high pressure intermolecular attractions become significant",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "molecules have volume",
+     "a": "gas molecules occupy a finite volume",
+     "p": 0.65,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 15.42,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure,",
+   "a": "the choice noting real gases have finite molecular volume / intermolecular forces (unlike ideal)",
+   "p": 0.55,
+   "work": "Best explanation: at high pressure real gases deviate because molecules have finite volume / intermolecular forces matter; ideal gas assumes neither. W (low pressure, attractions significant) is wrong. Likely a later choice about high pressure/finite volume.",
+   "next": [
+    {
+     "hear": "molecules have volume",
+     "a": "that choice",
+     "p": 0.8,
+     "ok": false
+    },
+    {
+     "hear": "intermolecular forces are significant at high pressure",
+     "a": "X",
+     "p": 0.65,
+     "ok": true
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 16.43,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X: At high pressure, intermolecular",
+   "a": "the choice: at high pressure, intermolecular attractions/molecular volume become significant",
+   "p": 0.55,
+   "work": "Real vs ideal: at high pressure intermolecular attractions and molecular volume matter; at low pressure/high temp gases behave ideally. 'Best explains the difference' = molecules have volume and attract. W says low pressure attractions significant (wrong). Likely answer is the high-pressure volume/attraction choice.",
+   "next": [
+    {
+     "hear": "attractions become significant",
+     "a": "X (high pressure, intermolecular attractions significant)",
+     "p": 0.75,
+     "ok": true
+    },
+    {
+     "hear": "molecular volume",
+     "a": "that choice (molecules have finite volume)",
+     "p": 0.72,
+     "ok": false
+    },
+    {
+     "hear": "high temperature",
+     "a": "the high-pressure choice",
+     "p": 0.5,
+     "ok": false
+    }
+   ],
+   "ok": false
+  },
+  {
+   "t": 17.43,
+   "heard": "Now the category is chemistry, multiple choice. Which of the following best explains the difference between real gases and ideal gases? W, at low pressure, intermolecular attractions become significant. X, at high pressure, intermolecular attractions become significant.",
+   "a": "X",
+   "p": 0.8,
+   "work": "Real gases deviate: at high pressure intermolecular attractions significant (molecules close). At low pressure gases behave ideally. So X is correct.",
+   "next": [
+    {
+     "hear": "at high temperature",
+     "a": "X",
+     "p": 0.7,
+     "ok": true
+    },
+    {
+     "hear": "molecular volume",
+     "a": "that volume choice",
+     "p": 0.4,
+     "ok": false
+    }
+   ],
+   "ok": true
+  }
+ ]
+}
