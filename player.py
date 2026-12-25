@@ -42,6 +42,9 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
 ASKS = re.compile(r"(?i)\b(what|which|who|how|where|when|identify|order|name|evaluate|find|rank)\b")
 # stricter, for early buzzes: a question word that really asks, not "the process where DNA", "which can later"
 REALLY = re.compile(r"(?i)(?:^|[.;:,?]\s*(?:and |then )?|\b(?:to|in|on|of|by|at|from|for|with|is|are|was|under|through|into|about|during|as|between|has|have|does|do)\s+)(?:what|which|whose|who|whom|how)\b(?!\s+(?:is|are|can|was|were|has|have|had|may|will|would)\s+(?:then|later|also|used|made|found|known|called)\b)|\bwhat\b|\bhow (?:many|much|long|far|fast)\b|\bwhich of\b|\b(?:identify|order|name|evaluate|find|rank|calculate|determine|give|arrange)\b")
+# "wants to find out which two of his horses", "cannot time how long": told, not asked
+_TOLD = re.compile(r"(?i)\b(?:find(?:ing)?(?: out)?|figures? out|determin\w+|knows?|time|measures?|decides?|sees?|learns?|wonders?|remembers?|tells?|calculates?|not sure|unsure)\s+(?:which|what|how|who|whose)\b|\b(?:wants?|tries|trying|needs?|decides?|able|asked|hopes?|attempts?|order|used|uses) to (?:find|identify|name|rank|order|evaluate|calculate|determine|give|arrange)\b|\bin order\b|\bthe order\b")
+really = lambda x: bool(REALLY.search(_TOLD.sub(" ", HEAD.sub("", x))))
 LIST = re.compile(r"(?i)\b(identify all|identify which|(?:order|rank|arrange)\b.{0,40}\bfollowing)")
 COUNT = {"two": 2, "three": 3, "four": 4, "five": 5, "2": 2, "3": 3, "4": 4, "5": 5}
 SAY = {1: "one|1", 2: "two|2", 3: "three|3", 4: "four|4", 5: "five|5"}
@@ -201,6 +204,17 @@ def load(window):
     return Early(d["X"].astype(float), d[f"y{window}"], d["w"])
 
 
+SURER = .1                        # the thinking stream's last answer beats a newer quick one when it is this much surer ...
+AGE = 3.0                         # ... and at most this old
+
+
+def newest(have):
+    """the check to answer with, out of those back in time: the newest. But "5" from the quick stream must not replace "6, 92% sure" from the thinking one sent a moment before"""
+    n = have[-1]
+    k = next((c for c in reversed(have) if not c.get("quick")), None) if n.get("quick") else None
+    return k if k and n["t"] - k["t"] <= AGE and k["p"] >= n["p"] + SURER else n
+
+
 def agree(a, b):
     """two answers in words that say the same"""
     x, y = _stems(a), _stems(b)
@@ -213,7 +227,7 @@ def both_sure(plan, txt):
     if not k or not f or B.is_mc(txt) or LIST.search(txt) or "UNKNOWN" in (k["a"].upper(), f["a"].upper()) or not agree(k["a"], f["a"]):
         return False
     lo, hi = sorted((k["p"], f["p"]))
-    return hi >= .95 and lo >= .8 or bool(REALLY.search(HEAD.sub("", txt))) and hi >= .8 and lo >= .7
+    return hi >= .95 and lo >= .8 or really(txt) and hi >= .8 and lo >= .7
 
 
 class Player:
@@ -242,7 +256,7 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
-        elif O.started(x) and REALLY.search(HEAD.sub("", x)) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
+        elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
             self._buzz(t, "early")
         elif self.strong and O.started(x) and both_sure(self.plan, x):
             self._buzz(t, "both agree")
@@ -289,7 +303,7 @@ class Player:
             have = [c for c in have if letter(c["a"])] or have           # no choice is a free sentence: a letter has a chance
         late = t >= self.buzz["t"] + self.window - slack
         busy = t < self.buzz["t"] + RUN or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
-        return have[-1] if have and (late or not busy) else None
+        return newest(have) if have and (late or not busy) else None
 
 
 def export():
@@ -360,6 +374,10 @@ if __name__ == "__main__":
     p.hear(5, mc); p.voice = 11; p.tick(11.5); p.tick(12.1); assert not p.buzz; p.tick(12.3); assert p.buzz["why"] == "pause"
     p.plan = [{"t": 11, "lat": .5, "a": "W", "p": .3, "quick": True}, {"t": 12, "lat": .2, "a": "They are sp2 hybridized and planar", "p": .4, "quick": False}]
     assert p.answer(14)["a"] == "W"
+    horses = "Math, short answer. Ethan has twenty horses and wants to find out which two of his horses are the fastest. He has a racetrack with five lanes, but he cannot time how long each horse"
+    assert not really(horses) and really(horses + " takes. What is the") and really("Find the") and really("By name or number, order the following")
+    six, five = {"t": 14.8, "a": "6", "p": .92, "quick": False}, {"t": 15.2, "a": "5", "p": .7, "quick": True}
+    assert newest([six, five]) is six and newest([six, {**five, "p": .9}])["a"] == "5" and newest([five]) is five and newest([{**six, "t": 11}, five]) is five
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

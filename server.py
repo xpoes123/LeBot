@@ -358,7 +358,8 @@ async def play(ws: WebSocket):
                         j.add_done_callback(jobs.discard)
                 if p.buzz and named is None:
                     if t < p.buzz["t"] + RECOGNIZE_S:
-                        best = p.buzz["sure"] or next((c for c in reversed(p.plan) if c["t"] <= p.buzz["t"] + player.RUN), None)
+                        back = [c for c in p.plan if c["t"] <= p.buzz["t"] + player.RUN]
+                        best = p.buzz["sure"] or back and player.newest(back)
                         if best and (g := player.letter(best["a"]) or best["a"]) != drafted:
                             drafted = g
                             await say(type="draft", guess=g)
