@@ -1,0 +1,1574 @@
+{
+ "1": [
+  {
+   "t": 2.31,
+   "heard": "It is a chemistry is your category.",
+   "a": "water",
+   "p": 0.03,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.32,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.33,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing",
+   "a": "Z",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.95,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas",
+   "a": "Z",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.91,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.92,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.91,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium",
+   "a": "cis-alkene (Lindlar catalyst gives cis-alkene)",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.93,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by",
+   "a": "Y (lead/BaSO4 — Lindlar catalyst)",
+   "p": 0.72,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 15.03,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead",
+   "a": "cis-alkene (cis-2-ene)",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 16.21,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions",
+   "a": "cis-alkene",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.24,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline",
+   "a": "cis-alkene (Lindlar catalyst → syn addition)",
+   "p": 0.83,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.11,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline.",
+   "a": "cis-alkene",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 19.61,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product",
+   "a": "cis-alkene (Z-alkene)",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.61,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction?",
+   "a": "cis-alkene",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 21.92,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane.",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 23.13,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X,",
+   "a": "X (cis-alkene)",
+   "p": 0.83,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 24.12,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene,",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 25.43,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 27.13,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene. Y, trans alkene. Z, alcohol.",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 28.81,
+   "heard": "It is a chemistry category and multiple choice question. An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead two ions and quinoline. Which of the following is the major product of this reaction? W, alkane. X, cis alkene, y, trans alkene, z, alcohol.",
+   "a": "X",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "2": [
+  {
+   "t": 2.33,
+   "heard": "Biology is your category. This is a short",
+   "a": "mitochondria",
+   "p": 0.02,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.21,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese",
+   "a": "leptin",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.22,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.24,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.26,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene?",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.12,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible",
+   "a": "leptin",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.12,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.43,
+   "heard": "Biology is your category. This is a short answer question. What protein hormone missing in obese mice with mutations in the OB gene? Which protein is responsible for controlling satiety?",
+   "a": "leptin",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "3": [
+  {
+   "t": 6.32,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.34,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.35,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.34,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.37,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline",
+   "a": "Y",
+   "p": 0.45,
+   "work": "modern gasoline engine thermal efficiency ~20-30%",
+   "ok": false
+  },
+  {
+   "t": 11.26,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile?",
+   "a": "Y",
+   "p": 0.45,
+   "work": "gasoline engine ~20-30%",
+   "ok": false
+  },
+  {
+   "t": 12.23,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, ten",
+   "a": "X",
+   "p": 0.55,
+   "work": "modern gasoline engine ~20-35% efficient; closest listed starting at ten likely 20-25%",
+   "ok": true
+  },
+  {
+   "t": 13.02,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%.",
+   "a": "Y (likely 25%)",
+   "p": 0.7,
+   "work": "gasoline engine ~20-25% thermal efficiency",
+   "ok": false
+  },
+  {
+   "t": 14.52,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%,",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.82,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, y, fifty",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.45,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, ninety",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.33,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following percentages is closest to the level of engine efficiency in a modern gasoline burning automobile? W, 10%, x, 25%, Y, 50%. Z, 90%.",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 7.22,
+   "heard": "Physics is your category. This is a short answer question. A Wheatstone bridge is used to measure",
+   "a": "resistance",
+   "p": 0.85,
+   "work": "Wheatstone bridge measures unknown resistance",
+   "ok": true
+  },
+  {
+   "t": 8.51,
+   "heard": "Physics is your category. This is a short answer question. A wheat stone bridge is used to measure what product?",
+   "a": "resistance",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "5": [
+  {
+   "t": 6.81,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two",
+   "a": "x = 2",
+   "p": 0.1,
+   "work": "f inverse given, likely asks for f or a value",
+   "ok": false
+  },
+  {
+   "t": 8.51,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x",
+   "a": "2 - x",
+   "p": 0.55,
+   "work": "f(x)=2-x is its own inverse",
+   "ok": true
+  },
+  {
+   "t": 10.21,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x, what is",
+   "a": "the inverse is 2-x itself",
+   "p": 0.3,
+   "work": "f(x)=2-x is its own inverse; f(f(x))=x",
+   "ok": false
+  },
+  {
+   "t": 11.2,
+   "heard": "Math is your category, a short answer question. Given f inverse of x equals two minus x. What is f x?",
+   "a": "f(x) = 2 - x",
+   "p": 0.92,
+   "work": "f inverse(x)=2-x, so f is its own inverse: f(x)=2-x",
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 5.32,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear",
+   "a": "X",
+   "p": 0.28,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid",
+   "a": "strontium-90",
+   "p": 0.6,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.32,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds?",
+   "a": "Y",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.31,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds and is commonly",
+   "a": "cesium-137",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.33,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds?",
+   "a": "carbon-14",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.31,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the",
+   "a": "carbon-14",
+   "p": 0.8,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.31,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water",
+   "a": "tritium",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.34,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses, but will",
+   "a": "tritium",
+   "p": 0.78,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.7,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal",
+   "a": "tritium",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.7,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels",
+   "a": "tritium",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.7,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming",
+   "a": "tritium (hydrogen-3)",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.71,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W",
+   "a": "tritium",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.81,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 X,",
+   "a": "X (tritium / hydrogen-3)",
+   "p": 0.72,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 19.81,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty",
+   "a": "tritium (hydrogen-3)",
+   "p": 0.72,
+   "work": "tritium from bomb tests, dates water masses, short half-life decaying to background",
+   "ok": true
+  },
+  {
+   "t": 20.82,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 21.71,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y,",
+   "a": "tritium (hydrogen-3)",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 22.72,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium, two thirty eight",
+   "a": "W",
+   "p": 0.96,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 23.81,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium, two thirty eight z,",
+   "a": "W",
+   "p": 0.93,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 25.01,
+   "heard": "The category earth and space, it's a multiple choice question. What radioactive element was produced during nuclear weapons testing in the mid nineteen hundreds? And is commonly used by oceanographers to date the age of water masses. But will decay to normal background levels in the coming decades. W carbon 14 x, radon two twenty two y, uranium two thirty eight, z, tritium.",
+   "a": "Z",
+   "p": 0.92,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 7.92,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American",
+   "a": "Y",
+   "p": 0.28,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.29,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.3,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the",
+   "a": "W",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.3,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.3,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to ten percent",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.31,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%.",
+   "a": "W",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.6,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America",
+   "a": "W",
+   "p": 0.5,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.6,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy.",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.0,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.6,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 19.63,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective.",
+   "a": "W",
+   "p": 0.68,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.62,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 21.91,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not",
+   "a": "W",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 22.9,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold",
+   "a": "W",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 23.71,
+   "heard": "Energy is your category. This is a multiple choice question. Why is solar power underutilized in American households? W, it increases the price of a home by about five to 10%. X, North America is mostly cloudy. Y, solar technology is currently not very effective. Z, solar cells are not effective in cold climate",
+   "a": "W",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 2.3,
+   "heard": "Chemistry is the category. It is",
+   "a": "water",
+   "p": 0.02,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 5.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.51,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers?",
+   "a": "mass spectrometry",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.3,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W,",
+   "a": "mass spectrometry",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.31,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction.",
+   "a": "W (X-ray diffraction)",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.61,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y,",
+   "a": "Y",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.61,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.31,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y,",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 16.01,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, new",
+   "a": "Y",
+   "p": 0.62,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 17.01,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance",
+   "a": "Y (quadrupole mass spectrometry)",
+   "p": 0.78,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.43,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy.",
+   "a": "X",
+   "p": 0.55,
+   "work": "chiral enantiomers distinguished by chiroptical/NMR with chiral shift, but plain mass spec and X-ray powder least helpful; quadrupole MS cannot distinguish enantiomers",
+   "ok": true
+  },
+  {
+   "t": 19.41,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 20.92,
+   "heard": "Chemistry is the category. It is a multiple choice question. Which of the following methods is least helpful in identifying chiral isomers? W, X-ray diffraction. Y, quadrupole mass spectrometry. Y, nuclear magnetic resonance spectroscopy. Z, Raman spectroscopy.",
+   "a": "Y (quadrupole mass spectrometry)",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "9": [
+  {
+   "t": 2.3,
+   "heard": "Earth and space is your category. This is a multiple",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 6.31,
+   "heard": "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.91,
+   "heard": "Earth and space is your category. This is a multiple choice question. Kepler's third law of planetary motion relates what two",
+   "a": "orbital period and semi-major axis (distance)",
+   "p": 0.93,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 2.31,
+   "heard": "Physics, the category. It is a multiple",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.2,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of",
+   "a": "that light is quantized (particle nature of light)",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.2,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons",
+   "a": "that photons carry energy proportional to frequency (quantization/particle nature)",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.2,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons? W",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons",
+   "a": "Y",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.28,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature. X, part",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.21,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature,",
+   "a": "X",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.52,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave",
+   "a": "X",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.81,
+   "heard": "Physics the category. It is a multiple choice question. The photoelectric effect reveals what property of photons W, wave like nature, x, particle like nature, Y, wave particle.",
+   "a": "X",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 2.31,
+   "heard": "Biology is your category, and this is a short",
+   "a": "DNA",
+   "p": 0.02,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.32,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three",
+   "a": "1, 2, 3",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.35,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria",
+   "a": "numbers - identify all three",
+   "p": 0.1,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.66,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are",
+   "a": "cannot determine",
+   "p": 0.1,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.25,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive.",
+   "a": "numbers",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.32,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One,",
+   "a": "need the three genera listed",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.32,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia",
+   "a": "need the three listed genera (gram-positive ones)",
+   "p": 0.25,
+   "work": "gram-positive genera to pick; Escherichia is gram-negative so not it",
+   "ok": false
+  },
+  {
+   "t": 14.02,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, Escherichia. Two, Salmon",
+   "a": "none/only #3 depending on list — Staphylococcus-type",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.72,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella.",
+   "a": "3",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 15.72,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three,",
+   "a": "1 (escherichia and salmonella are gram-negative; answer is #3)",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.72,
+   "heard": "Biology is your category, and this is a short answer question. Identify all of the following three genera of bacteria that are gram positive. One, escherichia. Two, salmonella. Three, Vibrio.",
+   "a": "none (only 1; all three are gram-negative)",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 6.0,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex",
+   "a": "5",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.0,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of",
+   "a": "the modulus",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.52,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four",
+   "a": "same magnitude as the original (sqrt(16+b^2))",
+   "p": 0.35,
+   "work": "|conjugate of -4+bi| = |-4-bi| = sqrt(16+b^2); magnitude unchanged by conjugation",
+   "ok": false
+  },
+  {
+   "t": 9.4,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus",
+   "a": "cannot determine",
+   "p": 0.2,
+   "work": "conjugate of -4+bi is -4-bi; |z|=sqrt(16+b^2); b unknown",
+   "ok": false
+  },
+  {
+   "t": 10.99,
+   "heard": "The category is math. It is a short answer question. What's the absolute value of the complex conjugate of negative four plus five?",
+   "a": "sqrt(41)",
+   "p": 0.85,
+   "work": "conjugate of -4+5i is -4-5i; |-4-5i| = sqrt(16+25)=sqrt(41)",
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 6.31,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking.",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.3,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.51,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second.",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.51,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.21,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second.",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.21,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her De Broglie",
+   "a": "~10^-35 m",
+   "p": 0.7,
+   "work": "λ=h/mv=6.6e-34/(70·1)≈9.5e-36 m",
+   "ok": true
+  },
+  {
+   "t": 12.21,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength?",
+   "a": "~1e-35 m",
+   "p": 0.78,
+   "work": "λ=h/mv=6.63e-34/(70·1)=9.5e-36 m",
+   "ok": true
+  },
+  {
+   "t": 13.23,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength in meters?",
+   "a": "~10^-36 m",
+   "p": 0.8,
+   "work": "λ=h/mv=6.63e-34/(70·1)≈9.5e-36",
+   "ok": false
+  },
+  {
+   "t": 14.91,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W",
+   "a": "W",
+   "p": 0.7,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.52,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative",
+   "a": "W (10^-36)",
+   "p": 0.78,
+   "work": "λ=h/mv=6.6e-34/(70*1)≈9.5e-36",
+   "ok": false
+  },
+  {
+   "t": 17.53,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth.",
+   "a": "W",
+   "p": 0.8,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 18.72,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X,",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 19.7,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the",
+   "a": "W (10^-34)",
+   "p": 0.88,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 20.72,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty",
+   "a": "W",
+   "p": 0.6,
+   "work": "λ=h/mv=6.6e-34/(70*1)≈1e-35, nearest is 10^-34 vs 10^-30; 1e-35 rounds to 10^-34 order",
+   "ok": false
+  },
+  {
+   "t": 21.51,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth.",
+   "a": "X",
+   "p": 0.8,
+   "work": "λ=h/mv=6.6e-34/(70*1)≈1e-35",
+   "ok": true
+  },
+  {
+   "t": 22.41,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y,",
+   "a": "X (10^-35)",
+   "p": 0.55,
+   "work": "λ=h/mv=6.6e-34/(70*1)≈9.5e-36",
+   "ok": true
+  },
+  {
+   "t": 23.7,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative",
+   "a": "X",
+   "p": 0.8,
+   "work": "λ=h/mv=6.6e-34/(70·1)≈9.4e-36",
+   "ok": true
+  },
+  {
+   "t": 24.7,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty six,",
+   "a": "Y",
+   "p": 0.85,
+   "work": "λ=h/mv=6.6e-34/(70*1)≈9.4e-36",
+   "ok": false
+  },
+  {
+   "t": 26.11,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, z,",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 27.2,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative",
+   "a": "Y",
+   "p": 0.88,
+   "work": "λ=h/mv=6.63e-34/(70*1)≈9.5e-36",
+   "ok": false
+  },
+  {
+   "t": 28.61,
+   "heard": "Physics your category and a multiple choice question. A seventy kilogram student, is walking at one meter per second. Which of the following is closest to her de Broglie wavelength? In meters? W 10 to the negative thirty fourth. X, 10 to the negative thirty fifth. Y, 10 to the negative thirty sixth, Z, 10 to the negative thirty seventh.",
+   "a": "Y",
+   "p": 0.9,
+   "work": "6.626e-34/(70*1)=9.5e-36",
+   "ok": false
+  }
+ ],
+ "14": [
+  {
+   "t": 2.3,
+   "heard": "Chemistry is the category. It is a short",
+   "a": "water",
+   "p": 0.03,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.71,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating",
+   "a": "yes",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.61,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand.",
+   "a": "it binds a metal ion (e.g. iron) through its nitrogen atoms",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.1,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a",
+   "a": "four",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "Chemistry is the category. It is a short answer question. Porphyrin is chelating ligand... Is a chelating ligand. How many bonds can it form to a metal center?",
+   "a": "4",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 6.3,
+   "heard": "Biology the category, a short answer question. What second messenger is produced by",
+   "a": "cyclic AMP",
+   "p": 0.35,
+   "work": "classic second messengers: cAMP, cGMP, IP3, DAG, Ca2+",
+   "ok": true
+  },
+  {
+   "t": 7.31,
+   "heard": "Biology the category, a short answer question. What second messenger is produced by adenylyl cyclase?",
+   "a": "cyclic AMP (cAMP)",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "16": [
+  {
+   "t": 5.61,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership",
+   "a": "X",
+   "p": 0.28,
+   "work": "Argonne Leadership Computing Facility",
+   "ok": true
+  },
+  {
+   "t": 6.65,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.61,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model",
+   "a": "Z",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.15,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.01,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics.",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.01,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.01,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.13,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.03,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 15.01,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics?",
+   "a": "Z",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.03,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult",
+   "a": "W",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 17.02,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver",
+   "a": "W",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 17.91,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have",
+   "a": "Y (they are too stable / long half-life)",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 18.91,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity.",
+   "a": "X",
+   "p": 0.78,
+   "work": "peptide therapeutics: hard delivery, poor oral bioavailability, but high specificity is an advantage not challenge",
+   "ok": true
+  },
+  {
+   "t": 19.92,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity Y,",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.91,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity Y, they have poor cell",
+   "a": "X (poor specificity)",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 21.92,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration?",
+   "a": "X",
+   "p": 0.6,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 22.82,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 23.83,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circular",
+   "a": "X",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 24.62,
+   "heard": "Energy is the category. It's a multiple choice question. Researchers are using the argon Leadership Computing Facility to design and model peptide Therapeutics. Which of the following is not a challenge associated with peptide therapeutics? W, they're difficult to deliver X, they have poor specificity? Y, they have poor cell penetration? Z, they are degraded in the circulatory system.",
+   "a": "X",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "17": [
+  {
+   "t": 5.13,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does",
+   "a": "4",
+   "p": 0.25,
+   "work": "cleavage planes of a mineral, likely fluorite (4) or mica/galite",
+   "ok": false
+  },
+  {
+   "t": 6.31,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite",
+   "a": "one",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.42,
+   "heard": "Earth and space is your category. It's a short answer question. How many planes of cleavage does a biotite possess?",
+   "a": "one",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "18": [
+  {
+   "t": 5.32,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25.",
+   "a": "acetylide ion",
+   "p": 0.25,
+   "work": "acetylene pKa 25, question about acidity/conjugate base",
+   "ok": false
+  },
+  {
+   "t": 6.21,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While",
+   "a": "acetylide",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.21,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have",
+   "a": "Z",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.22,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about",
+   "a": "acetylene (acetylide forms)",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.43,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16.",
+   "a": "no (reaction not favorable / hydroxide cannot deprotonate acetylene)",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.3,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressed",
+   "a": "10^9 (acetylene is ~10^9 times weaker acid)",
+   "p": 0.5,
+   "work": "Ka ratio = 10^(16-25)=10^-9",
+   "ok": true
+  },
+  {
+   "t": 11.31,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to",
+   "a": "10^-9",
+   "p": 0.55,
+   "work": "Keq from ΔpKa=25-16=9; log K = 16-25 = -9, so K=10^-9",
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power",
+   "a": "10^-9",
+   "p": 0.7,
+   "work": "Keq: ΔpKa=25-16=9, so K≈10^-9",
+   "ok": false
+  },
+  {
+   "t": 13.33,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10,",
+   "a": "10^9",
+   "p": 0.78,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.43,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed",
+   "a": "10^-9",
+   "p": 0.7,
+   "work": "ΔpKa=25-16=9, K≈10^-9",
+   "ok": false
+  },
+  {
+   "t": 15.43,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar",
+   "a": "10^-9",
+   "p": 0.78,
+   "work": "ΔpKa = 25-16 = 9, Keq ≈ 10^-9",
+   "ok": false
+  },
+  {
+   "t": 16.22,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+   "a": "10^-9",
+   "p": 0.72,
+   "work": "ΔpKa = 25-16 = 9, so Keq ≈ 10^-9",
+   "ok": false
+  },
+  {
+   "t": 17.62,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many",
+   "a": "1 in 10^9 (10 to the 9)",
+   "p": 0.7,
+   "work": "ΔpKa = 25-16 = 9, K = 10^-9, so ~1 in 10^9 acetylene deprotonated",
+   "ok": true
+  },
+  {
+   "t": 18.42,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts,",
+   "a": "10^-9",
+   "p": 0.55,
+   "work": "ΔpKa=25-16=9; equilibrium acetylide + water, K≈10^-9, so ~10^9 favoring reactants / ratio ~10^-9",
+   "ok": false
+  },
+  {
+   "t": 19.41,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would",
+   "a": "1 in 10^9",
+   "p": 0.55,
+   "work": "ΔpKa=25-16=9, ratio ~10^9",
+   "ok": true
+  },
+  {
+   "t": 20.42,
+   "heard": "Chemistry is the category. A short answer question. Acetylene has a pKa of 25. While hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?",
+   "a": "1 in 10^9",
+   "p": 0.7,
+   "work": "ΔpKa=25-16=9, ratio ~10^9",
+   "ok": true
+  }
+ ]
+}

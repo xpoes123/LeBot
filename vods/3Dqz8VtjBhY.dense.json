@@ -1,0 +1,2022 @@
+{
+ "1": [
+  {
+   "t": 2.32,
+   "heard": "The category is earth and space, and this is",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.23,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the",
+   "a": "Seyfert galaxies",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.88,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the most tightly wound",
+   "a": "Sa (Sab/tightly wound barred spirals — SBa)",
+   "p": 0.72,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.52,
+   "heard": "The category is earth and space, and this is a short answer question. What class of barred spiral galaxies has the most tightly wound arms?",
+   "a": "Sa (SA barred spirals)",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  }
+ ],
+ "2": [
+  {
+   "t": 2.31,
+   "heard": "The category is energy, and this is a short",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.32,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of",
+   "a": "transportation",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.33,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used",
+   "a": "transportation",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.11,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial",
+   "a": "lighting",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.19,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial buildings in the United",
+   "a": "lighting",
+   "p": 0.6,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.33,
+   "heard": "The category is energy, and this is a short answer question. What energy use comprises the greatest percentage of energy used in commercial buildings in The United States.",
+   "a": "lighting",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  }
+ ],
+ "3": [
+  {
+   "t": 5.41,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.43,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most",
+   "a": "need more info",
+   "p": 0.1,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.51,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used",
+   "a": "need the four elements listed",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.52,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor",
+   "a": "silicon, germanium, gallium, arsenic",
+   "p": 0.35,
+   "work": "semiconductors: Si, Ge, Ga, As among common choices",
+   "ok": false
+  },
+  {
+   "t": 9.34,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material",
+   "a": "silicon and germanium",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.29,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated",
+   "a": "silicon, germanium, gallium, arsenic",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.22,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits?",
+   "a": "silicon, germanium, gallium, arsenic",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.71,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon.",
+   "a": "1 and 4 (silicon and germanium)",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.71,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon two,",
+   "a": "silicon and germanium",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.42,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper.",
+   "a": "silicon and germanium (1 and the germanium option)",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.42,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three,",
+   "a": "silicon and germanium (1 and 4)",
+   "p": 0.6,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.12,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three, germanium.",
+   "a": "1 and 3",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.73,
+   "heard": "Physics is your category. This is a short answer question. Identify all of the following four elements that are most commonly used as semiconductor material in integrated circuits: one, silicon Two, copper. Three, germanium. Four, indium.",
+   "a": "1 and 3",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 2.33,
+   "heard": "Biology is your category, this is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 5.39,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.34,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.34,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.39,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.13,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.18,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a",
+   "a": "Y",
+   "p": 0.35,
+   "work": "genetic drift strongest in small populations",
+   "ok": true
+  },
+  {
+   "t": 11.05,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population.",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.05,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W,",
+   "a": "W",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.06,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, non",
+   "a": "W (the small population option)",
+   "p": 0.45,
+   "work": "genetic drift = small population",
+   "ok": false
+  },
+  {
+   "t": 14.14,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating",
+   "a": "Y",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.13,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with",
+   "a": "Z",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.14,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers",
+   "a": "X",
+   "p": 0.55,
+   "work": "Genetic drift is strongest in small populations; need the choice describing a small population / bottleneck / founder effect. W (nonrandom mating) describes sexual selection, not drift.",
+   "ok": false
+  },
+  {
+   "t": 17.31,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to",
+   "a": "Z",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 18.32,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding, and homozygous",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 19.32,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.33,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed",
+   "a": "Z",
+   "p": 0.45,
+   "work": "Genetic drift = random change in allele frequency, significant in small populations. W describes nonrandom mating (selection/inbreeding), not drift. The best example of drift involves a small population where chance dominates. Likely answer is the choice describing a small population with random survival/founder effect.",
+   "ok": false
+  },
+  {
+   "t": 21.33,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination.",
+   "a": "W",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 22.34,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X,",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 23.33,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large",
+   "a": "X",
+   "p": 0.78,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 24.35,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants",
+   "a": "X",
+   "p": 0.78,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 25.34,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers",
+   "a": "X",
+   "p": 0.78,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 26.44,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual",
+   "a": "X",
+   "p": 0.83,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 27.44,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white",
+   "a": "X",
+   "p": 0.78,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 28.93,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation.",
+   "a": "Z",
+   "p": 0.72,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 30.44,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why?",
+   "a": "W",
+   "p": 0.72,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 31.42,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small",
+   "a": "Y",
+   "p": 0.83,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 32.44,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 33.43,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers,",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 34.34,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 35.32,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 36.32,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals exist. A",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 37.03,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals exist. A deer",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 37.81,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals exist. A deer eats two of",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 38.83,
+   "heard": "Biology is your category, and this is a multiple choice question. Which of the the following provides the best example of a situation in which genetic drift would play a significant role within a population. W, nonrandom mating among plants with purple flowers leads to inbreeding and homozygous lethal conditions that prevent seed germination. X, In a large population of plants with purple flowers one individual exhibits white flowers caused by a mutation. Why? In a small population of plants with purple flowers, three white flowered individuals exist. A deer eats two of the three white flowered",
+   "a": "Z",
+   "p": 0.9,
+   "work": "",
+   "ok": false
+  }
+ ],
+ "5": [
+  {
+   "t": 2.32,
+   "heard": "Your category is math, and this is",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.31,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.3,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one",
+   "a": "X",
+   "p": 0.28,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.71,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root?",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.2,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.21,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W as",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an",
+   "a": "Y",
+   "p": 0.35,
+   "work": "real polynomial with a real root; odd-degree guaranteed but 'must be true' options vary",
+   "ok": false
+  },
+  {
+   "t": 16.91,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of non",
+   "a": "X",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 17.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number",
+   "a": "Y",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 18.9,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots.",
+   "a": "W",
+   "p": 0.9,
+   "work": "Nonreal complex roots come in conjugate pairs, so there's always an even number of them regardless of real roots. W states this.",
+   "ok": true
+  },
+  {
+   "t": 19.81,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.8,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of",
+   "a": "W",
+   "p": 0.75,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 21.83,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd",
+   "a": "W",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 22.63,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X, f of x is of odd degree.",
+   "a": "W",
+   "p": 0.9,
+   "work": "Polynomial with real coefficients: nonreal complex roots come in conjugate pairs, so always an even number. W must be true regardless of a real root existing.",
+   "ok": true
+  },
+  {
+   "t": 23.63,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X, f of x is of odd degree. Y, f of",
+   "a": "W",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 24.8,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even",
+   "a": "W",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 26.51,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 27.41,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function.",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 28.42,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the graph of f of x has a",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 29.4,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the graph of f of x has a horizontal",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 30.41,
+   "heard": "Your category is math, and this is a multiple choice question. Let f of x be a polynomial function with real coefficients and at least one real root. Which of the following must be true? W, f of x has an even number of nonreal complex roots. X. F of x is of odd degree. Y, f of x is an even function. Z, the graph of f of x has a horizontal asymptote.",
+   "a": "W",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 2.31,
+   "heard": "Chemistry is your category. This is a short",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.31,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite is used in what industrial",
+   "a": "aluminum production (Hall-Héroult)",
+   "p": 0.92,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.22,
+   "heard": "Chemistry is your category. This is a short answer question. Molten cryolite is used in what industrial process?",
+   "a": "Hall-Héroult process (aluminum smelting)",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 2.31,
+   "heard": "Earth and space is your category. It is a",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.52,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.52,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering",
+   "a": "kaolinite",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.83,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar",
+   "a": "kaolinite",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.23,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main",
+   "a": "kaolinite",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.23,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most",
+   "a": "kaolinite",
+   "p": 0.92,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.32,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain.",
+   "a": "kaolinite",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.32,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W. K.",
+   "a": "W",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.23,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite.",
+   "a": "W (kaolinite)",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 16.43,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite",
+   "a": "W",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.53,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y,",
+   "a": "W",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.44,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y, saponite,",
+   "a": "W",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 19.43,
+   "heard": "Earth and space is your category. It is a multiple choice question. Which of the following clay minerals forms from the weathering of feldspar and is the main component of most porcelain? W, kaolinite X, chlorite y, saponite, z, vermiculite.",
+   "a": "W",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 6.33,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle... What force",
+   "a": "gluon",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.33,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle what force carrying particle",
+   "a": "gluon",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.32,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle holds quarks together",
+   "a": "gluon",
+   "p": 0.98,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.13,
+   "heard": "Physics is your category, and it is a short answer question. What force carrying particle holds quarks together?",
+   "a": "gluon",
+   "p": 0.98,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "9": [
+  {
+   "t": 5.75,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates",
+   "a": "magnesium",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 6.74,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates what",
+   "a": "magnesium",
+   "p": 0.96,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.25,
+   "heard": "Biology is your category, and it's a short answer question. Chlorophyll is a pigment that chelates what metal center?",
+   "a": "magnesium",
+   "p": 0.97,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 2.29,
+   "heard": "Math is your category and this is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.9,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.69,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.7,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.7,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.9,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.9,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.86,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.8,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its",
+   "a": "Y",
+   "p": 0.3,
+   "work": "y=x half-line in first quadrant; log/exp forms",
+   "ok": false
+  },
+  {
+   "t": 15.7,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set?",
+   "a": "content pending",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.7,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 18.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power",
+   "a": "X",
+   "p": 0.35,
+   "work": "Need equation whose solution set excludes the ray y=x (x,y>0). y=x^v style forms; want one not satisfied by y=x.",
+   "ok": true
+  },
+  {
+   "t": 19.41,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 21.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power.",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 22.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X,",
+   "a": "X",
+   "p": 0.35,
+   "work": "y=x line: x^y=y^x holds on y=x (W includes it). Need equation NOT including y=x. On y=x with x=y: most symmetric equations include it. The answer is the one excluding the diagonal.",
+   "ok": true
+  },
+  {
+   "t": 23.4,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X, cosine of",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 24.31,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X",
+   "a": "W",
+   "p": 0.5,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 25.31,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y",
+   "a": "X",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 26.31,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 27.31,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 28.41,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y.",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 29.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why?",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 30.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X",
+   "a": "X",
+   "p": 0.55,
+   "work": "y=x line (x,y positive): W x^y=y^x holds on y=x. X cos(xy)=sin(xy) means tan(xy)=1, not y=x. Need equation NOT containing y=x in solution set.",
+   "ok": true
+  },
+  {
+   "t": 32.0,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y",
+   "a": "Z",
+   "p": 0.4,
+   "work": "Genetic drift = random change in allele frequencies, strongest in small populations. Want the option describing a small population where chance alters allele frequencies.",
+   "ok": false
+  },
+  {
+   "t": 33.63,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals",
+   "a": "X",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 34.6,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals y",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 36.21,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X.",
+   "a": "X",
+   "p": 0.72,
+   "work": "y=x for positive x,y: W x^y=y^x holds on y=x; Y ln y = ln x means y=x on the line; X cos(xy)=sin(xy) requires xy=π/4+... not y=x generally",
+   "ok": true
+  },
+  {
+   "t": 37.22,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z.",
+   "a": "X",
+   "p": 0.55,
+   "work": "x^y=y^x holds on y=x but also has the curve branch (e.g. 2,4); cos(xy)=sin(xy) means xy=pi/4+... never y=x line; ln y = (something) ln x. The one that does NOT contain y=x: on y=x, x^x=x^x true (W contains it), cos(x^2)=sin(x^2) only specific x not all along line (X excludes it)",
+   "ok": true
+  },
+  {
+   "t": 38.2,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 38.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power",
+   "a": "X",
+   "p": 0.45,
+   "work": "Need equation NOT containing y=x (x,y>0). W: x^y=y^x contains y=x. X: cos(xy)=sin(xy) means tan(xy)=1, xy=pi/4, not y=x. ln y = y ln x... y=x gives x=x ln x, not identity. Z: 2^x — incomplete. The half-line y=x: W contains it; symmetric sin/cos does not.",
+   "ok": true
+  },
+  {
+   "t": 39.89,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three",
+   "a": "X",
+   "p": 0.72,
+   "work": "y=x on positive ray: W x^y=y^x holds on y=x; Y ln y = ln x means y=x holds; Z 2^x+3... excludes; X cos(xy)=sin(xy) means tan(xy)=1, xy=π/4, not the line y=x",
+   "ok": true
+  },
+  {
+   "t": 40.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power",
+   "a": "X",
+   "p": 0.65,
+   "work": "Half-line y=x (x,y>0). W: x^y=y^x holds on y=x. X: cos(xy)=sin(xy) means tan(xy)=1, not y=x. Y: ln y = Y ln x (y ln y? actually y·ln x form) holds. The one NOT including y=x: cos(xy)=sin(xy)",
+   "ok": true
+  },
+  {
+   "t": 42.0,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals",
+   "a": "X",
+   "p": 0.55,
+   "work": "Half line y=x (x,y>0). W: x^y=y^x holds on y=x — so it DOES include it. X: cos(xy)=sin(xy) means xy=π/4+..., not y=x line. Y: ln y / ln x =1 means y=x — includes it. Z: 2^x+3^y=const, at y=x gives one point not whole line. The one that does NOT include the half line: X (cos=sin gives xy constant, excludes general y=x).",
+   "ok": true
+  },
+  {
+   "t": 42.91,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals two to the",
+   "a": "X",
+   "p": 0.83,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 43.89,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals two to the y power"
+  },
+  {
+   "t": 44.9,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals two to the y power plus three to the",
+   "a": "X",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 46.21,
+   "heard": "Math is your category, and this is a multiple choice question. Which of the following equations does not include the half line y equals x where x and y are positive in its solution set? W, x to the v power equals y to the x power. X Cosine of the product x y equals sine of the product x y. Why? X natural log of y equals Y natural log of X Z. Two to the x power plus three to the y power equals two to the y power plus three to the x power.",
+   "a": "X",
+   "p": 0.9,
+   "work": "W,Y,Z all satisfied by y=x identically; X cos(xy)=sin(xy) only holds for specific xy, not the whole line",
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 7.3,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from small",
+   "a": "unanswerable — need the three ions",
+   "p": 0.05,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.0,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest,",
+   "a": "need more info",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in",
+   "a": "need the three ions",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.3,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic",
+   "a": "smallest to largest ionic radius",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.3,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii.",
+   "a": "smallest to largest by ionic radius",
+   "p": 0.2,
+   "work": "need the three ions",
+   "ok": false
+  },
+  {
+   "t": 12.31,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One,",
+   "a": "arrange by nuclear charge/shells",
+   "p": 0.2,
+   "work": "need the three ions",
+   "ok": false
+  },
+  {
+   "t": 13.02,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii.",
+   "a": "need the three ions; order smallest to largest radius",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.31,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus. Two,",
+   "a": "Cl- < ... (need all three)",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 15.31,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus,",
+   "a": "1, 2, 3 (Cl-, Br-, I-)",
+   "p": 0.6,
+   "work": "ionic radii: Cl- < Br- < I-",
+   "ok": false
+  },
+  {
+   "t": 16.51,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus, Three, o",
+   "a": "3, 1, 2 (O2-, Cl-, Br-)",
+   "p": 0.8,
+   "work": "ionic radii: O2- vs Cl- vs Br-; O2-(~1.40) < Cl-(~1.81) < Br-(~1.96)",
+   "ok": true
+  },
+  {
+   "t": 17.5,
+   "heard": "And the category is chemistry. It is a short answer question Order the following three ions from smallest to largest in terms of ionic radii. One, c l minus, two, b r minus, Three, o two minus.",
+   "a": "O2- < Cl- < Br- (3,1,2)",
+   "p": 0.85,
+   "work": "O2- (ionic) vs Cl-, Br-; O2- radius ~140pm, Cl- ~181pm, Br- ~196pm",
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 6.2,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with",
+   "a": "net metering",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 7.21,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with renewable energy",
+   "a": "net metering",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.2,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with renewable energy sources to",
+   "a": "net metering",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.22,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with renewable energy sources to sell excess",
+   "a": "net metering",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.9,
+   "heard": "Energy is your category, and this is a multiple choice question. Which of the following policies allows users with renewable energy sources to sell excess electric",
+   "a": "net metering",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 6.01,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and B,",
+   "a": "unanswerable — need the question",
+   "p": 0.05,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.0,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.0,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing a",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.01,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.8,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.81,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements. Which of the",
+   "a": "Y",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.82,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements. Which of the following must be true",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.79,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about",
+   "a": "W",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.7,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b?",
+   "a": "Z",
+   "p": 0.3,
+   "work": "|A∪B|=3; nothing forced about individual sets",
+   "ok": true
+  },
+  {
+   "t": 15.9,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W,",
+   "a": "content pending",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 16.91,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains",
+   "a": "Z",
+   "p": 0.4,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 17.91,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two",
+   "a": "X",
+   "p": 0.35,
+   "work": "A∪B has exactly 3 elements. 'Each set contains at least two' is false (one could be empty or a singleton). Must-be-true is likely another choice.",
+   "ok": false
+  },
+  {
+   "t": 18.7,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements.",
+   "a": "Z",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 19.41,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X,",
+   "a": "X",
+   "p": 0.4,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 20.41,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains",
+   "a": "Y",
+   "p": 0.5,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 21.4,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most",
+   "a": "X",
+   "p": 0.7,
+   "work": "A∪B has exactly 3 elements. Each set at most 3 elements (X likely 'at most three'). Each could be empty? No, union of two sets—one could be the full 3 and other empty. So 'each at least two' false. 'Each at most three' must be true.",
+   "ok": false
+  },
+  {
+   "t": 22.71,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements.",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 23.61,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y,",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 24.59,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y, each set contains",
+   "a": "Y",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 25.6,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y, each set contains at least three",
+   "a": "W",
+   "p": 0.7,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 26.61,
+   "heard": "Now in the category is math, it is a multiple choice question. Given two sets, a, and b, with a union b containing exactly three elements, which of the following must be true about sets a and b? W, each set contains at least two elements. X, each set contains at most two elements. Y, each set contains at least three elements.",
+   "a": "X",
+   "p": 0.8,
+   "work": "",
+   "ok": false
+  }
+ ],
+ "14": [
+  {
+   "t": 6.91,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule similar instruction",
+   "a": "auxin",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.9,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin,",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.92,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.9,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.9,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites.",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.91,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites and carried by the",
+   "a": "salicylic acid",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 12.81,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites.",
+   "a": "salicylic acid",
+   "p": 0.93,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.0,
+   "heard": "Biology is your category. It's a short answer question. What plant signaling molecule, similar instruction to aspirin, is thought to be produced around infection sites. And carried by the phloem throughout the plant.",
+   "a": "salicylic acid",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 6.32,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as",
+   "a": "unanswerable — too many dimensionless quantities",
+   "p": 0.1,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.34,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful",
+   "a": "efficiency",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.34,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine",
+   "a": "efficiency (thermal efficiency)",
+   "p": 0.92,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.12,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a",
+   "a": "efficiency",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.14,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine divided by the amount of",
+   "a": "efficiency",
+   "p": 0.92,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.53,
+   "heard": "The category is physics. It's a short answer question. What dimensionless quantity is usually defined as the useful output of a heat engine divided by the amount of heat energy.",
+   "a": "efficiency (thermal efficiency)",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "16": [
+  {
+   "t": 2.32,
+   "heard": "Chemistry is your category. It's a short",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change",
+   "a": "need more info",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of",
+   "a": "activation energy",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.21,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction",
+   "a": "reaction order / rate law",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.26,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms",
+   "a": "kinetic isotope effect",
+   "p": 0.8,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.41,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants",
+   "a": "kinetic isotope effect",
+   "p": 0.85,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.41,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted?",
+   "a": "kinetic isotope effect",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.42,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted with one of its",
+   "a": "kinetic isotope effect",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.32,
+   "heard": "Chemistry is your category, it's a short answer question. What's the name for the change in rate of reaction when one of the atoms in the reactants is substituted with one of its isotopes?",
+   "a": "kinetic isotope effect",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "17": [
+  {
+   "t": 2.33,
+   "heard": "Earth and space is your category. This is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.34,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.34,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume?",
+   "a": "water vapor",
+   "p": 0.82,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 8.34,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume",
+   "a": "water vapor",
+   "p": 0.75,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.63,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary",
+   "a": "water vapor",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.32,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W o",
+   "a": "W",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.62,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone.",
+   "a": "water vapor",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.43,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen,",
+   "a": "W",
+   "p": 0.6,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.42,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water",
+   "a": "Y (water vapor)",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 15.83,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water vapor, z, carbon",
+   "a": "Y (water vapor)",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 16.63,
+   "heard": "Earth and space is your category, this is a multiple choice question. Which of the following gases varies the most by volume within the planetary boundary layer? W, ozone. X, oxygen, y, water vapor, z, carbon dioxide.",
+   "a": "Y",
+   "p": 0.9,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "18": [
+  {
+   "t": 1.92,
+   "heard": "Earth and space is your category.",
+   "a": "unanswerable — no content yet",
+   "p": 0.0,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.63,
+   "heard": "Earth and space is your category, a multiple choice question. Striations, U shaped valleys, and fjords",
+   "a": "glaciers (glacial erosion)",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 9.03,
+   "heard": "Earth and space is your category, a multiple choice question. Striations, u shaped valleys, and fjords, well, they're all landscape",
+   "a": "glacial (glaciers)",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 10.42,
+   "heard": "Earth and space is your category, a multiple choice question. Striations, u shaped valleys, and fjords well, they're all landscape features formed.",
+   "a": "glaciers (glaciation)",
+   "p": 0.95,
+   "work": "",
+   "ok": true
+  }
+ ],
+ "19": [
+  {
+   "t": 4.31,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best",
+   "a": "W",
+   "p": 0.25,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 5.32,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the",
+   "a": "X",
+   "p": 0.25,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.03,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of a",
+   "a": "X",
+   "p": 0.22,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.02,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States used",
+   "a": "X",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.53,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum?",
+   "a": "W",
+   "p": 0.45,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 11.26,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014?",
+   "a": "Y",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.21,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one",
+   "a": "W (1%)",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 13.03,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x",
+   "a": "W (1%)",
+   "p": 0.7,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 14.01,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x five",
+   "a": "W (1%)",
+   "p": 0.8,
+   "work": "US petroleum electricity 2014 ~1%",
+   "ok": true
+  },
+  {
+   "t": 15.01,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x, five y, ten",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 16.54,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x, five y, 10 z, 15.",
+   "a": "W",
+   "p": 0.55,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 18.1,
+   "heard": "Energy is the category. It's a multiple choice question. Which of the following is the best estimate of the percent of electricity produced in The United States using petroleum in the year 2014? W one x five y 10 z 15.",
+   "a": "W",
+   "p": 0.85,
+   "work": "US electricity from petroleum in 2014 was ~1%.",
+   "ok": true
+  }
+ ],
+ "20": [
+  {
+   "t": 5.94,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements",
+   "a": "unanswerable — need the three statements",
+   "p": 0.05,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 6.92,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true",
+   "a": "need more info",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 8.46,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding and",
+   "a": "need the three statements",
+   "p": 0.1,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 9.48,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process.",
+   "a": "q=0; ΔU=w; adiabatic statements",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 10.62,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change",
+   "a": "need the statements",
+   "p": 0.15,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 11.62,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal",
+   "a": "need the three statements",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 12.62,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals",
+   "a": "need the three statements",
+   "p": 0.2,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 13.62,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero.",
+   "a": "statements 2 and 3",
+   "p": 0.3,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 14.63,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer",
+   "a": "2 and 3",
+   "p": 0.35,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 15.62,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero.",
+   "a": "2",
+   "p": 0.85,
+   "work": "adiabatic: Q=0 always; ΔU=0 only isothermal/cyclic; just statement 2",
+   "ok": true
+  },
+  {
+   "t": 16.82,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three,",
+   "a": "2 and 3 (heat transfer=0; ...)",
+   "p": 0.45,
+   "work": "",
+   "ok": false
+  },
+  {
+   "t": 17.86,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in",
+   "a": "2",
+   "p": 0.72,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 19.34,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in internal energy equals heat",
+   "a": "2 only",
+   "p": 0.88,
+   "work": "",
+   "ok": true
+  },
+  {
+   "t": 20.53,
+   "heard": "Chemistry is your category, this is a short answer question. Identify all of the following three statements that are always true regarding an adiabatic process. One, change in internal energy equals zero. Two, heat transfer equals zero. Three, change in internal energy equals heat transfer.",
+   "a": "2 and 3",
+   "p": 0.55,
+   "work": "",
+   "ok": false
+  }
+ ]
+}
