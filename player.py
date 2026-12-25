@@ -36,6 +36,8 @@ RUN = .5                         # the reader finishes the word after a buzz
 
 norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
 ASKS = re.compile(r"(?i)\b(what|which|who|how|where|when|identify|order|name|evaluate|find|rank)\b")
+# stricter, for early buzzes: a question word that really asks, not "the process where DNA", "which can later"
+REALLY = re.compile(r"(?i)(?:^|[.;:,?]\s*(?:and |then )?|\b(?:to|in|on|of|by|at|from|for|with|is|are|was|under|through|into|about|during|as|between|has|have|does|do)\s+)(?:what|which|whose|who|whom|how)\b(?!\s+(?:is|are|can|was|were|has|have|had|may|will|would)\s+(?:then|later|also|used|made|found|known|called)\b)|\bwhat\b|\bhow (?:many|much|long|far|fast)\b|\bwhich of\b|\b(?:identify|order|name|evaluate|find|rank|calculate|determine|give|arrange)\b")
 LIST = re.compile(r"(?i)\b(identify all|identify which|(?:order|rank|arrange)\b.{0,40}\bfollowing)")
 COUNT = {"two": 2, "three": 3, "four": 4, "five": 5, "2": 2, "3": 3, "4": 4, "5": 5}
 SAY = {1: "one|1", 2: "two|2", 3: "three|3", 4: "four|4", 5: "five|5"}
@@ -98,6 +100,33 @@ def pause(txt, short=1.5):
 
 
 MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
+
+
+_START = re.compile(r"(?i)\b(?:biology|chemistry|physics|math(?:ematics)?|energy|earth(?: and| &)? space(?: science)?|general science|computer science|astronomy)\W+(?:short answer|multiple choice)\b")
+_NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|lebeau|lebo|go ahead)\b")
+
+
+def from_head(txt):
+    """drop chatter before "Biology, short answer": the microphone is already open while the reader says "correct, next one" """
+    m = _START.search(txt)
+    return txt[m.start():] if m else txt
+
+
+def recognized(heard, txt):
+    """has the reader called on LeBot since it buzzed? heard: the words at the buzz"""
+    return bool(_NAMED.search(" ".join(txt.split()[len(heard.split()):])))
+
+
+def verdict(words):
+    """the reader's ruling in the first words after a silence: True, False, or None"""
+    x = " ".join(words[:6]).lower()
+    return False if re.search(r"\b(incorrect|wrong|(?:in|not) correct|not right)\b", x) else True if re.search(r"\b(correct|that's right|that is right)\b", x) else None
+
+
+def finished(b):
+    """had the reader finished when this buzz came? Otherwise it was an interrupt. b = Player.buzz or {why, heard}"""
+    x = b["heard"].rstrip()
+    return b["why"] in ("question mark", "pause") or x.endswith("?") and not B.is_mc(x) and not UNREAD.search(x) or x.endswith(".") and (B.is_mc(x) and C.choice_at(x, 3) is not None or (last_item(x) or 0) >= 1)
 
 
 def one_way(a):
@@ -180,7 +209,7 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
-        elif O.started(x) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
+        elif O.started(x) and REALLY.search(HEAD.sub("", x)) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
             self._buzz(t, "early")
 
     def want(self, t):
@@ -284,6 +313,11 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["export"]:
         export(); sys.exit()
     check()
+    assert from_head("Correct. Next one, Earth and space, multiple choice. Which") == "Earth and space, multiple choice. Which" and from_head("What is chemistry") == "What is chemistry"
+    assert recognized("which robot is", "which robot is the best LeBot") and not recognized("which robot is", "Which robot is the")
+    assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("What is the".split()) is None
+    assert not REALLY.search("Lucas is studying transcription, the process where DNA is converted into mRNA, which can later be used") and REALLY.search("In which organelle") and REALLY.search("Water does what") and REALLY.search("At night, how")
+    assert finished({"why": "sure", "heard": "What gas is this?"}) and not finished({"why": "sure", "heard": "What gas is"}) and not finished({"why": "choice Z", "heard": "Multiple choice. Which gas? W, neon. X, argon. Y, xenon. Z,"})
     ws = [float(x) for x in sys.argv[1:]] or BARS
     sys.argv = ["x", "1.5", ".5"]
     import vod_early as E

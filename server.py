@@ -194,6 +194,17 @@ _hints = None      # question-bank words for the transcriber (ears.py), loaded o
 CHECKS_MAX = 120     # per question, both streams: caps the spend on /play
 
 
+def _bonus_client(_c=[]):
+    if not _c:
+        import anthropic
+        _c.append(anthropic.Anthropic())
+    return _c[0]
+
+
+BONUS_BRAIN = "sonnet"     # 118 of 122 recorded bonuses, Opus 116, and faster
+RECOGNIZE_S = 10      # /play?recognize=1: answer anyway after this long
+
+
 @app.websocket("/play")
 async def play(ws: WebSocket):
     """One tossup, played on the server where the words arrive first (player.py): browser audio in, {type: heard | check | buzz | answer} out."""
@@ -206,7 +217,7 @@ async def play(ws: WebSocket):
     import vod_bench
     from vod_quick_call import WAYS
     global _claude, _hints
-    if not _key_ok(ws.query_params.get("key", "")):
+    if not _key_ok(ws.headers.get("x-lebot-key") or ws.query_params.get("key", "")):
         return await ws.close(code=1008)
     window = 2.2 if ws.query_params.get("window") == "2.2" else 1.5
     await ws.accept()
@@ -223,6 +234,9 @@ async def play(ws: WebSocket):
     t0 = time.perf_counter()
     now = lambda: time.perf_counter() - t0
     lock = asyncio.Lock()
+    named = None if ws.query_params.get("recognize") else 0.0        # when the reader called on LeBot; it may not answer before that
+    human, bonus = asyncio.Event(), bool(ws.query_params.get("bonus"))
+    extra = [] if named == 0.0 else ["LeBot"]
 
     async def say(**d):
         async with lock:
@@ -244,14 +258,19 @@ async def play(ws: WebSocket):
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
 
     _hints = _hints or await asyncio.to_thread(ears.Hints)
-    async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT), additional_headers={"Authorization": f"Token {key}"}) as dg:
+    async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT + extra), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
+            nonlocal named
             while (m := await ws.receive())["type"] != "websocket.disconnect":
+                if m.get("text") == "go" and p.buzz and named is None:
+                    named = now()
+                if m.get("text") == "human":            # a person buzzed: only the reader's ruling matters now
+                    human.set()
                 if m.get("bytes"):
                     await dg.send(m["bytes"])
 
         async def down():
-            nonlocal cat
+            nonlocal cat, named
             hinted, busy, last = None, False, 0.0       # Flux takes one new hint list at a time
             async for raw in dg:
                 d = json.loads(raw)
@@ -265,25 +284,63 @@ async def play(ws: WebSocket):
                 text = " ".join(x for _, x in sorted(turns.items()) if x)
                 if not text:
                     continue
+                text = player.from_head(text)
+                if p.buzz and named is None and player.recognized(p.buzz["heard"], text):
+                    named = now()
                 cat = next((c for rx, c in vod_bench.CATS if re.search(rx, " ".join(text.split()[:6]), re.I)), cat)
                 new = text != p.text
                 p.hear(now(), text)
                 if new and not busy and now() - last > .5 and (w := _hints.words(text, cat)) and w != hinted:
                     hinted, busy, last = w, True, now()
-                    await dg.send(json.dumps({"type": "Configure", "keyterms": w + ears.FORMAT[-4:]}))
+                    await dg.send(json.dumps({"type": "Configure", "keyterms": w + ears.FORMAT[-4:] + extra}))
                 if new:
                     await say(type="heard", t=round(now(), 2), text=text)
 
+        async def ruling():
+            """after an answer: the reader says correct or incorrect. It must open an utterance and stay unchanged for a moment, so the question's own words don't count"""
+            text, at, start = p.text, now(), len(p.text.split())
+            while True:
+                if p.text != text:
+                    if now() - at >= .7:
+                        start = len(text.split())
+                    text, at = p.text, now()
+                v = player.verdict(text.split()[start:])
+                if v is not None and now() - at >= .4:
+                    return await say(type="verdict", right=v, t=round(now(), 2))
+                await asyncio.sleep(.02)
+
+        async def whole_bonus():
+            """a bonus is LeBot's alone: hear all of it, think, answer. Starts over if the reader goes on"""
+            job, asked = None, ""
+            while not human.is_set():
+                quiet = now() - p.changed
+                if p.text != asked and quiet >= .8 and player.O.started(p.text):
+                    if job:
+                        job.cancel()
+                    asked = p.text
+                    job = asyncio.create_task(asyncio.to_thread(odds.ask, _bonus_client(), asked, cat, BONUS_BRAIN, True))
+                    jobs.add(job)
+                if job and job.done() and asked == p.text and quiet >= 1.5:
+                    c = {"a": "UNKNOWN", "p": 0} if job.exception() else job.result()
+                    await say(type="answer", t=round(now(), 2), guess=c["a"], p=c["p"], quick=False)
+                    break
+                await asyncio.sleep(.02)
+            return await ruling()
+
         async def clock():
-            nonlocal count
+            nonlocal count, named
+            if bonus:
+                return await whole_bonus()
             told = False
             while True:
                 t = now()
+                if human.is_set():
+                    return await ruling()
                 if turns:
                     p.tick(t)
                 if p.buzz and not told:
                     told = True
-                    await say(type="buzz", t=round(p.buzz["t"], 2), why=p.buzz["why"], heard=p.buzz["heard"])
+                    await say(type="buzz", t=round(p.buzz["t"], 2), why=p.buzz["why"], heard=p.buzz["heard"], finished=player.finished(p.buzz))
                 if (heard := p.want(t)) and count < CHECKS_MAX:
                     for quick in (True, False):
                         count += 1
@@ -291,10 +348,18 @@ async def play(ws: WebSocket):
                         j = asyncio.create_task(check(count, quick, heard, t))
                         jobs.add(j)
                         j.add_done_callback(jobs.discard)
+                if p.buzz and named is None:
+                    if t < p.buzz["t"] + RECOGNIZE_S:
+                        await asyncio.sleep(.02); continue
+                    named = t                               # nobody called on it, or the transcriber missed it
+                if p.buzz and named:
+                    p.window = max(window, named - p.buzz["t"] + .6)
                 if p.buzz and (c := p.answer(t)):
-                    return await say(type="answer", t=round(t, 2), guess=player.letter(c["a"]) or c["a"], p=c["p"], quick=c["quick"])
-                if p.buzz and t > p.buzz["t"] + 6:
-                    return await say(type="answer", t=round(t, 2), guess="UNKNOWN", p=0, quick=False)
+                    await say(type="answer", t=round(t, 2), guess=player.letter(c["a"]) or c["a"], p=c["p"], quick=c["quick"])
+                    return await ruling() if extra else None
+                if p.buzz and t > max(p.buzz["t"], named) + 6:
+                    await say(type="answer", t=round(t, 2), guess="UNKNOWN", p=0, quick=False)
+                    return await ruling() if extra else None
                 await asyncio.sleep(.02)
         tasks = [asyncio.create_task(x()) for x in (up, down, clock)]
         done, _ = await asyncio.wait(tasks, timeout=LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)

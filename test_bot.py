@@ -22,21 +22,33 @@ async def main():
     async def quiet(self, a): pass
     bot.Game.say = quiet
     g = bot.Game(VC(), CH(), who(1, "Reader"), who(2, "Player"))
-    ev = lambda **d: g.event(g.q, d)
-    # LeBot buzzes; a late human buzz does nothing; right answer scores
-    await g.start(); g.q.text = "what is"; await ev(type="buzz", why="sure", heard="what"); assert not await g.human(who(2, "Player"))
-    await ev(type="answer", guess="Water", p=.97); await g.judge("right"); await g.judge("right"); assert g.score == {"LeBot": 4, "Humans": 0}, g.score
-    # LeBot wrong interrupt, human takes the rebound
-    await g.start(); await ev(type="buzz", why="early", heard="x"); await ev(type="answer", guess="UNKNOWN", p=0); await g.judge("neg"); assert g.score["Humans"] == 4 and g.phase == "rebound"
-    assert await g.human(who(3, "Other")); await g.judge("right"); assert g.score["Humans"] == 8 and g.phase == "idle"
-    # the named player buzzes by talking; the reader and strangers don't; LeBot's late messages are ignored
-    await g.start(); q = g.q; loud = (np.ones(320) * 3000).astype(np.int16).tobytes()
+    async def ev(**d):
+        await g.event(g.q, d); await asyncio.sleep(.01)
+    loud = (np.ones(320) * 3000).astype(np.int16).tobytes()
+    # LeBot buzzes; a late human buzz does nothing; "correct" scores and opens the next question
+    await g.start(); g.q.text = "what is"; await ev(type="buzz", why="sure", heard="what", finished=False); assert not await g.human(who(2, "Player"))
+    await ev(type="answer", guess="Water", p=.97); await ev(type="verdict", right=True); assert g.score == {"LeBot": 4, "Humans": 0} and g.phase == "reading" and g.n == 2
+    await g.judge("right"); assert g.score["LeBot"] == 4
+    # wrong interrupt: +4 to the humans, one of them takes the rebound; then on to question 3
+    await ev(type="buzz", why="early", heard="x", finished=False); await ev(type="answer", guess="UNKNOWN", p=0); await ev(type="verdict", right=False); assert g.score["Humans"] == 4 and g.phase == "rebound"
+    assert await g.human(who(3, "Other")); assert g.q.mode == "human"; await ev(type="verdict", right=True); assert g.score["Humans"] == 8 and g.phase == "reading" and g.n == 3
+    # wrong after the end is no penalty; undo brings the choice back
+    await ev(type="buzz", why="question mark", heard="x?", finished=True); await ev(type="answer", guess="7", p=.2); await ev(type="verdict", right=False); assert g.score["Humans"] == 8 and g.phase == "rebound"
+    await g.take_back(); assert g.phase == "bot"; await g.judge("right"); assert g.score == {"LeBot": 8, "Humans": 8} and g.n == 4
+    # the named player buzzes by talking; the reader and strangers don't; a wrong interrupt gives LeBot 4 and a reread, where LeBot can't be penalised
+    q = g.q
     for _ in range(20): g.audio(1, loud); g.audio(3, loud)
     await asyncio.sleep(.01); assert g.phase == "reading" and q.buf
     for _ in range(9): g.audio(2, loud)
-    await asyncio.sleep(.01); assert g.phase == "human"; await g.event(q, dict(type="buzz", why="sure", heard="x")); assert g.phase == "human"
-    await g.judge("neg"); assert g.score == {"LeBot": 8, "Humans": 8}
-    await g.start(); await ev(type="Error", error="x"); assert g.phase == "idle"
+    await asyncio.sleep(.01); assert g.phase == "human" and q.mode == "human"; await ev(type="buzz", why="sure", heard="x"); assert g.phase == "human"
+    await ev(type="verdict", right=False); assert g.score == {"LeBot": 12, "Humans": 8} and g.phase == "reading" and g.reread and g.n == 4, (g.score, g.phase, g.n)
+    await ev(type="buzz", why="sure", heard="x", finished=False); await ev(type="answer", guess="7", p=.2); await ev(type="verdict", right=False); assert g.score == {"LeBot": 12, "Humans": 8} and g.n == 5 and g.phase == "reading"
+    await ev(type="Error", error="x"); assert g.phase == "idle"
+    # bonuses go to whoever got the tossup, once
+    g.bonuses = True
+    await g.start(); await ev(type="buzz", why="sure", heard="x", finished=True); await ev(type="answer", guess="7", p=.9); await ev(type="verdict", right=True); assert g.bonus == "LeBot" and g.q.mode == "bonus"
+    await ev(type="answer", guess="8", p=.9); await ev(type="verdict", right=True); assert g.score["LeBot"] == 26 and g.phase == "reading" and not g.bonus
+    await g.human(who(2, "Player")); await ev(type="verdict", right=True); assert g.bonus == "Humans" and g.q.mode == "human"; await ev(type="verdict", right=False); assert g.score["Humans"] == 12 and g.phase == "reading"
     await g.close(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y."
     print("game ok")
 asyncio.run(main())

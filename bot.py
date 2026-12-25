@@ -3,7 +3,7 @@
   /stop             leave
 All the thinking is the server's /play (player.py). This only moves audio and buttons.
 Env (.env): DISCORD_TOKEN, LEBOT_KEY, LEBOT_URL, DEEPGRAM_API_KEY (spoken answers; without it the answer is text only).
-  python bot.py            python bot.py check clip.wav   (no Discord: encrypts a recording like Discord does, runs it through the receiver and /play)
+  python bot.py            python bot.py check clip.wav [tossup|bonus|human]   (with a mode: also waits to be called on and for the ruling; no Discord: encrypts a recording like Discord does, runs it through the receiver and /play)
 Pycord's own voice receiving is marked broken (issue 3139), so Ears reads the call's packets itself."""
 import asyncio
 import collections
@@ -16,7 +16,6 @@ import struct
 import sys
 import time
 from pathlib import Path
-from urllib.parse import quote
 
 import davey
 import discord
@@ -88,15 +87,30 @@ class Ears:
 
 
 class Question:
-    """One tossup: reader audio in, on_event(message) out for every message of /play."""
-    def __init__(self, on_event):
-        self.buf, self.heard_at, self.on_event, self.text, self.done, self.logged = collections.deque(), None, on_event, "", False, False
+    """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
+    def __init__(self, on_event, mode="tossup", wait=True):
+        self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
+        self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
 
     def feed(self, pcm):
         self.buf.append(pcm); self.heard_at = time.monotonic()
 
+    async def tell(self, word):
+        if word == "human":
+            self.mode, self.done = "human", True
+        if self.ws:
+            try:
+                await self.ws.send(word)
+            except websockets.ConnectionClosed:
+                pass
+
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}&key={quote(os.environ.get('LEBOT_KEY', ''))}", max_size=None) as ws:
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}",
+                                      additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
+            self.ws = ws
+            if self.mode == "human":
+                await ws.send("human")
+
             async def up():
                 while True:
                     await asyncio.sleep(.04)
@@ -114,8 +128,6 @@ class Question:
                     if d["type"] == "answer":
                         self.done = True
                     await self.on_event(d)
-                    if self.done:
-                        return
                 if not self.done:
                     await self.on_event({"type": "Error", "error": "the server hung up"})
             finally:
@@ -135,7 +147,8 @@ def spoken(answer):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, player):
+    def __init__(self, vc, channel, reader, player, bonuses=False):
+        self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.vc, self.channel, self.reader, self.player = vc, channel, reader, player
         self.loop, self.http = asyncio.get_running_loop(), httpx.AsyncClient(timeout=4)
         self.score, self.n, self.phase, self.q, self.task, self.msg, self.who, self.loud = {"LeBot": 0, "Humans": 0}, 0, "idle", None, None, None, None, 0
@@ -179,13 +192,29 @@ class Game:
         else:
             await self.msg.edit(content=text, view=view)
 
-    async def start(self):
-        if self.phase == "reading":
-            return
-        self.phase, self.who, self.loud, self.active, self.n = "reading", None, 0, time.monotonic(), self.n + 1
-        self.q = q = Question(lambda d: self.event(q, d))
+    def listen(self, mode):
+        self.quiet()
+        self.q = q = Question(lambda d: self.event(q, d), mode)
         self.task = asyncio.create_task(self.guard(q))
-        await self.show(f"Question {self.n}: listening. {self.reader.display_name}, read now.", Reading(self), new=True)
+
+    def quiet(self):
+        """stop listening"""
+        if self.task:
+            self.task.cancel()
+        self.q = self.task = None
+
+    async def start(self, reread=False, note=""):
+        if self.phase in ("reading", "closed"):
+            return
+        self.phase, self.who, self.loud, self.active, self.reread, self.bonus = "reading", None, 0, time.monotonic(), reread, None
+        self.n += not reread
+        self.listen("tossup")
+        await self.show(f"{note}Question {self.n}: listening. {self.reader.display_name}, " + ("reread it for LeBot." if reread else "read now."), Reading(self), new=True)
+
+    async def start_bonus(self, side, note):
+        self.phase, self.bonus, self.active, self.interrupt, self.last = "bot" if side == "LeBot" else "human", side, time.monotonic(), False, "(spoken)"
+        self.listen("bonus" if side == "LeBot" else "human")
+        await self.show(f"{note}Bonus for {side}: {self.reader.display_name}, read it all" + (". LeBot answers when you stop." if side == "LeBot" else ", then rule on their answer."), JudgeBonus(self), new=True)
 
     async def guard(self, q):
         self.loop.call_later(6, lambda: self.loop.create_task(self.deaf(q)))
@@ -198,61 +227,87 @@ class Game:
             await self.event(q, {"type": "Error", "error": type(e).__name__})
 
     async def deaf(self, q):
-        if self.q is q and self.phase == "reading" and not q.heard_at:
+        if self.q is q and q.mode != "human" and not q.heard_at:
             s = self.vc._connection.dave_session
             log.warning("no reader audio: %s | encryption %s | speakers known %s, reader %s", dict(self.ears.n), s, self.ears.users(), self.reader.id)
-            await self.show(f"I can't hear {self.reader.display_name}. Check that you're unmuted in my voice channel, then talk again.", Reading(self))
+            await self.channel.send(f"I can't hear {self.reader.display_name}. Check that you're unmuted in my voice channel, then talk again.")
 
     async def event(self, q, d):
         if q is not self.q:
             return
-        if d["type"] in ("buzz", "answer", "Error") or d["type"] == "heard" and not q.logged:
+        k = d["type"]
+        if k == "check":
+            log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
+        elif k != "heard" or not q.logged:
             q.logged = True
-            log.info("Q%d %s | packets %s", self.n, {k: v for k, v in d.items() if k != "heard"}, dict(self.ears.n))
-        if d["type"] == "Error":
+            log.info("Q%d %s | packets %s", self.n, d, dict(self.ears.n))
+        if k == "Error" and not q.done:
             self.phase, self.q = "idle", None
             await self.show(f"Something broke ({d['error'][:120]}). Press Next question and reread it.", Idle(self))
-        elif d["type"] == "buzz" and self.phase == "reading":
-            self.phase, self.who, q.why = "bot", "LeBot", WHY.get(d["why"], d["why"])
+        elif k == "buzz" and self.phase == "reading":
+            self.phase, self.who, self.interrupt, q.why, q.at = "bot", "LeBot", not d.get("finished"), WHY.get(d["why"], d["why"]), len(d["heard"])
             self.play(beep(880))
-            q.at = len(d["heard"])
-        elif d["type"] == "answer" and self.phase == "bot":
-            a = "no answer" if d["guess"] == "UNKNOWN" else d["guess"]
-            self.last, self.q = a, None
+            await self.show(f"🔔 **LeBot buzzed** ({q.why}). Say \"LeBot\" to call on it.\n> {d['heard']} **[buzz]**", Called(self))
+        elif k == "answer" and self.phase == "bot":
+            self.last = a = "no answer" if d["guess"] == "UNKNOWN" else d["guess"]
             asyncio.create_task(self.say(a))
-            t = q.text
-            await self.show(f"🔔 **LeBot: {discord.utils.escape_markdown(a)}** ({round(d['p'] * 100)}% sure, {q.why})\n> {t[:q.at]} **[buzz]** {t[q.at:]}", Judge(self))
+            text = q.text if self.bonus else f"{q.text[:q.at]} **[buzz]** {q.text[q.at:]}"
+            await self.show(f"🔔 **LeBot: {discord.utils.escape_markdown(a)}** ({round(d['p'] * 100)}% sure{'' if self.bonus else ', ' + q.why}). Say \"correct\" or \"incorrect\".\n> {text}", (JudgeBonus if self.bonus else Judge)(self))
+        elif k == "verdict" and self.phase in ("bot", "human"):
+            asyncio.create_task(self.ruled(q, d["right"]))            # not from here: judge() stops the task this runs in
+
+    async def ruled(self, q, right):
+        async with self.lock:
+            if q is self.q:
+                await self.judge("right" if right else "neg" if self.interrupt else "wrong")
 
     async def human(self, user):
         if self.phase not in ("reading", "rebound"):
             return False
-        q, late, self.phase, self.who, self.active = self.q, self.phase == "rebound", "human", user, time.monotonic()
-        self.q = None
-        if self.task and not late:
-            self.task.cancel()
+        q, late, self.phase, self.who, self.active, self.last = self.q, self.phase == "rebound", "human", user, time.monotonic(), "(spoken)"
+        self.interrupt = not late and not (q and re.search(r"[.?]$", q.text) and time.monotonic() - (q.heard_at or 0) > .5)       # the reader had stopped: not an interrupt
         self.play(beep(440))
-        self.last = "(spoken)"
-        await self.show(f"🖐 **{user.display_name}** buzzed. Say your answer." + (f"\n> {q.text} **[buzz]**" if q and q.text else ""), Judge(self))
+        if q and not late:
+            await q.tell("human")
+        else:
+            self.listen("human")
+        await self.show(f"🖐 **{user.display_name}** buzzed. Say your answer; the reader then says \"correct\" or \"incorrect\"." + (f"\n> {q.text} **[buzz]**" if q and q.text else ""), Judge(self))
         return True
 
     async def judge(self, kind):
         """kind: right | wrong | neg (wrong interrupt)"""
         if self.phase not in ("bot", "human"):
             return
-        me, other = ("LeBot", "Humans") if self.phase == "bot" else ("Humans", "LeBot")
-        self.score[me] += 4 * (kind == "right"); self.score[other] += 4 * (kind == "neg")
-        bot, name = self.phase == "bot", self.who if self.phase == "bot" else self.who.display_name
-        line = f"Q{self.n}: {name} {discord.utils.escape_markdown(self.last)}: " + {"right": "right, +4", "wrong": "wrong", "neg": f"wrong interrupt, +4 {other}"}[kind]
-        if kind != "right" and bot:
+        bot, late = self.phase == "bot", self.who is not None and self.reread
+        me, other = ("LeBot", "Humans") if bot else ("Humans", "LeBot")
+        self.undo = dict(score=dict(self.score), phase=self.phase, who=self.who, last=self.last, n=self.n, bonus=self.bonus, interrupt=self.interrupt, reread=self.reread)
+        worth, neg = 10 if self.bonus else 4, kind == "neg" and not self.bonus and not late            # the second team can't be penalised
+        self.score[me] += worth * (kind == "right"); self.score[other] += 4 * neg
+        name = me if self.bonus else "LeBot" if bot else self.who.display_name
+        line = f"{'Bonus' if self.bonus else 'Q'}{'' if self.bonus else self.n}: {name} {discord.utils.escape_markdown(self.last)}: " + (f"right, +{worth}" if kind == "right" else f"wrong interrupt, +4 {other}" if neg else "wrong")
+        done, was_bonus, first = kind == "right" or bool(self.bonus) or late, self.bonus, self.undo
+        self.quiet(); self.phase = "idle"
+        await self.show(line)
+        if kind == "right" and self.bonuses and not was_bonus:
+            return await self.start_bonus(me, "")
+        if done:
+            return await self.start()
+        self.reread = True
+        if bot:
             self.phase = "rebound"
-            return await self.show(line + "\nHumans may answer: buzz, or move on.", Rebound(self))
-        self.phase = "idle"
-        await self.show(line + ("\nReread it for LeBot with Next question, or move on." if kind != "right" else ""), Idle(self))
+            return await self.show("Humans may answer: reread it if LeBot interrupted. Press BUZZ, or move on.", Rebound(self), new=True)
+        await self.start(reread=True)
+
+    async def take_back(self):
+        if not self.undo or self.phase not in ("reading", "rebound", "bot", "human", "idle"):
+            return
+        self.quiet()
+        u, self.undo = self.undo, None
+        self.__dict__.update(u)
+        await self.show(f"Took back the last ruling. {'LeBot' if self.phase == 'bot' else 'Humans'} said {discord.utils.escape_markdown(self.last)}: how was it?", (JudgeBonus if self.bonus else Judge)(self), new=True)
 
     async def close(self, why="Bye."):
-        self.phase, self.q = "closed", None
-        if self.task:
-            self.task.cancel()
+        self.quiet(); self.phase = "closed"
         self.vc._connection.remove_socket_listener(self.ears.packet)
         log.info("voice packets: %s", dict(self.ears.n))
         await self.vc.disconnect(force=True)
@@ -291,13 +346,22 @@ BUZZ = ("BUZZ", S.success, lambda g, i: g.human(i.user), False)
 
 async def cancel(g, i):
     if g.phase == "reading":
-        g.task.cancel(); g.phase, g.q = "idle", None
+        g.quiet(); g.phase = "idle"
         await g.show(f"Question {g.n} cancelled.", Idle(g))
 
-Idle = view(NEXT)
-Reading = view(BUZZ, ("Cancel", S.secondary, cancel))
-Judge = view(("Right +4", S.success, lambda g, i: g.judge("right")), ("Wrong", S.secondary, lambda g, i: g.judge("wrong")), ("Wrong interrupt", S.danger, lambda g, i: g.judge("neg")))
-Rebound = view(BUZZ, NEXT)
+
+async def go(g, i):
+    if g.phase == "bot" and g.q:
+        await g.q.tell("go")
+
+UNDO = ("Undo last ruling", S.secondary, lambda g, i: g.take_back())
+RULE = lambda label, style, kind: (label, style, lambda g, i: g.judge(kind))
+Idle = view(NEXT, UNDO)
+Reading = view(BUZZ, ("Cancel", S.secondary, cancel), UNDO)
+Called = view(("LeBot, go", S.primary, go))
+Judge = view(RULE("Right +4", S.success, "right"), RULE("Wrong", S.secondary, "wrong"), RULE("Wrong interrupt", S.danger, "neg"))
+JudgeBonus = view(RULE("Right +10", S.success, "right"), RULE("Wrong", S.secondary, "wrong"), UNDO)
+Rebound = view(BUZZ, NEXT, UNDO)
 
 
 def make_bot():
@@ -309,7 +373,8 @@ def make_bot():
         log.info("online as %s", bot.user)
 
     @bot.slash_command(guild_ids=[GUILD], description="LeBot joins your voice channel and plays while you read tossups")
-    async def duel(ctx, player: discord.Option(discord.Member, "who plays LeBot: they can buzz by just talking", required=False)):
+    async def duel(ctx, player: discord.Option(discord.Member, "who plays LeBot: they can buzz by just talking", required=False),
+                   bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -319,13 +384,13 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player, bonuses)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
             return await ctx.respond(f"I couldn't join the voice channel ({type(e).__name__}).")
         await ctx.respond(f"I'm in. {ctx.author.display_name} reads" + (f", {player.display_name} plays (talk to buzz, or press BUZZ)." if player else ". Anyone can press BUZZ.")
-                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on. I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
+                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
         await g.show("Ready.", Idle(g), new=True)
 
     @bot.slash_command(guild_ids=[GUILD], description="Stop the game and leave")
@@ -363,7 +428,7 @@ async def check(wav):
     async def event(d):
         if d["type"] != "check":
             out.append(d); print(f"{time.monotonic() - t0:5.2f}", {k: v for k, v in d.items() if k != "type"} if d["type"] != "heard" else d["text"][-70:])
-    q = Question(event)
+    q = Question(event, *sys.argv[3:4], wait=len(sys.argv) > 3)
     e = Ears(lambda: key, lambda: {7: 42}, lambda: None, lambda u, x: q.feed(x) if u == 42 else None)
     run = asyncio.create_task(q.run())
     for i in range(0, len(pcm) - 3839, 3840):
@@ -373,9 +438,10 @@ async def check(wav):
         e.packet(head + body + n)
         if run.done():
             break
-    await asyncio.wait_for(run, 15)
+    q.heard_at = None
+    await asyncio.wait_for(run, 30)
     print(dict(e.n))
-    assert e.n["heard"] > 50 and out[-1]["type"] == "answer"
+    assert e.n["heard"] > 50 and out[-1]["type"] in ("answer", "verdict")
 
 
 if __name__ == "__main__":

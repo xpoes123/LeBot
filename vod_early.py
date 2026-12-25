@@ -11,7 +11,7 @@ import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
 from vod_dense import HEAD
-from player import ASKS, ONEWORD, one_way, Early, feats, letter, named_choice, over
+from player import ASKS, REALLY, ONEWORD, one_way, Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -172,7 +172,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
         if t < k:
             k, why = t, "heard choice"
     if bar is not None:
-        ms = [(t, x) for t, x in moments(plan, heard) if t < k]
+        ms = [(t, x) for t, x in moments(plan, heard) if t < k and REALLY.search(HEAD.sub("", x))]
         if ms:
             p = model([feats(plan, x, t) for t, x in ms])
             hit = np.nonzero(p >= np.array([QBAR if over(x) else bar for _, x in ms]))[0]
