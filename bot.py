@@ -533,7 +533,8 @@ def make_bot():
     async def duel(ctx, bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
                    strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
                    insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False),
-                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=30, max_value=95, required=False, default=None)):
+                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=30, max_value=95, required=False, default=None),
+                   crazy: discord.Option(bool, "for fun: buzzes on a hunch (strong, confidence 40)", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -543,7 +544,7 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong, insights, confidence)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong or crazy, insights, 40 if crazy else confidence)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
