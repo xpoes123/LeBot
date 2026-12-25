@@ -14,7 +14,7 @@ class Msg:
 class CH:
     said = []
     async def send(s, text, **k): CH.said.append(text); return Msg()
-who = lambda i, n: types.SimpleNamespace(id=i, display_name=n)
+who = lambda i, n: types.SimpleNamespace(id=i, display_name=n, bot=False)
 
 async def main():
     async def hang(self): await asyncio.sleep(99)
@@ -44,6 +44,17 @@ async def main():
     await ev(type="verdict", right=False); assert g.score == {"LeBot": 12, "Humans": 8} and g.phase == "reading" and g.reread and g.n == 4, (g.score, g.phase, g.n)
     await ev(type="buzz", why="sure", heard="x", finished=False); await ev(type="answer", guess="7", p=.2); await ev(type="verdict", right=False); assert g.score == {"LeBot": 12, "Humans": 8} and g.n == 5 and g.phase == "reading"
     await ev(type="Error", error="x"); assert g.phase == "idle"
+    # after LeBot's miss the player may take it by talking; with everyone=True so may anybody but the reader
+    g.phase = "idle"; g.reread = False; await g.start(); await ev(type="buzz", why="sure", heard="x", finished=True); await ev(type="answer", guess="7", p=.2); await ev(type="verdict", right=False); assert g.phase == "rebound"
+    for _ in range(9): g.audio(3, loud)
+    await asyncio.sleep(.01); assert g.phase == "rebound"
+    for _ in range(9): g.audio(2, loud)
+    await asyncio.sleep(.01); assert g.phase == "human"; await ev(type="verdict", right=False); assert g.phase == "reading"
+    g.everyone = True; g.vc.guild = types.SimpleNamespace(get_member=lambda i: types.SimpleNamespace(id=i, display_name="Third", bot=i == 9))
+    for _ in range(9): g.audio(1, loud); g.audio(9, loud)
+    await asyncio.sleep(.01); assert g.phase == "reading"
+    for _ in range(9): g.audio(3, loud)
+    await asyncio.sleep(.01); assert g.phase == "human" and g.who.display_name == "Third"; await ev(type="verdict", right=True); g.score["Humans"] = 8; g.score["LeBot"] = 12; g.everyone = False; g.phase = "idle"; g.reread = False
     # bonuses go to whoever got the tossup, once
     g.bonuses = True
     await g.start(); await ev(type="buzz", why="sure", heard="x", finished=True); await ev(type="answer", guess="7", p=.9); await ev(type="verdict", right=True); assert g.bonus == "LeBot" and g.q.mode == "bonus"

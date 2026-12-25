@@ -176,13 +176,14 @@ def spoken(answer):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, player, bonuses=False, strong=False):
+    def __init__(self, vc, channel, reader, player, bonuses=False, strong=False, everyone=False):
+        self.everyone = everyone            # anyone but the reader buzzes by talking
         self.strong = strong
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts = {}
         self.vc, self.channel, self.reader, self.player = vc, channel, reader, player
         self.loop, self.http = asyncio.get_running_loop(), httpx.AsyncClient(timeout=4)
-        self.score, self.n, self.phase, self.q, self.task, self.msg, self.who, self.loud = {"LeBot": 0, "Humans": 0}, 0, "idle", None, None, None, None, 0
+        self.score, self.n, self.phase, self.q, self.task, self.msg, self.who, self.loud = {"LeBot": 0, "Humans": 0}, 0, "idle", None, None, None, None, {}
         self.active, self.lock, self.last = time.monotonic(), asyncio.Lock(), None
         c = vc._connection
         self.ears = Ears(lambda: bytes(vc.secret_key), lambda: c.ssrc_user_map, lambda: c.dave_session, lambda u, x: self.loop.call_soon_threadsafe(self.audio, u, x))
@@ -191,11 +192,16 @@ class Game:
     def audio(self, user, pcm):
         if user == self.reader.id and self.q:
             self.q.feed(pcm)
-        elif self.phase == "reading" and self.player and user == self.player.id:       # the named player talks: that is a buzz
+        elif self.phase in ("reading", "rebound") and (self.everyone or self.player and user == self.player.id):       # a player talks: that is a buzz
             x = np.frombuffer(pcm, np.int16).astype(float)
-            self.loud = self.loud + 1 if np.sqrt((x * x).mean()) > 500 else 0
-            if self.loud >= 8:                                                          # 160 ms, so a click or a breath doesn't count
-                self.loop.create_task(self.human(self.player))
+            self.loud[user] = self.loud.get(user, 0) + 1 if np.sqrt((x * x).mean()) > 500 else 0
+            if self.loud[user] == 8:                                                    # 160 ms, so a click or a breath doesn't count
+                self.loop.create_task(self.spoke(user))
+
+    async def spoke(self, user):
+        who = self.player if self.player and user == self.player.id else self.vc.guild.get_member(user) or await self.vc.guild.fetch_member(user)
+        if not who.bot:
+            await self.human(who)
 
     def play(self, pcm):
         if self.vc.is_playing():
@@ -247,7 +253,7 @@ class Game:
     async def start(self, reread=False, note=""):
         if self.phase in ("reading", "closed"):
             return
-        self.phase, self.who, self.loud, self.active, self.reread, self.bonus = "reading", None, 0, time.monotonic(), reread, None
+        self.phase, self.who, self.loud, self.active, self.reread, self.bonus = "reading", None, {}, time.monotonic(), reread, None
         self.n += not reread
         self.drafts = {}
         self.listen("tossup")
@@ -340,7 +346,7 @@ class Game:
             return await self.start()
         self.reread = True
         if bot:
-            self.phase = "rebound"
+            self.phase, self.loud = "rebound", {}
             return await self.show("Humans may answer: reread it if LeBot interrupted. Press BUZZ, or move on.", Rebound(self), new=True)
         await self.start(reread=True)
 
@@ -421,7 +427,8 @@ def make_bot():
     @bot.slash_command(guild_ids=[GUILD], description="LeBot joins your voice channel and plays while you read tossups")
     async def duel(ctx, player: discord.Option(discord.Member, "who plays LeBot: they can buzz by just talking", required=False),
                    bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
-                   strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False)):
+                   strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
+                   everyone: discord.Option(bool, "a team: anyone in the call except you buzzes by talking", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -431,12 +438,12 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player, bonuses, strong)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player, bonuses, strong, everyone)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
             return await ctx.respond(f"I couldn't join the voice channel ({type(e).__name__}).")
-        await ctx.respond(f"I'm in. {ctx.author.display_name} reads" + (f", {player.display_name} plays (talk to buzz, or press BUZZ)." if player else ". Anyone can press BUZZ.")
+        await ctx.respond(f"I'm in. {ctx.author.display_name} reads" + (f", {player.display_name} plays (talk to buzz, or press BUZZ)." if player else ". Everyone else in the call buzzes by talking, or with BUZZ, so stay quiet otherwise." if everyone else ". Anyone can press BUZZ.")
                           + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
         await g.show("Ready.", Idle(g), new=True)
 

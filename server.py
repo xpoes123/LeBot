@@ -307,6 +307,10 @@ async def play(ws: WebSocket):
 
         async def ruling():
             """after an answer: the reader says correct or incorrect. It must open an utterance and stay unchanged for a moment, so the question's own words don't count"""
+            if human.is_set() and ws.query_params.get("pcm"):          # buzzed mid-question: its last words are still on their way ("which correct term"), so first real silence, then the transcript catching up
+                t = now()
+                while now() - max(t, p.voice, p.changed) < .7:
+                    await asyncio.sleep(.02)
             text, at, start = p.text, now(), len(p.text.split())
             while True:
                 if p.text != text:
