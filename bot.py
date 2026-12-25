@@ -203,7 +203,7 @@ class Game:
     def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None):
         self.strong, self.confidence = strong, confidence
         log.info("game: reader %s, bonuses %s, strong %s, insights %s, confidence %s", reader.display_name, bonuses, strong, insights, confidence or "default")
-        self.buzzed_at = 0.0
+        self.buzzed_at, self.reader_at = 0.0, -1e9
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
         self.vc, self.channel, self.reader = vc, channel, reader
@@ -217,6 +217,8 @@ class Game:
         self.public = asyncio.create_task(self.panel()) if insights else None
 
     def audio(self, user, pcm):
+        if user == self.reader.id:
+            self.reader_at = time.monotonic()
         if user == self.reader.id and self.q:
             self.q.feed(pcm)
 
@@ -349,7 +351,7 @@ class Game:
             log.info("insights ended: %s", e)
 
     async def deaf(self, q):
-        if self.q is q and q.mode != "human" and not q.heard_at:
+        if self.q is q and q.mode != "human" and not q.heard_at and time.monotonic() - self.reader_at > 90:        # quiet between questions is fine
             s = self.vc._connection.dave_session
             log.warning("no reader audio: %s | encryption %s | speakers known %s, reader %s", dict(self.ears.n), s, self.ears.users(), self.reader.id)
             await self.channel.send(f"I can't hear {self.reader.display_name}. Check that you're unmuted in my voice channel, then talk again.")
