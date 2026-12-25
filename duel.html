@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LeBot duel</title>
 <link rel="stylesheet" href="/tokyo-night.css">
 <style>
+  [hidden] { display: none !important; }
   body { background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
   main { max-width: 900px; margin: 0 auto; }
   h1 { font-size: 20px; margin: 0; } .k { color: var(--muted); font-size: 14px; }
@@ -35,7 +36,7 @@
 const $ = id => document.getElementById(id), q = new URLSearchParams(location.search).get('key');
 let key = q || ''; try { if (q) { localStorage.setItem('lebot-key', q); history.replaceState(0, '', location.pathname); } else key = localStorage.getItem('lebot-key') || ''; } catch (e) {}
 const WHY = { sure: 'sure of the answer', early: 'expects to have it in time', 'last item': 'last item started', 'heard choice': 'heard the choice it wanted', 'choice Z': 'choice Z started', 'question mark': 'question over', pause: 'reader stopped' };
-let mic = null, sock = null, rec = null, who = null, text = '', at = null, answer = '', log = [], ac = null;
+let mic = null, sock = null, rec = null, who = null, rebound = false, text = '', at = null, answer = '', log = [], ac = null;
 const warn = m => { $('warn').textContent = m; $('warn').hidden = !m; };
 const beep = f => { const o = ac.createOscillator(), g = ac.createGain(); g.gain.value = .15; o.frequency.value = f; o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + .25); };
 function draw() {
@@ -51,17 +52,19 @@ function stop() {
   if (sock) { sock.onclose = sock.onmessage = null; sock.close(); } sock = null; $('go').textContent = 'Start question'; $('hb').disabled = true;
 }
 async function start() {
-  stop(); warn(''); who = null; text = answer = ''; at = null; $('judge').hidden = true; $('why').textContent = ''; $('big').className = ''; $('again').disabled = true; draw();
+  stop(); warn(''); who = null; rebound = false; text = answer = ''; at = null; $('judge').hidden = true; $('why').textContent = ''; $('big').className = ''; $('again').disabled = true; draw();
   ac = ac || new AudioContext();
   try { mic = mic && mic.active ? mic : await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return warn('Microphone blocked: ' + e.message + '. Allow it for this site, then press Start.'); }
   const s = sock = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/play?window=' + $('win').value + '&key=' + encodeURIComponent(key));
   $('big').textContent = 'Connecting…';
+  let opened = false;
   s.onopen = () => {
+    opened = true;
     rec = new MediaRecorder(mic, { mimeType: 'audio/webm;codecs=opus' });
     rec.ondataavailable = e => { if (e.data.size && s.readyState === 1) s.send(e.data); };
     rec.start(100); $('big').textContent = 'Listening. Read now.'; $('go').textContent = 'Stop'; $('hb').disabled = false;
   };
-  s.onclose = e => { stop(); if (e.code === 1008) { warn('Access key missing or wrong: open this page once with ?key=...'); $('big').textContent = 'Ready'; } else if (!answer) { warn('Connection lost. Press Start and reread the question.'); $('big').textContent = 'Ready'; } };
+  s.onclose = e => { stop(); if (e.code === 1008 || !opened) { warn('LeBot refused the connection. The access key is missing or wrong (open this page once with ?key=...), or the server is down.'); $('big').textContent = 'Ready'; } else if (!answer) { warn('Connection lost. Press Start and reread the question.'); $('big').textContent = 'Ready'; } };
   s.onmessage = m => {
     const d = JSON.parse(m.data);
     if (d.type === 'Error') { warn('Error: ' + d.error); }
@@ -73,16 +76,17 @@ async function start() {
   };
 }
 function human() {
+  if (rebound) { rebound = false; $('hb').disabled = true; who = 'you'; answer = '(rebound)'; $('big').textContent = 'Player rebound'; $('judge').hidden = false; return; }
   if (!sock || who) return;
   who = 'you'; at = text.length; beep(440); stop(); draw(); $('big').className = 'you'; $('big').textContent = 'Player buzzed'; $('why').textContent = 'Say the answer, then mark it.'; answer = '(spoken)'; $('judge').hidden = false;
 }
 function mark(kind) {
   const bot = who === 'bot', me = kind === 'ok' ? 4 : 0, other = kind === 'neg' ? 4 : 0;
   log.push({ who: bot ? 'LeBot' : 'Player', a: answer, how: { ok: 'right', no: 'wrong', neg: 'wrong interrupt' }[kind], b: bot ? me : other, p: bot ? other : me });
-  $('judge').hidden = true; $('again').disabled = bot || kind === 'ok'; $('big').className = ''; $('big').textContent = kind === 'ok' ? 'Next question' : bot ? 'Player may answer. Mark it with Player buzz if right.' : 'Reread the question for LeBot'; scores();
-  if (bot && kind !== 'ok') { $('hb').disabled = false; $('hb').onclick = () => { $('hb').onclick = human; $('hb').disabled = true; who = 'you'; answer = '(rebound)'; $('big').textContent = 'Player rebound'; $('judge').hidden = false; }; }
+  $('judge').hidden = true; $('again').disabled = bot || kind === 'ok'; $('big').className = ''; $('big').textContent = kind === 'ok' ? 'Next question' : bot ? 'Player may answer: buzz again' : 'Reread the question for LeBot'; scores();
+  if (bot && kind !== 'ok') { rebound = true; $('hb').disabled = false; }
 }
-$('go').onclick = () => { $('hb').onclick = human; sock ? (stop(), $('big').textContent = 'Stopped') : start(); }; $('again').onclick = start; $('hb').onclick = human;
+$('go').onclick = () => { rebound = false; sock ? (stop(), $('big').textContent = 'Stopped') : start(); }; $('again').onclick = start; $('hb').onclick = human;
 $('ok').onclick = () => mark('ok'); $('no').onclick = () => mark('no'); $('neg').onclick = () => mark('neg'); $('undo').onclick = () => { log.pop(); scores(); };
-addEventListener('keydown', e => { if (e.code === 'Space' && sock && !who) { e.preventDefault(); human(); } });
+addEventListener('keydown', e => { if (e.code === 'Space' && !e.repeat && (rebound || sock && !who)) { e.preventDefault(); human(); } });
 </script></body></html>
