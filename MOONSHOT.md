@@ -57,3 +57,7 @@ Today's bot -2 -> known end of question +2 -> buzz at 85% own odds, still Opus 4
 Sonnet 5.6: +34 at the same 85% bar, +44 at a 90% bar (bar picked after seeing these matches, so confirm on new ones);
 median delay 1.6 s vs 2.1 s, half the token price. 85%+ checks right: Sonnet 197/210, Opus 5.6 202/205, Opus 4.8 146/163.
 Bonuses: Opus 5.6 116/122, Sonnet 5.6 118/122, humans 50 of the same 122.
+
+**FROZEN before scoring 2015 and 2018 LADWP:** one call per check at low effort, measured delays, known end, no presets.
+Opus 5.6 at 85%, Sonnet 5.6 at 90%. Whichever wins on these goes into the test copy; a gap under 10 points is a tie and Sonnet
+(faster, half the price) wins ties.

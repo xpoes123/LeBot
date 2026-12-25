@@ -1,0 +1,741 @@
+{
+ "title": "2015 LADWP final",
+ "url": "https://www.youtube.com/watch?v=pzFvU09-qNQ",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 383.3,
+   "end": 399.18,
+   "gold": "resonance",
+   "buzzes": [
+    [
+     399.0,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "MATH",
+   "mc": false,
+   "start": 444.94,
+   "end": 462.5,
+   "gold": "14/3",
+   "buzzes": [
+    [
+     462.47,
+     "?",
+     false
+    ],
+    [
+     471.3,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 478.96,
+   "end": null,
+   "gold": "X) semiconductor",
+   "buzzes": [
+    [
+     488.79,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 549.1,
+   "end": null,
+   "gold": "Y) Earth's axial precession",
+   "buzzes": [
+    [
+     559.6,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 569.44,
+    "end": 585.89,
+    "buzz": [
+     585.61,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 641.99,
+   "end": null,
+   "gold": "tobacco mosaic virus",
+   "buzzes": [
+    [
+     653.05,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 686.7,
+   "end": 701.62,
+   "gold": "Ostwald process",
+   "buzzes": [
+    [
+     706.88,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 721.34,
+   "end": 734.27,
+   "gold": "Planck's constant",
+   "buzzes": [
+    [
+     734.37,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "MATH",
+   "mc": false,
+   "start": 778.33,
+   "end": 794.33,
+   "gold": "y = 7",
+   "buzzes": [
+    [
+     797.01,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 847.54,
+   "end": 864.09,
+   "gold": "accessory pigments",
+   "buzzes": [
+    [
+     863.87,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 922.1,
+   "end": 944.59,
+   "gold": "2 and 3",
+   "buzzes": [
+    [
+     946.49,
+     "?",
+     false
+    ],
+    [
+     950.2,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 957.27,
+   "end": 982.54,
+   "gold": "W) organic LED displays require backlights",
+   "buzzes": [
+    [
+     982.58,
+     "?",
+     false
+    ],
+    [
+     986.1,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 992.4,
+   "end": null,
+   "gold": "W) ammonia",
+   "buzzes": [
+    [
+     1005.03,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1013.08,
+    "end": 1025.92,
+    "buzz": [
+     1027.37,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1034.79,
+   "end": 1041.77,
+   "gold": "heliopause",
+   "buzzes": [
+    [
+     1041.59,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 1094.19,
+   "end": 1112.77,
+   "gold": "Z) alternation of multicellular generations",
+   "buzzes": [
+    [
+     1112.65,
+     "?",
+     false
+    ],
+    [
+     1115.54,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1161.24,
+   "end": 1174.68,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     1175.04,
+     "?",
+     false
+    ],
+    [
+     1178.85,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1186.39,
+   "end": 1198.52,
+   "gold": "3 times square root of 5",
+   "buzzes": [
+    [
+     1198.06,
+     "?",
+     false
+    ],
+    [
+     1208.13,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1218.54,
+   "end": 1241.21,
+   "gold": "Y) decay time",
+   "buzzes": [
+    [
+     1240.77,
+     "?",
+     false
+    ],
+    [
+     1244.2,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1249.63,
+   "end": 1274.99,
+   "gold": "1 and 3",
+   "buzzes": [
+    [
+     1275.37,
+     "?",
+     false
+    ],
+    [
+     1279.56,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1328.43,
+   "end": 1336.65,
+   "gold": "chlorosis",
+   "buzzes": [
+    [
+     1336.16,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1377.84,
+   "end": 1389.99,
+   "gold": "Leidenfrost effect",
+   "buzzes": [
+    [
+     1389.59,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 2131.26,
+   "end": 2143.91,
+   "gold": "W) thallium",
+   "buzzes": [
+    [
+     2143.21,
+     "?",
+     false
+    ],
+    [
+     2147.48,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 2154.39,
+   "end": null,
+   "gold": "calcium carbonate",
+   "buzzes": [
+    [
+     2161.51,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 2211.01,
+   "end": null,
+   "gold": "photoelectric effect",
+   "buzzes": [
+    [
+     2219.39,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 2253.54,
+   "end": null,
+   "gold": "Michelson-Morley experiment",
+   "buzzes": [
+    [
+     2258.52,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 2302.82,
+   "end": 2321.26,
+   "gold": "X) aloe vera",
+   "buzzes": [
+    [
+     2320.75,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "cat": "MATH",
+   "mc": false,
+   "start": 2360.63,
+   "end": 2369.77,
+   "gold": "136",
+   "buzzes": [
+    [
+     2370.97,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 2424.69,
+   "end": null,
+   "gold": "polyvinyl chloride (PVC)",
+   "buzzes": [
+    [
+     2430.65,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 2439.68,
+    "end": 2449.69,
+    "buzz": [
+     2453.78,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 28,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 2461.44,
+   "end": null,
+   "gold": "carbon",
+   "buzzes": [
+    [
+     2472.17,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 2507.42,
+   "end": 2527.91,
+   "gold": "X) 4 x 10^6",
+   "buzzes": [
+    [
+     2527.32,
+     "?",
+     false
+    ],
+    [
+     2530.35,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 30,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 2578.19,
+   "end": null,
+   "gold": "bremsstrahlung",
+   "buzzes": [
+    [
+     2582.69,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 2765.76,
+   "end": null,
+   "gold": "Z) postzygotic isolation",
+   "buzzes": [
+    [
+     2780.18,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "cat": "MATH",
+   "mc": false,
+   "start": 2826.02,
+   "end": 2841.3,
+   "gold": "4",
+   "buzzes": [
+    [
+     2841.04,
+     "?",
+     false
+    ],
+    [
+     2848.67,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 2855.85,
+   "end": null,
+   "gold": "+4",
+   "buzzes": [
+    [
+     2879.31,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 2933.24,
+   "end": 2952.82,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     2953.44,
+     "?",
+     false
+    ],
+    [
+     2957.5,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 2966.05,
+   "end": 2975.19,
+   "gold": "subgiant branch",
+   "buzzes": [
+    [
+     2975.15,
+     "?",
+     false
+    ],
+    [
+     2978.91,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 2985.91,
+   "end": null,
+   "gold": "Y) electron capture",
+   "buzzes": [
+    [
+     2995.75,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 3003.0,
+    "end": 3018.09,
+    "buzz": [
+     3017.72,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 37,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 3092.6,
+   "end": null,
+   "gold": "thermocycler",
+   "buzzes": [
+    [
+     3102.98,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 38,
+   "cat": "MATH",
+   "mc": true,
+   "start": 3134.54,
+   "end": null,
+   "gold": "Y) 6 sin^2(2 theta) cos(2 theta)",
+   "buzzes": [
+    [
+     3150.41,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 3163.22,
+    "end": 3184.18,
+    "buzz": [
+     3183.82,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 39,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 3227.6,
+   "end": 3246.84,
+   "gold": "X) Na2O2",
+   "buzzes": [
+    [
+     3246.4,
+     "?",
+     false
+    ],
+    [
+     3249.32,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 40,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 3254.18,
+   "end": null,
+   "gold": "W) olivine",
+   "buzzes": [
+    [
+     3263.54,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 41,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 3304.01,
+   "end": 3320.65,
+   "gold": "25",
+   "buzzes": [
+    [
+     3324.3,
+     "?",
+     false
+    ],
+    [
+     3328.93,
+     "?",
+     false
+    ]
+   ]
+  }
+ ]
+}
