@@ -198,7 +198,7 @@ class Game:
         self.vc.play(discord.PCMAudio(io.BytesIO(pcm)))
 
     async def voice(self, text):
-        r = await self.http.post("https://api.deepgram.com/v1/speak?model=aura-2-thalia-en&encoding=linear16&sample_rate=48000&container=none",
+        r = await self.http.post("https://api.deepgram.com/v1/speak?model=aura-2-zeus-en&encoding=linear16&sample_rate=48000&container=none",
                                  headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY']}"}, json={"text": spoken(text)})
         r.raise_for_status()
         return np.repeat(np.frombuffer(r.content[:len(r.content) // 2 * 2], np.int16), 2).tobytes()
@@ -308,6 +308,7 @@ class Game:
         q, late, self.phase, self.who, self.active, self.last = self.q, self.phase == "rebound", "human", user, time.monotonic(), "(spoken)"
         self.interrupt = not late and not (q and re.search(r"[.?]$", q.text) and time.monotonic() - (q.heard_at or 0) > .5)       # the reader had stopped: not an interrupt
         self.play(beep(440))
+        log.info("Q%d human buzz (%s)%s: %s", self.n, "rebound" if late else "first", " interrupt" if self.interrupt else "", q.text if q else "")
         if q and not late:
             await q.tell("human")
         else:

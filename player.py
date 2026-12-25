@@ -44,7 +44,8 @@ ASKS = re.compile(r"(?i)\b(what|which|who|how|where|when|identify|order|name|eva
 REALLY = re.compile(r"(?i)(?:^|[.;:,?]\s*(?:and |then )?|\b(?:to|in|on|of|by|at|from|for|with|is|are|was|under|through|into|about|during|as|between|has|have|does|do)\s+)(?:what|which|whose|who|whom|how)\b(?!\s+(?:is|are|can|was|were|has|have|had|may|will|would)\s+(?:then|later|also|used|made|found|known|called)\b)|\bwhat\b|\bhow (?:many|much|long|far|fast)\b|\bwhich of\b|\b(?:identify|order|name|evaluate|find|rank|calculate|determine|give|arrange)\b")
 # "wants to find out which two of his horses", "cannot time how long": told, not asked
 _TOLD = re.compile(r"(?i)\b(?:find(?:ing)?(?: out)?|figures? out|determin\w+|knows?|time|measures?|decides?|sees?|learns?|wonders?|remembers?|tells?|calculates?|not sure|unsure)\s+(?:which|what|how|who|whose)\b|\b(?:wants?|tries|trying|needs?|decides?|able|asked|hopes?|attempts?|order|used|uses) to (?:find|identify|name|rank|order|evaluate|calculate|determine|give|arrange)\b|\bin order\b|\bthe order\b")
-really = lambda x: bool(REALLY.search(_TOLD.sub(" ", HEAD.sub("", x))))
+_ASIDE = re.compile(r"(?i),\s*(?:and |but )?wh(?:ich|o|ose)(?:\s*$|\s+(?:is|are|was|were|has|have|had|can|could|may|might|will|would|does|do|did|then|also|often|usually|typically|[a-z]+s)\b(?! of\b))")        # "the production of H2, which ..."
+really = lambda x: bool(REALLY.search(_ASIDE.sub(" ", _TOLD.sub(" ", HEAD.sub("", x)))))
 LIST = re.compile(r"(?i)\b(identify all|identify which|(?:order|rank|arrange)\b.{0,40}\bfollowing)")
 COUNT = {"two": 2, "three": 3, "four": 4, "five": 5, "2": 2, "3": 3, "4": 4, "5": 5}
 SAY = {1: "one|1", 2: "two|2", 3: "three|3", 4: "four|4", 5: "five|5"}
@@ -303,9 +304,9 @@ class Player:
             self._decide(t)
 
     def chatter(self):
-        """neither stream sees a question in the words: people are talking between questions"""
-        last = [next((c for c in reversed(self.plan) if bool(c["quick"]) == q), None) for q in (True, False)]
-        return all(c and c["p"] <= .02 for c in last)
+        """the thinking stream sees no question in the words: people are talking between questions (the quick one still says "W, 25%")"""
+        last = next((c for c in reversed(self.plan) if not c["quick"]), None)
+        return bool(last and last["p"] <= .05)
 
     def tick(self, t):
         x = self.text
@@ -405,9 +406,10 @@ if __name__ == "__main__":
     for a, buzzes in (("axial-equatorial (90), then equatorial-equatorial, then axial-axial", True), ("2, 3, 1", False)):
         p = Player(lambda X: [0], 1.5); p.hear(5, tri + "one, axial axial"); p.result(6, {"t": 5, "lat": 1, "heard": p.text, "a": a, "p": .95, "quick": False, "form": True}); assert bool(p.buzz) == buzzes
     p = Player(lambda X: [0], 1.5); p.hear(5, "It's like allowed one and a half seconds is what I told it because the rules say too. You know?")
-    p.plan = [{"t": 4, "lat": .5, "a": "pass", "p": 0.0, "quick": True}, {"t": 4, "lat": 1, "a": "no question yet", "p": .01, "quick": False}]
+    p.plan = [{"t": 4, "lat": .5, "a": "W", "p": .25, "quick": True}, {"t": 4, "lat": 1, "a": "no question yet", "p": .01, "quick": False}]
     p.tick(9); assert not p.buzz; p.plan.append({"t": 8, "lat": 1, "a": "7", "p": .2, "quick": False}); p.tick(9); assert p.buzz
     assert not really("Physics, short answer. A Wien filter is used in electron microscopes in order to only allow charged particles")
+    assert not really("Solid oxide electrolysis cells show promise for the production of H2, which") and really("In plants, which hormone") and really("In plants, which of the") and not really("mRNA, which leaves the nucleus")
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
