@@ -82,3 +82,21 @@ about 910-708 with bonuses. It is decided by speed: slow Sonnet by 0.3 s and Opu
 Sonnet buzzed first on 19 of 35, Opus on 16; against each other 84-68 on tossups. The 0.6 s speed gap from `claude -p` holds on the API.
 Not a fresh match: Sonnet's bar was picked partly on it. 700 checks, no failed calls. Prompt has no presets.
 Known miss: "W 500, x 5,000" (no comma after W) isn't seen as choices starting, so Q25 waited for silence.
+
+## 2026-12-25: why humans still win some, and what fixes it
+Answer window is now 2.2 s: the 75th percentile of 348 human buzz-to-answer times in the videos (median 1.9, `vod_anstime.py`).
+Under it the live match is Sonnet 258-72 (its #28 rebound answer took 2.5 s), Opus 264-68.
+All four matches, Sonnet 5.6, tossups, margin a match, bar chosen on the other three (`vod_ears.py`, `vod_jev.py`):
+| change | margin | beat humans | wrong interrupts |
+|---|---|---|---|
+| nova-3 ears (today) | +50 | 68 of 132 | 3-5 |
+| **Flux ears, bar 95%** | **+66** | 82 | 4 |
+| Flux + Jev alone decides | +48 | 65 | 9 |
+| Flux + Sonnet and Jev must agree | +46 | 63-83 | 5-8 |
+| Flux + average of the two | +53 | 72 | 6 |
+- Word delay in 2016: nova-3 0.57 s median / 1.06 s 90th, Flux 0.06 / 0.25 (`vod_flux.py`).
+- Rejected: asking "will I be right by the time I speak?" (`vod_ready.py`, more wrong interrupts); Jev as judge (tells right from
+  wrong 0.67 vs Sonnet's own 0.85, on checks where Sonnet is at least 50% sure).
+- Worse audio (2016, nova-3, bar 90%): clean +76, far mic +64, 1.35x reading +64, awful room +8 (28% of words changed, 6 wrong interrupts).
+- Memorised? (`vod_memory.py`) Asked for the four choices from the stem, both models got all four in 1 of 122; no sign of recitation.
+  Not proof: the matches are old and public, and NSBA-4 has been public since July 2026, before the October 2026 cutoff.

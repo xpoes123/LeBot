@@ -1,0 +1,3292 @@
+{
+ "1": {
+  "first": [
+   {
+    "t": 6.04,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.58,
+    "ok": false
+   },
+   {
+    "t": 7.49,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.16,
+    "ok": false
+   },
+   {
+    "t": 8.49,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on a skateboard at a speed of positive",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.25,
+    "ok": false
+   },
+   {
+    "t": 9.46,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.1,
+    "ok": false
+   },
+   {
+    "t": 11.06,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.33,
+    "ok": false
+   },
+   {
+    "t": 12.1,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him,",
+    "a": "Z",
+    "p": 0.22,
+    "lat": 1.55,
+    "ok": true
+   },
+   {
+    "t": 13.16,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of",
+    "a": "W",
+    "p": 0.22,
+    "lat": 1.3,
+    "ok": false
+   },
+   {
+    "t": 14.26,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters",
+    "a": "X",
+    "p": 0.25,
+    "lat": 2.02,
+    "ok": false
+   },
+   {
+    "t": 15.05,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative",
+    "a": "Y",
+    "p": 0.22,
+    "lat": 1.35,
+    "ok": false
+   },
+   {
+    "t": 16.06,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground.",
+    "a": "Y",
+    "p": 0.24,
+    "lat": 2.21,
+    "ok": false
+   },
+   {
+    "t": 17.06,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. When is his",
+    "a": "Y",
+    "p": 0.25,
+    "lat": 2.42,
+    "ok": false
+   },
+   {
+    "t": 18.06,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity meters per",
+    "a": "3",
+    "p": 0.2,
+    "lat": 2.54,
+    "ok": false
+   },
+   {
+    "t": 19.66,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after",
+    "a": "2.33",
+    "p": 0.5,
+    "lat": 2.32,
+    "ok": false
+   },
+   {
+    "t": 20.66,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after early god govern him in",
+    "a": "2.33",
+    "p": 0.25,
+    "lat": 2.62,
+    "ok": false
+   },
+   {
+    "t": 21.64,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after pheromia w a x",
+    "a": "X",
+    "p": 0.27,
+    "lat": 2.53,
+    "ok": false
+   },
+   {
+    "t": 22.66,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after the phlebot w a x nine",
+    "a": "W",
+    "p": 0.25,
+    "lat": 4.04,
+    "ok": false
+   },
+   {
+    "t": 23.56,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after w eight x nine y",
+    "a": "W",
+    "p": 0.3,
+    "lat": 4.84,
+    "ok": false
+   },
+   {
+    "t": 24.64,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after pheromial w a x nine y 10 z",
+    "a": "W",
+    "p": 0.35,
+    "lat": 3.55,
+    "ok": false
+   },
+   {
+    "t": 25.64,
+    "heard": "Physics, multiple choice. A 60 kilogram 20 kilogram box rides on the skateboard at a speed of positive centimeters per second. He throws the box behind him, giving it a velocity of negative five meters per second with respect to ground. What is his velocity in meters per second after pheromial w a x nine y 10 z 11.",
+    "a": "W",
+    "p": 0.55,
+    "lat": 4.58,
+    "ok": false
+   }
+  ]
+ },
+ "2": {
+  "first": [
+   {
+    "t": 4.64,
+    "heard": "Energy mobile choice. The International Thermonuclear",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 5.79,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor",
+    "a": "W",
+    "p": 0.27,
+    "lat": 0.65,
+    "ok": true
+   },
+   {
+    "t": 6.73,
+    "heard": "Energy mobile choice. The International Thermonuclear",
+    "a": "W",
+    "p": 0.27,
+    "lat": 1.15,
+    "ok": true
+   },
+   {
+    "t": 7.54,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR,",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.33,
+    "ok": true
+   },
+   {
+    "t": 8.74,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR has been designed for",
+    "a": "X",
+    "p": 0.26,
+    "lat": 1.48,
+    "ok": false
+   },
+   {
+    "t": 9.77,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR,",
+    "a": "W",
+    "p": 0.28,
+    "lat": 0.62,
+    "ok": true
+   },
+   {
+    "t": 10.75,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR, has been designed to produce 500,000,000 watts of output power",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.68,
+    "ok": true
+   },
+   {
+    "t": 11.76,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR, has been designed to produce 500,000,000 watts of output power and is currently",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.67,
+    "ok": true
+   },
+   {
+    "t": 12.76,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR, has been designed to produce 500,000,000 watts of output power and is currently scheduled to begin",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.6,
+    "ok": true
+   },
+   {
+    "t": 12.79,
+    "heard": "Energy mobile choice. The International Thermonuclear Experimental Reactor commonly called IBR, has been designed to produce 500,000,000 watts of output power",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.59,
+    "ok": true
+   }
+  ]
+ },
+ "3": {
+  "first": [
+   {
+    "t": 3.75,
+    "heard": "Earth and Space mobile choice. In a landmark area",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 5.19,
+    "heard": "European states local choice. In a landlocked area with local flyers",
+    "a": "W",
+    "p": 0.22,
+    "lat": 2.16,
+    "ok": true
+   },
+   {
+    "t": 6.24,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low",
+    "a": "X",
+    "p": 0.27,
+    "lat": 2.41,
+    "ok": false
+   },
+   {
+    "t": 7.29,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local flyers and sparse low line medication,",
+    "a": "X",
+    "p": 0.25,
+    "lat": 3.03,
+    "ok": false
+   },
+   {
+    "t": 8.79,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low line medication, what type of research",
+    "a": "W",
+    "p": 0.25,
+    "lat": 2.12,
+    "ok": true
+   },
+   {
+    "t": 10.07,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low line medication, What type of research would best reveal how the",
+    "a": "X",
+    "p": 0.24,
+    "lat": 2.0,
+    "ok": false
+   },
+   {
+    "t": 11.06,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low line medication, What type of research would best reveal how the local community is changing",
+    "a": "X",
+    "p": 0.25,
+    "lat": 1.74,
+    "ok": false
+   },
+   {
+    "t": 12.07,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low line medication, What type of research would best reveal how the local funding has changed over the past several",
+    "a": "Analyzing sediment cores from the local playas (dry lake beds)",
+    "p": 0.72,
+    "lat": 2.03,
+    "ok": false
+   },
+   {
+    "t": 13.33,
+    "heard": "Earth and Space mobile choice. In a landlocked area, with local pliers and sparse low line medication, What type of research would best reveal how the local funding has changed",
+    "a": "X",
+    "p": 0.33,
+    "lat": 2.38,
+    "ok": false
+   }
+  ]
+ },
+ "4": {
+  "first": [
+   {
+    "t": 4.36,
+    "heard": "Biology Trimension Identify all of the following four",
+    "a": "1, 2, 3",
+    "p": 0.15,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 5.27,
+    "heard": "Biology, prevention. Identify all of the following",
+    "a": "1, 3",
+    "p": 0.08,
+    "lat": 0.72,
+    "ok": false
+   },
+   {
+    "t": 6.27,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that tend to",
+    "a": "1, 2, 3",
+    "p": 0.15,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 7.27,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal",
+    "a": "1, 2, 3",
+    "p": 0.35,
+    "lat": 1.34,
+    "ok": false
+   },
+   {
+    "t": 8.07,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells.",
+    "a": "1, 2, 3",
+    "p": 0.3,
+    "lat": 1.32,
+    "ok": false
+   },
+   {
+    "t": 8.97,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One,",
+    "a": "1, 2, 3",
+    "p": 0.25,
+    "lat": 0.75,
+    "ok": false
+   },
+   {
+    "t": 10.07,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction.",
+    "a": "1, 2, 3, 4",
+    "p": 0.6,
+    "lat": 0.67,
+    "ok": false
+   },
+   {
+    "t": 11.07,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction. Two,",
+    "a": "1, 2, 3",
+    "p": 0.45,
+    "lat": 0.72,
+    "ok": false
+   },
+   {
+    "t": 11.97,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction. Two, desmosomes.",
+    "a": "1, 2, 3",
+    "p": 0.79,
+    "lat": 1.24,
+    "ok": false
+   },
+   {
+    "t": 12.96,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction. Two, desmosomes. Three,",
+    "a": "1, 2, 3",
+    "p": 0.72,
+    "lat": 1.62,
+    "ok": false
+   },
+   {
+    "t": 14.46,
+    "heard": "Biology, prevention. Identify all of the following four cellular attachments that can be found in animal cells. One, tight junction. Two, desmosomes. Three, plasmodium.",
+    "a": "1, 2, 4",
+    "p": 0.92,
+    "lat": 0.97,
+    "ok": true
+   }
+  ]
+ },
+ "5": {
+  "first": [
+   {
+    "t": 3.96,
+    "heard": "Math, multiple choice. Which of the following is the contrapositive",
+    "a": "Y",
+    "p": 0.26,
+    "lat": 1.25,
+    "ok": false
+   },
+   {
+    "t": 4.94,
+    "heard": "Math, multiple choice. Which of the following would be contrapositive of the condition",
+    "a": "Z",
+    "p": 0.27,
+    "lat": 1.09,
+    "ok": false
+   },
+   {
+    "t": 6.16,
+    "heard": "Math, multiple choice. Which of the following would be contrapositive of the conditional statement",
+    "a": "Y",
+    "p": 0.34,
+    "lat": 1.31,
+    "ok": false
+   },
+   {
+    "t": 7.16,
+    "heard": "Math, multiple choice. Which of the following would be contrapositive of the conditional statement if p then",
+    "a": "Y",
+    "p": 0.4,
+    "lat": 1.0,
+    "ok": false
+   },
+   {
+    "t": 8.17,
+    "heard": "Math, multiple choice. Which of the following would be contrapositive of the conditional statement if p then q",
+    "a": "Y",
+    "p": 0.35,
+    "lat": 1.23,
+    "ok": false
+   }
+  ]
+ },
+ "6": {
+  "first": [
+   {
+    "t": 5.67,
+    "heard": "Chemistry short answer. What is the molecular geometry of SO",
+    "a": "Bent",
+    "p": 0.41,
+    "lat": 1.41,
+    "ok": false
+   },
+   {
+    "t": 6.64,
+    "heard": "Chemistry short answer. What is the molecular geometry of SOCl2?",
+    "a": "trigonal pyramidal",
+    "p": 0.97,
+    "lat": 0.68,
+    "ok": true
+   }
+  ]
+ },
+ "7": {
+  "first": [
+   {
+    "t": 3.05,
+    "heard": "The math for answers. If data is",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 4.08,
+    "heard": "The math for answers. If theta is an angle of the first",
+    "a": "4/5",
+    "p": 0.08,
+    "lat": 1.75,
+    "ok": false
+   },
+   {
+    "t": 5.05,
+    "heard": "Math for answers. If theta is an angle in the third quadrant and",
+    "a": "W",
+    "p": 0.22,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 5.81,
+    "heard": "The math for answers. If theta is an angle in the third quadrant, and the cosine of theta",
+    "a": "-4/5",
+    "p": 0.12,
+    "lat": 1.53,
+    "ok": false
+   },
+   {
+    "t": 6.65,
+    "heard": "The math for answers. If theta is an angle in the third quadrant, and the cosine of theta equals",
+    "a": "-4/5",
+    "p": 0.15,
+    "lat": 1.42,
+    "ok": false
+   },
+   {
+    "t": 8.36,
+    "heard": "The math for answers. If theta is an angle in the third quadrant, and the cosine of theta equals negative five thirteen,",
+    "a": "-12/13",
+    "p": 0.45,
+    "lat": 1.71,
+    "ok": true
+   },
+   {
+    "t": 9.76,
+    "heard": "The math for answers. If theta is an angle in the third quadrant, and the cosine of theta equals negative five thirteen, what is the sine of theta?",
+    "a": "-12/13",
+    "p": 0.99,
+    "lat": 0.84,
+    "ok": true
+   }
+  ]
+ },
+ "8": {
+  "first": [
+   {
+    "t": 4.13,
+    "heard": "Physics short answer. What are the quantum mechanical properties",
+    "a": "spin",
+    "p": 0.1,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 5.04,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons",
+    "a": "spin",
+    "p": 0.25,
+    "lat": 1.13,
+    "ok": true
+   },
+   {
+    "t": 5.93,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a",
+    "a": "spin",
+    "p": 0.35,
+    "lat": 0.69,
+    "ok": true
+   },
+   {
+    "t": 6.94,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms",
+    "a": "Spin (intrinsic angular momentum)",
+    "p": 0.96,
+    "lat": 1.04,
+    "ok": true
+   },
+   {
+    "t": 7.94,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms to split in a two",
+    "a": "spin",
+    "p": 0.95,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 8.95,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms to split in a two distinct beam",
+    "a": "Spin",
+    "p": 0.97,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 10.06,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms to split in a two distinct beam beams as it passes through",
+    "a": "Spin (intrinsic angular momentum of the electron)",
+    "p": 0.98,
+    "lat": 0.75,
+    "ok": true
+   },
+   {
+    "t": 11.05,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms to split in a two distinct beam beams as it passes through a magnetic field",
+    "a": "spin",
+    "p": 0.97,
+    "lat": 0.58,
+    "ok": true
+   },
+   {
+    "t": 12.53,
+    "heard": "Physics short answer. What are the quantum mechanical properties of electrons that causes a beam of silver atoms to split in a two distinct beam as it passes through a magnetic field.",
+    "a": "spin",
+    "p": 0.97,
+    "lat": 0.62,
+    "ok": true
+   }
+  ],
+  "reread": [
+   {
+    "t": 3.25,
+    "heard": "What is the once mechanical property of electrons",
+    "a": "Spin",
+    "p": 0.7,
+    "lat": 1.19,
+    "ok": true
+   },
+   {
+    "t": 4.46,
+    "heard": "What is this once mechanical property of electrons that causes a beam",
+    "a": "Spin",
+    "p": 0.82,
+    "lat": 1.3,
+    "ok": true
+   },
+   {
+    "t": 5.25,
+    "heard": "What is the once mechanical property of electrons",
+    "a": "spin",
+    "p": 0.7,
+    "lat": 1.22,
+    "ok": true
+   },
+   {
+    "t": 6.04,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms",
+    "a": "spin",
+    "p": 0.98,
+    "lat": 0.78,
+    "ok": true
+   },
+   {
+    "t": 7.07,
+    "heard": "What is the once mechanical property of electrons that causes the beam of silver atoms split into two",
+    "a": "spin",
+    "p": 0.99,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 8.07,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly",
+    "a": "spin",
+    "p": 0.98,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 9.03,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly as it passes through",
+    "a": "Spin",
+    "p": 0.98,
+    "lat": 0.57,
+    "ok": true
+   },
+   {
+    "t": 10.03,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly",
+    "a": "spin",
+    "p": 0.98,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 10.77,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly as it passes through a magnetic field.",
+    "a": "Spin",
+    "p": 0.98,
+    "lat": 0.6,
+    "ok": true
+   },
+   {
+    "t": 12.53,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly",
+    "a": "spin",
+    "p": 0.98,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 13.04,
+    "heard": "What is the once mechanical property of electrons that causes a beam of silver atoms split into two distinctly as it passes through a magnetic field.",
+    "a": "Spin",
+    "p": 0.98,
+    "lat": 0.62,
+    "ok": true
+   }
+  ]
+ },
+ "9": {
+  "first": [
+   {
+    "t": 5.13,
+    "heard": "Biology to answer. Diane and Kenitian are",
+    "a": "Microtubules",
+    "p": 0.92,
+    "lat": 1.04,
+    "ok": true
+   },
+   {
+    "t": 6.24,
+    "heard": "Biology tutorial survey. Diane and Kenesian are proteins that",
+    "a": "Microtubules",
+    "p": 0.7,
+    "lat": 0.9,
+    "ok": true
+   },
+   {
+    "t": 7.24,
+    "heard": "Biology tutorial survey. Diane and Kenesian are proteins that bond to what",
+    "a": "Microtubules",
+    "p": 0.93,
+    "lat": 0.62,
+    "ok": true
+   },
+   {
+    "t": 8.24,
+    "heard": "Biology tutorial survey. Diane and kinesin are proteins that bond to what cytoskeletal",
+    "a": "microtubules",
+    "p": 0.97,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 9.25,
+    "heard": "Biology tutorial survey. Diane and kinesin are proteins that bond to what cytoskeletal features.",
+    "a": "Microtubules",
+    "p": 0.99,
+    "lat": 0.8,
+    "ok": true
+   }
+  ]
+ },
+ "10": {
+  "first": [
+   {
+    "t": 4.53,
+    "heard": "Local choice. Biodiesel is comprised primarily",
+    "a": "methyl esters of fatty acids",
+    "p": 0.5,
+    "lat": 0.66,
+    "ok": false
+   },
+   {
+    "t": 6.25,
+    "heard": "Multiple choice. Biodiesel comprised primarily of methane and what other",
+    "a": "carbon dioxide",
+    "p": 0.88,
+    "lat": 1.36,
+    "ok": true
+   },
+   {
+    "t": 7.75,
+    "heard": "Multiple choice. Biodiesel comprised primarily of methane and what other gas?",
+    "a": "carbon dioxide",
+    "p": 0.92,
+    "lat": 1.51,
+    "ok": true
+   }
+  ],
+  "reread": [
+   {
+    "t": 3.23,
+    "heard": "Bio gas is primarily... Is comprised primarily",
+    "a": "methane",
+    "p": 0.92,
+    "lat": 0.77,
+    "ok": false
+   },
+   {
+    "t": 4.3,
+    "heard": "Biogas is primarily... Is comprised primarily of methane and",
+    "a": "carbon dioxide",
+    "p": 0.97,
+    "lat": 0.6,
+    "ok": true
+   },
+   {
+    "t": 5.23,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and",
+    "a": "carbon dioxide",
+    "p": 0.99,
+    "lat": 0.65,
+    "ok": true
+   },
+   {
+    "t": 6.44,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W?",
+    "a": "carbon dioxide",
+    "p": 0.97,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 7.45,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide.",
+    "a": "W",
+    "p": 0.98,
+    "lat": 0.89,
+    "ok": true
+   },
+   {
+    "t": 8.15,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide. X,",
+    "a": "W",
+    "p": 0.92,
+    "lat": 0.68,
+    "ok": true
+   },
+   {
+    "t": 9.15,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide. X, carbon monoxide.",
+    "a": "W",
+    "p": 0.97,
+    "lat": 0.57,
+    "ok": true
+   },
+   {
+    "t": 10.54,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide. X, carbon monoxide. Y, nitric oxide.",
+    "a": "W",
+    "p": 0.99,
+    "lat": 0.67,
+    "ok": true
+   },
+   {
+    "t": 11.55,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide. X, carbon monoxide. Y, nitrogen. Z,",
+    "a": "W",
+    "p": 0.99,
+    "lat": 0.71,
+    "ok": true
+   },
+   {
+    "t": 12.85,
+    "heard": "Bio gas is primarily... Is comprised primarily of methane and other gas? W, carbon dioxide. X, carbon monoxide. Y, nitrogen. Z, oxygen.",
+    "a": "W",
+    "p": 0.98,
+    "lat": 0.59,
+    "ok": true
+   }
+  ]
+ },
+ "11": {
+  "first": [
+   {
+    "t": 5.16,
+    "heard": "Earth and state local choice. So far, we sell",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.62,
+    "ok": false
+   },
+   {
+    "t": 6.26,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very",
+    "a": "W",
+    "p": 0.22,
+    "lat": 1.45,
+    "ok": false
+   },
+   {
+    "t": 7.27,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy efficient",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.55,
+    "ok": false
+   },
+   {
+    "t": 8.24,
+    "heard": "Burkeley State's local choice. Salt water desalinization is a very energy intensive process when you practice",
+    "a": "reverse osmosis",
+    "p": 0.25,
+    "lat": 1.54,
+    "ok": true
+   },
+   {
+    "t": 9.0,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy intensive",
+    "a": "W",
+    "p": 0.28,
+    "lat": 1.94,
+    "ok": false
+   },
+   {
+    "t": 9.96,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy intensive process we practice at large scale.",
+    "a": "evaporation",
+    "p": 0.22,
+    "lat": 1.84,
+    "ok": false
+   },
+   {
+    "t": 10.98,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy intensive process we practice at large scale. What technology is",
+    "a": "Reverse osmosis",
+    "p": 0.9,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 11.97,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy intensive process we practice at large scale. What technology is predominantly used for",
+    "a": "reverse osmosis",
+    "p": 0.96,
+    "lat": 0.58,
+    "ok": true
+   },
+   {
+    "t": 12.85,
+    "heard": "Burkeley State's local choice. Saltwater desalinization is a very energy intensive process we practice at large scale. What technology is predominantly used for soft",
+    "a": "reverse osmosis",
+    "p": 0.98,
+    "lat": 0.62,
+    "ok": true
+   }
+  ]
+ },
+ "12": {
+  "first": [
+   {
+    "t": 4.46,
+    "heard": "Chemistry short answer. One of the most important industrial uses of",
+    "a": "Haber process (ammonia synthesis)",
+    "p": 0.12,
+    "lat": 1.19,
+    "ok": false
+   },
+   {
+    "t": 5.26,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium",
+    "a": "ammonia",
+    "p": 0.08,
+    "lat": 1.88,
+    "ok": false
+   },
+   {
+    "t": 6.16,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium the medium",
+    "a": "sulfuric acid",
+    "p": 0.45,
+    "lat": 1.76,
+    "ok": true
+   },
+   {
+    "t": 7.14,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium vanadium pentoxide,",
+    "a": "Production of sulfuric acid (catalyst in the contact process, oxidizing sulfur dioxide to sulfur trioxide)",
+    "p": 0.72,
+    "lat": 0.9,
+    "ok": true
+   },
+   {
+    "t": 8.54,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium vanadium pentoxide, is as a catalyst",
+    "a": "Production of sulfuric acid (oxidizing sulfur dioxide to sulfur trioxide in the contact process)",
+    "p": 0.6,
+    "lat": 0.89,
+    "ok": true
+   },
+   {
+    "t": 9.56,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium vanadium pentoxide, is as a catalyst for the production of",
+    "a": "sulfuric acid",
+    "p": 0.98,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 11.14,
+    "heard": "Chemistry short answer. One of the most important industrial uses of the medium vanadium pentoxide, is as a catalyst for the production of what gas",
+    "a": "Sulfur trioxide",
+    "p": 0.97,
+    "lat": 0.85,
+    "ok": false
+   }
+  ]
+ },
+ "13": {
+  "first": [
+   {
+    "t": 5.14,
+    "heard": "Reference space multiple choice. What bright feature extending from the sun's photos",
+    "a": "Prominence",
+    "p": 0.35,
+    "lat": 0.63,
+    "ok": true
+   },
+   {
+    "t": 5.87,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere?",
+    "a": "Solar prominence",
+    "p": 0.72,
+    "lat": 1.36,
+    "ok": true
+   },
+   {
+    "t": 6.86,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the midcake",
+    "a": "Solar prominence",
+    "p": 0.6,
+    "lat": 2.19,
+    "ok": true
+   },
+   {
+    "t": 7.96,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere, often wood cake, are composed of relative",
+    "a": "Faculae",
+    "p": 0.45,
+    "lat": 0.6,
+    "ok": false
+   },
+   {
+    "t": 9.44,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma",
+    "a": "Solar prominences",
+    "p": 0.92,
+    "lat": 1.79,
+    "ok": true
+   },
+   {
+    "t": 10.46,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma and mixed visible light",
+    "a": "Solar prominence",
+    "p": 0.95,
+    "lat": 1.28,
+    "ok": true
+   },
+   {
+    "t": 11.65,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma and mixed visible light. W?",
+    "a": "W",
+    "p": 0.3,
+    "lat": 1.57,
+    "ok": false
+   },
+   {
+    "t": 12.66,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma and mixed visible light. W... Sunspots.",
+    "a": "W",
+    "p": 0.55,
+    "lat": 0.6,
+    "ok": false
+   },
+   {
+    "t": 14.14,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma and mixed visible light. W... Sunspots. X layers.",
+    "a": "Y",
+    "p": 0.78,
+    "lat": 1.76,
+    "ok": true
+   },
+   {
+    "t": 15.75,
+    "heard": "Reference space multiple choice. What bright feature extending from your son's photo sphere are the blue cake are composed of relatively cool plasma and mixed visible light. W... Sunspots. X layers. Y prominent.",
+    "a": "Y",
+    "p": 0.97,
+    "lat": 1.09,
+    "ok": true
+   }
+  ]
+ },
+ "14": {
+  "first": [
+   {
+    "t": 4.26,
+    "heard": "Biology's short answer: What is the term for malignant tumor",
+    "a": "carcinoma",
+    "p": 0.4,
+    "lat": 1.57,
+    "ok": false
+   },
+   {
+    "t": 5.25,
+    "heard": "Biology's short answer: What is the term for malignant tumors of the connective tissue",
+    "a": "Sarcoma",
+    "p": 0.97,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 6.24,
+    "heard": "Biology's short answer. What is the term for malignant? Tumors of the connective tissue?",
+    "a": "sarcoma",
+    "p": 0.97,
+    "lat": 0.6,
+    "ok": true
+   }
+  ]
+ },
+ "15": {
+  "first": [
+   {
+    "t": 4.36,
+    "heard": "Chemistry short answer. The ideal gas constant is another form",
+    "a": "Boltzmann constant",
+    "p": 0.55,
+    "lat": 0.58,
+    "ok": true
+   },
+   {
+    "t": 5.24,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what",
+    "a": "Boltzmann constant",
+    "p": 0.72,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 6.84,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy",
+    "a": "Boltzmann constant",
+    "p": 0.97,
+    "lat": 0.6,
+    "ok": true
+   },
+   {
+    "t": 7.85,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant, but written in energy per unit temperature",
+    "a": "Boltzmann constant",
+    "p": 0.97,
+    "lat": 0.66,
+    "ok": true
+   },
+   {
+    "t": 8.98,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant but written in energy per unit temperature per mole.",
+    "a": "Boltzmann constant",
+    "p": 0.98,
+    "lat": 0.91,
+    "ok": true
+   },
+   {
+    "t": 9.74,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant but written in energy per unit temperature per mole. Rather than energy mole.",
+    "a": "Boltzmann constant",
+    "p": 0.92,
+    "lat": 0.67,
+    "ok": true
+   },
+   {
+    "t": 10.74,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant but written in energy per unit temperature per mole. Rather than energy per unit temperature mole.",
+    "a": "Boltzmann constant",
+    "p": 0.97,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 11.75,
+    "heard": "Chemistry short answer. The ideal gas constant is another form of what other constant but written in energy per unit temperature per mole. Rather than energy per unit temperature per particle.",
+    "a": "Boltzmann constant",
+    "p": 0.99,
+    "lat": 0.58,
+    "ok": true
+   }
+  ]
+ },
+ "16": {
+  "first": [
+   {
+    "t": 4.04,
+    "heard": "A math short answer. If y varies jointly with x and",
+    "a": "36",
+    "p": 0.03,
+    "lat": 0.68,
+    "ok": false
+   },
+   {
+    "t": 4.85,
+    "heard": "A math short answer. If y varies jointly with x and z,",
+    "a": "4",
+    "p": 0.03,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 5.73,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals",
+    "a": "24",
+    "p": 0.03,
+    "lat": 0.89,
+    "ok": false
+   },
+   {
+    "t": 6.75,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x",
+    "a": "48",
+    "p": 0.04,
+    "lat": 0.9,
+    "ok": true
+   },
+   {
+    "t": 7.76,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z",
+    "a": "8",
+    "p": 0.04,
+    "lat": 0.68,
+    "ok": false
+   },
+   {
+    "t": 8.77,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five,",
+    "a": "18",
+    "p": 0.08,
+    "lat": 1.22,
+    "ok": false
+   },
+   {
+    "t": 9.96,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y.",
+    "a": "54",
+    "p": 0.03,
+    "lat": 1.52,
+    "ok": false
+   },
+   {
+    "t": 10.95,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals",
+    "a": "36",
+    "p": 0.04,
+    "lat": 1.84,
+    "ok": false
+   },
+   {
+    "t": 11.75,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals twenty",
+    "a": "120",
+    "p": 0.12,
+    "lat": 1.62,
+    "ok": false
+   },
+   {
+    "t": 12.76,
+    "heard": "A math short answer. If y varies jointly with x and z, and y equals 12 when x equals four and z equals five, Find y when x equals 20 and z equals four.",
+    "a": "48",
+    "p": 0.99,
+    "lat": 0.77,
+    "ok": true
+   }
+  ]
+ },
+ "17": {
+  "first": [
+   {
+    "t": 4.74,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic",
+    "a": "Chromatic aberration",
+    "p": 0.22,
+    "lat": 1.28,
+    "ok": false
+   },
+   {
+    "t": 5.58,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass",
+    "a": "chromatic aberration",
+    "p": 0.55,
+    "lat": 1.28,
+    "ok": false
+   },
+   {
+    "t": 6.54,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct",
+    "a": "light",
+    "p": 0.4,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 7.55,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused",
+    "a": "electrons",
+    "p": 0.4,
+    "lat": 0.58,
+    "ok": false
+   },
+   {
+    "t": 8.45,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light.",
+    "a": "electron microscope magnetic lenses",
+    "p": 0.05,
+    "lat": 0.7,
+    "ok": false
+   },
+   {
+    "t": 9.45,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light. What is the name of the history",
+    "a": "Electromagnets (magnetic lenses)",
+    "p": 0.7,
+    "lat": 1.83,
+    "ok": false
+   },
+   {
+    "t": 10.44,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light. What is the name of the distance between the",
+    "a": "working distance",
+    "p": 0.72,
+    "lat": 1.21,
+    "ok": true
+   },
+   {
+    "t": 11.45,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light. What is the name of the distance between the specimen being used",
+    "a": "Working distance",
+    "p": 0.95,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 12.44,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light. What is the name of the distance between the session being viewed and the front lines of the",
+    "a": "working distance",
+    "p": 0.97,
+    "lat": 0.72,
+    "ok": true
+   },
+   {
+    "t": 13.45,
+    "heard": "Physics short answer. In an optical microscope, lenses of plastic and glass direct direct and focused light. What is the name of the distance between the session being viewed and the front lens of the objective?",
+    "a": "working distance",
+    "p": 0.99,
+    "lat": 0.59,
+    "ok": true
+   }
+  ]
+ },
+ "18": {
+  "first": [
+   {
+    "t": 4.84,
+    "heard": "Chemistry multiple choice. Put you the following statement. Message",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.64,
+    "ok": true
+   },
+   {
+    "t": 5.94,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explain why",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.63,
+    "ok": true
+   },
+   {
+    "t": 6.94,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explain why triethylamine",
+    "a": "W",
+    "p": 0.26,
+    "lat": 0.65,
+    "ok": true
+   },
+   {
+    "t": 7.98,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic",
+    "a": "W",
+    "p": 0.26,
+    "lat": 0.56,
+    "ok": true
+   },
+   {
+    "t": 8.94,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non",
+    "a": "X",
+    "p": 0.3,
+    "lat": 1.51,
+    "ok": false
+   },
+   {
+    "t": 9.84,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W,",
+    "a": "X",
+    "p": 0.28,
+    "lat": 1.52,
+    "ok": false
+   },
+   {
+    "t": 11.14,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, groups",
+    "a": "W",
+    "p": 0.66,
+    "lat": 1.73,
+    "ok": true
+   },
+   {
+    "t": 12.27,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy",
+    "a": "W",
+    "p": 0.8,
+    "lat": 1.94,
+    "ok": true
+   },
+   {
+    "t": 13.24,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen",
+    "a": "W",
+    "p": 0.7,
+    "lat": 1.97,
+    "ok": true
+   },
+   {
+    "t": 15.25,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL.",
+    "a": "W",
+    "p": 0.85,
+    "lat": 0.66,
+    "ok": true
+   },
+   {
+    "t": 16.97,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL x. Alkyl groups",
+    "a": "W",
+    "p": 0.52,
+    "lat": 2.38,
+    "ok": true
+   },
+   {
+    "t": 17.94,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy",
+    "a": "W",
+    "p": 0.85,
+    "lat": 1.66,
+    "ok": true
+   },
+   {
+    "t": 18.86,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen's non",
+    "a": "W",
+    "p": 0.85,
+    "lat": 1.28,
+    "ok": true
+   },
+   {
+    "t": 19.86,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolting HOL.",
+    "a": "W",
+    "p": 0.92,
+    "lat": 1.23,
+    "ok": true
+   },
+   {
+    "t": 21.47,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y,",
+    "a": "W",
+    "p": 0.92,
+    "lat": 1.29,
+    "ok": true
+   },
+   {
+    "t": 22.46,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrate is not following HOL. Y, alkyl groups",
+    "a": "W",
+    "p": 0.85,
+    "lat": 1.09,
+    "ok": true
+   },
+   {
+    "t": 23.96,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y, How can I boost the energy of nitrate is not",
+    "a": "W",
+    "p": 0.92,
+    "lat": 1.12,
+    "ok": true
+   },
+   {
+    "t": 24.96,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y, How can I boost the energy of nitrate's nonvolving HOLM?",
+    "a": "W",
+    "p": 0.93,
+    "lat": 0.71,
+    "ok": true
+   },
+   {
+    "t": 26.06,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y, How can I boost the energy of nitrogen's nonvolent HLO?",
+    "a": "W",
+    "p": 0.9,
+    "lat": 1.6,
+    "ok": true
+   },
+   {
+    "t": 26.94,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y, How can I boost the energy of nitrogen's nonvolent HLO? G,",
+    "a": "W",
+    "p": 0.87,
+    "lat": 1.7,
+    "ok": true
+   },
+   {
+    "t": 27.93,
+    "heard": "Chemistry multiple choice. Would you have the following statements best explains why triethylamine is more basic than a non W, alkyl groups elevate the energy of nitrogen nonbonding HOL. X, alkyl groups lower the energy of nitrogen nonvolving HOL. Y, How can I boost the energy of nitrogen's nonvolent HLO?",
+    "a": "W",
+    "p": 0.92,
+    "lat": 1.17,
+    "ok": true
+   }
+  ]
+ },
+ "19": {
+  "first": [
+   {
+    "t": 3.44,
+    "heard": "In space, and then the subject will keep going.",
+    "a": "vacuum",
+    "p": 0.02,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 4.47,
+    "heard": "Space, and then the subject will be gone. Urban space",
+    "a": "Herbig-Haro objects",
+    "p": 0.03,
+    "lat": 1.6,
+    "ok": false
+   },
+   {
+    "t": 5.25,
+    "heard": "Space, and then the subject will be gone. Urban space for",
+    "a": "urban heat island",
+    "p": 0.08,
+    "lat": 1.82,
+    "ok": false
+   },
+   {
+    "t": 6.15,
+    "heard": "Space, and then the subject will be gone. Urban space for What type",
+    "a": "Barred spiral",
+    "p": 0.03,
+    "lat": 1.66,
+    "ok": false
+   },
+   {
+    "t": 7.2,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating",
+    "a": "Pulsar",
+    "p": 0.77,
+    "lat": 0.93,
+    "ok": true
+   },
+   {
+    "t": 8.15,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are",
+    "a": "Pulsars",
+    "p": 0.55,
+    "lat": 1.36,
+    "ok": true
+   },
+   {
+    "t": 9.14,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are classified into",
+    "a": "magnetar",
+    "p": 0.45,
+    "lat": 0.59,
+    "ok": false
+   },
+   {
+    "t": 10.17,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are classified into rotation",
+    "a": "Pulsars",
+    "p": 0.97,
+    "lat": 0.89,
+    "ok": true
+   },
+   {
+    "t": 11.77,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are classified into rotation power, accretion power,",
+    "a": "pulsars",
+    "p": 0.96,
+    "lat": 0.77,
+    "ok": true
+   },
+   {
+    "t": 12.78,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are classified into rotation power, accretion power, and magnetars?",
+    "a": "pulsars",
+    "p": 0.95,
+    "lat": 0.59,
+    "ok": true
+   },
+   {
+    "t": 14.25,
+    "heard": "Space, and then the subject will be gone. Urban space for What type of rotating neutron stars are classified into rotation power, accretion power, and magnetite?",
+    "a": "Pulsars",
+    "p": 0.98,
+    "lat": 0.77,
+    "ok": true
+   }
+  ]
+ },
+ "20": {
+  "first": [
+   {
+    "t": 3.64,
+    "heard": "Math. Short answer. What is the sum of the",
+    "a": "10",
+    "p": 0.02,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 4.64,
+    "heard": "Math. Short answer. What is the sum of the infinite geometric",
+    "a": "2",
+    "p": 0.08,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 6.27,
+    "heard": "Math. Short answer. What is the sum of the infinite geometric series with the first term of one",
+    "a": "2",
+    "p": 0.12,
+    "lat": 0.6,
+    "ok": false
+   },
+   {
+    "t": 7.95,
+    "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one fourth and second term one",
+    "a": "1/2",
+    "p": 0.35,
+    "lat": 2.19,
+    "ok": false
+   },
+   {
+    "t": 9.05,
+    "heard": "Math. Short answer. What is the sum of the infinite geometric series with first term one fourth and second term one sixteen?",
+    "a": "1/3",
+    "p": 0.97,
+    "lat": 0.83,
+    "ok": true
+   }
+  ]
+ },
+ "21": {
+  "first": [
+   {
+    "t": 3.15,
+    "heard": "Physics creation. What law of electric",
+    "a": "Coulomb's law",
+    "p": 0.4,
+    "lat": 1.59,
+    "ok": false
+   },
+   {
+    "t": 4.15,
+    "heard": "Physics equation. What law of electromagnetic and state",
+    "a": "Faraday's law",
+    "p": 0.4,
+    "lat": 1.36,
+    "ok": false
+   },
+   {
+    "t": 5.25,
+    "heard": "Physics for answer. What law of electromagnetic states that internal",
+    "a": "Ampère's law",
+    "p": 0.4,
+    "lat": 2.01,
+    "ok": false
+   },
+   {
+    "t": 6.14,
+    "heard": "Physics for answer. What law of electromagnetic states that the total electric flush",
+    "a": "Gauss's law",
+    "p": 0.97,
+    "lat": 0.56,
+    "ok": true
+   },
+   {
+    "t": 7.14,
+    "heard": "Physics for answer. What law of electromagnetic states that the total electric flux to a cold service",
+    "a": "Gauss's law",
+    "p": 0.97,
+    "lat": 0.6,
+    "ok": true
+   },
+   {
+    "t": 8.85,
+    "heard": "Physics for answer. What law of electromagnetic states that the total electric flux to a cold service surface",
+    "a": "Gauss's law",
+    "p": 0.97,
+    "lat": 0.79,
+    "ok": true
+   },
+   {
+    "t": 9.84,
+    "heard": "Physics for answer. What law of electromagnetic states that the total electric flux to a cold service",
+    "a": "Gauss's law",
+    "p": 0.96,
+    "lat": 0.58,
+    "ok": true
+   }
+  ]
+ },
+ "22": {
+  "first": [
+   {
+    "t": 3.63,
+    "heard": "Urban space orientation. Identify all of",
+    "a": "1, 2",
+    "p": 0.12,
+    "lat": 0.68,
+    "ok": false
+   },
+   {
+    "t": 4.64,
+    "heard": "Urban space orientation. Identify all of the phone we mentioned",
+    "a": "1, 2, 3",
+    "p": 0.12,
+    "lat": 1.65,
+    "ok": true
+   },
+   {
+    "t": 5.95,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed",
+    "a": "1, 2",
+    "p": 0.08,
+    "lat": 1.33,
+    "ok": false
+   },
+   {
+    "t": 6.95,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed by oxidative",
+    "a": "1, 3",
+    "p": 0.12,
+    "lat": 1.16,
+    "ok": false
+   },
+   {
+    "t": 9.07,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed by oxidative remedies. One hematite",
+    "a": "1, 3",
+    "p": 0.12,
+    "lat": 1.3,
+    "ok": false
+   },
+   {
+    "t": 10.26,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed by oxidative One, hematite. Two,",
+    "a": "1, 3",
+    "p": 0.2,
+    "lat": 1.46,
+    "ok": false
+   },
+   {
+    "t": 11.15,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed by oxidative One, hematite. Two, lamina.",
+    "a": "1, 2",
+    "p": 0.35,
+    "lat": 1.48,
+    "ok": false
+   },
+   {
+    "t": 12.77,
+    "heard": "Urban space orientation. Identify all of the phones minerals that are formed by oxidative One, hematite. Two, lamina. Three, gerta.",
+    "a": "1, 2, 3",
+    "p": 0.75,
+    "lat": 1.72,
+    "ok": true
+   }
+  ]
+ },
+ "23": {
+  "first": [
+   {
+    "t": 6.55,
+    "heard": "Biology short answer. What cytoskeletal cytoskeletal included is composed of",
+    "a": "microtubules",
+    "p": 0.4,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 7.45,
+    "heard": "Biology short answer. What cytoskeletal cytoskeletal component is composed of acne?",
+    "a": "microfilaments",
+    "p": 0.97,
+    "lat": 0.64,
+    "ok": true
+   }
+  ]
+ },
+ "24": {
+  "first": [
+   {
+    "t": 6.04,
+    "heard": "Chemistry multiple choice. According to DSCR theory, which of the following",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.2,
+    "ok": false
+   },
+   {
+    "t": 7.05,
+    "heard": "Chemistry multiple choice. According to DSCR theory, which of the following could not be",
+    "a": "Z",
+    "p": 0.28,
+    "lat": 1.6,
+    "ok": false
+   },
+   {
+    "t": 8.05,
+    "heard": "Chemistry multiple choice. According to DSCR theory, Wichita Falls could not be a molecular",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.51,
+    "ok": false
+   },
+   {
+    "t": 9.04,
+    "heard": "Chemistry multiple choice. According to DSCR theory, which of the following could not be a molecular geometrical compound",
+    "a": "W",
+    "p": 0.26,
+    "lat": 1.22,
+    "ok": false
+   }
+  ],
+  "reread": [
+   {
+    "t": 3.31,
+    "heard": "According to DSGTR theory, would you have followed",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.57,
+    "ok": false
+   },
+   {
+    "t": 4.3,
+    "heard": "According to DSGTR theory, which is the following could not be the",
+    "a": "Z",
+    "p": 0.27,
+    "lat": 1.28,
+    "ok": false
+   },
+   {
+    "t": 5.32,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the",
+    "a": "Z",
+    "p": 0.27,
+    "lat": 1.21,
+    "ok": false
+   },
+   {
+    "t": 6.2,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the the compound with a",
+    "a": "Z",
+    "p": 0.28,
+    "lat": 1.35,
+    "ok": false
+   },
+   {
+    "t": 7.04,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the the compound within trigonal",
+    "a": "Y",
+    "p": 0.28,
+    "lat": 2.01,
+    "ok": false
+   },
+   {
+    "t": 8.01,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the the compound within trigonal, bipyramidal,",
+    "a": "Z",
+    "p": 0.45,
+    "lat": 1.51,
+    "ok": false
+   },
+   {
+    "t": 9.01,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the the compound within trigonal, bipyramidal electron pair geometry.",
+    "a": "Bent",
+    "p": 0.5,
+    "lat": 0.66,
+    "ok": false
+   },
+   {
+    "t": 10.21,
+    "heard": "According to DSGTR theory, which is the following could not be the molecular geometry of the the compound within trigonal bipyramidal electron pair geometry.",
+    "a": "Bent",
+    "p": 0.4,
+    "lat": 0.64,
+    "ok": false
+   }
+  ]
+ },
+ "25": {
+  "first": [
+   {
+    "t": 4.15,
+    "heard": "Energy multiple choice. Freaker reactors use uranium and two thirds",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.65,
+    "ok": false
+   },
+   {
+    "t": 5.14,
+    "heard": "Energy multiple choice. Freaker reactors used uranium two thirty eight.",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.63,
+    "ok": false
+   },
+   {
+    "t": 5.85,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight",
+    "a": "X",
+    "p": 0.3,
+    "lat": 1.48,
+    "ok": false
+   },
+   {
+    "t": 6.84,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of decisive",
+    "a": "Y",
+    "p": 0.25,
+    "lat": 1.91,
+    "ok": false
+   },
+   {
+    "t": 8.45,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following",
+    "a": "Y",
+    "p": 0.27,
+    "lat": 1.75,
+    "ok": false
+   },
+   {
+    "t": 9.48,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how",
+    "a": "Y",
+    "p": 0.38,
+    "lat": 1.48,
+    "ok": false
+   },
+   {
+    "t": 10.85,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could",
+    "a": "Y",
+    "p": 0.3,
+    "lat": 0.6,
+    "ok": false
+   },
+   {
+    "t": 11.86,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with",
+    "a": "Z",
+    "p": 0.35,
+    "lat": 1.52,
+    "ok": true
+   },
+   {
+    "t": 12.98,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply",
+    "a": "Z",
+    "p": 0.35,
+    "lat": 1.55,
+    "ok": true
+   },
+   {
+    "t": 13.96,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your agency",
+    "a": "Y",
+    "p": 0.3,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 14.74,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC-thirty eight.",
+    "a": "Y",
+    "p": 0.35,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 15.74,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC-thirty eight. W",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.72,
+    "ok": false
+   },
+   {
+    "t": 16.75,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC-thirty eight. W 500.",
+    "a": "X",
+    "p": 0.4,
+    "lat": 0.58,
+    "ok": false
+   },
+   {
+    "t": 17.96,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC 38. W 500 x",
+    "a": "Z",
+    "p": 0.48,
+    "lat": 2.48,
+    "ok": true
+   },
+   {
+    "t": 19.04,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC 38. W 500 x 5,000. Y",
+    "a": "X",
+    "p": 0.68,
+    "lat": 1.6,
+    "ok": false
+   },
+   {
+    "t": 20.06,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC 38. W 500 x 5,000. Y 5,000,000.",
+    "a": "X",
+    "p": 0.72,
+    "lat": 0.59,
+    "ok": false
+   },
+   {
+    "t": 21.08,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC 38. W 500 x 5,000. Y 5,000,000. G five",
+    "a": "X",
+    "p": 0.62,
+    "lat": 2.1,
+    "ok": false
+   },
+   {
+    "t": 21.88,
+    "heard": "Energy multiple choice. Freaker reactors use uranium two thirty eight Based on the abundance of this isotope, would you the following best estimate how many years nuclear reactors could operate with the inert supply of your ATC 38. W 500 x 5,000. Y 5,000,000. G 5,000,000.",
+    "a": "X",
+    "p": 0.68,
+    "lat": 0.63,
+    "ok": false
+   }
+  ]
+ },
+ "26": {
+  "first": [
+   {
+    "t": 5.14,
+    "heard": "Map multiple choice. Considering restaurant menu with nine meals,",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.59,
+    "ok": false
+   },
+   {
+    "t": 6.14,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.65,
+    "ok": false
+   },
+   {
+    "t": 7.13,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has endless",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.05,
+    "ok": false
+   },
+   {
+    "t": 8.15,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, A table at the restaurant has 10 dinners,",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.82,
+    "ok": false
+   },
+   {
+    "t": 9.19,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 dinners, all of whom order different",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.95,
+    "ok": false
+   },
+   {
+    "t": 10.08,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, A table at the restaurant has 10 diners, all of whom order different meals.",
+    "a": "W",
+    "p": 0.25,
+    "lat": 2.07,
+    "ok": false
+   },
+   {
+    "t": 11.04,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 diners, all of whom order different meals. For which of all",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.9,
+    "ok": false
+   },
+   {
+    "t": 12.06,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 diners, all of whom order different meals. For which the following values of 10,",
+    "a": "Z",
+    "p": 0.25,
+    "lat": 1.74,
+    "ok": false
+   },
+   {
+    "t": 13.06,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 diners, all of whom order different meals. For which the following values of sand could the people had a diner",
+    "a": "Z",
+    "p": 0.4,
+    "lat": 2.09,
+    "ok": false
+   },
+   {
+    "t": 14.55,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 diners, all of whom order different meals. For which the following values of 10, could the people add a diner without changing the number of",
+    "a": "X",
+    "p": 0.4,
+    "lat": 2.17,
+    "ok": false
+   },
+   {
+    "t": 15.08,
+    "heard": "Math multiple choice. Considering restaurant menu with nine meals, a table at the restaurant has 10 diners, all of whom order different meals. For which the following values of sand could the people had a diner",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.98,
+    "ok": false
+   }
+  ]
+ },
+ "27": {
+  "first": [
+   {
+    "t": 5.31,
+    "heard": "Biology, multiple choice. Baker's yeast is an example of what type",
+    "a": "fungus",
+    "p": 0.55,
+    "lat": 0.73,
+    "ok": false
+   },
+   {
+    "t": 6.3,
+    "heard": "Biology, multiple choice. Baker's yeast is an example of what type of",
+    "a": "Fungus",
+    "p": 0.55,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 7.31,
+    "heard": "Biology, multiple choice. Baker's yeast is an example of what type of format. W,",
+    "a": "X",
+    "p": 0.37,
+    "lat": 1.44,
+    "ok": true
+   },
+   {
+    "t": 8.81,
+    "heard": "Biology, multiple choice. Baker's yeast is an example of what type of bonnet, w",
+    "a": "Y",
+    "p": 0.5,
+    "lat": 2.1,
+    "ok": false
+   },
+   {
+    "t": 9.51,
+    "heard": "Biology, multiple choice. Baker's yeast is an example of what type of format? W?",
+    "a": "X",
+    "p": 0.4,
+    "lat": 1.91,
+    "ok": true
+   }
+  ]
+ },
+ "28": {
+  "first": [
+   {
+    "t": 4.3,
+    "heard": "Energy multiple choice. Which of the following is a major concern",
+    "a": "W",
+    "p": 0.26,
+    "lat": 0.63,
+    "ok": false
+   },
+   {
+    "t": 5.32,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the new",
+    "a": "W",
+    "p": 0.26,
+    "lat": 1.18,
+    "ok": false
+   },
+   {
+    "t": 6.3,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response program",
+    "a": "X",
+    "p": 0.22,
+    "lat": 1.36,
+    "ok": false
+   },
+   {
+    "t": 7.5,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart range",
+    "a": "Cybersecurity of the smart grid (vulnerability to hacking/cyberattacks and data privacy)",
+    "p": 0.35,
+    "lat": 0.81,
+    "ok": true
+   },
+   {
+    "t": 8.22,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general?",
+    "a": "Data privacy and cybersecurity (vulnerability of consumer energy-use data to hacking)",
+    "p": 0.72,
+    "lat": 1.74,
+    "ok": true
+   },
+   {
+    "t": 9.1,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W",
+    "a": "W",
+    "p": 0.3,
+    "lat": 1.44,
+    "ok": false
+   },
+   {
+    "t": 10.1,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, eight explorer",
+    "a": "W",
+    "p": 0.72,
+    "lat": 2.01,
+    "ok": false
+   },
+   {
+    "t": 11.12,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and",
+    "a": "Y",
+    "p": 0.34,
+    "lat": 1.73,
+    "ok": false
+   },
+   {
+    "t": 12.12,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems.",
+    "a": "X",
+    "p": 0.4,
+    "lat": 1.58,
+    "ok": false
+   },
+   {
+    "t": 12.91,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems. X,",
+    "a": "Y",
+    "p": 0.35,
+    "lat": 1.66,
+    "ok": false
+   },
+   {
+    "t": 14.1,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems. X, decrease in system",
+    "a": "W",
+    "p": 0.5,
+    "lat": 0.66,
+    "ok": false
+   },
+   {
+    "t": 15.31,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems. X, decrease in system reliability.",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 16.31,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems. X, decrease in system reliability due to intermittency",
+    "a": "Y",
+    "p": 0.6,
+    "lat": 1.43,
+    "ok": false
+   },
+   {
+    "t": 17.11,
+    "heard": "Energy multiple choice. Which of the following is a major concern introduced with the response programs and smart rings in general? W, increased flow of energy and distribution and power systems. X, decrease in system reliability due to the intermittency of generation",
+    "a": "Y",
+    "p": 0.55,
+    "lat": 1.48,
+    "ok": false
+   }
+  ],
+  "reread": [
+   {
+    "t": 2.3,
+    "heard": "We do the following thing. We do the",
+    "a": "energy",
+    "p": 0.02,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 3.3,
+    "heard": "We do the following major concern that we should be",
+    "a": "carbon dioxide emissions",
+    "p": 0.08,
+    "lat": 0.69,
+    "ok": false
+   },
+   {
+    "t": 4.3,
+    "heard": "With due to following major concern, we should be in response for the",
+    "a": "W",
+    "p": 0.12,
+    "lat": 1.83,
+    "ok": false
+   },
+   {
+    "t": 5.36,
+    "heard": "We do the following major concern related to the response programs",
+    "a": "X",
+    "p": 0.26,
+    "lat": 1.42,
+    "ok": false
+   }
+  ]
+ },
+ "29": {
+  "first": [
+   {
+    "t": 4.5,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydrologic",
+    "a": "Z",
+    "p": 0.3,
+    "lat": 1.5,
+    "ok": true
+   },
+   {
+    "t": 5.32,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide",
+    "a": "Z",
+    "p": 0.27,
+    "lat": 1.41,
+    "ok": true
+   },
+   {
+    "t": 6.22,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest",
+    "a": "Z",
+    "p": 0.4,
+    "lat": 1.59,
+    "ok": true
+   },
+   {
+    "t": 7.31,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water",
+    "a": "Z",
+    "p": 0.4,
+    "lat": 1.37,
+    "ok": true
+   },
+   {
+    "t": 8.91,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium",
+    "a": "Z",
+    "p": 0.72,
+    "lat": 1.22,
+    "ok": true
+   },
+   {
+    "t": 9.94,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide.",
+    "a": "Z",
+    "p": 0.72,
+    "lat": 1.02,
+    "ok": true
+   },
+   {
+    "t": 11.0,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium",
+    "a": "Z",
+    "p": 0.72,
+    "lat": 0.61,
+    "ok": true
+   },
+   {
+    "t": 12.02,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium hydroxide.",
+    "a": "Z",
+    "p": 0.75,
+    "lat": 0.62,
+    "ok": true
+   },
+   {
+    "t": 13.01,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium hydroxide. Y,",
+    "a": "Z",
+    "p": 0.85,
+    "lat": 0.96,
+    "ok": true
+   },
+   {
+    "t": 14.01,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium hydroxide. Y, sorghumine hydroxide.",
+    "a": "Y",
+    "p": 0.97,
+    "lat": 0.61,
+    "ok": false
+   },
+   {
+    "t": 15.01,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium hydroxide. Y, sodium hydroxide. Z,",
+    "a": "Y",
+    "p": 0.68,
+    "lat": 3.16,
+    "ok": false
+   },
+   {
+    "t": 16.52,
+    "heard": "Chemistry multiple choice. Which of the following alkaline metal hydroxide has the highest solubility of water? W, magnesium hydroxide. Next, calcium hydroxide. Y, sorghum hydroxide. Z, barium hydroxide.",
+    "a": "Z",
+    "p": 0.98,
+    "lat": 0.63,
+    "ok": true
+   }
+  ],
+  "reread": [
+   {
+    "t": 2.31,
+    "heard": "Would you be following that line's metal",
+    "a": "alkali metals",
+    "p": 0.08,
+    "lat": 0.73,
+    "ok": false
+   },
+   {
+    "t": 3.31,
+    "heard": "Would you be following the underlying metal hydroxide mission pipe",
+    "a": "Y",
+    "p": 0.24,
+    "lat": 1.29,
+    "ok": false
+   },
+   {
+    "t": 4.32,
+    "heard": "Would you be following naphthalene metal hydroxide mission? I have studied the lithium",
+    "a": "W",
+    "p": 0.35,
+    "lat": 3.22,
+    "ok": false
+   },
+   {
+    "t": 5.31,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water?",
+    "a": "lithium hydroxide",
+    "p": 0.12,
+    "lat": 0.74,
+    "ok": false
+   },
+   {
+    "t": 6.62,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide.",
+    "a": "Z",
+    "p": 0.67,
+    "lat": 2.0,
+    "ok": true
+   },
+   {
+    "t": 7.63,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X,",
+    "a": "Z",
+    "p": 0.65,
+    "lat": 2.07,
+    "ok": true
+   },
+   {
+    "t": 8.64,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide.",
+    "a": "Z",
+    "p": 0.67,
+    "lat": 2.45,
+    "ok": true
+   },
+   {
+    "t": 10.02,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide. One,",
+    "a": "Z",
+    "p": 0.58,
+    "lat": 2.08,
+    "ok": true
+   },
+   {
+    "t": 11.02,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide. One, ferrocene hydroxide,",
+    "a": "Z",
+    "p": 0.55,
+    "lat": 2.06,
+    "ok": true
+   },
+   {
+    "t": 12.04,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide. One, calcium hydroxide, z,",
+    "a": "Z",
+    "p": 0.65,
+    "lat": 2.33,
+    "ok": true
+   },
+   {
+    "t": 13.04,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide. One, calcium hydroxide, z, barium hydroxide,",
+    "a": "Z",
+    "p": 0.65,
+    "lat": 2.22,
+    "ok": true
+   },
+   {
+    "t": 14.61,
+    "heard": "Would you be following naphthalene metal hydroxide mission prior study the lithium water? W, magnesium hydroxide. X, calcium hydroxide. One, calcium hydroxide. Z, barium hydroxide.",
+    "a": "Z",
+    "p": 0.7,
+    "lat": 0.72,
+    "ok": true
+   }
+  ]
+ },
+ "30": {
+  "first": [
+   {
+    "t": 4.6,
+    "heard": "To the states for answers. The Camden, Nebraska,",
+    "a": "Pleistocene",
+    "p": 0.85,
+    "lat": 2.51,
+    "ok": true
+   },
+   {
+    "t": 5.61,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois,",
+    "a": "Pleistocene",
+    "p": 0.8,
+    "lat": 2.02,
+    "ok": true
+   },
+   {
+    "t": 6.73,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois, and Wisconsin",
+    "a": "Pleistocene",
+    "p": 0.9,
+    "lat": 1.59,
+    "ok": true
+   },
+   {
+    "t": 7.7,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois, and Wisconsin, Lake",
+    "a": "Pleistocene",
+    "p": 0.5,
+    "lat": 2.74,
+    "ok": true
+   },
+   {
+    "t": 8.8,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois, and Wisconsin racial events occurred in",
+    "a": "Pleistocene",
+    "p": 0.96,
+    "lat": 1.15,
+    "ok": true
+   },
+   {
+    "t": 9.6,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois, and Wisconsin racial events",
+    "a": "Pleistocene",
+    "p": 0.93,
+    "lat": 1.36,
+    "ok": true
+   },
+   {
+    "t": 11.2,
+    "heard": "To the states for answers. The Camden, Nebraska, Illinois, and Wisconsin racial events occurred and what geological...",
+    "a": "Pleistocene",
+    "p": 0.97,
+    "lat": 1.11,
+    "ok": true
+   }
+  ],
+  "reread": [
+   {
+    "t": 4.31,
+    "heard": "In Henderson, Nebraska, Illinois, and Wisconsin,",
+    "a": "Pleistocene",
+    "p": 0.77,
+    "lat": 2.13,
+    "ok": true
+   },
+   {
+    "t": 5.37,
+    "heard": "In Henderson, Nebraska, Illinois, and Wisconsin, what were the",
+    "a": "Glacial stages (ice advances of the Pleistocene Ice Age)",
+    "p": 0.75,
+    "lat": 2.07,
+    "ok": false
+   },
+   {
+    "t": 6.74,
+    "heard": "In Henderson, Nebraska, Illinois, and Wisconsin, what events occurred in what",
+    "a": "Pleistocene",
+    "p": 0.96,
+    "lat": 2.29,
+    "ok": true
+   },
+   {
+    "t": 7.75,
+    "heard": "In Henderson, Nebraska, Illinois, and Wisconsin, racial events occurred in what geological",
+    "a": "Pleistocene",
+    "p": 0.97,
+    "lat": 1.26,
+    "ok": true
+   },
+   {
+    "t": 8.55,
+    "heard": "In Henderson, Nebraska, Illinois, and Wisconsin, racial events occurred in what geological evidence?",
+    "a": "Pleistocene",
+    "p": 0.92,
+    "lat": 1.24,
+    "ok": true
+   }
+  ]
+ },
+ "31": {
+  "first": [
+   {
+    "t": 4.3,
+    "heard": "Physic vocal choice. If all the following objects are",
+    "a": "W",
+    "p": 0.27,
+    "lat": 1.44,
+    "ok": false
+   },
+   {
+    "t": 5.3,
+    "heard": "Physic vocal choice. If all the following objects are equally",
+    "a": "W",
+    "p": 0.25,
+    "lat": 0.66,
+    "ok": false
+   },
+   {
+    "t": 6.31,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius,",
+    "a": "W",
+    "p": 0.26,
+    "lat": 0.71,
+    "ok": false
+   },
+   {
+    "t": 7.31,
+    "heard": "Physic vocal choice. If all the following objects are equally equal radius, which will have the greatest",
+    "a": "Z",
+    "p": 0.28,
+    "lat": 1.54,
+    "ok": true
+   },
+   {
+    "t": 8.31,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest locational inertia",
+    "a": "Z",
+    "p": 0.35,
+    "lat": 1.65,
+    "ok": true
+   },
+   {
+    "t": 9.72,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W.",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.62,
+    "ok": false
+   },
+   {
+    "t": 10.51,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder",
+    "a": "X",
+    "p": 0.4,
+    "lat": 1.71,
+    "ok": false
+   },
+   {
+    "t": 11.51,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central",
+    "a": "Y",
+    "p": 0.4,
+    "lat": 0.69,
+    "ok": false
+   },
+   {
+    "t": 12.31,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis.",
+    "a": "Z",
+    "p": 0.4,
+    "lat": 1.67,
+    "ok": true
+   },
+   {
+    "t": 13.13,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S,",
+    "a": "X",
+    "p": 0.55,
+    "lat": 0.65,
+    "ok": false
+   },
+   {
+    "t": 14.11,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. X, solid sphere",
+    "a": "Y",
+    "p": 0.55,
+    "lat": 0.63,
+    "ok": false
+   },
+   {
+    "t": 15.61,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any",
+    "a": "Z",
+    "p": 0.6,
+    "lat": 1.53,
+    "ok": true
+   },
+   {
+    "t": 16.62,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any diameter. Y,",
+    "a": "Z",
+    "p": 0.66,
+    "lat": 1.75,
+    "ok": true
+   },
+   {
+    "t": 17.61,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any dimension. Y, thin spherical",
+    "a": "Z",
+    "p": 0.83,
+    "lat": 1.83,
+    "ok": true
+   },
+   {
+    "t": 18.81,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any diameter. Y, thin spherical shell about any diluting.",
+    "a": "Y",
+    "p": 0.92,
+    "lat": 0.7,
+    "ok": false
+   },
+   {
+    "t": 20.11,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any diameter. Y, thin spherical shell about any diameter. Z,",
+    "a": "Z",
+    "p": 0.97,
+    "lat": 1.03,
+    "ok": true
+   },
+   {
+    "t": 21.11,
+    "heard": "Physic vocal choice. If all the following objects are equally and equal radius, which will have the greatest rotational inertia? W. Solid cylinder about a central axis. S, solid sphere about any diameter. Y, thin spherical shell about any diameter. Z, two, about a",
+    "a": "Z",
+    "p": 0.94,
+    "lat": 1.09,
+    "ok": true
+   }
+  ]
+ },
+ "32": {
+  "first": [
+   {
+    "t": 4.29,
+    "heard": "Math, short answer. What is the lateral surface area of",
+    "a": "24π",
+    "p": 0.03,
+    "lat": 1.2,
+    "ok": false
+   },
+   {
+    "t": 5.3,
+    "heard": "Math, short answer. What is the lateral surface area of a cone",
+    "a": "15π",
+    "p": 0.25,
+    "lat": 0.9,
+    "ok": false
+   },
+   {
+    "t": 6.01,
+    "heard": "Math, short answer. What is the lateral surface area of a cone whose height is pulsed",
+    "a": "65π",
+    "p": 0.35,
+    "lat": 1.52,
+    "ok": true
+   },
+   {
+    "t": 6.81,
+    "heard": "Math, short answer. What is the lateral surface area of a cone whose height is 12 centimeters",
+    "a": "65π",
+    "p": 0.35,
+    "lat": 1.15,
+    "ok": true
+   },
+   {
+    "t": 7.91,
+    "heard": "Math, short answer. What is the lateral surface area of a cone whose height is 12 centimeters and whose face value",
+    "a": "65π square centimeters",
+    "p": 0.5,
+    "lat": 1.56,
+    "ok": true
+   },
+   {
+    "t": 8.91,
+    "heard": "Math, short answer. What is the lateral surface area of a cone whose height is 12 centimeters and whose face diameter is 10 centimeters?",
+    "a": "65π square centimeters",
+    "p": 0.97,
+    "lat": 0.86,
+    "ok": true
+   },
+   {
+    "t": 10.0,
+    "heard": "Math, short answer. What is the lateral surface area of a cone whose height is 12 centimeters and whose base diameter is 10 centimeters?",
+    "a": "65π square centimeters",
+    "p": 0.99,
+    "lat": 0.85,
+    "ok": true
+   }
+  ]
+ },
+ "33": {
+  "first": [
+   {
+    "t": 5.31,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final",
+    "a": "W",
+    "p": 0.25,
+    "lat": 1.9,
+    "ok": false
+   },
+   {
+    "t": 6.3,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides",
+    "a": "Amino acid attachment (the tRNA can't be charged, since the 3' CCA end is lost)",
+    "p": 0.4,
+    "lat": 2.23,
+    "ok": true
+   },
+   {
+    "t": 7.3,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices",
+    "a": "At the lesion that results in loss of the final three nucleotides: likely a deletion causing loss of one amino acid",
+    "p": 0.0,
+    "lat": 1.36,
+    "ok": false
+   },
+   {
+    "t": 8.51,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine",
+    "a": "W",
+    "p": 0.25,
+    "lat": 3.43,
+    "ok": false
+   },
+   {
+    "t": 9.41,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g,",
+    "a": "W",
+    "p": 0.25,
+    "lat": 2.75,
+    "ok": false
+   },
+   {
+    "t": 10.39,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine",
+    "a": "W",
+    "p": 0.28,
+    "lat": 3.17,
+    "ok": false
+   },
+   {
+    "t": 11.4,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g. We'll impair what function",
+    "a": "Aminoacylation (attachment of histidine to the tRNA, i.e., charging)",
+    "p": 0.72,
+    "lat": 3.24,
+    "ok": true
+   },
+   {
+    "t": 12.41,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g. Or compare what function of histiRNA.",
+    "a": "Aminoacylation: the ability to attach (be charged with) histidine and carry it to the ribosome",
+    "p": 0.72,
+    "lat": 3.04,
+    "ok": true
+   },
+   {
+    "t": 13.41,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a.",
+    "a": "Amino acid attachment (aminoacylation/charging of the tRNA at its 3' CCA end)",
+    "p": 0.85,
+    "lat": 2.43,
+    "ok": true
+   },
+   {
+    "t": 14.91,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a. W, bony is a function",
+    "a": "X",
+    "p": 0.4,
+    "lat": 2.69,
+    "ok": false
+   },
+   {
+    "t": 15.91,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a. W, bony is a functional tertiary structure",
+    "a": "X",
+    "p": 0.4,
+    "lat": 2.35,
+    "ok": false
+   },
+   {
+    "t": 17.3,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a. W, folding is a functional tertiary structure. X,",
+    "a": "X",
+    "p": 0.55,
+    "lat": 2.54,
+    "ok": false
+   },
+   {
+    "t": 18.7,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a. W, bony is a functional tertiary structure. X, codon... Anticodon",
+    "a": "Y",
+    "p": 0.72,
+    "lat": 2.19,
+    "ok": true
+   },
+   {
+    "t": 20.0,
+    "heard": "Biology multiple choice. At the lesion you can that results in loss of the final three nucleotides and vortices histidine p r e g or impair what function of the t r m a. W, bony is a functional tertiary structure. X, codon... Anticodon base pair",
+    "a": "Y",
+    "p": 0.72,
+    "lat": 2.42,
+    "ok": true
+   }
+  ],
+  "reread": [
+   {
+    "t": 3.3,
+    "heard": "A deletion mutation that results in loss of the final",
+    "a": "exon",
+    "p": 0.3,
+    "lat": 0.6,
+    "ok": false
+   },
+   {
+    "t": 4.32,
+    "heard": "A deletion mutation that results in loss of the final three weeks of",
+    "a": "peroxisome",
+    "p": 0.4,
+    "lat": 2.4,
+    "ok": false
+   },
+   {
+    "t": 5.33,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is",
+    "a": "Stop codon",
+    "p": 0.12,
+    "lat": 2.65,
+    "ok": false
+   },
+   {
+    "t": 6.22,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine",
+    "a": "W",
+    "p": 0.15,
+    "lat": 2.57,
+    "ok": false
+   },
+   {
+    "t": 7.22,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine, p r a p",
+    "a": "Peroxisome",
+    "p": 0.4,
+    "lat": 3.44,
+    "ok": false
+   },
+   {
+    "t": 8.84,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p.",
+    "a": "Frameshift",
+    "p": 0.08,
+    "lat": 3.64,
+    "ok": false
+   },
+   {
+    "t": 9.83,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Well, no matter what function the p r m",
+    "a": "Targeting (import) into the peroxisome",
+    "p": 0.15,
+    "lat": 4.03,
+    "ok": false
+   },
+   {
+    "t": 11.22,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W four",
+    "a": "W",
+    "p": 0.25,
+    "lat": 3.51,
+    "ok": false
+   },
+   {
+    "t": 12.82,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, Foley Foley is",
+    "a": "W",
+    "p": 0.25,
+    "lat": 4.61,
+    "ok": false
+   },
+   {
+    "t": 13.83,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary",
+    "a": "X",
+    "p": 0.33,
+    "lat": 3.6,
+    "ok": false
+   },
+   {
+    "t": 14.63,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure.",
+    "a": "X",
+    "p": 0.3,
+    "lat": 3.96,
+    "ok": false
+   },
+   {
+    "t": 15.51,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X",
+    "a": "Y",
+    "p": 0.3,
+    "lat": 3.18,
+    "ok": true
+   },
+   {
+    "t": 16.53,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, put on anti",
+    "a": "X",
+    "p": 0.3,
+    "lat": 4.41,
+    "ok": false
+   },
+   {
+    "t": 17.52,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, Kodan... Anti Kodan base pair",
+    "a": "Y",
+    "p": 0.68,
+    "lat": 3.3,
+    "ok": true
+   },
+   {
+    "t": 18.53,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLIA,",
+    "a": "Y",
+    "p": 0.8,
+    "lat": 2.63,
+    "ok": true
+   },
+   {
+    "t": 19.52,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLR",
+    "a": "Y",
+    "p": 0.68,
+    "lat": 3.06,
+    "ok": true
+   },
+   {
+    "t": 20.82,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLR Y, binding to histamine",
+    "a": "Y",
+    "p": 0.5,
+    "lat": 1.59,
+    "ok": true
+   },
+   {
+    "t": 21.53,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLR Y, binding to histidine",
+    "a": "Y",
+    "p": 0.93,
+    "lat": 2.43,
+    "ok": true
+   },
+   {
+    "t": 23.24,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLR Y, binding to histidine. G, transcription of the gene",
+    "a": "Y",
+    "p": 0.92,
+    "lat": 2.41,
+    "ok": true
+   },
+   {
+    "t": 24.82,
+    "heard": "Deletion mutation that results in loss of the final three weekly of the morning, which is histamine p r a p. Going to what function of p r m s. W, folding folding into punctual tertiary structure. X, codon... Anti codon base pairing with MLR y, binding to histidine g, transcription of the gene including histidine.",
+    "a": "Y",
+    "p": 0.97,
+    "lat": 2.58,
+    "ok": true
+   }
+  ]
+ },
+ "34": {
+  "first": [
+   {
+    "t": 5.0,
+    "heard": "Energy multiple choice. According to the International Energy Agency,",
+    "a": "W",
+    "p": 0.26,
+    "lat": 0.68,
+    "ok": false
+   },
+   {
+    "t": 5.8,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation",
+    "a": "Algae",
+    "p": 0.55,
+    "lat": 1.8,
+    "ok": false
+   },
+   {
+    "t": 6.8,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy",
+    "a": "Ocean energy",
+    "p": 0.12,
+    "lat": 2.11,
+    "ok": false
+   },
+   {
+    "t": 7.72,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production",
+    "a": "W",
+    "p": 0.3,
+    "lat": 0.64,
+    "ok": false
+   },
+   {
+    "t": 8.71,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet",
+    "a": "Widely demonstrated or commercialized (technologies still under development)",
+    "p": 0.75,
+    "lat": 1.57,
+    "ok": false
+   },
+   {
+    "t": 9.71,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated",
+    "a": "Ocean energy",
+    "p": 0.18,
+    "lat": 2.13,
+    "ok": false
+   },
+   {
+    "t": 10.9,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized.",
+    "a": "Advanced biomass gasification",
+    "p": 0.3,
+    "lat": 0.69,
+    "ok": false
+   },
+   {
+    "t": 12.12,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not",
+    "a": "Wind power",
+    "p": 0.25,
+    "lat": 1.9,
+    "ok": false
+   },
+   {
+    "t": 14.51,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging",
+    "a": "Wind power",
+    "p": 0.3,
+    "lat": 2.25,
+    "ok": false
+   },
+   {
+    "t": 15.51,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production.",
+    "a": "Y",
+    "p": 0.3,
+    "lat": 0.59,
+    "ok": false
+   },
+   {
+    "t": 16.51,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, bio",
+    "a": "Z",
+    "p": 0.35,
+    "lat": 2.84,
+    "ok": false
+   },
+   {
+    "t": 17.51,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification",
+    "a": "Z",
+    "p": 0.35,
+    "lat": 2.36,
+    "ok": false
+   },
+   {
+    "t": 18.83,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification X,",
+    "a": "Z",
+    "p": 0.34,
+    "lat": 2.78,
+    "ok": false
+   },
+   {
+    "t": 19.7,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification X, solar",
+    "a": "Z",
+    "p": 0.4,
+    "lat": 2.15,
+    "ok": false
+   },
+   {
+    "t": 20.91,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification. X, solar heating. Y, solar",
+    "a": "X",
+    "p": 0.96,
+    "lat": 1.59,
+    "ok": true
+   },
+   {
+    "t": 22.2,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification X, solar Y, solar thermal stations.",
+    "a": "X",
+    "p": 0.6,
+    "lat": 1.86,
+    "ok": true
+   },
+   {
+    "t": 22.91,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification X, solar Y, solar thermal stations. Z,",
+    "a": "X",
+    "p": 0.55,
+    "lat": 3.23,
+    "ok": true
+   },
+   {
+    "t": 24.41,
+    "heard": "Energy multiple choice. According to the International Energy Agency, third generation technologies for energy production are those not yet widely demonstrated or commercialized. Which of the fault is not a third generation technology for emerging production. W, biomass gasification X, solar Y, solar thermal stations. Z, ocean energy.",
+    "a": "X",
+    "p": 0.92,
+    "lat": 1.5,
+    "ok": true
+   }
+  ]
+ },
+ "35": {
+  "first": [
+   {
+    "t": 3.31,
+    "heard": "This is short answer. What do you plan to explain the",
+    "a": "Photoelectric effect",
+    "p": 0.08,
+    "lat": 0.68,
+    "ok": false
+   },
+   {
+    "t": 4.3,
+    "heard": "This is short answer. What do you explain to you explain why the pressure in a high",
+    "a": "Bernoulli's principle",
+    "p": 0.77,
+    "lat": 1.18,
+    "ok": true
+   },
+   {
+    "t": 5.32,
+    "heard": "This is short answer. What we explained is why the pressure on the height",
+    "a": "Hydrostatic paradox",
+    "p": 0.2,
+    "lat": 1.39,
+    "ok": false
+   },
+   {
+    "t": 6.94,
+    "heard": "This is short answer. What we explained is why the pressure on the height decreases as the velocity of the",
+    "a": "Bernoulli's principle",
+    "p": 0.8,
+    "lat": 0.66,
+    "ok": true
+   }
+  ]
+ }
+}

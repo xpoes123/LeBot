@@ -1,0 +1,3145 @@
+{
+ "7": [
+  {
+   "t": 4.65,
+   "heard": "category earth and space. Short answer question. Name the three quantities that can",
+   "a": "Mass, electric charge, and angular momentum (spin)",
+   "p": 0.79,
+   "lat": 1.44,
+   "ok": true,
+   "j": 0.31,
+   "jl": 0.118
+  },
+  {
+   "t": 5.41,
+   "heard": "category earth and space. Short answer question. Name the three quantities that can completely just",
+   "a": "Mass, electric charge, and angular momentum (spin)",
+   "p": 0.96,
+   "lat": 1.24,
+   "ok": true,
+   "j": 0.7,
+   "jl": 0.125
+  },
+  {
+   "t": 6.33,
+   "heard": "category earth and space. Short answer question. Name the three quantities that can completely describe any",
+   "a": "Mass, electric charge, and angular momentum (spin) — the properties of a black hole",
+   "p": 0.96,
+   "lat": 1.23,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.13
+  },
+  {
+   "t": 7.05,
+   "heard": "category earth and space. Short answer question. Name the three quantities that can completely describe any black",
+   "a": "Mass, electric charge, and angular momentum (spin)",
+   "p": 0.98,
+   "lat": 0.7,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.123
+  },
+  {
+   "t": 7.81,
+   "heard": "category earth and space. Short answer question. Name the three quantities that can completely describe any black hole.",
+   "a": "Mass, electric charge, and angular momentum (spin)",
+   "p": 0.99,
+   "lat": 0.68,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.107
+  }
+ ],
+ "6": [
+  {
+   "t": 4.17,
+   "heard": "category is biology, short answer, named the water soluble vitamin found",
+   "a": "Vitamin C (ascorbic acid)",
+   "p": 0.4,
+   "lat": 1.21,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts for",
+   "a": "biotin",
+   "p": 0.4,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.3,
+   "lat": 1.44,
+   "ok": true
+  },
+  {
+   "t": 6.37,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.82,
+   "lat": 1.97,
+   "ok": true,
+   "j": 0.35,
+   "jl": 0.107
+  },
+  {
+   "t": 7.29,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates",
+   "a": "Biotin",
+   "p": 0.45,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates as a component",
+   "a": "Biotin",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.13,
+   "jl": 0.098
+  },
+  {
+   "t": 8.73,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates as a component of the coen",
+   "a": "Pantothenic acid (vitamin B5)",
+   "p": 0.72,
+   "lat": 0.59,
+   "ok": false,
+   "j": 0.87,
+   "jl": 0.131
+  },
+  {
+   "t": 9.45,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates as a component of the coenzyme and",
+   "a": "Pantothenic acid (vitamin B5)",
+   "p": 0.82,
+   "lat": 0.72,
+   "ok": false,
+   "j": 0.61,
+   "jl": 0.102
+  },
+  {
+   "t": 10.17,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.98,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.109
+  },
+  {
+   "t": 10.89,
+   "heard": "category is biology, short answer, named the water soluble vitamin found in nuts, grains, and meats that functions in vertebrates as a component of the coenzyme NAD plus.",
+   "a": "Niacin (vitamin B3)",
+   "p": 0.99,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.084
+  }
+ ],
+ "10": [
+  {
+   "t": 1.77,
+   "heard": "and it's a chemistry question, multiple",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 3.93,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following come",
+   "a": "W",
+   "p": 0.24,
+   "lat": 0.56,
+   "ok": true
+  },
+  {
+   "t": 4.65,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.59,
+   "ok": true
+  },
+  {
+   "t": 5.37,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble",
+   "a": "Barium sulfate",
+   "p": 0.12,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an ocular",
+   "a": "silver chloride (AgCl)",
+   "p": 0.15,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 6.81,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution",
+   "a": "Barium sulfate",
+   "p": 0.2,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution.",
+   "a": "Silver chloride (AgCl)",
+   "p": 0.2,
+   "lat": 1.17,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. w",
+   "a": "Z",
+   "p": 0.3,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium",
+   "a": "W",
+   "p": 0.35,
+   "lat": 1.77,
+   "ok": true
+  },
+  {
+   "t": 9.69,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate.",
+   "a": "W",
+   "p": 0.35,
+   "lat": 1.82,
+   "ok": true
+  },
+  {
+   "t": 10.41,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x",
+   "a": "W",
+   "p": 0.77,
+   "lat": 2.36,
+   "ok": true,
+   "j": 0.09,
+   "jl": 0.092
+  },
+  {
+   "t": 11.13,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate x sodium nitrate",
+   "a": "W",
+   "p": 0.92,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.101
+  },
+  {
+   "t": 11.85,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.7,
+   "jl": 0.113
+  },
+  {
+   "t": 12.57,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y a",
+   "a": "W",
+   "p": 0.93,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.64,
+   "jl": 0.114
+  },
+  {
+   "t": 13.29,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.82,
+   "jl": 0.107
+  },
+  {
+   "t": 14.01,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.111
+  },
+  {
+   "t": 14.73,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide, z protein",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.082
+  },
+  {
+   "t": 15.49,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide, z potassium",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.78,
+   "jl": 0.102
+  },
+  {
+   "t": 16.41,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide, z potassium perchlorate,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.78,
+   "jl": 0.102
+  },
+  {
+   "t": 17.13,
+   "heard": "and it's a chemistry question, multiple choice. Identify which of the following compounds would be insoluble in an aqueous solution. W calcium sulfate, x sodium nitrate, y ammonium hydroxide, z potassium perchlorate.",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.108
+  }
+ ],
+ "9": [
+  {
+   "t": 1.77,
+   "heard": "toss-up for both teams, the category",
+   "a": "unknown",
+   "p": 0.01,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 2.49,
+   "heard": "toss-up for both teams. The category's math",
+   "a": "0",
+   "p": 0.03,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 3.21,
+   "heard": "toss-up for both teams, the category's math, and this is a show",
+   "a": "0",
+   "p": 0.02,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a",
+   "a": "12",
+   "p": 0.08,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle",
+   "a": "40 degrees",
+   "p": 0.12,
+   "lat": 1.24,
+   "ok": false
+  },
+  {
+   "t": 8.49,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an ISO",
+   "a": "40",
+   "p": 0.12,
+   "lat": 1.14,
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle",
+   "a": "40",
+   "p": 0.1,
+   "lat": 1.1,
+   "ok": false
+  },
+  {
+   "t": 9.93,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures",
+   "a": "40 degrees",
+   "p": 0.12,
+   "lat": 1.28,
+   "ok": false
+  },
+  {
+   "t": 10.65,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred",
+   "a": "20 degrees",
+   "p": 0.22,
+   "lat": 2.29,
+   "ok": false
+  },
+  {
+   "t": 11.37,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one",
+   "a": "102",
+   "p": 0.9,
+   "lat": 1.04,
+   "ok": true,
+   "j": 0.13,
+   "jl": 0.102
+  },
+  {
+   "t": 12.09,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees",
+   "a": "102",
+   "p": 0.8,
+   "lat": 0.93,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.098
+  },
+  {
+   "t": 12.81,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees, what is",
+   "a": "102",
+   "p": 0.85,
+   "lat": 0.88,
+   "ok": true,
+   "j": 0.22,
+   "jl": 0.127
+  },
+  {
+   "t": 13.53,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees, what is the measure",
+   "a": "102 degrees",
+   "p": 0.93,
+   "lat": 1.13,
+   "ok": true,
+   "j": 0.25,
+   "jl": 0.113
+  },
+  {
+   "t": 14.25,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees, what is the measure of the",
+   "a": "102",
+   "p": 0.93,
+   "lat": 0.89,
+   "ok": true,
+   "j": 0.31,
+   "jl": 0.116
+  },
+  {
+   "t": 14.97,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees, what is the measure of the vertex",
+   "a": "102 degrees",
+   "p": 0.98,
+   "lat": 0.85,
+   "ok": true,
+   "j": 0.43,
+   "jl": 0.121
+  },
+  {
+   "t": 15.73,
+   "heard": "toss-up for both teams, the category's math, and this is a short answer question. If the exterior angle of a base angle of an isosceles triangle measures one hundred forty one degrees, what is the measure of the vertex angle?",
+   "a": "102 degrees",
+   "p": 0.99,
+   "lat": 0.75,
+   "ok": true,
+   "j": 0.57,
+   "jl": 0.091
+  }
+ ],
+ "1": [
+  {
+   "t": 1.77,
+   "heard": "toss-up question for both teams. They",
+   "a": "W",
+   "p": 0.03,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 2.49,
+   "heard": "toss-up question for both teams. The category earth",
+   "a": "W",
+   "p": 0.03,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 3.21,
+   "heard": "toss-up question for both teams, the category earth and space. This",
+   "a": "Jupiter",
+   "p": 0.04,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 6.57,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.86,
+   "ok": true
+  },
+  {
+   "t": 7.33,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not ten",
+   "a": "Z",
+   "p": 0.26,
+   "lat": 1.7,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.6,
+   "ok": true
+  },
+  {
+   "t": 8.97,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite?",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 0.75,
+   "ok": false
+  },
+  {
+   "t": 10.41,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w",
+   "a": "Z",
+   "p": 0.55,
+   "lat": 1.31,
+   "ok": false,
+   "j": 0.02,
+   "jl": 0.182
+  },
+  {
+   "t": 11.13,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, all of",
+   "a": "W",
+   "p": 0.93,
+   "lat": 1.3,
+   "ok": true,
+   "j": 0.03,
+   "jl": 0.229
+  },
+  {
+   "t": 11.85,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.79,
+   "ok": true,
+   "j": 0.4,
+   "jl": 0.186
+  },
+  {
+   "t": 12.61,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.87,
+   "ok": true,
+   "j": 0.3,
+   "jl": 0.176
+  },
+  {
+   "t": 13.33,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagio",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.84,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.177
+  },
+  {
+   "t": 14.25,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagioclase, y",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.86,
+   "ok": true,
+   "j": 0.81,
+   "jl": 0.182
+  },
+  {
+   "t": 14.97,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagioclase, y, core",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.86,
+   "ok": true,
+   "j": 0.72,
+   "jl": 0.101
+  },
+  {
+   "t": 15.69,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagioclase, y, quartz,",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.92,
+   "jl": 0.093
+  },
+  {
+   "t": 16.41,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagioclase, y, quartz, z,",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.74,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.103
+  },
+  {
+   "t": 17.13,
+   "heard": "toss-up question for both teams, the category earth and space. This is a multiple choice question. Which of the following minerals is not typically found in the rock granite? w, olivine, x, plagioclase, y, quartz, z, hornblende.",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.81,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.097
+  }
+ ],
+ "5": [
+  {
+   "t": 2.05,
+   "heard": "category's energy. This is a short",
+   "a": "unknown",
+   "p": 0.01,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 6.13,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it",
+   "a": "Yellowcake (U3O8, triuranium octoxide)",
+   "p": 0.82,
+   "lat": 1.16,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.11
+  },
+  {
+   "t": 6.85,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first",
+   "a": "Crushed and ground (milled) into a fine powder",
+   "p": 0.72,
+   "lat": 0.76,
+   "ok": false,
+   "j": 0.68,
+   "jl": 0.107
+  },
+  {
+   "t": 7.57,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a",
+   "a": "Yellowcake (uranium oxide concentrate, U3O8)",
+   "p": 0.82,
+   "lat": 1.4,
+   "ok": true,
+   "j": 0.38,
+   "jl": 0.098
+  },
+  {
+   "t": 8.29,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder",
+   "a": "Yellowcake",
+   "p": 0.63,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.65,
+   "jl": 0.093
+  },
+  {
+   "t": 9.01,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then crushed",
+   "a": "Yellowcake (U3O8 uranium concentrate)",
+   "p": 0.75,
+   "lat": 1.48,
+   "ok": true,
+   "j": 0.54,
+   "jl": 0.124
+  },
+  {
+   "t": 9.93,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with constant",
+   "a": "Leaching it with acid (sulfuric acid) to dissolve the uranium",
+   "p": 0.45,
+   "lat": 0.86,
+   "ok": false
+  },
+  {
+   "t": 10.69,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid",
+   "a": "Yellowcake (U3O8, triuranium octoxide)",
+   "p": 0.45,
+   "lat": 0.83,
+   "ok": true
+  },
+  {
+   "t": 11.41,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alcohol",
+   "a": "Yellowcake",
+   "p": 0.93,
+   "lat": 1.3,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.105
+  },
+  {
+   "t": 12.13,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or per",
+   "a": "Peroxide (hydrogen peroxide / peroxide solutions) to leach the uranium",
+   "p": 0.55,
+   "lat": 0.75,
+   "ok": false,
+   "j": 0.42,
+   "jl": 0.112
+  },
+  {
+   "t": 12.85,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solution",
+   "a": "Yellowcake",
+   "p": 0.7,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.75,
+   "jl": 0.083
+  },
+  {
+   "t": 13.57,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out",
+   "a": "Yellowcake (uranium oxide concentrate, U3O8)",
+   "p": 0.88,
+   "lat": 1.24,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.103
+  },
+  {
+   "t": 14.29,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium.",
+   "a": "Yellowcake (U3O8, triuranium octoxide)",
+   "p": 0.75,
+   "lat": 0.79,
+   "ok": true,
+   "j": 0.78,
+   "jl": 0.097
+  },
+  {
+   "t": 15.01,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium. What's",
+   "a": "yellowcake (uranium oxide concentrate, U3O8)",
+   "p": 0.85,
+   "lat": 0.71,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.106
+  },
+  {
+   "t": 15.73,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium. What's the common term",
+   "a": "Yellowcake",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.094
+  },
+  {
+   "t": 16.45,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remain",
+   "a": "Yellowcake",
+   "p": 0.77,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.24,
+   "jl": 0.124
+  },
+  {
+   "t": 17.17,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining course",
+   "a": "Yellowcake",
+   "p": 0.62,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.4,
+   "jl": 0.101
+  },
+  {
+   "t": 17.89,
+   "heard": "category's energy. There's a short answer question. When processing mined uranium ore, it is first crushed to a fine powder and then processed with concentrated acid, alkaline, or peroxide solutions to leach out the uranium. What's the common term for the remaining coarse powder?",
+   "err": "JSONDecodeError('Extra data: line 3 column 1 (char 29)')",
+   "a": "Yellowcake",
+   "p": 0.03,
+   "lat": 0.6,
+   "ok": true
+  }
+ ],
+ "14": [
+  {
+   "t": 1.77,
+   "heard": "category is physics. This is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which is",
+   "a": "A changing electric field produces a magnetic field",
+   "p": 0.12,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following",
+   "a": "There are no magnetic monopoles",
+   "p": 0.3,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 7.05,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does",
+   "a": "magnetic field",
+   "p": 0.25,
+   "lat": 1.59,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist",
+   "a": "Magnetic monopoles",
+   "p": 0.88,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.316
+  },
+  {
+   "t": 8.49,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist?",
+   "a": "Magnetic monopoles",
+   "p": 0.92,
+   "lat": 0.83,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.106
+  },
+  {
+   "t": 9.21,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w n",
+   "a": "X",
+   "p": 0.45,
+   "lat": 2.31,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely",
+   "a": "X",
+   "p": 0.34,
+   "lat": 1.69,
+   "ok": true
+  },
+  {
+   "t": 10.65,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated",
+   "a": "W",
+   "p": 0.55,
+   "lat": 0.7,
+   "ok": false,
+   "j": 0.13,
+   "jl": 0.1
+  },
+  {
+   "t": 11.37,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges.",
+   "a": "Y",
+   "p": 0.37,
+   "lat": 2.11,
+   "ok": false
+  },
+  {
+   "t": 12.09,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x",
+   "a": "X",
+   "p": 0.45,
+   "lat": 1.48,
+   "ok": true
+  },
+  {
+   "t": 12.81,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.65,
+   "jl": 0.081
+  },
+  {
+   "t": 13.57,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles.",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.144
+  },
+  {
+   "t": 14.49,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetic",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.72,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.087
+  },
+  {
+   "t": 15.21,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.116
+  },
+  {
+   "t": 15.93,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically contained plasma",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.08
+  },
+  {
+   "t": 16.65,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically contained plasma, z",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.104
+  },
+  {
+   "t": 17.37,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically contained plasma, z super",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.09
+  },
+  {
+   "t": 18.09,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically contained plasma, z superconductivity,",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.11
+  },
+  {
+   "t": 19.09,
+   "heard": "category is physics. This is a multiple choice question. According to Maxwell's equations, which of the following does not exist? w infinitely separated charges, x magnetic monopoles, y magnetically contained plasma, z superconductivity.",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.122
+  }
+ ],
+ "13": [
+  {
+   "t": 4.45,
+   "heard": "category earth and space, multiple choice. The curve that the position of",
+   "a": "Analemma",
+   "p": 0.88,
+   "lat": 1.12,
+   "ok": false,
+   "j": 0.81,
+   "jl": 0.08
+  },
+  {
+   "t": 5.17,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at",
+   "a": "analemma",
+   "p": 0.62,
+   "lat": 0.67,
+   "ok": false,
+   "j": 0.93,
+   "jl": 0.092
+  },
+  {
+   "t": 5.89,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon",
+   "a": "Analemma",
+   "p": 0.88,
+   "lat": 0.98,
+   "ok": false,
+   "j": 0.89,
+   "jl": 0.123
+  },
+  {
+   "t": 6.61,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on",
+   "a": "Analemma",
+   "p": 0.62,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.94,
+   "jl": 0.112
+  },
+  {
+   "t": 7.33,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky or",
+   "a": "Analemma",
+   "p": 0.96,
+   "lat": 0.85,
+   "ok": false,
+   "j": 0.98,
+   "jl": 0.124
+  },
+  {
+   "t": 8.05,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of",
+   "a": "Analemma",
+   "p": 0.97,
+   "lat": 1.05,
+   "ok": false,
+   "j": 0.93,
+   "jl": 0.125
+  },
+  {
+   "t": 8.77,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year",
+   "a": "analemma",
+   "p": 0.93,
+   "lat": 0.6,
+   "ok": false,
+   "j": 0.97,
+   "jl": 0.089
+  },
+  {
+   "t": 9.49,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year, most",
+   "a": "analemma (figure-eight)",
+   "p": 0.88,
+   "lat": 0.89,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.092
+  },
+  {
+   "t": 10.45,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles",
+   "a": "Figure eight (analemma)",
+   "p": 0.93,
+   "lat": 1.02,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.103
+  },
+  {
+   "t": 11.17,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of",
+   "a": "A figure eight (analemma)",
+   "p": 0.7,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.07
+  },
+  {
+   "t": 11.89,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following.",
+   "a": "Figure eight (analemma)",
+   "p": 0.92,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.093
+  },
+  {
+   "t": 12.61,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w",
+   "a": "Figure eight (analemma)",
+   "p": 0.85,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.101
+  },
+  {
+   "t": 13.33,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line,",
+   "a": "Z",
+   "p": 0.3,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 14.05,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, and",
+   "a": "Z",
+   "p": 0.4,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 14.77,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x,",
+   "a": "Z",
+   "p": 0.4,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 15.49,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x, figure eight,",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.67,
+   "jl": 0.108
+  },
+  {
+   "t": 16.21,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x, figure eight, y,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.74,
+   "jl": 0.089
+  },
+  {
+   "t": 17.17,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x, figure eight, y, ellipse,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.092
+  },
+  {
+   "t": 18.09,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x, figure eight, y, ellipse, z,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.136
+  },
+  {
+   "t": 18.85,
+   "heard": "category earth and space, multiple choice. The curve that the position of the sun at noon traces on the sky over the course of a year most closely resembles which of the following, w, line, x, figure eight, y, ellipse, z, circle.",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.73,
+   "jl": 0.073
+  }
+ ],
+ "11": [
+  {
+   "t": 3.21,
+   "heard": "the category's energy, multiple choice. Which of the following was not",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "the category's energy, multiple choice. Which of the following was not NFF?",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.38,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing",
+   "a": "Z",
+   "p": 0.15,
+   "lat": 1.91,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur",
+   "a": "Increased lubricity of the fuel",
+   "p": 0.15,
+   "lat": 1.92,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel",
+   "a": "Increased lubricity of the fuel (removing sulfur actually reduces lubricity)",
+   "p": 0.3,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 6.81,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel?",
+   "a": "Increased lubricity of the fuel",
+   "p": 0.3,
+   "lat": 1.66,
+   "ok": false
+  },
+  {
+   "t": 7.57,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w eight",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 2.19,
+   "ok": false
+  },
+  {
+   "t": 8.53,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous",
+   "a": "Y",
+   "p": 0.33,
+   "lat": 2.79,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and sodium",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 2.49,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions.",
+   "a": "Z",
+   "p": 0.3,
+   "lat": 1.98,
+   "ok": false
+  },
+  {
+   "t": 10.89,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it's",
+   "a": "X",
+   "p": 0.3,
+   "lat": 2.27,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased",
+   "a": "Y",
+   "p": 0.37,
+   "lat": 2.81,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage",
+   "a": "X",
+   "p": 0.88,
+   "lat": 1.47,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.1
+  },
+  {
+   "t": 13.05,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel end",
+   "a": "X",
+   "p": 0.68,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.15,
+   "jl": 0.099
+  },
+  {
+   "t": 13.77,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y",
+   "a": "X",
+   "p": 0.92,
+   "lat": 1.42,
+   "ok": true,
+   "j": 0.19,
+   "jl": 0.123
+  },
+  {
+   "t": 14.49,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed",
+   "a": "X",
+   "p": 0.9,
+   "lat": 1.26,
+   "ok": true,
+   "j": 0.21,
+   "jl": 0.085
+  },
+  {
+   "t": 15.21,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of a",
+   "a": "X",
+   "p": 0.88,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.17,
+   "jl": 0.108
+  },
+  {
+   "t": 15.93,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission",
+   "a": "X",
+   "p": 0.97,
+   "lat": 1.01,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.129
+  },
+  {
+   "t": 16.65,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control system",
+   "a": "X",
+   "p": 0.93,
+   "lat": 1.29,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.104
+  },
+  {
+   "t": 17.37,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control systems. z,",
+   "a": "X",
+   "p": 0.82,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.3,
+   "jl": 0.111
+  },
+  {
+   "t": 18.13,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control systems. z, it reduced",
+   "a": "X",
+   "p": 0.97,
+   "lat": 1.18,
+   "ok": true,
+   "j": 0.21,
+   "jl": 0.099
+  },
+  {
+   "t": 19.05,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control systems. z, it reduced the lubricity",
+   "a": "X",
+   "p": 0.9,
+   "lat": 1.31,
+   "ok": true,
+   "j": 0.38,
+   "jl": 0.093
+  },
+  {
+   "t": 19.77,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control systems. z, it reduced the lubricity of",
+   "a": "X",
+   "p": 0.93,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.32,
+   "jl": 0.103
+  },
+  {
+   "t": 20.49,
+   "heard": "the category's energy, multiple choice. Which of the following was not an effect of removing sulfur from diesel fuel? w, it lowered the nitrous oxides and soot emissions. x, it slightly increased gas mileage in diesel engines. y, it allowed the use of advanced emission control systems. z, it reduced the lubricity of the fuel.",
+   "a": "X",
+   "p": 0.97,
+   "lat": 1.16,
+   "ok": true,
+   "j": 0.47,
+   "jl": 0.14
+  }
+ ],
+ "8": [
+  {
+   "t": 1.53,
+   "heard": "the category is physics, and this",
+   "a": "electron",
+   "p": 0.03,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure",
+   "a": "wavelength",
+   "p": 0.3,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum",
+   "a": "visibility (fringe contrast)",
+   "p": 0.12,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intense",
+   "a": "180 degrees (π radians)",
+   "p": 0.18,
+   "lat": 1.59,
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one",
+   "a": "2:1 (ratio of the wave amplitudes)",
+   "p": 0.18,
+   "lat": 1.91,
+   "ok": false
+  },
+  {
+   "t": 10.41,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt",
+   "a": "4",
+   "p": 0.08,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter",
+   "a": "4",
+   "p": 0.12,
+   "lat": 1.52,
+   "ok": false
+  },
+  {
+   "t": 11.85,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared",
+   "a": "4",
+   "p": 0.08,
+   "lat": 1.38,
+   "ok": false
+  },
+  {
+   "t": 12.57,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a mass",
+   "a": "0.8",
+   "p": 0.08,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 13.29,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity",
+   "a": "0.8",
+   "p": 0.2,
+   "lat": 1.37,
+   "ok": false
+  },
+  {
+   "t": 14.01,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of ninety",
+   "a": "0.98",
+   "p": 0.4,
+   "lat": 2.47,
+   "ok": false
+  },
+  {
+   "t": 14.73,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per",
+   "a": "0.9",
+   "p": 0.72,
+   "lat": 1.29,
+   "ok": true,
+   "j": 0.19,
+   "jl": 0.097
+  },
+  {
+   "t": 15.45,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per meter squared.",
+   "a": "0.9",
+   "p": 0.72,
+   "lat": 1.35,
+   "ok": true,
+   "j": 0.35,
+   "jl": 0.113
+  },
+  {
+   "t": 16.17,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per meter squared. What",
+   "a": "0.9 (fringe visibility)",
+   "p": 0.85,
+   "lat": 1.72,
+   "ok": true,
+   "j": 0.77,
+   "jl": 0.13
+  },
+  {
+   "t": 16.89,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per meter squared. What is the visible",
+   "a": "0.9",
+   "p": 0.97,
+   "lat": 0.92,
+   "ok": true,
+   "j": 0.73,
+   "jl": 0.083
+  },
+  {
+   "t": 17.61,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per meter squared. What is the visibility of your",
+   "a": "0.9",
+   "p": 0.97,
+   "lat": 0.84,
+   "ok": true,
+   "j": 0.68,
+   "jl": 0.107
+  },
+  {
+   "t": 18.33,
+   "heard": "the category is physics, and this is a short answer question. In your interferometry experiment, you measure a minimum intensity of one watt per meter squared and a maximum intensity of nineteen watts per meter squared. What is the visibility of your fringes?",
+   "a": "0.9",
+   "p": 0.98,
+   "lat": 0.78,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.096
+  }
+ ],
+ "15": [
+  {
+   "t": 4.17,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fresh",
+   "a": "1/2",
+   "p": 0.05,
+   "lat": 0.92,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in",
+   "a": "1/2",
+   "p": 0.04,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest term",
+   "a": "1/2",
+   "p": 0.03,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms",
+   "a": "1/2",
+   "p": 0.03,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 7.09,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms, if a family",
+   "a": "3/8",
+   "p": 0.22,
+   "lat": 1.52,
+   "ok": false
+  },
+  {
+   "t": 7.81,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exact",
+   "a": "3/8",
+   "p": 0.28,
+   "lat": 1.07,
+   "ok": false
+  },
+  {
+   "t": 8.53,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four",
+   "a": "3/8",
+   "p": 0.6,
+   "lat": 1.32,
+   "ok": false,
+   "j": 0.17,
+   "jl": 0.105
+  },
+  {
+   "t": 9.49,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children",
+   "a": "3/8",
+   "p": 0.48,
+   "lat": 1.26,
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children with",
+   "a": "3/8",
+   "p": 0.5,
+   "lat": 1.1,
+   "ok": false,
+   "j": 0.2,
+   "jl": 0.102
+  },
+  {
+   "t": 11.17,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children, what is the problem",
+   "a": "3/8",
+   "p": 0.52,
+   "lat": 1.33,
+   "ok": false,
+   "j": 0.21,
+   "jl": 0.135
+  },
+  {
+   "t": 11.89,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children, what is the probability of having",
+   "a": "3/8",
+   "p": 0.5,
+   "lat": 1.09,
+   "ok": false,
+   "j": 0.15,
+   "jl": 0.108
+  },
+  {
+   "t": 12.61,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children, what is the probability of having three",
+   "a": "1/4",
+   "p": 0.63,
+   "lat": 1.37,
+   "ok": true,
+   "j": 0.27,
+   "jl": 0.126
+  },
+  {
+   "t": 13.53,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children, what is the probability of having three girls and one",
+   "a": "1/4",
+   "p": 0.98,
+   "lat": 0.9,
+   "ok": true,
+   "j": 0.33,
+   "jl": 0.106
+  },
+  {
+   "t": 14.25,
+   "heard": "the category's math. It's a short answer question. Providing your answer as a fraction in lowest terms if a family has exactly four children, what is the probability of having three girls and one boy?",
+   "a": "1/4",
+   "p": 0.99,
+   "lat": 0.72,
+   "ok": true,
+   "j": 0.3,
+   "jl": 0.098
+  }
+ ],
+ "12": [
+  {
+   "t": 1.81,
+   "heard": "the category is biology. This is a",
+   "a": "mitochondria",
+   "p": 0.03,
+   "lat": 0.91,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best example",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 5.41,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 6.13,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary",
+   "a": "Secondary succession: regrowth of a forest after a fire",
+   "p": 0.4,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbi",
+   "a": "A eukaryote engulfing a eukaryotic alga (e.g., a red or green alga) that then becomes a chloroplast",
+   "p": 0.62,
+   "lat": 0.82,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.109
+  },
+  {
+   "t": 7.81,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis?",
+   "a": "A eukaryote engulfing a eukaryotic alga and keeping it as a chloroplast (e.g., Euglena acquiring its chloroplast from a green alga)",
+   "p": 0.4,
+   "lat": 1.54,
+   "ok": true
+  },
+  {
+   "t": 8.73,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w.",
+   "a": "Y",
+   "p": 0.28,
+   "lat": 1.77,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.52,
+   "ok": true
+  },
+  {
+   "t": 10.17,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell",
+   "a": "Y",
+   "p": 0.33,
+   "lat": 1.8,
+   "ok": true
+  },
+  {
+   "t": 10.89,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocyte",
+   "a": "Y",
+   "p": 0.32,
+   "lat": 1.57,
+   "ok": true
+  },
+  {
+   "t": 11.65,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of",
+   "a": "W",
+   "p": 0.03,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 12.57,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic back",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 13.29,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium.",
+   "a": "Y",
+   "p": 0.35,
+   "lat": 1.19,
+   "ok": true
+  },
+  {
+   "t": 14.05,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. c",
+   "a": "X",
+   "p": 0.4,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 14.77,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacter",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 1.65,
+   "ok": true,
+   "j": 0.07,
+   "jl": 0.095
+  },
+  {
+   "t": 15.49,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulf",
+   "a": "Y",
+   "p": 0.57,
+   "lat": 1.67,
+   "ok": true,
+   "j": 0.09,
+   "jl": 0.093
+  },
+  {
+   "t": 16.21,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heter",
+   "a": "Y",
+   "p": 0.52,
+   "lat": 1.33,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.104
+  },
+  {
+   "t": 16.93,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic",
+   "a": "W",
+   "p": 0.03,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 17.65,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote.",
+   "a": "Y",
+   "p": 0.66,
+   "lat": 1.33,
+   "ok": true,
+   "j": 0.28,
+   "jl": 0.098
+  },
+  {
+   "t": 18.37,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. y,",
+   "a": "Y",
+   "p": 0.72,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.109
+  },
+  {
+   "t": 19.09,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. y, a head",
+   "a": "Y",
+   "p": 0.93,
+   "lat": 1.49,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.085
+  },
+  {
+   "t": 20.01,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic euk",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.17,
+   "jl": 0.101
+  },
+  {
+   "t": 20.73,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 1.68,
+   "ok": true,
+   "j": 0.08,
+   "jl": 0.105
+  },
+  {
+   "t": 21.45,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green out",
+   "a": "Y",
+   "p": 0.92,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.11,
+   "jl": 0.087
+  },
+  {
+   "t": 22.17,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal euk",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.098
+  },
+  {
+   "t": 22.89,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote.",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.27,
+   "jl": 0.114
+  },
+  {
+   "t": 23.61,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. c, which",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.22,
+   "jl": 0.108
+  },
+  {
+   "t": 24.33,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. c, receptor mediated",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.107
+  },
+  {
+   "t": 25.05,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. c, receptor mediated endos",
+   "a": "Y",
+   "p": 0.95,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.21,
+   "jl": 0.107
+  },
+  {
+   "t": 25.77,
+   "heard": "the category is biology. This is a multiple choice question. Which of the following best exemplifies secondary endosymbiosis? w, human white blood cell phagocytosis of a pathogenic bacterium. Cyanobacterium is engulfed by a heterotrophic eukaryote. Why? A heterotrophic eukaryote engulfs a green algal eukaryote. c, receptor mediated endocytosis.",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.27,
+   "jl": 0.117
+  }
+ ],
+ "2": [
+  {
+   "t": 1.53,
+   "heard": "The category is physics. This is",
+   "a": "photon",
+   "p": 0.03,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 6.13,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the jet",
+   "a": "W",
+   "p": 0.2,
+   "lat": 3.21,
+   "ok": false
+  },
+  {
+   "t": 6.85,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of",
+   "a": "W",
+   "p": 0.22,
+   "lat": 1.71,
+   "ok": false
+  },
+  {
+   "t": 7.81,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 8.73,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of",
+   "a": "Y",
+   "p": 0.35,
+   "lat": 1.63,
+   "ok": true
+  },
+  {
+   "t": 10.17,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to",
+   "a": "W",
+   "p": 0.3,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 10.89,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative",
+   "a": "Y",
+   "p": 0.25,
+   "lat": 3.12,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 12.33,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds.",
+   "a": "Y",
+   "p": 0.22,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 13.05,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which",
+   "a": "Y",
+   "p": 0.25,
+   "lat": 1.45,
+   "ok": true
+  },
+  {
+   "t": 13.77,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 14.49,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 1.97,
+   "ok": true
+  },
+  {
+   "t": 15.21,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural",
+   "a": "coherence length of the wave train: about 3 meters",
+   "p": 0.35,
+   "lat": 0.76,
+   "ok": false
+  },
+  {
+   "t": 15.93,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width",
+   "a": "X",
+   "p": 0.3,
+   "lat": 1.83,
+   "ok": false
+  },
+  {
+   "t": 16.65,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in her",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 2.2,
+   "ok": true
+  },
+  {
+   "t": 17.37,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the",
+   "a": "Y",
+   "p": 0.28,
+   "lat": 1.98,
+   "ok": true
+  },
+  {
+   "t": 18.09,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting line",
+   "a": "X",
+   "p": 0.3,
+   "lat": 2.09,
+   "ok": false
+  },
+  {
+   "t": 18.81,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? The",
+   "a": "Y",
+   "p": 0.45,
+   "lat": 1.91,
+   "ok": true
+  },
+  {
+   "t": 19.53,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 2.17,
+   "ok": true,
+   "j": 0.06,
+   "jl": 0.078
+  },
+  {
+   "t": 20.25,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative",
+   "a": "Y",
+   "p": 0.7,
+   "lat": 1.96,
+   "ok": true,
+   "j": 0.05,
+   "jl": 0.094
+  },
+  {
+   "t": 20.97,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth.",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 2.18,
+   "ok": true,
+   "j": 0.05,
+   "jl": 0.087
+  },
+  {
+   "t": 21.69,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 1.46,
+   "ok": true,
+   "j": 0.06,
+   "jl": 0.104
+  },
+  {
+   "t": 22.41,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three",
+   "a": "Y",
+   "p": 0.7,
+   "lat": 1.63,
+   "ok": true,
+   "j": 0.06,
+   "jl": 0.085
+  },
+  {
+   "t": 23.13,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three,",
+   "a": "Y",
+   "p": 0.68,
+   "lat": 1.39,
+   "ok": true,
+   "j": 0.04,
+   "jl": 0.104
+  },
+  {
+   "t": 23.85,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y",
+   "a": "Y",
+   "p": 0.77,
+   "lat": 1.72,
+   "ok": true,
+   "j": 0.13,
+   "jl": 0.091
+  },
+  {
+   "t": 24.57,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the",
+   "a": "Y",
+   "p": 0.93,
+   "lat": 1.75,
+   "ok": true,
+   "j": 0.23,
+   "jl": 0.096
+  },
+  {
+   "t": 25.29,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the eighth,",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 1.0,
+   "ok": true,
+   "j": 0.54,
+   "jl": 0.11
+  },
+  {
+   "t": 26.01,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the eighth, z",
+   "a": "Y",
+   "p": 0.96,
+   "lat": 1.26,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.097
+  },
+  {
+   "t": 26.73,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the eighth, z ten to the",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 1.19,
+   "ok": true,
+   "j": 0.57,
+   "jl": 0.121
+  },
+  {
+   "t": 27.45,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the eighth, z ten to the sixteenth,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.9,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.123
+  },
+  {
+   "t": 28.18,
+   "heard": "The category is physics. This is a multiple choice question. The electron transitions responsible for the generation of light have durations on the order of ten to the negative eighth seconds. Which of the following best represents the natural line width in hertz of the resulting light? w ten to the negative eighth, x three, y ten to the eighth, z ten to the sixteenth.",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.85,
+   "ok": true,
+   "j": 0.65,
+   "jl": 0.095
+  }
+ ],
+ "3": [
+  {
+   "t": 1.77,
+   "heard": "the categories math. This is a multiple",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 3.45,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is a",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 4.17,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to? So",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sign,",
+   "a": "2 sin x cos x",
+   "p": 0.08,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sign of twenty",
+   "a": "cosine of 70 degrees",
+   "p": 0.3,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sign of twenty four degree",
+   "a": "cos 66°",
+   "p": 0.6,
+   "lat": 1.1,
+   "ok": false,
+   "j": 0.56,
+   "jl": 0.071
+  },
+  {
+   "t": 8.01,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees",
+   "a": "cosine of 66 degrees",
+   "p": 0.5,
+   "lat": 1.27,
+   "ok": false,
+   "j": 0.86,
+   "jl": 0.098
+  },
+  {
+   "t": 8.73,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times",
+   "a": "W",
+   "p": 0.2,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cos",
+   "a": "one half sine of 48 degrees",
+   "p": 0.3,
+   "lat": 1.49,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of",
+   "a": "sine of 60 degrees (√3/2)",
+   "p": 0.35,
+   "lat": 1.75,
+   "ok": false
+  },
+  {
+   "t": 10.89,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen to",
+   "a": "sin 41°",
+   "p": 0.52,
+   "lat": 1.47,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.093
+  },
+  {
+   "t": 11.61,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees",
+   "a": "(sin 41° + sin 7°)/2",
+   "p": 0.85,
+   "lat": 1.45,
+   "ok": false,
+   "j": 0.79,
+   "jl": 0.106
+  },
+  {
+   "t": 12.33,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus",
+   "a": "sin 41°",
+   "p": 0.8,
+   "lat": 0.99,
+   "ok": true,
+   "j": 0.35,
+   "jl": 0.089
+  },
+  {
+   "t": 13.09,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cos",
+   "a": "sin 41°",
+   "p": 0.9,
+   "lat": 1.32,
+   "ok": true,
+   "j": 0.58,
+   "jl": 0.11
+  },
+  {
+   "t": 14.01,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty",
+   "a": "sin 41°",
+   "p": 0.82,
+   "lat": 1.32,
+   "ok": true,
+   "j": 0.69,
+   "jl": 0.144
+  },
+  {
+   "t": 14.73,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degree",
+   "a": "sin 41°",
+   "p": 0.8,
+   "lat": 0.92,
+   "ok": true,
+   "j": 0.7,
+   "jl": 0.092
+  },
+  {
+   "t": 15.45,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees",
+   "a": "sin 41°",
+   "p": 0.88,
+   "lat": 0.83,
+   "ok": true,
+   "j": 0.82,
+   "jl": 0.082
+  },
+  {
+   "t": 16.17,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times",
+   "a": "sin 41°",
+   "p": 0.8,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.132
+  },
+  {
+   "t": 16.89,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine",
+   "a": "sin 41°",
+   "p": 0.9,
+   "lat": 1.56,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.17
+  },
+  {
+   "t": 17.61,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seven",
+   "a": "sin 41°",
+   "p": 0.85,
+   "lat": 1.25,
+   "ok": true,
+   "j": 0.71,
+   "jl": 0.144
+  },
+  {
+   "t": 18.33,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees?",
+   "a": "sine of 41 degrees",
+   "p": 0.97,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.139
+  },
+  {
+   "t": 19.29,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? Double",
+   "a": "sine of 41 degrees",
+   "p": 0.82,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.116
+  },
+  {
+   "t": 20.01,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w.",
+   "a": "sin 41°",
+   "p": 0.8,
+   "lat": 1.21,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.137
+  },
+  {
+   "t": 20.73,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of",
+   "a": "W",
+   "p": 0.42,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 21.45,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees.",
+   "a": "W",
+   "p": 0.03,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 22.17,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x",
+   "a": "X",
+   "p": 0.45,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 22.89,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x cos",
+   "a": "Y",
+   "p": 0.72,
+   "lat": 1.83,
+   "ok": true,
+   "j": 0.24,
+   "jl": 0.094
+  },
+  {
+   "t": 23.61,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty",
+   "a": "X",
+   "p": 0.88,
+   "lat": 0.95,
+   "ok": false,
+   "j": 0.3,
+   "jl": 0.098
+  },
+  {
+   "t": 24.37,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees,",
+   "a": "X",
+   "p": 0.45,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 25.29,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y,",
+   "a": "Y",
+   "p": 0.68,
+   "lat": 2.02,
+   "ok": true,
+   "j": 0.48,
+   "jl": 0.089
+  },
+  {
+   "t": 26.05,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine",
+   "a": "Y",
+   "p": 0.92,
+   "lat": 1.13,
+   "ok": true,
+   "j": 0.52,
+   "jl": 0.074
+  },
+  {
+   "t": 26.97,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.095
+  },
+  {
+   "t": 27.69,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one degrees.",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.087
+  },
+  {
+   "t": 28.41,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one degrees, z, ten",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.08
+  },
+  {
+   "t": 29.13,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one degrees, z tangent of forty",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.124
+  },
+  {
+   "t": 29.85,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one degrees, z tangent of forty one degrees,",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.099
+  },
+  {
+   "t": 30.57,
+   "heard": "the categories math. This is a multiple choice question. Which of the following is equivalent to sine of twenty four degrees times cosine of seventeen degrees plus cosine of twenty four degrees times sine of seventeen degrees? w, sine of seven degrees, x, cosine of forty one degrees, y, sine of forty one degrees, z tangent of forty one degrees.",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.142
+  }
+ ],
+ "4": [
+  {
+   "t": 5.13,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false?",
+   "a": "Z",
+   "p": 0.22,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 5.89,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 6.61,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 7.33,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction, a,",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 8.05,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a,",
+   "a": "Z",
+   "p": 0.27,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a sub g and",
+   "a": "Z",
+   "p": 0.27,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens,",
+   "a": "Z",
+   "p": 0.27,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 10.45,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b",
+   "a": "Z",
+   "p": 0.25,
+   "lat": 1.05,
+   "ok": false
+  },
+  {
+   "t": 11.41,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub",
+   "a": "Z",
+   "p": 0.25,
+   "lat": 1.0,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens,",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 0.86,
+   "ok": false
+  },
+  {
+   "t": 13.09,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens goes to",
+   "a": "Adding more solid B will shift the equilibrium toward the products",
+   "p": 0.12,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 13.81,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens goes to c",
+   "a": "Z",
+   "p": 0.25,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 14.73,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub",
+   "a": "Z",
+   "p": 0.25,
+   "lat": 1.06,
+   "ok": false
+  },
+  {
+   "t": 15.49,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s.",
+   "a": "The entropy change of the reaction is positive (entropy increases)",
+   "p": 0.2,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 16.45,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w, and",
+   "a": "Z",
+   "p": 0.27,
+   "lat": 1.81,
+   "ok": false
+  },
+  {
+   "t": 17.17,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure deep",
+   "a": "W",
+   "p": 0.32,
+   "lat": 2.48,
+   "ok": false
+  },
+  {
+   "t": 17.89,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases,",
+   "a": "W",
+   "p": 0.3,
+   "lat": 2.1,
+   "ok": false
+  },
+  {
+   "t": 18.61,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate",
+   "a": "W",
+   "p": 0.3,
+   "lat": 2.34,
+   "ok": false
+  },
+  {
+   "t": 19.33,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases",
+   "a": "Z",
+   "p": 0.4,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 20.05,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, s",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 20.97,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as tip",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 2.16,
+   "ok": false
+  },
+  {
+   "t": 21.69,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature in",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 22.45,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases,",
+   "a": "Y",
+   "p": 0.35,
+   "lat": 2.26,
+   "ok": true
+  },
+  {
+   "t": 23.17,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 2.76,
+   "ok": false
+  },
+  {
+   "t": 24.09,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases.",
+   "a": "Z",
+   "p": 0.48,
+   "lat": 1.83,
+   "ok": false
+  },
+  {
+   "t": 24.85,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as",
+   "a": "Y",
+   "p": 0.46,
+   "lat": 1.85,
+   "ok": true
+  },
+  {
+   "t": 25.77,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area",
+   "a": "Z",
+   "p": 0.62,
+   "lat": 2.58,
+   "ok": false,
+   "j": 0.05,
+   "jl": 0.101
+  },
+  {
+   "t": 26.53,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases,",
+   "a": "Z",
+   "p": 0.62,
+   "lat": 2.55,
+   "ok": false,
+   "j": 0.07,
+   "jl": 0.099
+  },
+  {
+   "t": 27.25,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.14,
+   "jl": 0.084
+  },
+  {
+   "t": 27.97,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases,",
+   "a": "Y",
+   "p": 0.96,
+   "lat": 1.16,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.11
+  },
+  {
+   "t": 28.89,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.83,
+   "jl": 0.154
+  },
+  {
+   "t": 29.65,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z when a cap",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 1.27,
+   "ok": true,
+   "j": 0.84,
+   "jl": 0.118
+  },
+  {
+   "t": 30.37,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z when a catalyst is as",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.84,
+   "jl": 0.12
+  },
+  {
+   "t": 31.09,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z when a catalyst is added, reaction",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.9,
+   "jl": 0.106
+  },
+  {
+   "t": 32.05,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z when a catalyst is added, reaction rate increases,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 1.06,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.089
+  },
+  {
+   "t": 32.77,
+   "heard": "the category is chemistry, multiple choice. Which of the following is false regarding the reaction? a, sub g in parens, plus b, sub s in parens, goes to c, sub s, w. As pressure decreases, reaction rate decreases, x as temperature increases, reaction rate increases, y as surface area increases, reaction rate decreases, z when a catalyst is added, reaction rate increases.",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.77,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.081
+  }
+ ],
+ "16": [
+  {
+   "t": 3.01,
+   "heard": "category chemistry, multiple choice. Which of the following is the",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 3.73,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.57,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 6.81,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contained",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains two",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one",
+   "a": "7 molar",
+   "p": 0.25,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 9.01,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams",
+   "a": "0.17 M",
+   "p": 0.15,
+   "lat": 2.02,
+   "ok": false
+  },
+  {
+   "t": 9.93,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane",
+   "a": "0.44 M",
+   "p": 0.87,
+   "lat": 1.02,
+   "ok": true,
+   "j": 0.42,
+   "jl": 0.11
+  },
+  {
+   "t": 10.65,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? Now",
+   "a": "0.44 M",
+   "p": 0.85,
+   "lat": 0.81,
+   "ok": true,
+   "j": 0.45,
+   "jl": 0.125
+  },
+  {
+   "t": 11.37,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w zero",
+   "a": "X",
+   "p": 0.45,
+   "lat": 2.5,
+   "ok": false
+  },
+  {
+   "t": 12.09,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one",
+   "a": "Y",
+   "p": 0.48,
+   "lat": 1.99,
+   "ok": true
+  },
+  {
+   "t": 12.81,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five.",
+   "a": "X",
+   "p": 0.77,
+   "lat": 1.55,
+   "ok": false,
+   "j": 0.09,
+   "jl": 0.11
+  },
+  {
+   "t": 13.53,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x,",
+   "a": "0.44 M",
+   "p": 0.75,
+   "lat": 0.85,
+   "ok": true,
+   "j": 0.22,
+   "jl": 0.115
+  },
+  {
+   "t": 14.25,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point",
+   "a": "0.44 M",
+   "p": 0.8,
+   "lat": 0.92,
+   "ok": true,
+   "j": 0.24,
+   "jl": 0.098
+  },
+  {
+   "t": 14.97,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two,",
+   "a": "Y",
+   "p": 0.68,
+   "lat": 1.25,
+   "ok": true,
+   "j": 0.32,
+   "jl": 0.099
+  },
+  {
+   "t": 15.73,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, one,",
+   "a": "0.44",
+   "p": 0.85,
+   "lat": 0.75,
+   "ok": true,
+   "j": 0.37,
+   "jl": 0.093
+  },
+  {
+   "t": 16.69,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 0.81,
+   "ok": true,
+   "j": 0.32,
+   "jl": 0.135
+  },
+  {
+   "t": 17.61,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point four four,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.94,
+   "ok": true,
+   "j": 0.54,
+   "jl": 0.12
+  },
+  {
+   "t": 18.33,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point four four, z,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.82,
+   "ok": true,
+   "j": 0.5,
+   "jl": 0.149
+  },
+  {
+   "t": 19.05,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point four four, z, zero point",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.83,
+   "ok": true,
+   "j": 0.52,
+   "jl": 0.12
+  },
+  {
+   "t": 19.81,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point four four, z, zero point five six,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.76,
+   "ok": true,
+   "j": 0.48,
+   "jl": 0.116
+  },
+  {
+   "t": 20.53,
+   "heard": "category chemistry, multiple choice. Which of the following is the molarity of a three point zero liter solution that contains twenty one grams of methane? w, zero point one five, x, zero point three two, y, zero point four four, z, zero point five six.",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.81,
+   "ok": true,
+   "j": 0.47,
+   "jl": 0.118
+  }
+ ]
+}

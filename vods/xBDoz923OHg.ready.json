@@ -1,0 +1,3241 @@
+{
+ "1": [
+  {
+   "t": 4.32,
+   "heard": "Earth and space. Short answer. What superior planet in our solar",
+   "a": "Mars",
+   "p": 0.3,
+   "w": 0.32,
+   "lat": 1.2,
+   "ok": false
+  },
+  {
+   "t": 5.31,
+   "heard": "Earth and space. Short answer. What superior planet in our solar system has the shortest",
+   "a": "Neptune",
+   "p": 0.72,
+   "w": 0.9,
+   "lat": 2.06,
+   "ok": true
+  },
+  {
+   "t": 6.32,
+   "heard": "Earth and space. Short answer. What superior planet in our solar system has the shortest synodic period?",
+   "a": "Neptune",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.79,
+   "ok": true
+  }
+ ],
+ "2": [
+  {
+   "t": 3.83,
+   "heard": "Biology multiple choice. Which of the following embryological traits",
+   "a": "Radial cleavage",
+   "p": 0.22,
+   "w": 0.22,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 4.86,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 6.24,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans?",
+   "a": "Triploblasty (three germ layers) and bilateral symmetry",
+   "p": 0.35,
+   "w": 0.4,
+   "lat": 1.13,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W,",
+   "a": "W",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 1.81,
+   "ok": false
+  },
+  {
+   "t": 8.05,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation",
+   "a": "W",
+   "p": 0.08,
+   "w": 0.3,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 9.55,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation. X,",
+   "a": "Y",
+   "p": 0.35,
+   "w": 0.75,
+   "lat": 1.77,
+   "ok": true
+  },
+  {
+   "t": 11.05,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation. X, notochord. Y, true seal",
+   "a": "Y",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 1.32,
+   "ok": true
+  },
+  {
+   "t": 12.24,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation. X, notochord. Y, true coelum. Z,",
+   "a": "Y",
+   "p": 0.92,
+   "w": 0.95,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 13.25,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation. X, notochord. Y, true coelum. Z, deuterostome",
+   "a": "Y",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 14.15,
+   "heard": "Biology multiple choice. Which of the following embryological traits are shared between snails and humans? W, somite formation. X, notochord. Y, true coelum. Z, deuterostome development.",
+   "a": "Y",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.94,
+   "ok": true
+  }
+ ],
+ "3": [
+  {
+   "t": 4.74,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins",
+   "a": "Photosynthesis",
+   "p": 0.12,
+   "w": 0.12,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 5.64,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome",
+   "a": "Crystal structure determination using X-ray crystallography at the Advanced Photon Source (synchrotron X-rays)",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.98,
+   "ok": false
+  },
+  {
+   "t": 6.35,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of",
+   "a": "SARS-CoV-2",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 2.12,
+   "ok": false
+  },
+  {
+   "t": 7.07,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as...",
+   "a": "Aspergillus",
+   "p": 0.06,
+   "w": 0.08,
+   "lat": 2.02,
+   "ok": false
+  },
+  {
+   "t": 9.03,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.27,
+   "lat": 2.13,
+   "ok": false
+  },
+  {
+   "t": 10.66,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand",
+   "a": "How bacteria develop antibiotic resistance",
+   "p": 0.15,
+   "w": 0.15,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 11.64,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopting",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 1.34,
+   "ok": false
+  },
+  {
+   "t": 12.64,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A a sinotobacter to better understand enzymes adopt... Adapted to",
+   "a": "Breaking down lignin (lignin-derived aromatic compounds)",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 2.09,
+   "ok": true
+  },
+  {
+   "t": 14.04,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds",
+   "a": "Lignin",
+   "p": 0.4,
+   "w": 0.4,
+   "lat": 1.46,
+   "ok": true
+  },
+  {
+   "t": 15.04,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the",
+   "a": "Acinetobacter adapted to aromatics: the question will likely ask which enzyme or process it uses, but no choices have been read yet, so this is a guess.",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 1.03,
+   "ok": false
+  },
+  {
+   "t": 16.06,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is",
+   "a": "Lignin",
+   "p": 0.8,
+   "w": 0.85,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 17.15,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken",
+   "a": "Lignin",
+   "p": 0.95,
+   "w": 0.95,
+   "lat": 2.07,
+   "ok": true
+  },
+  {
+   "t": 18.15,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes?",
+   "a": "Lignin",
+   "p": 0.93,
+   "w": 0.95,
+   "lat": 1.75,
+   "ok": true
+  },
+  {
+   "t": 19.54,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes? W, hemis",
+   "a": "W",
+   "p": 0.72,
+   "w": 0.74,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 20.36,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes? W, hemicellulose, and",
+   "a": "Y",
+   "p": 0.4,
+   "w": 0.55,
+   "lat": 3.2,
+   "ok": true
+  },
+  {
+   "t": 21.64,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes? W, hemicellulose, x, pectin,",
+   "a": "Y",
+   "p": 0.5,
+   "w": 0.75,
+   "lat": 1.36,
+   "ok": true
+  },
+  {
+   "t": 22.65,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes? W, hemicellulose, x, pectin, y, lignin,",
+   "a": "Y",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.81,
+   "ok": true
+  },
+  {
+   "t": 23.65,
+   "heard": "Energy multiple choice. Scientists at Argonne National Lab mapped out proteins in the genome of as... A cinotobacter to better understand enzymes adopt... Adapted to metabolizing aromatic compounds. Which of the following polymers is likely to be broken down by these enzymes? W, hemicellulose, x, pectin, y, lignin, Z, collagen.",
+   "a": "Y",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.83,
+   "ok": true
+  }
+ ],
+ "4": [
+  {
+   "t": 3.86,
+   "heard": "Physics. Short answer. An engineer designs a step down",
+   "a": "4",
+   "p": 0.05,
+   "w": 0.06,
+   "lat": 0.8,
+   "ok": false
+  },
+  {
+   "t": 4.86,
+   "heard": "Physics short answer. An engineer designs a step down transformer to convert",
+   "a": "voltage",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 6.46,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RM",
+   "a": "10",
+   "p": 0.25,
+   "w": 0.3,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 7.45,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to ten",
+   "a": "12",
+   "p": 0.25,
+   "w": 0.3,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 8.44,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to 10 volts RMS",
+   "a": "12",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 1.35,
+   "ok": false
+  },
+  {
+   "t": 9.47,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to 10 volts RMS.",
+   "a": "12",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 1.14,
+   "ok": false
+  },
+  {
+   "t": 10.64,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to 10 volts RMS. If the primary winding has",
+   "a": "50",
+   "p": 0.18,
+   "w": 0.6,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 13.03,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to 10 volts RMS. If the primary winding has seven hundred and twenty",
+   "a": "60",
+   "p": 0.92,
+   "w": 0.95,
+   "lat": 0.76,
+   "ok": true
+  },
+  {
+   "t": 14.03,
+   "heard": "Physics. Short answer. An engineer designs a step down transformer to convert 120 volts RMS down to 10 volts RMS. If the primary winding has 720",
+   "a": "60",
+   "p": 0.92,
+   "w": 0.95,
+   "lat": 0.82,
+   "ok": true
+  }
+ ],
+ "5": [
+  {
+   "t": 3.63,
+   "heard": "Math. Short answer. What is the largest prime factor of one hundred",
+   "a": "5",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.04,
+   "heard": "Math. Short answer. What is the largest prime factor of 154?",
+   "a": "11",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.66,
+   "ok": true
+  }
+ ],
+ "6": [
+  {
+   "t": 3.86,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to",
+   "a": "fluorine",
+   "p": 0.14,
+   "w": 0.15,
+   "lat": 1.18,
+   "ok": false
+  },
+  {
+   "t": 4.86,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative",
+   "a": "W",
+   "p": 0.27,
+   "w": 0.3,
+   "lat": 1.32,
+   "ok": false
+  },
+  {
+   "t": 6.26,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state?",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.57,
+   "ok": false
+  },
+  {
+   "t": 7.56,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum.",
+   "a": "Y",
+   "p": 0.25,
+   "w": 0.3,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 8.76,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium.",
+   "a": "X",
+   "p": 0.83,
+   "w": 0.87,
+   "lat": 1.28,
+   "ok": true
+  },
+  {
+   "t": 10.15,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum.",
+   "a": "X",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 11.36,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium.",
+   "a": "X",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.55,
+   "ok": true
+  },
+  {
+   "t": 12.46,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium. B three",
+   "a": "X",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 13.63,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium. B three. X.",
+   "a": "X",
+   "p": 0.98,
+   "w": 0.98,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 14.7,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium. B three? X. That's correct.",
+   "a": "X",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 15.65,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium. B three? X. That's correct. Your bonus is chemistry",
+   "a": "X",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 16.76,
+   "heard": "Chemistry multiple choice. Which of the following elements is most likely to possess a negative stable oxidation state? W, aluminum. X, tellurium. Y, lanthanum. Z, cesium. B three? X. That's correct. Your bonus is chemistry. Short answer.",
+   "a": "X",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 1.23,
+   "ok": true
+  }
+ ],
+ "7": [
+  {
+   "t": 4.04,
+   "heard": "Biology, multiple choice. An insertion mutation of how many base",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.28,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 5.26,
+   "heard": "Biology multiple choice. An insertion mutation of how many base pairs is least",
+   "a": "3",
+   "p": 0.82,
+   "w": 0.85,
+   "lat": 1.85,
+   "ok": true
+  }
+ ],
+ "8": [
+  {
+   "t": 3.85,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling",
+   "a": "W",
+   "p": 0.26,
+   "w": 0.27,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 5.15,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling, which is four meters above",
+   "a": "X",
+   "p": 0.22,
+   "w": 0.22,
+   "lat": 1.66,
+   "ok": false
+  },
+  {
+   "t": 6.25,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head. Her",
+   "a": "8.9 m/s",
+   "p": 0.5,
+   "w": 0.5,
+   "lat": 1.65,
+   "ok": false
+  },
+  {
+   "t": 7.26,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the",
+   "a": "8.9 m/s",
+   "p": 0.35,
+   "w": 0.37,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 8.3,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is",
+   "a": "8.9 m/s",
+   "p": 0.45,
+   "w": 0.48,
+   "lat": 2.13,
+   "ok": false
+  },
+  {
+   "t": 9.61,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per",
+   "a": "It hits the ceiling",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 2.48,
+   "ok": false
+  },
+  {
+   "t": 10.55,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand,",
+   "a": "1.6 m/s",
+   "p": 0.4,
+   "w": 0.48,
+   "lat": 2.22,
+   "ok": true
+  },
+  {
+   "t": 11.95,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speed",
+   "a": "1.6 m/s",
+   "p": 0.55,
+   "w": 0.57,
+   "lat": 2.4,
+   "ok": true
+  },
+  {
+   "t": 13.39,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second",
+   "a": "1.6",
+   "p": 0.4,
+   "w": 0.42,
+   "lat": 1.73,
+   "ok": true
+  },
+  {
+   "t": 14.37,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the",
+   "a": "1.6",
+   "p": 0.72,
+   "w": 0.74,
+   "lat": 1.88,
+   "ok": true
+  },
+  {
+   "t": 15.38,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball",
+   "a": "1.6",
+   "p": 0.8,
+   "w": 0.82,
+   "lat": 1.83,
+   "ok": true
+  },
+  {
+   "t": 16.38,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling?",
+   "a": "1.6",
+   "p": 0.72,
+   "w": 0.75,
+   "lat": 1.98,
+   "ok": true
+  },
+  {
+   "t": 17.67,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W one point",
+   "a": "W",
+   "p": 0.85,
+   "w": 0.88,
+   "lat": 2.04,
+   "ok": true
+  },
+  {
+   "t": 18.38,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W 1.6.",
+   "a": "W",
+   "p": 0.93,
+   "w": 0.95,
+   "lat": 1.58,
+   "ok": true
+  },
+  {
+   "t": 19.77,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W 1.6. X, 2.6.",
+   "a": "W",
+   "p": 0.87,
+   "w": 0.89,
+   "lat": 2.33,
+   "ok": true
+  },
+  {
+   "t": 20.77,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W 1.6. X, 2.6. Y, 4.1.",
+   "a": "W",
+   "p": 0.95,
+   "w": 0.96,
+   "lat": 1.83,
+   "ok": true
+  },
+  {
+   "t": 22.18,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W 1.6. X, 2.6. Y, 4.1. Z, nine point",
+   "a": "W",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 1.61,
+   "ok": true
+  },
+  {
+   "t": 22.96,
+   "heard": "Physics, multiple choice. A student throws a tennis ball at the ceiling. Which is four meters above her head... Her hand. If the tennis ball is traveling at nine meters per second when it leaves her hand, which of the following speeds in meters per second is closest to the speed of the tennis ball when it hits the ceiling? W 1.6. X, 2.6. Y, 4.1. Z, 9.0.",
+   "a": "W",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 1.68,
+   "ok": true
+  }
+ ],
+ "9": [
+  {
+   "t": 4.25,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average",
+   "a": "3,700 meters (average ocean depth)",
+   "p": 0.14,
+   "w": 0.17,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 5.26,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth",
+   "a": "3,700 meters (average depth of the ocean)",
+   "p": 0.7,
+   "w": 0.72,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 6.45,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface",
+   "a": "2900",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 7.47,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock",
+   "a": "15",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 1.8,
+   "ok": false
+  },
+  {
+   "t": 8.47,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions",
+   "a": "15",
+   "p": 0.82,
+   "w": 0.8,
+   "lat": 0.91,
+   "ok": false
+  },
+  {
+   "t": 9.44,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation",
+   "a": "15 kilometers (brittle-ductile transition)",
+   "p": 0.72,
+   "w": 0.7,
+   "lat": 1.06,
+   "ok": false
+  },
+  {
+   "t": 10.24,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile.",
+   "a": "15",
+   "p": 0.85,
+   "w": 0.85,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 11.44,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile. W 30.",
+   "a": "X",
+   "p": 0.45,
+   "w": 0.55,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 12.44,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile. W 30 x one hundred.",
+   "a": "W",
+   "p": 0.75,
+   "w": 0.8,
+   "lat": 1.93,
+   "ok": true
+  },
+  {
+   "t": 13.46,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile. W 30, x 100, y four hundred",
+   "a": "W",
+   "p": 0.9,
+   "w": 0.92,
+   "lat": 1.72,
+   "ok": true
+  },
+  {
+   "t": 14.45,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile. W 30, x 100, y 400, z one",
+   "a": "X",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 15.25,
+   "heard": "Earth and space, multiple choice. Which of the following is closest to the average depth in kilometers below Earth's surface at which rock deformation transitions from brittle to ductile. W 30, x 100, y 400, z 1,000.",
+   "a": "W",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "10": [
+  {
+   "t": 3.64,
+   "heard": "Math. Short answer. Point p is one of the vertices of a",
+   "a": "unknown",
+   "p": 0.02,
+   "w": 0.03,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 4.64,
+   "heard": "Math. Short answer. Point p is one of the vertices of a 48 sided",
+   "a": "45",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 1.33,
+   "ok": true
+  },
+  {
+   "t": 6.05,
+   "heard": "Math. Short answer. Point p is one of the vertices of a 48 sided convex polygon.",
+   "a": "45",
+   "p": 0.77,
+   "w": 0.8,
+   "lat": 1.05,
+   "ok": true
+  },
+  {
+   "t": 7.06,
+   "heard": "Math. Short answer. Point p is one of the vertices of a 48 sided convex polygon. How many diagonals of",
+   "a": "45",
+   "p": 0.79,
+   "w": 0.83,
+   "lat": 1.34,
+   "ok": true
+  },
+  {
+   "t": 8.06,
+   "heard": "Math. Short answer. Point p is one of the vertices of a 48 sided convex polygon. How many diagonals of the polygon have point",
+   "a": "45",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.89,
+   "ok": true
+  },
+  {
+   "t": 9.19,
+   "heard": "Math. Short answer. Point p is one of the vertices of a 48 sided convex polygon. How many diagonals of the polygon have point p as an endpoint?",
+   "a": "45",
+   "p": 0.98,
+   "w": 0.99,
+   "lat": 0.62,
+   "ok": true
+  }
+ ],
+ "11": [
+  {
+   "t": 4.95,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating",
+   "a": "neutrinos",
+   "p": 0.15,
+   "w": 0.15,
+   "lat": 0.95,
+   "ok": false
+  },
+  {
+   "t": 6.15,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts",
+   "a": "Large Hadron Collider",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high",
+   "a": "superconducting magnets",
+   "p": 0.2,
+   "w": 0.2,
+   "lat": 1.74,
+   "ok": false
+  },
+  {
+   "t": 8.55,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC",
+   "a": "niobium-tin superconducting quadrupole magnets",
+   "p": 0.4,
+   "w": 0.4,
+   "lat": 1.62,
+   "ok": false
+  },
+  {
+   "t": 9.35,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade.",
+   "a": "Magnets",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 10.15,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade,",
+   "a": "Niobium-tin superconducting quadrupole (focusing) magnets",
+   "p": 0.5,
+   "w": 0.5,
+   "lat": 1.44,
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in twenty twenty",
+   "a": "Accelerator magnets: Fermilab is building powerful niobium-tin focusing quadrupole magnets",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 0.86,
+   "ok": false
+  },
+  {
+   "t": 12.74,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will",
+   "a": "Increase the luminosity (the number of proton collisions) by a factor of 10",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.79,
+   "ok": false
+  },
+  {
+   "t": 13.86,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the fall",
+   "a": "Luminosity",
+   "p": 0.55,
+   "w": 0.6,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 15.13,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the",
+   "a": "W",
+   "p": 0.55,
+   "w": 0.6,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 16.13,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC",
+   "a": "X",
+   "p": 0.55,
+   "w": 0.68,
+   "lat": 1.19,
+   "ok": true
+  },
+  {
+   "t": 17.15,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons.",
+   "a": "Y",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 18.15,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of",
+   "a": "X",
+   "p": 0.85,
+   "w": 0.87,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 19.17,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X,",
+   "a": "X",
+   "p": 0.45,
+   "w": 0.55,
+   "lat": 1.56,
+   "ok": true
+  },
+  {
+   "t": 20.15,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam.",
+   "a": "Y",
+   "p": 0.72,
+   "w": 0.75,
+   "lat": 1.93,
+   "ok": false
+  },
+  {
+   "t": 21.16,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency",
+   "a": "Y",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 22.17,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency of gamma photons",
+   "a": "X",
+   "p": 0.95,
+   "w": 0.96,
+   "lat": 1.0,
+   "ok": true
+  },
+  {
+   "t": 23.44,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency of gamma photons produced by the LHC,",
+   "a": "Y",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 24.95,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency of gamma photons produced by the LHC, z, the",
+   "a": "Y",
+   "p": 0.03,
+   "w": 0.03,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 26.54,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency of gamma photons produced by the LHC, Z, the sensitivity of LHC",
+   "a": "X",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 0.98,
+   "ok": true
+  },
+  {
+   "t": 27.35,
+   "heard": "Energy multiple choice. DOE scientists at Fermilab are collaborating with CERN counterparts on the high luminosity LHC upgrade, planned to be completed in 2025. This upgrade will increase which of the following? W, the energy of LHC protons. X, the number of protons in the LHC beam. Y, the frequency of gamma photons produced by the LHC, z, the sensitivity of LHC calorimeter.",
+   "a": "X",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.58,
+   "ok": true
+  }
+ ],
+ "12": [
+  {
+   "t": 2.96,
+   "heard": "Chemistry. Short answer. What is the order of a",
+   "a": "reaction",
+   "p": 0.15,
+   "w": 0.2,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 3.94,
+   "heard": "Chemistry. Short answer. What is the order of a reaction in which",
+   "a": "first order",
+   "p": 0.38,
+   "w": 0.42,
+   "lat": 1.12,
+   "ok": false
+  },
+  {
+   "t": 4.99,
+   "heard": "Chemistry. Short answer. What is the order of a reaction in which the rate of formation",
+   "a": "2",
+   "p": 0.34,
+   "w": 0.36,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 6.25,
+   "heard": "Chemistry. Short answer. What is the order of a reaction in which the rate of formation of its only product",
+   "a": "zero order",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 0.56,
+   "ok": true
+  },
+  {
+   "t": 7.84,
+   "heard": "Chemistry. Short answer. What is the order of a reaction in which the rate of formation of its only product is independent",
+   "a": "zero order",
+   "p": 0.72,
+   "w": 0.88,
+   "lat": 0.66,
+   "ok": true
+  }
+ ],
+ "13": [
+  {
+   "t": 3.73,
+   "heard": "Biology multiple choice. Which of the following is not a",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.27,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 4.74,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored",
+   "a": "Lyme disease",
+   "p": 0.18,
+   "w": 0.2,
+   "lat": 1.7,
+   "ok": false
+  },
+  {
+   "t": 5.65,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks?",
+   "a": "Malaria",
+   "p": 0.22,
+   "w": 0.25,
+   "lat": 1.45,
+   "ok": true
+  },
+  {
+   "t": 6.6,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W,",
+   "a": "Z",
+   "p": 0.31,
+   "w": 0.33,
+   "lat": 1.71,
+   "ok": true
+  },
+  {
+   "t": 7.56,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W, borreliosis.",
+   "a": "Z",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.59,
+   "ok": true
+  },
+  {
+   "t": 8.59,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W, borreliosis, x, Lyme",
+   "a": "Y",
+   "p": 0.45,
+   "w": 0.48,
+   "lat": 2.21,
+   "ok": false
+  },
+  {
+   "t": 10.07,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W, borreliosis, x, Lyme, Y, Rocky",
+   "a": "Z",
+   "p": 0.94,
+   "w": 0.96,
+   "lat": 1.2,
+   "ok": true
+  },
+  {
+   "t": 11.11,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W, borreliosis, x, Lyme, Y, Rocky Mountain Spotted Fever.",
+   "a": "Z",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 1.04,
+   "ok": true
+  },
+  {
+   "t": 13.84,
+   "heard": "Biology multiple choice. Which of the following is not a disease vectored by ticks? W, borreliosis, x, Lyme, Y, Rocky Mountain Spotted Fever. Z, malarial",
+   "a": "Z",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.62,
+   "ok": true
+  }
+ ],
+ "14": [
+  {
+   "t": 3.04,
+   "heard": "Math, multiple choice. Let f of x be a",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 4.06,
+   "heard": "Math, multiple choice. Let f of x be a continuous and",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.8,
+   "ok": false
+  },
+  {
+   "t": 5.03,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.27,
+   "lat": 0.55,
+   "ok": false
+  },
+  {
+   "t": 5.84,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval",
+   "a": "W",
+   "p": 0.26,
+   "w": 0.26,
+   "lat": 0.99,
+   "ok": false
+  },
+  {
+   "t": 6.94,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight.",
+   "a": "W",
+   "p": 0.24,
+   "w": 0.25,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 7.97,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following",
+   "a": "W",
+   "p": 0.24,
+   "w": 0.25,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x",
+   "a": "Y",
+   "p": 0.3,
+   "w": 0.32,
+   "lat": 1.57,
+   "ok": true
+  },
+  {
+   "t": 9.85,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value",
+   "a": "Y",
+   "p": 0.35,
+   "w": 0.37,
+   "lat": 1.74,
+   "ok": true
+  },
+  {
+   "t": 11.45,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value guaranteed by the mean value theorem for this",
+   "a": "6",
+   "p": 0.22,
+   "w": 0.24,
+   "lat": 2.22,
+   "ok": false
+  },
+  {
+   "t": 12.26,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value guaranteed by the mean value theorem for this situation?",
+   "a": "X",
+   "p": 0.34,
+   "w": 0.45,
+   "lat": 1.37,
+   "ok": false
+  },
+  {
+   "t": 13.27,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value guaranteed by the mean value theorem for this situation? W one",
+   "a": "Y",
+   "p": 0.55,
+   "w": 0.57,
+   "lat": 2.09,
+   "ok": true
+  },
+  {
+   "t": 14.04,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value guaranteed by the mean value theorem for this situation? W one x",
+   "a": "Y",
+   "p": 0.55,
+   "w": 0.68,
+   "lat": 2.17,
+   "ok": true
+  },
+  {
+   "t": 15.43,
+   "heard": "Math, multiple choice. Let f of x be a continuous and differentiable function on the closed interval four comma eight. Which of the following could be the x value guaranteed by the mean value theorem for this situation? W one x four",
+   "a": "Y",
+   "p": 0.8,
+   "w": 0.88,
+   "lat": 1.31,
+   "ok": true
+  }
+ ],
+ "15": [
+  {
+   "t": 3.74,
+   "heard": "Energy short answer. A recent Slack study observed how",
+   "a": "electrons",
+   "p": 0.06,
+   "w": 0.06,
+   "lat": 1.16,
+   "ok": false
+  },
+  {
+   "t": 4.75,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting",
+   "a": "organic",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 6.14,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size",
+   "a": "Quantum dots",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 1.73,
+   "ok": true
+  },
+  {
+   "t": 7.13,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultra",
+   "a": "quantum dots",
+   "p": 0.48,
+   "w": 0.5,
+   "lat": 1.81,
+   "ok": true
+  },
+  {
+   "t": 8.17,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of",
+   "a": "quantum dots",
+   "p": 0.4,
+   "w": 0.42,
+   "lat": 1.9,
+   "ok": true
+  },
+  {
+   "t": 9.0,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light.",
+   "a": "quantum dots",
+   "p": 0.45,
+   "w": 0.48,
+   "lat": 1.85,
+   "ok": true
+  },
+  {
+   "t": 9.95,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these",
+   "a": "quantum dots",
+   "p": 0.62,
+   "w": 0.65,
+   "lat": 0.59,
+   "ok": true
+  },
+  {
+   "t": 10.68,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these materials?",
+   "a": "quantum dots",
+   "p": 0.92,
+   "w": 0.93,
+   "lat": 1.01,
+   "ok": true
+  },
+  {
+   "t": 11.66,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these materials which contain spatially",
+   "a": "Quantum dots",
+   "p": 0.62,
+   "w": 0.68,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 12.64,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these materials, which contain spatially confined x I",
+   "a": "Quantum dots",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 1.0,
+   "ok": true
+  },
+  {
+   "t": 13.36,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these materials, which contain spatially confined excitons,",
+   "a": "Quantum dots",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 14.16,
+   "heard": "Energy short answer. A recent Slack study observed how certain light emitting nanocrystals change size in response to ultrafast pulses of light. What is the term for these materials, which contains spatially confined excitons, that they studied.",
+   "a": "Quantum dots",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.86,
+   "ok": true
+  }
+ ],
+ "16": [
+  {
+   "t": 3.83,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 6.14,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one",
+   "a": "9 × 10^-12 meters",
+   "p": 0.25,
+   "w": 0.27,
+   "lat": 1.95,
+   "ok": false
+  },
+  {
+   "t": 7.14,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad",
+   "a": "1 millimeter",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 1.92,
+   "ok": true
+  },
+  {
+   "t": 8.74,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one",
+   "a": "1 millimeter",
+   "p": 0.42,
+   "w": 0.5,
+   "lat": 2.61,
+   "ok": true
+  },
+  {
+   "t": 9.74,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius",
+   "a": "2.8 millimeters",
+   "p": 0.8,
+   "w": 0.85,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 11.04,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius coins W",
+   "a": "Y",
+   "p": 0.4,
+   "w": 0.55,
+   "lat": 2.4,
+   "ok": true
+  },
+  {
+   "t": 12.05,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius coins w one nanometer,",
+   "a": "Y",
+   "p": 0.82,
+   "w": 0.92,
+   "lat": 2.57,
+   "ok": true
+  },
+  {
+   "t": 13.07,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius coins w one nanometer, x one micrometer,",
+   "a": "Y",
+   "p": 0.92,
+   "w": 0.93,
+   "lat": 1.32,
+   "ok": true
+  },
+  {
+   "t": 14.75,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius coins W, one nanometer. X, one micrometer. Y, one millimeter.",
+   "a": "Y",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 1.66,
+   "ok": true
+  },
+  {
+   "t": 16.38,
+   "heard": "Physics multiple choice. Which of the following is closest to the separation distance required to form a one picofarad capacitor from two one centimeter radius coins w one nanometer, x one micrometer, Y, one millimeter. Z, one meter.",
+   "a": "Y",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 1.24,
+   "ok": true
+  }
+ ],
+ "17": [
+  {
+   "t": 3.24,
+   "heard": "Earth and space, multiple choice. What is the term for a",
+   "a": "Albedo",
+   "p": 0.04,
+   "w": 0.05,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 4.24,
+   "heard": "Earth and space, multiple choice. What is the term for apparent change in a",
+   "a": "Parallax",
+   "p": 0.85,
+   "w": 0.87,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 5.25,
+   "heard": "Earth and space, multiple choice. What is the term for apparent",
+   "a": "Parallax",
+   "p": 0.46,
+   "w": 0.55,
+   "lat": 1.11,
+   "ok": false
+  },
+  {
+   "t": 6.25,
+   "heard": "Earth and space, multiple choice. What is the term for apparent change in a star's position across the",
+   "a": "parallax",
+   "p": 0.72,
+   "w": 0.8,
+   "lat": 1.75,
+   "ok": false
+  }
+ ],
+ "18": [
+  {
+   "t": 3.96,
+   "heard": "Chemistry and multiple choice. Which of the following molecules is not",
+   "a": "CO2",
+   "p": 0.08,
+   "w": 0.09,
+   "lat": 1.32,
+   "ok": false
+  },
+  {
+   "t": 5.27,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active?",
+   "a": "N2 (nitrogen gas)",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 1.1,
+   "ok": false
+  },
+  {
+   "t": 6.07,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen",
+   "a": "W",
+   "p": 0.75,
+   "w": 0.85,
+   "lat": 1.51,
+   "ok": true
+  },
+  {
+   "t": 7.26,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X,",
+   "a": "W",
+   "p": 0.98,
+   "w": 0.98,
+   "lat": 1.02,
+   "ok": true
+  },
+  {
+   "t": 8.27,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X, dichloromethane.",
+   "a": "W",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 9.58,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X, dichloromethane. Y, oxygen",
+   "a": "W",
+   "p": 0.85,
+   "w": 0.89,
+   "lat": 1.66,
+   "ok": true
+  },
+  {
+   "t": 10.37,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X, dichloromethane. Y, oxygen dichloride.",
+   "a": "W",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 11.38,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X, dichloromethane. Y, oxygen dichloride. Z, carbon",
+   "a": "W",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.97,
+   "ok": true
+  },
+  {
+   "t": 12.3,
+   "heard": "Chemistry, multiple choice. Which of the following molecules is not IR active? W, hydrogen gas. X, dichloromethane. Y, oxygen dichloride. Z, carbon dioxide.",
+   "a": "W",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.63,
+   "ok": true
+  }
+ ],
+ "19": [
+  {
+   "t": 4.98,
+   "heard": "Biology. Short answer. Contrary to popular belief, the Viceroy",
+   "a": "Müllerian mimicry",
+   "p": 0.88,
+   "w": 0.92,
+   "lat": 1.2,
+   "ok": true
+  },
+  {
+   "t": 6.3,
+   "heard": "Biology. Short answer. Contrary to popular belief, the Viceroy butterfly is just as",
+   "a": "toxic",
+   "p": 0.68,
+   "w": 0.85,
+   "lat": 0.75,
+   "ok": false
+  },
+  {
+   "t": 7.31,
+   "heard": "Biology. Short answer. Contrary to popular belief, the Viceroy butterfly is just as unpalatable as its local",
+   "a": "Monarch butterfly",
+   "p": 0.93,
+   "w": 0.97,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 8.32,
+   "heard": "Biology. Short answer. Contrary to popular belief, the viceroy butterfly is just as unpalatable as its lookalike, the monarch",
+   "a": "Müllerian mimicry",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.99,
+   "ok": true
+  },
+  {
+   "t": 9.81,
+   "heard": "Biology. Short answer. Contrary to popular belief, the Viceroy butterfly is just as unpalatable as its lookalike the monarch butterfly. What",
+   "a": "Müllerian mimicry",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 0.96,
+   "ok": true
+  }
+ ],
+ "20": [
+  {
+   "t": 5.3,
+   "heard": "Earth and space. Short answer. What geologic term describes the elevation difference",
+   "a": "Relief",
+   "p": 0.87,
+   "w": 0.93,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 6.28,
+   "heard": "Earth and space. Short answer. What geologic term describes the elevation difference between the highest and low",
+   "a": "relief",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 7.29,
+   "heard": "Earth and space. Short answer. What geologic term describes the elevation difference between the highest and lowest points in a",
+   "a": "relief",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.57,
+   "ok": true
+  },
+  {
+   "t": 8.31,
+   "heard": "Earth and space. Short answer. What geologic term describes the elevation difference between the highest and lowest points in a particular area?",
+   "a": "Relief",
+   "p": 0.98,
+   "w": 0.99,
+   "lat": 0.62,
+   "ok": true
+  }
+ ],
+ "21": [
+  {
+   "t": 3.66,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance",
+   "a": "unknown",
+   "p": 0.03,
+   "w": 0.03,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 5.18,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge.",
+   "a": "Electric field strength",
+   "p": 0.14,
+   "w": 0.14,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential",
+   "a": "V divided by E (distance = potential / electric field)",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 7.57,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That",
+   "a": "V/E (potential divided by electric field)",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 1.67,
+   "ok": false
+  },
+  {
+   "t": 8.58,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her",
+   "a": "2 meters",
+   "p": 0.04,
+   "w": 0.05,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 10.06,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts",
+   "a": "2 meters",
+   "p": 0.12,
+   "w": 0.15,
+   "lat": 1.05,
+   "ok": false
+  },
+  {
+   "t": 11.07,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field",
+   "a": "2 meters",
+   "p": 0.15,
+   "w": 0.2,
+   "lat": 1.08,
+   "ok": false
+  },
+  {
+   "t": 12.07,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts and the electric field strength is 12 volts,",
+   "a": "1/3 meter",
+   "p": 0.89,
+   "w": 0.91,
+   "lat": 1.3,
+   "ok": false
+  },
+  {
+   "t": 12.87,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field strength is 12 volts per meter.",
+   "a": "1/3 meter",
+   "p": 0.82,
+   "w": 0.9,
+   "lat": 0.86,
+   "ok": false
+  },
+  {
+   "t": 14.1,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field strength is 12 volts per meter. To the nearest integer",
+   "a": "33",
+   "p": 0.75,
+   "w": 0.78,
+   "lat": 2.04,
+   "ok": false
+  },
+  {
+   "t": 15.77,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field strength is 12 volts per meter. To the nearest integer multiple of 10 centimeters,",
+   "a": "30 centimeters",
+   "p": 0.93,
+   "w": 0.96,
+   "lat": 0.88,
+   "ok": true
+  },
+  {
+   "t": 16.77,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field strength is 12 volts per meter. To the nearest integer multiple of 10 centimeters, how far away is",
+   "a": "30 centimeters",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.9,
+   "ok": true
+  },
+  {
+   "t": 17.79,
+   "heard": "Physics. Short answer. Annie is standing at an unknown distance from from a point charge, but she knows that the potential due to the... That charge at her point is four volts, and the electric field strength is 12 volts per meter. To the nearest integer multiple of 10 centimeters, how far away is she from the charge?",
+   "a": "30 cm",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.85,
+   "ok": true
+  }
+ ],
+ "22": [
+  {
+   "t": 4.07,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements",
+   "a": "1, 2, 3",
+   "p": 0.14,
+   "w": 0.14,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "w": 0.12,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 6.27,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds",
+   "a": "1, 3",
+   "p": 0.18,
+   "w": 0.22,
+   "lat": 1.09,
+   "ok": false
+  },
+  {
+   "t": 7.67,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain",
+   "a": "2, 3",
+   "p": 0.35,
+   "w": 0.35,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 8.67,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of",
+   "a": "1 and 2",
+   "p": 0.4,
+   "w": 0.4,
+   "lat": 1.25,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of electrons Two, they do",
+   "a": "1, 2",
+   "p": 0.35,
+   "w": 0.35,
+   "lat": 2.12,
+   "ok": false
+  },
+  {
+   "t": 11.18,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of electrons Two, they do not respond to a",
+   "a": "1 and 3",
+   "p": 0.6,
+   "w": 0.65,
+   "lat": 1.72,
+   "ok": false
+  },
+  {
+   "t": 12.27,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of electrons Two, they do not respond to a magnetic field.",
+   "a": "1, 3",
+   "p": 0.68,
+   "w": 0.68,
+   "lat": 2.0,
+   "ok": false
+  },
+  {
+   "t": 13.27,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of electrons Two, they do not respond to a magnetic field. Three, they contain",
+   "a": "1",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 14.17,
+   "heard": "Is chemistry. Short answer. Identify all of the following three statements that are true of diamagnetic compounds. One, they contain an even number of electrons Two, they do not respond to a magnetic field. Three, they contain unpaired",
+   "a": "1",
+   "p": 0.93,
+   "w": 0.96,
+   "lat": 1.45,
+   "ok": true
+  }
+ ],
+ "23": [
+  {
+   "t": 4.8,
+   "heard": "Physics. Short answer. What type of ionizing radiation can be effectively",
+   "a": "alpha",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 1.08,
+   "ok": true
+  },
+  {
+   "t": 6.28,
+   "heard": "Physics. Short answer. What type of ionizing radiation can be effectively shielded against with a thin",
+   "a": "Alpha",
+   "p": 0.9,
+   "w": 0.94,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 7.71,
+   "heard": "Physics. Short answer. What type of ionizing radiation can be effectively shielded against with a thin sheet of paper",
+   "a": "Alpha",
+   "p": 0.98,
+   "w": 0.98,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "24": [
+  {
+   "t": 4.88,
+   "heard": "Earth and space. Short answer. Replace the following three geologic eras",
+   "a": "3, 1, 2",
+   "p": 0.22,
+   "w": 0.22,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 5.88,
+   "heard": "Earth and space. Short answer. Replace the following three geologic eras in chronological or",
+   "a": "2, 1, 3",
+   "p": 0.2,
+   "w": 0.2,
+   "lat": 1.65,
+   "ok": false
+  },
+  {
+   "t": 7.47,
+   "heard": "Earth and space. Short answer. Replace the following three geologic eras in chronological order. One, Paleozoic",
+   "a": "1, 3, 2",
+   "p": 0.75,
+   "w": 0.92,
+   "lat": 1.78,
+   "ok": false
+  },
+  {
+   "t": 8.48,
+   "heard": "Earth and space. Short answer. Replace the following three geologic eras in chronological order. One, Paleozoic. Two, Mesozoic.",
+   "a": "3, 1, 2",
+   "p": 0.5,
+   "w": 0.9,
+   "lat": 3.7,
+   "ok": false
+  }
+ ],
+ "25": [
+  {
+   "t": 3.69,
+   "heard": "Math. Short answer. What is the partial derivative with respect to",
+   "a": "x",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 4.8,
+   "heard": "Math. Short answer. What is the partial derivative with respect to y of the",
+   "a": "unknown",
+   "p": 0.03,
+   "w": 0.05,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 6.2,
+   "heard": "Math. Short answer. What is the partial derivative with respect to y of the expression x cubed y",
+   "a": "2x^3y",
+   "p": 0.35,
+   "w": 0.75,
+   "lat": 1.37,
+   "ok": true
+  },
+  {
+   "t": 7.19,
+   "heard": "Math. Short answer. What is the partial derivative with respect to y of the expression x cubed y squared?",
+   "a": "2x^3y",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "26": [
+  {
+   "t": 3.91,
+   "heard": "Biology, short answer. What is the botanical term that refers to",
+   "a": "abscission",
+   "p": 0.06,
+   "w": 0.06,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 4.9,
+   "heard": "Biology, short answer. What is the botanical term that refers to the female",
+   "a": "gynoecium",
+   "p": 0.45,
+   "w": 0.48,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 6.31,
+   "heard": "Biology short answer. What is the botanical term that refers to the female gametangium in ferns and",
+   "a": "archegonium",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.68,
+   "ok": true
+  }
+ ],
+ "27": [
+  {
+   "t": 5.79,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope",
+   "a": "SLAC National Accelerator Laboratory",
+   "p": 0.45,
+   "w": 0.5,
+   "lat": 1.86,
+   "ok": false
+  },
+  {
+   "t": 7.0,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE",
+   "a": "SLAC National Accelerator Laboratory",
+   "p": 0.4,
+   "w": 0.4,
+   "lat": 2.19,
+   "ok": false
+  },
+  {
+   "t": 7.8,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope",
+   "a": "pair production",
+   "p": 0.3,
+   "w": 0.32,
+   "lat": 1.7,
+   "ok": false
+  },
+  {
+   "t": 8.8,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National",
+   "a": "Dark matter",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 9.82,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility",
+   "a": "dark matter",
+   "p": 0.3,
+   "w": 0.33,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 10.95,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard",
+   "a": "anti-coincidence detector",
+   "p": 0.35,
+   "w": 0.38,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 11.9,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to fill",
+   "a": "in (data reduction / filtering out) background cosmic ray events",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.79,
+   "ok": true
+  },
+  {
+   "t": 12.9,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals",
+   "a": "cosmic rays",
+   "p": 0.9,
+   "w": 0.93,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 13.91,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background,",
+   "a": "cosmic rays",
+   "p": 0.8,
+   "w": 0.88,
+   "lat": 0.71,
+   "ok": true
+  },
+  {
+   "t": 14.92,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background",
+   "a": "cosmic rays",
+   "p": 0.85,
+   "w": 0.93,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 15.89,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background created by bombardment of high energy",
+   "a": "Cosmic rays",
+   "p": 0.92,
+   "w": 0.94,
+   "lat": 1.15,
+   "ok": true
+  },
+  {
+   "t": 16.92,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background created by bombardment of high energy charged particles",
+   "a": "cosmic rays",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 18.43,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background created by bombardment of high energy charged particles. What name is given to this",
+   "a": "Cosmic rays",
+   "p": 0.8,
+   "w": 0.82,
+   "lat": 1.38,
+   "ok": true
+  },
+  {
+   "t": 19.8,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background created by bombardment of high energy charged particles What name is given to this energetic background in space",
+   "a": "cosmic rays",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 21.38,
+   "heard": "Energy. Short answer. The orbiting Fermi gamma ray telescope operating by DOE scientists at the SLAC National Accelerator Facility must use an onboard computer to filter gamma ray signals from a background created by bombardment of high energy charged particles What name is given to this energetic background in space?",
+   "a": "Cosmic rays",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "28": [
+  {
+   "t": 4.36,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.26,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 6.16,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b.",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 7.48,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 8.47,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass",
+   "a": "Compound A has a lower molar mass than compound B",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 1.44,
+   "ok": true
+  },
+  {
+   "t": 9.48,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them",
+   "a": "W",
+   "p": 0.26,
+   "w": 0.28,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 10.27,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water,",
+   "a": "W",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 11.17,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of",
+   "a": "X",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 12.18,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes",
+   "a": "Compound a has a lower molar mass than compound b",
+   "p": 0.5,
+   "w": 0.52,
+   "lat": 1.69,
+   "ok": true
+  },
+  {
+   "t": 13.18,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower",
+   "a": "Compound a has a lower molar mass than compound b",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 14.19,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution",
+   "a": "Compound A has a lower molar mass than compound B",
+   "p": 0.72,
+   "w": 0.7,
+   "lat": 1.62,
+   "ok": true
+  },
+  {
+   "t": 15.09,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b.",
+   "a": "W",
+   "p": 0.34,
+   "w": 0.34,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 16.18,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following",
+   "a": "Compound A has a lower molar mass than compound B",
+   "p": 0.45,
+   "w": 0.45,
+   "lat": 1.65,
+   "ok": true
+  },
+  {
+   "t": 17.18,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following is a reasonable conclusion",
+   "a": "X",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 18.2,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following is a reasonable conclusion from this data?",
+   "a": "Compound A has a lower molar mass than compound B",
+   "p": 0.8,
+   "w": 0.82,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 19.3,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following is a reasonable conclusion from this data? W,",
+   "a": "X",
+   "p": 0.4,
+   "w": 0.5,
+   "lat": 1.58,
+   "ok": false
+  },
+  {
+   "t": 20.2,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following is a reasonable conclusion from this data?",
+   "a": "Compound a has a lower molar mass than compound b",
+   "p": 0.88,
+   "w": 0.9,
+   "lat": 1.16,
+   "ok": true
+  },
+  {
+   "t": 21.37,
+   "heard": "Chemistry, multiple choice. A student is studying two unknown molecular compounds a and b. The student finds that when an equal mass of each of them dissolves in water, the solution of compound a freezes at a lower temperature than the solution of compound b. Which of the following is a reasonable conclusion from this data? W, molecule A has a larger",
+   "a": "X",
+   "p": 0.35,
+   "w": 0.38,
+   "lat": 0.59,
+   "ok": false
+  }
+ ],
+ "29": [
+  {
+   "t": 4.51,
+   "heard": "Physics. Short answer. Identify all the following three scenarios",
+   "a": "1, 3",
+   "p": 0.12,
+   "w": 0.13,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 5.21,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which",
+   "a": "1, 2",
+   "p": 0.08,
+   "w": 0.08,
+   "lat": 0.7,
+   "ok": true
+  },
+  {
+   "t": 6.09,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer",
+   "a": "1 and 3",
+   "p": 0.15,
+   "w": 0.16,
+   "lat": 1.15,
+   "ok": false
+  },
+  {
+   "t": 7.09,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection",
+   "a": "2",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 8.68,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection. One, boiling",
+   "a": "1 and 3",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 9.92,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection. One, boiling a pot of water.",
+   "a": "1 and 3",
+   "p": 0.35,
+   "w": 0.35,
+   "lat": 1.06,
+   "ok": false
+  },
+  {
+   "t": 10.7,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection. One, boiling a pot of water. Two, baking a",
+   "a": "1, 2",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 1.49,
+   "ok": true
+  },
+  {
+   "t": 11.8,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection. One, boiling a pot of water. Two, baking a cake in an oven.",
+   "a": "1, 2",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 13.2,
+   "heard": "Physics. Short answer. Identify all the following three scenarios in which heat transfer occurs through convection. One, boiling a pot of water. Two, baking a cake in an oven. Three, solar heat",
+   "a": "1, 2",
+   "p": 0.72,
+   "w": 0.85,
+   "lat": 0.68,
+   "ok": true
+  }
+ ],
+ "30": [
+  {
+   "t": 4.18,
+   "heard": "Math. Short answer. What is the integer part of the log base",
+   "a": "9",
+   "p": 0.12,
+   "w": 0.15,
+   "lat": 0.96,
+   "ok": false
+  },
+  {
+   "t": 6.16,
+   "heard": "Math. Short answer. What is the integer part of the log base two of two",
+   "a": "10",
+   "p": 0.45,
+   "w": 0.55,
+   "lat": 1.18,
+   "ok": true
+  }
+ ],
+ "31": [
+  {
+   "t": 4.99,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible and",
+   "a": "W",
+   "p": 0.22,
+   "w": 0.23,
+   "lat": 1.25,
+   "ok": false
+  },
+  {
+   "t": 6.28,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that may",
+   "a": "Genetic variation in the population",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 1.6,
+   "ok": false
+  },
+  {
+   "t": 7.3,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators",
+   "a": "Directional selection",
+   "p": 0.3,
+   "w": 0.3,
+   "lat": 1.43,
+   "ok": true
+  },
+  {
+   "t": 8.31,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators to spot lighter",
+   "a": "Directional selection (the population shifts toward darker fur)",
+   "p": 0.7,
+   "w": 0.72,
+   "lat": 1.39,
+   "ok": true
+  },
+  {
+   "t": 9.2,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators to spot lighter colored mice.",
+   "a": "directional selection",
+   "p": 0.4,
+   "w": 0.4,
+   "lat": 1.84,
+   "ok": true
+  },
+  {
+   "t": 10.18,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators to spot lighter colored mice. After many",
+   "a": "The population shifts toward darker fur, as the frequency of dark-color alleles increases (directional selection)",
+   "p": 0.72,
+   "w": 0.68,
+   "lat": 1.58,
+   "ok": true
+  },
+  {
+   "t": 11.29,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators to spot lighter colored mice. After many generations, the",
+   "a": "Y",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 12.29,
+   "heard": "Biology, multiple choice. A mouse population experiences an irreversible environmental change that makes it easier for predators to spot lighter colored mice. After many generations, the population contains a",
+   "a": "W",
+   "p": 0.3,
+   "w": 0.35,
+   "lat": 0.62,
+   "ok": false
+  }
+ ],
+ "32": [
+  {
+   "t": 4.19,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab",
+   "a": "plasma",
+   "p": 0.03,
+   "w": 0.04,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 5.21,
+   "heard": "Energy short answer. Astrophysicists from Los Alamos National Lab are using vast containers",
+   "a": "gamma rays",
+   "p": 0.35,
+   "w": 0.38,
+   "lat": 2.15,
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in",
+   "a": "gamma rays",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 1.66,
+   "ok": false
+  },
+  {
+   "t": 7.3,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through",
+   "a": "Cherenkov radiation",
+   "p": 0.52,
+   "w": 0.58,
+   "lat": 2.01,
+   "ok": true
+  },
+  {
+   "t": 8.32,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type",
+   "a": "Gamma rays",
+   "p": 0.55,
+   "w": 0.55,
+   "lat": 3.71,
+   "ok": false
+  },
+  {
+   "t": 9.13,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter",
+   "a": "Cherenkov radiation",
+   "p": 0.5,
+   "w": 0.52,
+   "lat": 2.15,
+   "ok": true
+  },
+  {
+   "t": 10.3,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from",
+   "a": "Cherenkov radiation",
+   "p": 0.97,
+   "w": 0.97,
+   "lat": 0.98,
+   "ok": true
+  },
+  {
+   "t": 11.63,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from... Exhibited by a ghost",
+   "a": "Cherenkov radiation",
+   "p": 0.92,
+   "w": 0.95,
+   "lat": 1.23,
+   "ok": true
+  },
+  {
+   "t": 12.69,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light",
+   "a": "Cherenkov radiation",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 13.7,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged",
+   "a": "Cherenkov radiation",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.6,
+   "ok": true
+  },
+  {
+   "t": 14.69,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged particles moving through",
+   "a": "Cherenkov radiation",
+   "p": 0.98,
+   "w": 0.99,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 15.44,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged particles moving through a medium at a",
+   "a": "Cherenkov radiation",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 16.41,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged particles moving through a medium at a speed greater than the phase",
+   "a": "Cherenkov radiation",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 17.4,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged particles moving through a medium at a speed greater than the phase velocity of light",
+   "a": "Cherenkov radiation",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 18.99,
+   "heard": "Energy short answer. Astrophysicist from Los Alamos National Lab are using vast containers of water in search of dark matter through the detection of what type of radiation exhibited from exhibited by a ghostly blue light produced by charged particles moving through a medium at a speed greater than the phase velocity of light.",
+   "a": "Cherenkov radiation",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.62,
+   "ok": true
+  }
+ ],
+ "33": [
+  {
+   "t": 4.17,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is",
+   "a": "No answer yet",
+   "p": 0.03,
+   "w": 0.04,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is true of an open model",
+   "a": "Infinite in extent and will expand forever (negative curvature, density below critical)",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 1.59,
+   "ok": true
+  },
+  {
+   "t": 6.38,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is true of an open model of the universe?",
+   "a": "W",
+   "p": 0.28,
+   "w": 0.3,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 7.39,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is true of an open model of the universe? W, flat curve",
+   "a": "X",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 8.38,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is true of an open model of the universe? W, flat curvature, infinite,",
+   "a": "X",
+   "p": 0.65,
+   "w": 0.8,
+   "lat": 1.26,
+   "ok": false
+  },
+  {
+   "t": 9.3,
+   "heard": "Earth and space, multiple choice. Which of the following pairs of characteristics is true of an open model of the universe? W, flat curvature infinite extent.",
+   "a": "X",
+   "p": 0.48,
+   "w": 0.6,
+   "lat": 2.16,
+   "ok": false
+  }
+ ],
+ "34": [
+  {
+   "t": 5.16,
+   "heard": "Biology, multiple choice. What microscopy technique involves the repeated",
+   "a": "PALM (photoactivated localization microscopy)",
+   "p": 0.3,
+   "w": 0.4,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 6.16,
+   "heard": "Biology, multiple choice. What microscopy technique involves the repeated excit",
+   "a": "FRAP",
+   "p": 0.4,
+   "w": 0.55,
+   "lat": 0.65,
+   "ok": false
+  }
+ ],
+ "35": [
+  {
+   "t": 3.6,
+   "heard": "Physics short answer. A car brake is capable of stopping the",
+   "a": "car's kinetic energy / distance",
+   "p": 0.08,
+   "w": 0.1,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 4.59,
+   "heard": "Physics short answer. A car brake is capable of stopping the car wheels in one rev",
+   "a": "4",
+   "p": 0.35,
+   "w": 0.38,
+   "lat": 1.57,
+   "ok": false
+  },
+  {
+   "t": 5.3,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution.",
+   "a": "4",
+   "p": 0.8,
+   "w": 0.85,
+   "lat": 0.91,
+   "ok": false
+  },
+  {
+   "t": 6.2,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial",
+   "a": "4",
+   "p": 0.8,
+   "w": 0.87,
+   "lat": 1.18,
+   "ok": false
+  },
+  {
+   "t": 7.18,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity",
+   "a": "-ω²/(4π)",
+   "p": 0.05,
+   "w": 0.08,
+   "lat": 1.24,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w.",
+   "a": "4",
+   "p": 0.42,
+   "w": 0.45,
+   "lat": 1.94,
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w. How many revolutions",
+   "a": "4",
+   "p": 0.55,
+   "w": 0.6,
+   "lat": 2.09,
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w.",
+   "a": "4",
+   "p": 0.45,
+   "w": 0.5,
+   "lat": 1.85,
+   "ok": false
+  },
+  {
+   "t": 11.2,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w. How many revolutions will it take to stop the wheels if the initial",
+   "a": "4",
+   "p": 0.55,
+   "w": 0.85,
+   "lat": 1.77,
+   "ok": false
+  },
+  {
+   "t": 12.22,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w. How many revolutions will it take to stop the wheels if the initial angular velocity",
+   "a": "4",
+   "p": 0.66,
+   "w": 0.9,
+   "lat": 1.17,
+   "ok": false
+  },
+  {
+   "t": 13.24,
+   "heard": "It's physics short answer. A car brake is capable of stopping the car wheels in one revolution. Given that the initial angular velocity is w. How many revolutions will it take to stop the wheels if the initial angular velocity is four w?",
+   "a": "16",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 1.04,
+   "ok": true
+  }
+ ],
+ "36": [
+  {
+   "t": 3.96,
+   "heard": "Chemistry, multiple choice. Which of the following elements demonstrates the",
+   "a": "W",
+   "p": 0.26,
+   "w": 0.27,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 4.98,
+   "heard": "Chemistry, multiple choice. Which of the following elements demonstrates the inert pair effect?",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.3,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 6.2,
+   "heard": "Chemistry, multiple choice. Which of the following elements demonstrates the inert pair effect? W, aluminum,",
+   "a": "Z",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 1.44,
+   "ok": false
+  },
+  {
+   "t": 7.47,
+   "heard": "Chemistry, multiple choice. Which of the following elements demonstrates the inert pair effect? W, aluminum, x, carbon,",
+   "a": "Y",
+   "p": 0.52,
+   "w": 0.75,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 9.0,
+   "heard": "Chemistry, multiple choice. Which of the following elements demonstrates the inert pair effect? W, aluminum, x, carbon, y,",
+   "a": "Z",
+   "p": 0.5,
+   "w": 0.93,
+   "lat": 2.22,
+   "ok": false
+  }
+ ],
+ "37": [
+  {
+   "t": 3.2,
+   "heard": "Earth and space, multiple choice. Which of the following set of",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 4.2,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.2,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form",
+   "a": "W",
+   "p": 0.25,
+   "w": 0.25,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep",
+   "a": "Shale",
+   "p": 0.8,
+   "w": 0.85,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic sea",
+   "a": "black shale",
+   "p": 0.55,
+   "w": 0.88,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 8.2,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater?",
+   "a": "Black shale",
+   "p": 0.93,
+   "w": 0.92,
+   "lat": 1.24,
+   "ok": false
+  },
+  {
+   "t": 9.14,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red",
+   "a": "X",
+   "p": 0.49,
+   "w": 0.72,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 10.39,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii,",
+   "a": "X",
+   "p": 0.45,
+   "w": 0.55,
+   "lat": 1.35,
+   "ok": false
+  },
+  {
+   "t": 11.38,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well",
+   "a": "Y",
+   "p": 0.55,
+   "w": 0.55,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 12.39,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean",
+   "a": "Y",
+   "p": 0.5,
+   "w": 0.55,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 13.4,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone.",
+   "a": "Y",
+   "p": 0.55,
+   "w": 0.57,
+   "lat": 1.62,
+   "ok": false
+  },
+  {
+   "t": 14.31,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y,",
+   "a": "Y",
+   "p": 0.65,
+   "w": 0.68,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 15.31,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite",
+   "a": "Z",
+   "p": 0.94,
+   "w": 0.96,
+   "lat": 0.85,
+   "ok": true
+  },
+  {
+   "t": 16.43,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromat...",
+   "a": "Z",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 0.93,
+   "ok": true
+  },
+  {
+   "t": 17.4,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromat... A stromatolitic",
+   "a": "Z",
+   "p": 0.95,
+   "w": 0.97,
+   "lat": 1.05,
+   "ok": true
+  },
+  {
+   "t": 18.4,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromatolite... A stromatolitic limestone.",
+   "a": "Z",
+   "p": 0.96,
+   "w": 0.97,
+   "lat": 1.16,
+   "ok": true
+  },
+  {
+   "t": 19.31,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromatolite... A stromatolitic limestone. Z,",
+   "a": "Z",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.72,
+   "ok": true
+  },
+  {
+   "t": 20.31,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromatolitic limestone. Z, a petroliferous",
+   "a": "Z",
+   "p": 0.98,
+   "w": 0.98,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 21.31,
+   "heard": "Earth and space, multiple choice. Which of the following sedimentary rock types would most likely form offshore under deep hypoxic seawater? W, a red brachii, X, a well sorted clean quartz sandstone. Y, a stromatolite a stromatolite... A stromatolitic limestone z, a petroliferous shale.",
+   "a": "Z",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.6,
+   "ok": true
+  }
+ ],
+ "38": [
+  {
+   "t": 4.07,
+   "heard": "Math. Short answer. The point three comma negative five",
+   "a": "4",
+   "p": 0.18,
+   "w": 0.25,
+   "lat": 1.67,
+   "ok": false
+  },
+  {
+   "t": 5.78,
+   "heard": "Math. Short answer. The point three comma negative five is reflected through the",
+   "a": "(-5, 3)",
+   "p": 0.4,
+   "w": 0.45,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 6.69,
+   "heard": "Math. Short answer. The point three comma negative five is reflected through the y axis",
+   "a": "(-3, -5)",
+   "p": 0.8,
+   "w": 0.88,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 7.7,
+   "heard": "Math. Short answer. The point three comma negative five is reflected through the y axis with the result then",
+   "a": "(-3, 5)",
+   "p": 0.55,
+   "w": 0.58,
+   "lat": 0.99,
+   "ok": false
+  },
+  {
+   "t": 9.09,
+   "heard": "Math. Short answer. The point three comma negative five is reflected through the y axis with the result then translated four units left",
+   "a": "(-7, -5)",
+   "p": 0.83,
+   "w": 0.92,
+   "lat": 1.26,
+   "ok": true
+  },
+  {
+   "t": 10.8,
+   "heard": "Math. Short answer. The point three comma negative five is reflected through the y axis with the result then translated four units left. What are the",
+   "a": "(-7, -5)",
+   "p": 0.97,
+   "w": 0.98,
+   "lat": 0.75,
+   "ok": true
+  }
+ ],
+ "39": [
+  {
+   "t": 4.78,
+   "heard": "Energy, multiple choice. Which of the following battery types",
+   "a": "W",
+   "p": 0.26,
+   "w": 0.27,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.58,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest",
+   "a": "Lithium-ion",
+   "p": 0.72,
+   "w": 0.74,
+   "lat": 1.49,
+   "ok": false
+  },
+  {
+   "t": 6.58,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest theoretical energy",
+   "a": "Lithium-air",
+   "p": 0.62,
+   "w": 0.68,
+   "lat": 0.79,
+   "ok": true
+  },
+  {
+   "t": 7.38,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest theoretical energy density?",
+   "a": "Lithium-air",
+   "p": 0.7,
+   "w": 0.7,
+   "lat": 1.73,
+   "ok": true
+  },
+  {
+   "t": 9.13,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest theoretical energy density? W, zinc carbon,",
+   "a": "Z",
+   "p": 0.35,
+   "w": 0.36,
+   "lat": 1.71,
+   "ok": false
+  },
+  {
+   "t": 9.99,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest theoretical energy density? W, zinc carbon. X, lithium",
+   "a": "Y",
+   "p": 0.45,
+   "w": 0.75,
+   "lat": 2.41,
+   "ok": true
+  },
+  {
+   "t": 11.49,
+   "heard": "Energy, multiple choice. Which of the following battery types has the highest theoretical energy density? W, zinc carbon. X, lithium.",
+   "a": "Y",
+   "p": 0.42,
+   "w": 0.55,
+   "lat": 2.28,
+   "ok": true
+  }
+ ],
+ "40": [
+  {
+   "t": 2.96,
+   "heard": "Earth and space short answer. What is the name for the",
+   "a": "boundary between the Earth's crust and mantle (Mohorovicic discontinuity)",
+   "p": 0.04,
+   "w": 0.04,
+   "lat": 0.86,
+   "ok": false
+  },
+  {
+   "t": 3.86,
+   "heard": "Earth and space short answer. What is the name for the vertical region",
+   "a": "thermocline",
+   "p": 0.18,
+   "w": 0.22,
+   "lat": 0.72,
+   "ok": false
+  },
+  {
+   "t": 4.87,
+   "heard": "Earth and space short answer. What is the name for the vertical region of the Hertzsprung",
+   "a": "Instability strip",
+   "p": 0.6,
+   "w": 0.72,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 6.26,
+   "heard": "Earth and space short answer. What is the name for the vertical region of the Hertzsprung Russell diagram occupied",
+   "a": "Instability strip",
+   "p": 0.7,
+   "w": 0.75,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 7.27,
+   "heard": "Earth and space short answer. What is the name for the vertical region of the Hertzsprung Russell diagram occupied by a majority of",
+   "a": "Main sequence",
+   "p": 0.55,
+   "w": 0.6,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 8.67,
+   "heard": "Earth and space short answer. What is the name for the vertical region of the Hertzsprung Russell diagram occupied by a majority of variable stars?",
+   "a": "instability strip",
+   "p": 0.99,
+   "w": 0.99,
+   "lat": 0.62,
+   "ok": true
+  }
+ ]
+}

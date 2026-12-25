@@ -1,0 +1,54 @@
+[
+ {
+  "set": "video",
+  "model": "claude-sonnet-5-6",
+  "mc": 122,
+  "all_four_in_order": 1,
+  "wrong_choices_in_place": "30/366 = 8%",
+  "wrong_choices_anywhere": "19%",
+  "right_letter": "42/122 = 34%",
+  "says_remembers": 0,
+  "halves": 293,
+  "longest_run_median": 2,
+  "runs_8plus": "11/293 = 4%"
+ },
+ {
+  "set": "NSBA-4",
+  "model": "claude-sonnet-5-6",
+  "mc": 28,
+  "all_four_in_order": 5,
+  "wrong_choices_in_place": "20/84 = 24%",
+  "wrong_choices_anywhere": "38%",
+  "right_letter": "9/28 = 32%",
+  "says_remembers": 0,
+  "halves": 72,
+  "longest_run_median": 2,
+  "runs_8plus": "4/72 = 6%"
+ },
+ {
+  "set": "video",
+  "model": "claude-opus-5-6",
+  "mc": 122,
+  "all_four_in_order": 1,
+  "wrong_choices_in_place": "27/366 = 7%",
+  "wrong_choices_anywhere": "20%",
+  "right_letter": "39/122 = 32%",
+  "says_remembers": 0,
+  "halves": 293,
+  "longest_run_median": 3,
+  "runs_8plus": "16/293 = 5%"
+ },
+ {
+  "set": "NSBA-4",
+  "model": "claude-opus-5-6",
+  "mc": 28,
+  "all_four_in_order": 4,
+  "wrong_choices_in_place": "19/84 = 23%",
+  "wrong_choices_anywhere": "39%",
+  "right_letter": "12/28 = 43%",
+  "says_remembers": 0,
+  "halves": 72,
+  "longest_run_median": 3,
+  "runs_8plus": "4/72 = 6%"
+ }
+]

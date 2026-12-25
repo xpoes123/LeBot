@@ -1,0 +1,5618 @@
+{
+ "13": [
+  {
+   "t": 4.38,
+   "heard": "Earth and space short answer. What term refers to the outer",
+   "a": "lithosphere",
+   "p": 0.25,
+   "lat": 1.57,
+   "ok": false
+  },
+  {
+   "t": 5.1,
+   "heard": "Earth and space short answer. What term refers to the outer limit of the",
+   "a": "magnetopause",
+   "p": 0.38,
+   "lat": 1.48,
+   "ok": false
+  },
+  {
+   "t": 5.82,
+   "heard": "Earth and space short answer. What term refers to the outer limit of the sun's electric",
+   "a": "heliopause",
+   "p": 0.93,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.131
+  },
+  {
+   "t": 6.54,
+   "heard": "Earth and space short answer. What term refers to the outer limit of the sun's electromagnetic",
+   "a": "Heliopause",
+   "p": 0.93,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.37,
+   "jl": 0.113
+  },
+  {
+   "t": 7.26,
+   "heard": "Earth and space short answer. What term refers to the outer limit of the sun's electromagnetic influence?",
+   "a": "Heliopause",
+   "p": 0.96,
+   "lat": 0.75,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.099
+  }
+ ],
+ "3": [
+  {
+   "t": 4.64,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be",
+   "a": "Solar cell (photovoltaic cell)",
+   "p": 0.45,
+   "lat": 1.41,
+   "ok": false
+  },
+  {
+   "t": 5.36,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of",
+   "a": "solar cells",
+   "p": 0.67,
+   "lat": 0.69,
+   "ok": false,
+   "j": 0.82,
+   "jl": 0.116
+  },
+  {
+   "t": 6.08,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following?",
+   "a": "Solar cells (photovoltaic cells)",
+   "p": 0.75,
+   "lat": 0.91,
+   "ok": false,
+   "j": 0.88,
+   "jl": 0.085
+  },
+  {
+   "t": 6.8,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w",
+   "a": "Solar (photovoltaic) cell",
+   "p": 0.67,
+   "lat": 1.17,
+   "ok": false,
+   "j": 0.86,
+   "jl": 0.116
+  },
+  {
+   "t": 7.52,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear",
+   "a": "Y",
+   "p": 0.38,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 8.24,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear fission react",
+   "err": "JSONDecodeError('Extra data: line 3 column 1 (char 45)')",
+   "a": "X",
+   "p": 0.4,
+   "lat": 1.45,
+   "ok": true
+  },
+  {
+   "t": 8.96,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear fission reactor, n",
+   "a": "Solar cell (photovoltaic cell)",
+   "p": 0.85,
+   "lat": 0.65,
+   "ok": false,
+   "j": 0.9,
+   "jl": 0.123
+  },
+  {
+   "t": 9.68,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear fission reactor, x so",
+   "a": "X",
+   "p": 0.85,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.26,
+   "jl": 0.104
+  },
+  {
+   "t": 10.4,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear fission reactor, x semiconductor,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.093
+  },
+  {
+   "t": 11.36,
+   "heard": "Energy, multiple choice. Gallium arsenide would most likely be found in which of the following? w nuclear fission reactor, x semi...",
+   "a": "X",
+   "p": 0.93,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.33,
+   "jl": 0.109
+  }
+ ],
+ "4": [
+  {
+   "t": 6.29,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years,",
+   "a": "Vega",
+   "p": 0.45,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the",
+   "a": "Vega",
+   "p": 0.62,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.53,
+   "jl": 0.08
+  },
+  {
+   "t": 7.73,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the starved",
+   "a": "Precession of Earth's axis (axial precession)",
+   "p": 0.85,
+   "lat": 2.18,
+   "ok": true,
+   "j": 0.67,
+   "jl": 0.102
+  },
+  {
+   "t": 8.45,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the star Vega will be the",
+   "a": "North Star (the pole star)",
+   "p": 0.92,
+   "lat": 0.97,
+   "ok": false,
+   "j": 0.96,
+   "jl": 0.092
+  },
+  {
+   "t": 9.17,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the star Vega will be the north star not",
+   "a": "Precession of Earth's axis",
+   "p": 0.93,
+   "lat": 1.57,
+   "ok": true,
+   "j": 0.92,
+   "jl": 0.127
+  },
+  {
+   "t": 9.89,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the star Vega will be the north star, not Polaris,",
+   "a": "Precession of Earth's axis",
+   "p": 0.55,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.08
+  },
+  {
+   "t": 10.61,
+   "heard": "earth and space, multiple choice. Um, in about twelve thousand years, the star Vega will be the north star, not Polaris, due to which",
+   "a": "precession of Earth's axis",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.092
+  }
+ ],
+ "5": [
+  {
+   "t": 4.14,
+   "heard": "biology, short answer. In the late eighteen hundreds, March",
+   "a": "Marcello Malpighi",
+   "p": 0.05,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 4.86,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinez",
+   "a": "Virus",
+   "p": 0.57,
+   "lat": 1.27,
+   "ok": false,
+   "j": 0.02,
+   "jl": 0.094
+  },
+  {
+   "t": 5.58,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejering",
+   "a": "Virus (tobacco mosaic disease agent, which Beijerinck called a contagium vivum fluidum)",
+   "p": 0.72,
+   "lat": 0.86,
+   "ok": false,
+   "j": 0.85,
+   "jl": 0.11
+  },
+  {
+   "t": 6.29,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink, in",
+   "a": "Virus",
+   "p": 0.7,
+   "lat": 1.68,
+   "ok": false,
+   "j": 0.87,
+   "jl": 0.101
+  },
+  {
+   "t": 7.03,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what's",
+   "a": "Tobacco mosaic virus",
+   "p": 0.55,
+   "lat": 1.69,
+   "ok": true,
+   "j": 0.84,
+   "jl": 0.088
+  },
+  {
+   "t": 7.74,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific in",
+   "a": "Tobacco mosaic disease (tobacco mosaic virus)",
+   "p": 0.93,
+   "lat": 1.54,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.087
+  },
+  {
+   "t": 8.46,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent",
+   "a": "Tobacco mosaic virus",
+   "p": 0.93,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.12
+  },
+  {
+   "t": 9.18,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent which he",
+   "a": "Tobacco mosaic virus",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.097
+  },
+  {
+   "t": 9.89,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent, which he discovered could",
+   "a": "Tobacco mosaic virus",
+   "p": 0.93,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.122
+  },
+  {
+   "t": 10.62,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent, which he discovered could not be culture",
+   "a": "Tobacco mosaic virus",
+   "p": 0.93,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.092
+  },
+  {
+   "t": 11.34,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent, which he discovered could not be cultured on nutrients",
+   "a": "Tobacco mosaic virus",
+   "p": 0.96,
+   "lat": 0.93,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.113
+  },
+  {
+   "t": 12.06,
+   "heard": "biology, short answer. In the late eighteen hundreds, Martinus Bejerink investigated what specific infectious agent, which he discovered could not be cultured on nutrient",
+   "a": "Tobacco mosaic virus",
+   "p": 0.92,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.098
+  }
+ ],
+ "12": [
+  {
+   "t": 4.14,
+   "heard": "Chemistry multiple choice. Which are the following compounds in",
+   "a": "W",
+   "p": 0.24,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 4.86,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydro",
+   "a": "Methanol",
+   "p": 0.12,
+   "lat": 1.59,
+   "ok": false
+  },
+  {
+   "t": 5.58,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond",
+   "a": "methanol",
+   "p": 0.15,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 7.02,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 7.74,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor?",
+   "a": "Methanol",
+   "p": 0.3,
+   "lat": 1.13,
+   "ok": false
+  },
+  {
+   "t": 8.46,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor? w.",
+   "a": "W",
+   "p": 0.28,
+   "lat": 0.6,
+   "ok": true
+  },
+  {
+   "t": 9.18,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor, w, ammonia",
+   "a": "W",
+   "p": 0.95,
+   "lat": 1.22,
+   "ok": true,
+   "j": 0.03,
+   "jl": 0.118
+  },
+  {
+   "t": 9.9,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor? w, ammonia.",
+   "a": "W",
+   "p": 0.97,
+   "lat": 1.32,
+   "ok": true,
+   "j": 0.05,
+   "jl": 0.102
+  },
+  {
+   "t": 10.62,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor, w, ammonia, x,",
+   "a": "W",
+   "p": 0.93,
+   "lat": 0.97,
+   "ok": true,
+   "j": 0.09,
+   "jl": 0.095
+  },
+  {
+   "t": 11.34,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor, w, ammonia, x, hydrogen chloride,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.91,
+   "ok": true,
+   "j": 0.36,
+   "jl": 0.107
+  },
+  {
+   "t": 12.3,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor, w, ammonia, x, hydrogen chloride, y,",
+   "a": "W",
+   "p": 0.92,
+   "lat": 1.34,
+   "ok": true,
+   "j": 0.25,
+   "jl": 0.102
+  },
+  {
+   "t": 14.22,
+   "heard": "Chemistry multiple choice. Which are the following compounds is both a hydrogen bond donor and a hydrogen bond acceptor, w, ammonia, x, hydrogen chloride, y?",
+   "a": "W",
+   "p": 0.88,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.34,
+   "jl": 0.074
+  }
+ ],
+ "7": [
+  {
+   "t": 4.37,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that",
+   "a": "it is impossible to simultaneously know both the exact position and exact momentum of a particle",
+   "p": 0.55,
+   "lat": 0.89,
+   "ok": false,
+   "j": 0.11,
+   "jl": 0.111
+  },
+  {
+   "t": 5.09,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product on",
+   "a": "Planck's constant divided by 4π (h-bar over 2) as the minimum for the uncertainties in position and momentum",
+   "p": 0.5,
+   "lat": 0.77,
+   "ok": false,
+   "j": 0.71,
+   "jl": 0.123
+  },
+  {
+   "t": 5.81,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard EV",
+   "a": "h-bar over 2 (h/4π)",
+   "p": 0.8,
+   "lat": 1.47,
+   "ok": false,
+   "j": 0.82,
+   "jl": 0.11
+  },
+  {
+   "t": 6.53,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position",
+   "a": "h-bar over 2 (the standard deviation of momentum product is at least ħ/2, i.e., h/4π)",
+   "p": 0.8,
+   "lat": 0.9,
+   "ok": false,
+   "j": 0.84,
+   "jl": 0.128
+  },
+  {
+   "t": 7.25,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the",
+   "a": "momentum",
+   "p": 0.72,
+   "lat": 0.63,
+   "ok": false,
+   "j": 0.92,
+   "jl": 0.102
+  },
+  {
+   "t": 7.97,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation",
+   "a": "momentum",
+   "p": 0.68,
+   "lat": 0.6,
+   "ok": false,
+   "j": 0.94,
+   "jl": 0.096
+  },
+  {
+   "t": 8.69,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum",
+   "a": "h-bar over 2 (h/4π)",
+   "p": 0.92,
+   "lat": 0.85,
+   "ok": false,
+   "j": 0.91,
+   "jl": 0.104
+  },
+  {
+   "t": 9.41,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be",
+   "a": "greater than or equal to h-bar over 2 (h/4π)",
+   "p": 0.97,
+   "lat": 0.76,
+   "ok": false,
+   "j": 0.97,
+   "jl": 0.098
+  },
+  {
+   "t": 10.13,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one",
+   "a": "h-bar over 2 (reduced Planck constant divided by 2, i.e. h/4π)",
+   "p": 0.62,
+   "lat": 0.86,
+   "ok": false,
+   "j": 0.71,
+   "jl": 0.097
+  },
+  {
+   "t": 10.85,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one half",
+   "a": "h-bar (the reduced Planck constant, h/2π)",
+   "p": 0.92,
+   "lat": 1.34,
+   "ok": false,
+   "j": 0.09,
+   "jl": 0.103
+  },
+  {
+   "t": 11.57,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one half of the reduced",
+   "a": "Energy and time",
+   "p": 0.3,
+   "lat": 1.77,
+   "ok": false
+  },
+  {
+   "t": 12.29,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one half of the reduced form of",
+   "a": "Planck's constant (h-bar)",
+   "p": 0.45,
+   "lat": 0.8,
+   "ok": true
+  },
+  {
+   "t": 13.01,
+   "heard": "Physics, short answer. The Heisenberg uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one half of the reduced form of what constant.",
+   "a": "Planck's constant",
+   "p": 0.97,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.07
+  }
+ ],
+ "1": [
+  {
+   "t": 4.86,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when",
+   "a": "Photoelectric effect",
+   "p": 0.15,
+   "lat": 0.57,
+   "ok": false
+  },
+  {
+   "t": 5.58,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the",
+   "a": "Beats (interference between two close frequencies)",
+   "p": 0.55,
+   "lat": 1.93,
+   "ok": false,
+   "j": 0.78,
+   "jl": 0.1
+  },
+  {
+   "t": 6.3,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a",
+   "a": "Resonance",
+   "p": 0.55,
+   "lat": 0.7,
+   "ok": true,
+   "j": 0.69,
+   "jl": 0.095
+  },
+  {
+   "t": 7.02,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna",
+   "a": "Resonance",
+   "p": 0.95,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.104
+  },
+  {
+   "t": 7.74,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order",
+   "a": "Resonance",
+   "p": 0.93,
+   "lat": 0.75,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.095
+  },
+  {
+   "t": 8.46,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify",
+   "a": "Resonance",
+   "p": 0.96,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.099
+  },
+  {
+   "t": 9.18,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the",
+   "a": "Resonance",
+   "p": 0.96,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.088
+  },
+  {
+   "t": 9.9,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal",
+   "a": "Resonance",
+   "p": 0.96,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.122
+  },
+  {
+   "t": 10.62,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized",
+   "a": "Resonance",
+   "p": 0.93,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.079
+  },
+  {
+   "t": 11.34,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tenness",
+   "a": "Resonance",
+   "p": 0.93,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.094
+  },
+  {
+   "t": 12.06,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system",
+   "a": "Resonance",
+   "p": 0.98,
+   "lat": 0.64,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.091
+  },
+  {
+   "t": 12.78,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate",
+   "a": "Resonance",
+   "p": 0.98,
+   "lat": 0.6,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.097
+  },
+  {
+   "t": 13.5,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate with greater",
+   "a": "Resonance",
+   "p": 0.98,
+   "lat": 0.63,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.115
+  },
+  {
+   "t": 14.22,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate with greater amplitude as",
+   "a": "Resonance",
+   "p": 0.99,
+   "lat": 0.54,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.085
+  },
+  {
+   "t": 14.94,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate with greater amplitude at certain frequent",
+   "a": "Resonance",
+   "p": 0.99,
+   "lat": 0.63,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.09
+  },
+  {
+   "t": 15.66,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate with greater amplitude at certain frequencies than others",
+   "a": "resonance",
+   "p": 0.99,
+   "lat": 0.6,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.118
+  },
+  {
+   "t": 16.62,
+   "heard": "physics? Short answer, what physical phenomenon is exploited when tuning the frequency of a radio antenna in order to amplify reception of the signal and is characterized by the tendency of a system to oscillate with greater amplitude at certain frequencies than others?",
+   "a": "Resonance",
+   "p": 0.99,
+   "lat": 0.64,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.098
+  }
+ ],
+ "9": [
+  {
+   "t": 4.38,
+   "heard": "biology short answer. What specific group of light of",
+   "a": "Phycobilins",
+   "p": 0.15,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 5.1,
+   "heard": "biology short answer. What specific group of light absorbing compound",
+   "a": "Phycobilins",
+   "p": 0.45,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 5.82,
+   "heard": "biology short answer. What specific group of light absorbing compounds in",
+   "a": "Carotenoids",
+   "p": 0.4,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 6.54,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including core",
+   "a": "Accessory pigments",
+   "p": 0.35,
+   "lat": 2.53,
+   "ok": true
+  },
+  {
+   "t": 7.26,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b",
+   "a": "Carotenoids",
+   "p": 0.55,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.23,
+   "jl": 0.097
+  },
+  {
+   "t": 7.98,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and",
+   "a": "Accessory pigments",
+   "p": 0.93,
+   "lat": 1.27,
+   "ok": true,
+   "j": 0.68,
+   "jl": 0.127
+  },
+  {
+   "t": 8.7,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoid",
+   "a": "Accessory pigments",
+   "p": 0.88,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.104
+  },
+  {
+   "t": 9.42,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are",
+   "a": "Accessory pigments",
+   "p": 0.96,
+   "lat": 1.12,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.091
+  },
+  {
+   "t": 10.14,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in",
+   "a": "Accessory pigments",
+   "p": 0.85,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.83,
+   "jl": 0.097
+  },
+  {
+   "t": 10.86,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic",
+   "a": "Accessory pigments",
+   "p": 0.92,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.084
+  },
+  {
+   "t": 11.58,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms",
+   "a": "Accessory pigments",
+   "p": 0.82,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.08
+  },
+  {
+   "t": 12.3,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with core",
+   "a": "accessory pigments",
+   "p": 0.85,
+   "lat": 0.7,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.105
+  },
+  {
+   "t": 13.02,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll",
+   "a": "Accessory pigments",
+   "p": 0.93,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.102
+  },
+  {
+   "t": 13.74,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll, chlor",
+   "a": "accessory pigments",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.082
+  },
+  {
+   "t": 14.46,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll chlorophyll a to",
+   "a": "Accessory pigments",
+   "p": 0.95,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.112
+  },
+  {
+   "t": 15.18,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll chlorophyll a to expand the action",
+   "a": "accessory pigments",
+   "p": 0.97,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.096
+  },
+  {
+   "t": 15.9,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll chlorophyll a to expand the action spectrum of the",
+   "a": "Accessory pigments",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.097
+  },
+  {
+   "t": 16.62,
+   "heard": "biology short answer. What specific group of light absorbing compounds, including chlorophyll b and carotenoids, are found in photosynthetic organisms and work with chlorophyll chlorophyll a to expand the action spectrum of the organism?",
+   "a": "Accessory pigments",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.11
+  }
+ ],
+ "2": [
+  {
+   "t": 4.13,
+   "heard": "staff short answer. Jora models a series of twenty",
+   "a": "210",
+   "p": 0.07,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "staff short answer. Jora models a series of twenty eight six",
+   "a": "98",
+   "p": 0.15,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 5.57,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided die",
+   "a": "98",
+   "p": 0.3,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as",
+   "a": "98",
+   "p": 0.2,
+   "lat": 1.49,
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binom",
+   "a": "14/3",
+   "p": 0.12,
+   "lat": 1.8,
+   "ok": true
+  },
+  {
+   "t": 7.73,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution",
+   "a": "14/3",
+   "p": 0.18,
+   "lat": 2.13,
+   "ok": true
+  },
+  {
+   "t": 8.45,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on",
+   "a": "14",
+   "p": 0.12,
+   "lat": 1.92,
+   "ok": false
+  },
+  {
+   "t": 9.17,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll",
+   "a": "14",
+   "p": 0.08,
+   "lat": 1.67,
+   "ok": false
+  },
+  {
+   "t": 9.89,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or",
+   "a": "35/9",
+   "p": 0.46,
+   "lat": 1.57,
+   "ok": false
+  },
+  {
+   "t": 10.61,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not.",
+   "a": "35/9",
+   "p": 0.42,
+   "lat": 2.07,
+   "ok": false
+  },
+  {
+   "t": 11.33,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you are",
+   "a": "35/9",
+   "p": 0.35,
+   "lat": 1.75,
+   "ok": false
+  },
+  {
+   "t": 12.05,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series",
+   "a": "14/3",
+   "p": 0.55,
+   "lat": 1.88,
+   "ok": true,
+   "j": 0.29,
+   "jl": 0.08
+  },
+  {
+   "t": 12.77,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls",
+   "a": "14/3",
+   "p": 0.68,
+   "lat": 1.65,
+   "ok": true,
+   "j": 0.17,
+   "jl": 0.098
+  },
+  {
+   "t": 13.49,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times",
+   "a": "14/3",
+   "p": 0.58,
+   "lat": 1.63,
+   "ok": true,
+   "j": 0.34,
+   "jl": 0.077
+  },
+  {
+   "t": 14.21,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is",
+   "a": "14/3",
+   "p": 0.6,
+   "lat": 1.7,
+   "ok": true,
+   "j": 0.58,
+   "jl": 0.102
+  },
+  {
+   "t": 14.93,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is the average known",
+   "a": "14/3",
+   "p": 0.88,
+   "lat": 0.74,
+   "ok": true,
+   "j": 0.73,
+   "jl": 0.105
+  },
+  {
+   "t": 15.65,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is the average number of times that",
+   "a": "14/3",
+   "p": 0.85,
+   "lat": 1.34,
+   "ok": true,
+   "j": 0.68,
+   "jl": 0.107
+  },
+  {
+   "t": 16.37,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is the average number of times that the dice will",
+   "a": "14/3",
+   "p": 0.85,
+   "lat": 1.05,
+   "ok": true,
+   "j": 0.71,
+   "jl": 0.089
+  },
+  {
+   "t": 17.09,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is the average number of times that the dice will land on",
+   "a": "14/3",
+   "p": 0.9,
+   "lat": 1.31,
+   "ok": true,
+   "j": 0.73,
+   "jl": 0.097
+  },
+  {
+   "t": 17.81,
+   "heard": "staff short answer. Jora models a series of twenty eight six sided dice rolls as a binomial distribution based on whether a roll is six or not. If you repeated this series of dice rolls multiple times, what is the average number of times that the dice will land on six?",
+   "a": "14/3",
+   "p": 0.93,
+   "lat": 0.76,
+   "ok": true,
+   "j": 0.79,
+   "jl": 0.09
+  }
+ ],
+ "14": [
+  {
+   "t": 3.92,
+   "heard": "biology, multiple choice. Which are the following characteristics of",
+   "a": "W",
+   "p": 0.12,
+   "lat": 1.26,
+   "ok": false
+  },
+  {
+   "t": 4.64,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is",
+   "a": "W",
+   "p": 0.24,
+   "lat": 0.94,
+   "ok": false
+  },
+  {
+   "t": 5.36,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent",
+   "a": "Vascular tissue",
+   "p": 0.25,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 6.08,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in",
+   "a": "Centrioles",
+   "p": 0.3,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 6.8,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in Karofite",
+   "a": "Alternation of generations",
+   "p": 0.82,
+   "lat": 1.4,
+   "ok": true,
+   "j": 0.07,
+   "jl": 0.122
+  },
+  {
+   "t": 7.52,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae?",
+   "a": "Alternation of generations",
+   "p": 0.65,
+   "lat": 1.36,
+   "ok": true,
+   "j": 0.25,
+   "jl": 0.135
+  },
+  {
+   "t": 8.24,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w.",
+   "a": "Y",
+   "p": 0.33,
+   "lat": 1.54,
+   "ok": false
+  },
+  {
+   "t": 8.96,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of",
+   "a": "Z",
+   "p": 0.3,
+   "lat": 2.12,
+   "ok": true
+  },
+  {
+   "t": 9.68,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll",
+   "a": "Y",
+   "p": 0.38,
+   "lat": 1.45,
+   "ok": false
+  },
+  {
+   "t": 10.4,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b.",
+   "a": "Y",
+   "p": 0.42,
+   "lat": 1.55,
+   "ok": false
+  },
+  {
+   "t": 11.12,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x,",
+   "a": "W",
+   "p": 0.04,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 11.84,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose,",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 0.58,
+   "ok": false,
+   "j": 0.09,
+   "jl": 0.133
+  },
+  {
+   "t": 12.56,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls,",
+   "a": "Z",
+   "p": 0.52,
+   "lat": 1.75,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.089
+  },
+  {
+   "t": 13.28,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.24,
+   "jl": 0.071
+  },
+  {
+   "t": 14.0,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, cell",
+   "a": "Z",
+   "p": 0.88,
+   "lat": 1.25,
+   "ok": true,
+   "j": 0.13,
+   "jl": 0.131
+  },
+  {
+   "t": 14.72,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 0.69,
+   "ok": false,
+   "j": 0.24,
+   "jl": 0.092
+  },
+  {
+   "t": 15.44,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction,",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.67,
+   "ok": false,
+   "j": 0.15,
+   "jl": 0.079
+  },
+  {
+   "t": 16.16,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction, z,",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.08,
+   "ok": true,
+   "j": 0.28,
+   "jl": 0.11
+  },
+  {
+   "t": 16.88,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction, z, alternation of",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 0.54,
+   "ok": true,
+   "j": 0.81,
+   "jl": 0.105
+  },
+  {
+   "t": 17.6,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction, z, alternation of multi site",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.77,
+   "jl": 0.12
+  },
+  {
+   "t": 18.32,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction, z, alternation of multicellular generation",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.1
+  },
+  {
+   "t": 19.04,
+   "heard": "biology, multiple choice. Which are the following characteristics of plants is absent in charophyte algae? w, presence of chlorophyll b, x, cellulose in the cell walls, y, sexual reproduction, z, alternation of multicellular generations.",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.096
+  }
+ ],
+ "8": [
+  {
+   "t": 3.65,
+   "heard": "Math, short answer. What is the equation of the",
+   "a": "y = x",
+   "p": 0.03,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "Math, short answer. What is the equation of the plane",
+   "a": "x + y + z = 1",
+   "p": 0.04,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "Math, short answer. What is the equation of the plane parallel to",
+   "a": "x + y + z = 1",
+   "p": 0.02,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the",
+   "a": "z = 0",
+   "p": 0.03,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes",
+   "a": "z = 3",
+   "p": 0.04,
+   "lat": 0.92,
+   "ok": false
+  },
+  {
+   "t": 7.25,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that",
+   "a": "z = 0",
+   "p": 0.04,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 7.97,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through",
+   "a": "Cannot be determined yet; guessing z = 3",
+   "p": 0.04,
+   "lat": 0.76,
+   "ok": false
+  },
+  {
+   "t": 8.69,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two point",
+   "a": "z = 3",
+   "p": 0.05,
+   "lat": 0.78,
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points",
+   "a": "z = 2",
+   "p": 0.04,
+   "lat": 0.87,
+   "ok": false
+  },
+  {
+   "t": 11.09,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points for",
+   "a": "Need the two points",
+   "p": 0.02,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 11.81,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven,",
+   "a": "y = 7",
+   "p": 0.34,
+   "lat": 1.68,
+   "ok": true
+  },
+  {
+   "t": 12.53,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative",
+   "a": "z = -3",
+   "p": 0.4,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 13.25,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative two,",
+   "a": "z = -2",
+   "p": 0.4,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 13.97,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative two, and",
+   "a": "y = 7",
+   "p": 0.35,
+   "lat": 1.35,
+   "ok": true
+  },
+  {
+   "t": 14.69,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative two, and three,",
+   "a": "z = -2",
+   "p": 0.48,
+   "lat": 1.43,
+   "ok": false
+  },
+  {
+   "t": 15.41,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative two, and three, seven,",
+   "a": "y = 7",
+   "p": 0.96,
+   "lat": 1.29,
+   "ok": true,
+   "j": 0.62,
+   "jl": 0.116
+  },
+  {
+   "t": 16.13,
+   "heard": "Math, short answer. What is the equation of the plane parallel to one of the coordinate planes that passes through the two points four, seven, negative two, and three, seven, twelve?",
+   "a": "y = 7",
+   "p": 0.99,
+   "lat": 0.84,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.105
+  }
+ ],
+ "6": [
+  {
+   "t": 3.89,
+   "heard": "chemistry short answer. What process that uses a platinum",
+   "a": "Ostwald process",
+   "p": 0.75,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.62,
+   "jl": 0.106
+  },
+  {
+   "t": 4.62,
+   "heard": "chemistry short answer. What process that uses a platinum roto",
+   "a": "Ostwald process",
+   "p": 0.93,
+   "lat": 1.08,
+   "ok": true,
+   "j": 0.24,
+   "jl": 0.1
+  },
+  {
+   "t": 5.34,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy is",
+   "a": "Ostwald process",
+   "p": 0.93,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.11
+  },
+  {
+   "t": 6.06,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst",
+   "a": "Ostwald process",
+   "p": 0.93,
+   "lat": 0.74,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.087
+  },
+  {
+   "t": 6.78,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses",
+   "a": "Ostwald process",
+   "p": 0.93,
+   "lat": 0.71,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.09
+  },
+  {
+   "t": 7.5,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia",
+   "a": "Ostwald process",
+   "p": 0.97,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.08
+  },
+  {
+   "t": 8.22,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.093
+  },
+  {
+   "t": 8.94,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.111
+  },
+  {
+   "t": 9.66,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to",
+   "a": "Ostwald process",
+   "p": 0.98,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.107
+  },
+  {
+   "t": 10.38,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitrate",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.7,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.093
+  },
+  {
+   "t": 11.1,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.1
+  },
+  {
+   "t": 11.82,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.103
+  },
+  {
+   "t": 12.54,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized",
+   "a": "Ostwald process",
+   "p": 0.98,
+   "lat": 0.73,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.095
+  },
+  {
+   "t": 13.26,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized and dissolved in",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.6,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.072
+  },
+  {
+   "t": 13.98,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized and dissolved in water, to",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.092
+  },
+  {
+   "t": 14.7,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized and dissolved in water to form nitric",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.66,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.089
+  },
+  {
+   "t": 15.42,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized and dissolved in water to form nitric acid.",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.62,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.085
+  },
+  {
+   "t": 16.14,
+   "heard": "chemistry short answer. What process that uses a platinum rhodium alloy as a catalyst uses ammonia from the Haber process as reacting to form nitric oxide, which is then oxidized and dissolved in water to form nitric acid?",
+   "a": "Ostwald process",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.107
+  }
+ ],
+ "19": [
+  {
+   "t": 4.65,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what",
+   "a": "Chlorosis (yellowing of the leaves due to reduced chlorophyll production)",
+   "p": 0.67,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.11
+  },
+  {
+   "t": 5.37,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in",
+   "a": "Chlorosis",
+   "p": 0.5,
+   "lat": 2.18,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.084
+  },
+  {
+   "t": 6.09,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in plants character",
+   "a": "Chlorosis",
+   "p": 0.95,
+   "lat": 0.88,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.112
+  },
+  {
+   "t": 6.81,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in plants characterized by the",
+   "a": "Chlorosis",
+   "p": 0.88,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.118
+  },
+  {
+   "t": 7.53,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in plants characterized by the leaves turning",
+   "a": "chlorosis",
+   "p": 0.92,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.112
+  },
+  {
+   "t": 8.25,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in plants characterized by the leaves turning pale yellow?",
+   "a": "chlorosis",
+   "p": 0.98,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.155
+  },
+  {
+   "t": 8.97,
+   "heard": "biology? Short answer, the deficiency of magnesium causes what disorder in plants characterized by the leaves turning pale yellow.",
+   "a": "chlorosis",
+   "p": 0.98,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.11
+  }
+ ],
+ "15": [
+  {
+   "t": 4.21,
+   "heard": "chemistry, short answer. Identify all of the following three",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 4.93,
+   "heard": "chemistry, short answer. Identify all of the following three compounds",
+   "a": "1, 2, 3",
+   "p": 0.08,
+   "lat": 1.01,
+   "ok": true
+  },
+  {
+   "t": 5.65,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are no",
+   "a": "1, 2",
+   "p": 0.12,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 6.37,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solid",
+   "a": "1 and 3",
+   "p": 0.18,
+   "lat": 1.25,
+   "ok": false
+  },
+  {
+   "t": 7.09,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 7.81,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One,",
+   "a": "1, 3",
+   "p": 0.15,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 8.53,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon die",
+   "a": "1, 3",
+   "p": 0.48,
+   "lat": 1.23,
+   "ok": false
+  },
+  {
+   "t": 9.25,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide,",
+   "a": "1",
+   "p": 0.4,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 9.97,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide, two,",
+   "a": "1",
+   "p": 0.45,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 10.69,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide. Two, silicon",
+   "a": "1 and 2",
+   "p": 0.48,
+   "lat": 1.43,
+   "ok": false
+  },
+  {
+   "t": 11.41,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide. Two, silicon carbide.",
+   "a": "1 and 2",
+   "p": 0.62,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.55,
+   "jl": 0.1
+  },
+  {
+   "t": 12.13,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide. Two, silicon carbide. Three,",
+   "a": "1 and 2",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.38,
+   "jl": 0.081
+  },
+  {
+   "t": 12.85,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide. Two, silicon carbide. Three, board",
+   "a": "1 and 2",
+   "p": 0.55,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.63,
+   "jl": 0.077
+  },
+  {
+   "t": 13.57,
+   "heard": "chemistry, short answer. Identify all of the following three compounds that are network solids. One, silicon dioxide. Two, silicon carbide. Three, boron nitride.",
+   "a": "1, 2 and 3",
+   "p": 0.93,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.147
+  }
+ ],
+ "16": [
+  {
+   "t": 4.17,
+   "heard": "Math, short answer. If x is a positive now",
+   "a": "2",
+   "p": 0.07,
+   "lat": 0.91,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "Math, short answer. If x is a positive number, such",
+   "a": "2",
+   "p": 0.06,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "Math, short answer. If x is a positive number such that six",
+   "a": "2",
+   "p": 0.07,
+   "lat": 0.92,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "Math, short answer. If x is a positive number such that six is the g a",
+   "a": "4",
+   "p": 0.22,
+   "lat": 1.57,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean but",
+   "a": "4",
+   "p": 0.2,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x",
+   "a": "4",
+   "p": 0.4,
+   "lat": 1.28,
+   "ok": false
+  },
+  {
+   "t": 8.49,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three",
+   "a": "6",
+   "p": 0.22,
+   "lat": 2.15,
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three and x",
+   "a": "6",
+   "p": 0.4,
+   "lat": 3.54,
+   "ok": false
+  },
+  {
+   "t": 9.93,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three and x minus three,",
+   "a": "3√5",
+   "p": 0.92,
+   "lat": 0.83,
+   "ok": true,
+   "j": 0.77,
+   "jl": 0.107
+  },
+  {
+   "t": 10.65,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three and x minus three, what is",
+   "a": "3√5",
+   "p": 0.77,
+   "lat": 0.86,
+   "ok": true,
+   "j": 0.66,
+   "jl": 0.087
+  },
+  {
+   "t": 11.37,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three and x minus three, what is the value",
+   "a": "3√5",
+   "p": 0.88,
+   "lat": 0.85,
+   "ok": true,
+   "j": 0.69,
+   "jl": 0.116
+  },
+  {
+   "t": 12.09,
+   "heard": "Math, short answer. If x is a positive number such that six is the geometric mean between x plus three and x minus three, what is the value of x?",
+   "a": "3√5",
+   "p": 0.99,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.92,
+   "jl": 0.095
+  }
+ ],
+ "10": [
+  {
+   "t": 4.38,
+   "heard": "physics. Short answer, identify all of the following three",
+   "a": "1, 3",
+   "p": 0.18,
+   "lat": 1.01,
+   "ok": false
+  },
+  {
+   "t": 5.1,
+   "heard": "physics. Short answer, identify all of the following three statements that are",
+   "a": "1, 3",
+   "p": 0.12,
+   "lat": 0.85,
+   "ok": false
+  },
+  {
+   "t": 5.82,
+   "heard": "physics. Short answer, identify all of the following three statements that are true",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.79,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding a",
+   "a": "1, 3",
+   "p": 0.12,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 7.3,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetics",
+   "a": "1 and 3",
+   "p": 0.2,
+   "lat": 0.88,
+   "ok": false
+  },
+  {
+   "t": 8.22,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One,",
+   "a": "1 and 3",
+   "p": 0.18,
+   "lat": 0.93,
+   "ok": false
+  },
+  {
+   "t": 8.94,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dive",
+   "a": "1 and 3",
+   "p": 0.22,
+   "lat": 1.38,
+   "ok": false
+  },
+  {
+   "t": 9.66,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience",
+   "a": "1, 3",
+   "p": 0.2,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 10.38,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force",
+   "a": "2, 3",
+   "p": 0.22,
+   "lat": 1.64,
+   "ok": true
+  },
+  {
+   "t": 11.1,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform",
+   "a": "2 and 3",
+   "p": 0.28,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 11.82,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric",
+   "a": "2 and 3",
+   "p": 0.3,
+   "lat": 0.6,
+   "ok": true
+  },
+  {
+   "t": 12.54,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field,",
+   "a": "2 and 3",
+   "p": 0.45,
+   "lat": 1.22,
+   "ok": true
+  },
+  {
+   "t": 13.26,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two,",
+   "a": "2 and 3",
+   "p": 0.45,
+   "lat": 1.02,
+   "ok": true
+  },
+  {
+   "t": 13.98,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance",
+   "a": "2 and 3",
+   "p": 0.44,
+   "lat": 1.38,
+   "ok": true
+  },
+  {
+   "t": 14.7,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity,",
+   "a": "2 and 3",
+   "p": 0.42,
+   "lat": 1.1,
+   "ok": true
+  },
+  {
+   "t": 15.42,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles",
+   "a": "2 and 3",
+   "p": 0.4,
+   "lat": 1.2,
+   "ok": true
+  },
+  {
+   "t": 16.14,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent",
+   "a": "2 and 3",
+   "p": 0.3,
+   "lat": 1.75,
+   "ok": true
+  },
+  {
+   "t": 16.86,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral part",
+   "a": "2 and 3",
+   "p": 0.6,
+   "lat": 1.08,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.11
+  },
+  {
+   "t": 17.58,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle.",
+   "a": "2",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.23,
+   "jl": 0.097
+  },
+  {
+   "t": 18.3,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three,",
+   "a": "2 and 3",
+   "p": 0.55,
+   "lat": 1.12,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.083
+  },
+  {
+   "t": 19.02,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles",
+   "a": "2",
+   "p": 0.5,
+   "lat": 0.66,
+   "ok": false,
+   "j": 0.18,
+   "jl": 0.122
+  },
+  {
+   "t": 19.74,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles experience a",
+   "a": "2",
+   "p": 0.45,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 20.46,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles experience a net force",
+   "a": "2 and 3",
+   "p": 0.68,
+   "lat": 1.46,
+   "ok": true,
+   "j": 0.25,
+   "jl": 0.084
+  },
+  {
+   "t": 21.18,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles experience a net force in a non",
+   "a": "2 and 3",
+   "p": 0.88,
+   "lat": 0.99,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.085
+  },
+  {
+   "t": 21.9,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles experience a net force in a non uniform electric",
+   "a": "2 and 3",
+   "p": 0.82,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.094
+  },
+  {
+   "t": 22.62,
+   "heard": "physics. Short answer, identify all of the following three statements that are true regarding electromagnetism. One, dipoles experience a net force in a uniform electric field. Two, at a distance infinity, dipoles are equivalent to a neutral particle. Three, dipoles experience a net force in a non uniform electric field.",
+   "a": "2 and 3",
+   "p": 0.92,
+   "lat": 1.19,
+   "ok": true,
+   "j": 0.95,
+   "jl": 0.082
+  }
+ ],
+ "11": [
+  {
+   "t": 4.14,
+   "heard": "energy, multiple choice. Which of the following statements is",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.6,
+   "ok": true
+  },
+  {
+   "t": 4.86,
+   "heard": "energy, multiple choice. Which of the following statements is not true",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 5.58,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 1.0,
+   "ok": false
+  },
+  {
+   "t": 6.3,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting,",
+   "a": "W",
+   "p": 0.28,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 7.02,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting tech",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 7.74,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology?",
+   "a": "Incandescent bulbs are more energy efficient than LEDs or fluorescent lamps",
+   "p": 0.08,
+   "lat": 1.5,
+   "ok": false
+  },
+  {
+   "t": 8.46,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w",
+   "a": "W",
+   "p": 0.28,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 9.18,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 9.9,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED",
+   "a": "Z",
+   "p": 0.29,
+   "lat": 1.15,
+   "ok": false
+  },
+  {
+   "t": 10.62,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays",
+   "a": "Y",
+   "p": 0.28,
+   "lat": 1.09,
+   "ok": false
+  },
+  {
+   "t": 11.34,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlight,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.15,
+   "jl": 0.081
+  },
+  {
+   "t": 12.06,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x",
+   "a": "W",
+   "p": 0.97,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.42,
+   "jl": 0.103
+  },
+  {
+   "t": 12.78,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, in",
+   "a": "W",
+   "p": 0.97,
+   "lat": 1.0,
+   "ok": true,
+   "j": 0.39,
+   "jl": 0.088
+  },
+  {
+   "t": 13.5,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent light",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.93,
+   "ok": true,
+   "j": 0.55,
+   "jl": 0.094
+  },
+  {
+   "t": 14.22,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights amid",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.17,
+   "jl": 0.105
+  },
+  {
+   "t": 14.94,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.98,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.08
+  },
+  {
+   "t": 15.66,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat.",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.8,
+   "ok": true,
+   "j": 0.45,
+   "jl": 0.081
+  },
+  {
+   "t": 16.38,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.41,
+   "jl": 0.098
+  },
+  {
+   "t": 17.1,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.39,
+   "jl": 0.106
+  },
+  {
+   "t": 17.82,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED light",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.26,
+   "jl": 0.098
+  },
+  {
+   "t": 18.54,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.48,
+   "jl": 0.127
+  },
+  {
+   "t": 19.26,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PMW",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.103
+  },
+  {
+   "t": 19.98,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction dial",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.38,
+   "jl": 0.107
+  },
+  {
+   "t": 20.7,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode, c",
+   "a": "W",
+   "p": 0.96,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.37,
+   "jl": 0.095
+  },
+  {
+   "t": 21.42,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.49,
+   "jl": 0.102
+  },
+  {
+   "t": 22.14,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.55,
+   "jl": 0.116
+  },
+  {
+   "t": 22.86,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light bulbs use two",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.57,
+   "jl": 0.106
+  },
+  {
+   "t": 23.58,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light bulbs use tungsten filaments",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.67,
+   "jl": 0.112
+  },
+  {
+   "t": 24.3,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light bulbs use tungsten filaments just like in",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.59,
+   "jl": 0.112
+  },
+  {
+   "t": 25.02,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light bulbs use tungsten filaments just like incandescent bulb",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.54,
+   "ok": true,
+   "j": 0.64,
+   "jl": 0.114
+  },
+  {
+   "t": 25.74,
+   "heard": "energy, multiple choice. Which of the following statements is not true regarding lighting and lighting technology? w, organic LED displays require backlights. x, incandescent lights emit most of their energy as heat. y, LED lights are based on a PM junction diode. z, halogen light bulbs use tungsten filaments just like incandescent bulbs do.",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.64,
+   "jl": 0.122
+  }
+ ],
+ "24": [],
+ "22": [
+  {
+   "t": 5.37,
+   "heard": "Earth and space, short answer. Coral polyps extract what compound out",
+   "a": "Calcium carbonate",
+   "p": 0.85,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.81,
+   "jl": 0.09
+  },
+  {
+   "t": 6.09,
+   "heard": "Earth and space, short answer. Coral polyps extract what compound out of seawater for",
+   "a": "calcium carbonate",
+   "p": 0.95,
+   "lat": 0.93,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.114
+  },
+  {
+   "t": 6.81,
+   "heard": "Earth and space, short answer. Coral polyps extract what compound out of seawater to form hard",
+   "a": "Calcium carbonate",
+   "p": 0.97,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.114
+  }
+ ],
+ "20": [
+  {
+   "t": 3.45,
+   "heard": "physics short answer. Name the phenomenon in which a",
+   "a": "photoelectric effect",
+   "p": 0.18,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 4.17,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near",
+   "a": "superfluidity",
+   "p": 0.55,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.61,
+   "jl": 0.12
+  },
+  {
+   "t": 4.89,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact",
+   "a": "Capillary action",
+   "p": 0.45,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass",
+   "a": "Leidenfrost effect",
+   "p": 0.65,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.094
+  },
+  {
+   "t": 6.33,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.095
+  },
+  {
+   "t": 7.05,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquids",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.099
+  },
+  {
+   "t": 7.77,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.116
+  },
+  {
+   "t": 8.49,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.101
+  },
+  {
+   "t": 9.21,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces an insulated",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.107
+  },
+  {
+   "t": 9.93,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces an insulating vapor layer",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.6,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.103
+  },
+  {
+   "t": 10.65,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces an insulating vapor layer keeping that liquid",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.55,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.098
+  },
+  {
+   "t": 11.37,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces an insulating vapor layer keeping that liquid from boiling",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.61,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.104
+  },
+  {
+   "t": 12.09,
+   "heard": "physics short answer. Name the phenomenon in which a liquid in near contact with a mass significantly hotter than the liquid's boiling point produces an insulating vapor layer keeping that liquid from boiling rapidly.",
+   "a": "Leidenfrost effect",
+   "p": 0.99,
+   "lat": 0.55,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.074
+  }
+ ],
+ "23": [
+  {
+   "t": 4.89,
+   "heard": "energy? Short answer, what phenomena explains why certain men",
+   "a": "photoelectric effect",
+   "p": 0.55,
+   "lat": 1.56,
+   "ok": true,
+   "j": 0.16,
+   "jl": 0.132
+  },
+  {
+   "t": 5.61,
+   "heard": "energy? Short answer, what phenomena explains why certain metals produce",
+   "a": "Photoelectric effect",
+   "p": 0.7,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.086
+  },
+  {
+   "t": 6.33,
+   "heard": "energy? Short answer, what phenomena explains why certain metals produce small amounts of",
+   "a": "Photoelectric effect",
+   "p": 0.71,
+   "lat": 1.72,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.091
+  },
+  {
+   "t": 7.05,
+   "heard": "energy? Short answer, what phenomena explains why certain metals produce small amounts of electric current",
+   "a": "Photoelectric effect",
+   "p": 0.5,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.75,
+   "jl": 0.098
+  },
+  {
+   "t": 7.77,
+   "heard": "energy? Short answer, what phenomena explains why certain metals produce small amounts of electric current when it",
+   "a": "Photoelectric effect",
+   "p": 0.5,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.26,
+   "jl": 0.097
+  },
+  {
+   "t": 8.49,
+   "heard": "energy? Short answer, what phenomena explains why certain metals produce small amounts of electric current when exposed to light",
+   "a": "Photoelectric effect",
+   "p": 0.92,
+   "lat": 0.57,
+   "ok": true,
+   "j": 1.0,
+   "jl": 0.107
+  }
+ ],
+ "21": [
+  {
+   "t": 4.41,
+   "heard": "chemistry, multiple choice. Which are the following metals each",
+   "a": "W",
+   "p": 0.22,
+   "lat": 1.05,
+   "ok": true
+  },
+  {
+   "t": 5.13,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong",
+   "a": "W",
+   "p": 0.27,
+   "lat": 0.56,
+   "ok": true
+  },
+  {
+   "t": 5.85,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inert pair",
+   "a": "Thallium",
+   "p": 0.62,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.106
+  },
+  {
+   "t": 6.61,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect?",
+   "a": "Thallium",
+   "p": 0.3,
+   "lat": 1.21,
+   "ok": true
+  },
+  {
+   "t": 7.53,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w",
+   "a": "Pb (lead); of the choices likely to be read, the heaviest p-block metal, thallium, lead or bismuth",
+   "p": 0.3,
+   "lat": 0.9,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w thallium,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.131
+  },
+  {
+   "t": 8.97,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w, thallium, x,",
+   "a": "W",
+   "p": 0.92,
+   "lat": 0.91,
+   "ok": true,
+   "j": 0.1,
+   "jl": 0.107
+  },
+  {
+   "t": 9.69,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w, thallium, x, scandium",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.09,
+   "jl": 0.117
+  },
+  {
+   "t": 10.41,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w, thallium, x, scandium, y,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.14,
+   "jl": 0.098
+  },
+  {
+   "t": 11.13,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w, thallium, x, scandium, y, zinc,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.83,
+   "jl": 0.095
+  },
+  {
+   "t": 11.85,
+   "heard": "chemistry, multiple choice. Which are the following metals exhibits a strong inner pair effect? w, thallium, x, scandium, y, zinc, z,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.085
+  }
+ ],
+ "27": [
+  {
+   "t": 5.37,
+   "heard": "Chemistry, short answer. What polymer consisting of repeating c",
+   "a": "Cellulose",
+   "p": 0.3,
+   "lat": 0.55,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "Chemistry, short answer. What polymer consisting of repeating c two h",
+   "a": "polyethylene",
+   "p": 0.5,
+   "lat": 1.59,
+   "ok": false,
+   "j": 0.79,
+   "jl": 0.112
+  }
+ ],
+ "30": [
+  {
+   "t": 4.17,
+   "heard": "Physics, short answer. What type of radiation, also known",
+   "a": "Bremsstrahlung",
+   "p": 0.62,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.27,
+   "jl": 0.13
+  },
+  {
+   "t": 4.89,
+   "heard": "Physics, short answer. What type of radiation, also known as breaking",
+   "a": "Bremsstrahlung",
+   "p": 0.98,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.118
+  }
+ ],
+ "26": [
+  {
+   "t": 3.21,
+   "heard": "Math? Short answer. What is the tenth term of",
+   "a": "55",
+   "p": 0.08,
+   "lat": 0.72,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic",
+   "a": "29",
+   "p": 0.04,
+   "lat": 1.05,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence",
+   "a": "Not enough information: the sequence's terms haven't been read yet",
+   "p": 0.02,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with",
+   "a": "29",
+   "p": 0.04,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three term",
+   "a": "Cannot be determined yet; guessing 29",
+   "p": 0.03,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 6.81,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three terms negative",
+   "a": "25",
+   "p": 0.06,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three terms negative eight",
+   "a": "28",
+   "p": 0.14,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three terms negative eight, eight,",
+   "a": "136",
+   "p": 0.88,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.22,
+   "jl": 0.116
+  },
+  {
+   "t": 8.97,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three terms negative eight, eight twenty four?",
+   "a": "136",
+   "p": 0.98,
+   "lat": 0.71,
+   "ok": true,
+   "j": 0.55,
+   "jl": 0.083
+  },
+  {
+   "t": 9.69,
+   "heard": "Math? Short answer. What is the tenth term of the arithmetic sequence with first three terms negative eight eight twenty four?",
+   "a": "136",
+   "p": 0.99,
+   "lat": 0.72,
+   "ok": true,
+   "j": 0.6,
+   "jl": 0.121
+  }
+ ],
+ "17": [
+  {
+   "t": 5.13,
+   "heard": "earth in space multiple choice. Type one a supernova or sit",
+   "a": "A white dwarf in a binary system accreting mass from its companion",
+   "p": 0.7,
+   "lat": 1.3,
+   "ok": false,
+   "j": 0.52,
+   "jl": 0.084
+  },
+  {
+   "t": 5.85,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standard",
+   "a": "Peak luminosity (absolute magnitude)",
+   "p": 0.7,
+   "lat": 1.47,
+   "ok": false,
+   "j": 0.71,
+   "jl": 0.081
+  },
+  {
+   "t": 6.57,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable camera",
+   "a": "Their peak luminosity correlates with the decline rate (width) of their light curve, so it can be calibrated (Phillips relation)",
+   "p": 0.62,
+   "lat": 1.61,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.088
+  },
+  {
+   "t": 7.29,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because",
+   "a": "They have nearly the same peak luminosity (consistent intrinsic brightness), because they explode at about the same mass, the Chandrasekhar limit",
+   "p": 0.8,
+   "lat": 0.8,
+   "ok": false,
+   "j": 0.59,
+   "jl": 0.086
+  },
+  {
+   "t": 8.01,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're in",
+   "a": "Their peak luminosity correlates with how quickly their light curve declines, so it can be calibrated (Phillips relation)",
+   "p": 0.7,
+   "lat": 1.9,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.098
+  },
+  {
+   "t": 8.73,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminos",
+   "a": "W",
+   "p": 0.3,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can",
+   "a": "Be calibrated (their peak luminosity is known or can be determined from their light curves)",
+   "p": 0.3,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined",
+   "a": "From the shape of their light curve (how quickly they fade after peak brightness; the Phillips relation)",
+   "p": 0.8,
+   "lat": 1.32,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.102
+  },
+  {
+   "t": 10.89,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking",
+   "a": "the shape (decline rate) of their light curves",
+   "p": 0.8,
+   "lat": 1.25,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.108
+  },
+  {
+   "t": 11.61,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other",
+   "a": "The shape (decline rate/width) of the light curve",
+   "p": 0.8,
+   "lat": 1.15,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.1
+  },
+  {
+   "t": 12.33,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account",
+   "a": "The shape of its light curve (how quickly its brightness declines after peak)",
+   "p": 0.8,
+   "lat": 1.27,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.113
+  },
+  {
+   "t": 13.05,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, double",
+   "a": "The light curve's decline rate (how quickly the supernova fades after peak brightness, i.e., the Phillips relation)",
+   "p": 0.77,
+   "lat": 1.85,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.082
+  },
+  {
+   "t": 13.77,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w a",
+   "a": "W",
+   "p": 0.26,
+   "lat": 2.26,
+   "ok": false
+  },
+  {
+   "t": 14.49,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h, alpha,",
+   "a": "X",
+   "p": 0.4,
+   "lat": 1.63,
+   "ok": false
+  },
+  {
+   "t": 15.21,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width,",
+   "a": "X",
+   "p": 0.4,
+   "lat": 1.43,
+   "ok": false
+  },
+  {
+   "t": 15.93,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x,",
+   "a": "Light curve decline rate (how quickly the brightness fades after peak, i.e., the width of the light curve)",
+   "p": 0.55,
+   "lat": 0.9,
+   "ok": true,
+   "j": 0.82,
+   "jl": 0.094
+  },
+  {
+   "t": 16.65,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s",
+   "a": "X",
+   "p": 0.4,
+   "lat": 1.88,
+   "ok": false
+  },
+  {
+   "t": 17.37,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i, two",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 1.68,
+   "ok": true,
+   "j": 0.28,
+   "jl": 0.136
+  },
+  {
+   "t": 18.09,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width,",
+   "a": "W X Y Z: X",
+   "p": 0.0,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 18.81,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y,",
+   "a": "X",
+   "p": 0.72,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.36,
+   "jl": 0.118
+  },
+  {
+   "t": 19.53,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 1.12,
+   "ok": true,
+   "j": 0.28,
+   "jl": 0.119
+  },
+  {
+   "t": 20.25,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay time,",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.96,
+   "ok": true,
+   "j": 0.71,
+   "jl": 0.101
+  },
+  {
+   "t": 20.97,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay time, z,",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.75,
+   "jl": 0.09
+  },
+  {
+   "t": 21.69,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay time, z, Lyman",
+   "a": "Y",
+   "p": 0.88,
+   "lat": 0.75,
+   "ok": true,
+   "j": 0.7,
+   "jl": 0.107
+  },
+  {
+   "t": 22.41,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay time, z, Lyman alpha line width,",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.099
+  },
+  {
+   "t": 23.13,
+   "heard": "earth in space multiple choice. Type one a supernova are said to be standardizable candles because they're intrinsic luminosity can be determined after taking what other factor into account, w, h alpha line width, x, s i two line width, y, decay time, z, Lyman alpha line width.",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.79,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.137
+  }
+ ],
+ "28": [
+  {
+   "t": 4.89,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion",
+   "a": "carbon-12",
+   "p": 0.55,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.111
+  },
+  {
+   "t": 5.61,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction,",
+   "a": "Carbon-12",
+   "p": 0.55,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.093
+  },
+  {
+   "t": 6.33,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, result",
+   "a": "Carbon-12",
+   "p": 0.93,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.103
+  },
+  {
+   "t": 7.05,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation",
+   "a": "Carbon-12",
+   "p": 0.93,
+   "lat": 0.71,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.113
+  },
+  {
+   "t": 7.77,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element",
+   "a": "Carbon",
+   "p": 0.97,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.11
+  },
+  {
+   "t": 8.49,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element in the cores of",
+   "a": "Carbon",
+   "p": 0.97,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.101
+  },
+  {
+   "t": 9.21,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element in the cores of red giant",
+   "a": "Carbon",
+   "p": 0.97,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.096
+  },
+  {
+   "t": 9.93,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element in the cores of red giant stars",
+   "a": "Carbon",
+   "p": 0.98,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.095
+  },
+  {
+   "t": 10.65,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element in the cores of red giant stars, w",
+   "a": "Carbon",
+   "p": 0.97,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.108
+  },
+  {
+   "t": 11.37,
+   "heard": "energy, multiple choice. The triple alpha process, a fusion based reaction, results in the formation of what element in the cores of red giant stars, w,",
+   "a": "Carbon",
+   "p": 0.92,
+   "lat": 0.73,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.089
+  }
+ ],
+ "25": [
+  {
+   "t": 4.41,
+   "heard": "Biology, multiple choice. Which of the following organisms probably",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PE",
+   "a": "Corn (a C4 plant using PEP carboxylase)",
+   "p": 0.25,
+   "lat": 2.0,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carbox",
+   "a": "Cactus (a CAM or C4 plant adapted to hot, dry conditions, such as a cactus or corn)",
+   "p": 0.4,
+   "lat": 1.75,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to cap",
+   "a": "Pineapple",
+   "p": 0.4,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture",
+   "a": "Cactus",
+   "p": 0.55,
+   "lat": 0.67,
+   "ok": false,
+   "j": 0.37,
+   "jl": 0.1
+  },
+  {
+   "t": 8.73,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide",
+   "a": "corn (a C4 plant)",
+   "p": 0.45,
+   "lat": 1.38,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep",
+   "a": "Cactus (a CAM plant)",
+   "p": 0.55,
+   "lat": 1.66,
+   "ok": false,
+   "j": 0.47,
+   "jl": 0.093
+  },
+  {
+   "t": 10.17,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata",
+   "a": "Cactus (a CAM plant)",
+   "p": 0.7,
+   "lat": 1.41,
+   "ok": false,
+   "j": 0.79,
+   "jl": 0.094
+  },
+  {
+   "t": 10.89,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed",
+   "a": "Cactus (a CAM plant)",
+   "p": 0.8,
+   "lat": 1.5,
+   "ok": false,
+   "j": 0.95,
+   "jl": 0.111
+  },
+  {
+   "t": 11.61,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day?",
+   "a": "Pineapple",
+   "p": 0.55,
+   "lat": 0.59,
+   "ok": false,
+   "j": 0.7,
+   "jl": 0.106
+  },
+  {
+   "t": 12.33,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? Double",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 2.55,
+   "ok": false
+  },
+  {
+   "t": 13.05,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, share",
+   "a": "Y",
+   "p": 0.33,
+   "lat": 2.01,
+   "ok": false
+  },
+  {
+   "t": 13.77,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane.",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.14,
+   "jl": 0.096
+  },
+  {
+   "t": 14.49,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x,",
+   "a": "X",
+   "p": 0.55,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.24,
+   "jl": 0.092
+  },
+  {
+   "t": 15.21,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.095
+  },
+  {
+   "t": 15.93,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.098
+  },
+  {
+   "t": 16.65,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y, corn,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.101
+  },
+  {
+   "t": 17.37,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y, corn, z,",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.1
+  },
+  {
+   "t": 18.09,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y, corn, z, sword",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.72,
+   "jl": 0.091
+  },
+  {
+   "t": 18.81,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y, corn, z, sword.",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.63,
+   "ok": true,
+   "j": 0.81,
+   "jl": 0.093
+  },
+  {
+   "t": 19.53,
+   "heard": "Biology, multiple choice. Which of the following organisms probably uses PEP carboxylase to capture carbon dioxide and keep stomata completely closed during the day? w, sugarcane, x, aloe vera, y, corn, z, sword...",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.112
+  }
+ ],
+ "18": [
+  {
+   "t": 4.17,
+   "heard": "energy short answer, identify all of the following three",
+   "a": "1, 2, 3",
+   "p": 0.35,
+   "lat": 0.85,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "energy short answer, identify all of the following three statements that are",
+   "a": "1, 3",
+   "p": 0.12,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 5.61,
+   "heard": "energy short answer, identify all of the following three statements that are true",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use",
+   "a": "1, 2",
+   "p": 0.12,
+   "lat": 0.77,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellular",
+   "a": "1, 3",
+   "p": 0.18,
+   "lat": 1.03,
+   "ok": true
+  },
+  {
+   "t": 7.77,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol",
+   "a": "1 and 3",
+   "p": 0.2,
+   "lat": 1.14,
+   "ok": true
+  },
+  {
+   "t": 8.49,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel.",
+   "a": "1, 3",
+   "p": 0.22,
+   "lat": 1.06,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. While",
+   "a": "1, 2 and 3",
+   "p": 0.22,
+   "lat": 1.07,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One,",
+   "a": "1, 3",
+   "p": 0.25,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 10.89,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic",
+   "a": "1, 3",
+   "p": 0.2,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a",
+   "a": "1, 2",
+   "p": 0.25,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant",
+   "a": "1 and 3",
+   "p": 0.52,
+   "lat": 1.26,
+   "ok": true,
+   "j": 0.03,
+   "jl": 0.124
+  },
+  {
+   "t": 13.05,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw material",
+   "a": "1, 2, 3",
+   "p": 0.35,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 13.77,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials and",
+   "a": "1 and 3",
+   "p": 0.41,
+   "lat": 1.58,
+   "ok": true
+  },
+  {
+   "t": 14.49,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn at",
+   "a": "1, 2 and 3",
+   "p": 0.3,
+   "lat": 1.54,
+   "ok": false
+  },
+  {
+   "t": 15.21,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol.",
+   "a": "1, 2, 3",
+   "p": 0.45,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 15.93,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two,",
+   "a": "1, 3",
+   "p": 0.35,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 16.65,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic",
+   "a": "1, 2, 3",
+   "p": 0.41,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 17.37,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has",
+   "a": "1, 2, 3",
+   "p": 0.55,
+   "lat": 0.66,
+   "ok": false,
+   "j": 0.08,
+   "jl": 0.133
+  },
+  {
+   "t": 18.09,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher green",
+   "a": "1, 2",
+   "p": 0.56,
+   "lat": 0.57,
+   "ok": false,
+   "j": 0.1,
+   "jl": 0.1
+  },
+  {
+   "t": 18.81,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than",
+   "a": "1, 3",
+   "p": 0.62,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.11,
+   "jl": 0.125
+  },
+  {
+   "t": 19.53,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol",
+   "a": "1 and 3",
+   "p": 0.78,
+   "lat": 1.05,
+   "ok": true,
+   "j": 0.33,
+   "jl": 0.094
+  },
+  {
+   "t": 20.25,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three,",
+   "a": "1 and 3",
+   "p": 0.6,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.32,
+   "jl": 0.122
+  },
+  {
+   "t": 21.21,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellular",
+   "a": "1 and 3",
+   "p": 0.72,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.38,
+   "jl": 0.106
+  },
+  {
+   "t": 21.93,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol",
+   "a": "1 and 3",
+   "p": 0.72,
+   "lat": 0.65,
+   "ok": true,
+   "j": 0.15,
+   "jl": 0.082
+  },
+  {
+   "t": 22.65,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol can be",
+   "a": "1 and 3",
+   "p": 0.75,
+   "lat": 1.18,
+   "ok": true,
+   "j": 0.23,
+   "jl": 0.089
+  },
+  {
+   "t": 23.37,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol can be produced by a cell",
+   "a": "1 and 3",
+   "p": 0.82,
+   "lat": 1.08,
+   "ok": true,
+   "j": 0.65,
+   "jl": 0.097
+  },
+  {
+   "t": 24.09,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol can be produced by a cellulysis",
+   "a": "1 and 3",
+   "p": 0.92,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.113
+  },
+  {
+   "t": 24.81,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol can be produced by a cellulysis or gas",
+   "a": "1 and 3",
+   "p": 0.95,
+   "lat": 0.88,
+   "ok": true,
+   "j": 0.74,
+   "jl": 0.09
+  },
+  {
+   "t": 25.53,
+   "heard": "energy short answer, identify all of the following three statements that are true regarding the use of cellulosic ethanol as fuel. One, cellulosic ethanol has a more abundant stock of raw materials compared to corn ethanol. Two, cellulosic ethanol has higher greenhouse emissions than corn ethanol. Three, cellulosic ethanol can be produced by a cellulysis or gasification.",
+   "a": "1 and 3",
+   "p": 0.97,
+   "lat": 0.76,
+   "ok": true,
+   "j": 0.74,
+   "jl": 0.091
+  }
+ ],
+ "35": [
+  {
+   "t": 3.45,
+   "heard": "Earth and space short answer. What phase of a star's life",
+   "a": "Main sequence",
+   "p": 0.55,
+   "lat": 0.65,
+   "ok": false,
+   "j": 0.17,
+   "jl": 0.092
+  },
+  {
+   "t": 4.17,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on",
+   "a": "Main sequence",
+   "p": 0.77,
+   "lat": 0.54,
+   "ok": false,
+   "j": 0.69,
+   "jl": 0.086
+  },
+  {
+   "t": 4.89,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diet",
+   "a": "Main sequence",
+   "p": 0.85,
+   "lat": 0.93,
+   "ok": false,
+   "j": 0.61,
+   "jl": 0.104
+  },
+  {
+   "t": 5.61,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram in both",
+   "a": "Main sequence",
+   "p": 0.72,
+   "lat": 1.2,
+   "ok": false,
+   "j": 0.49,
+   "jl": 0.104
+  },
+  {
+   "t": 6.33,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram involves a hydrogen",
+   "a": "Main sequence",
+   "p": 0.92,
+   "lat": 0.58,
+   "ok": false,
+   "j": 0.95,
+   "jl": 0.1
+  },
+  {
+   "t": 7.05,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram involves a hydrogen shell burning",
+   "a": "Red giant branch (red giant phase)",
+   "p": 0.65,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.92,
+   "jl": 0.102
+  },
+  {
+   "t": 7.77,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram involves a hydrogen shell burning around an",
+   "a": "Red giant branch",
+   "p": 0.76,
+   "lat": 0.92,
+   "ok": false,
+   "j": 0.93,
+   "jl": 0.107
+  },
+  {
+   "t": 8.49,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram involves a hydrogen shell burning around an inert helium",
+   "a": "Subgiant branch",
+   "p": 0.67,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.107
+  },
+  {
+   "t": 9.21,
+   "heard": "Earth and space short answer. What phase of a star's lifetime on the HR diagram involves a hydrogen shell burning around an inert helium core.",
+   "a": "Subgiant branch (subgiant phase)",
+   "p": 0.68,
+   "lat": 0.66,
+   "ok": true,
+   "j": 0.35,
+   "jl": 0.114
+  }
+ ],
+ "36": [
+  {
+   "t": 2.97,
+   "heard": "physics multiple choice. By which are the following to",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 3.69,
+   "heard": "physics multiple choice. By which are the following decay modes?",
+   "a": "electron capture",
+   "p": 0.08,
+   "lat": 1.32,
+   "ok": true
+  },
+  {
+   "t": 4.41,
+   "heard": "physics multiple choice. By which are the following decay modes does a protein",
+   "a": "Positron emission (beta-plus decay)",
+   "p": 0.6,
+   "lat": 1.56,
+   "ok": false,
+   "j": 0.03,
+   "jl": 0.092
+  },
+  {
+   "t": 5.13,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electric",
+   "a": "Electron capture",
+   "p": 0.93,
+   "lat": 1.42,
+   "ok": true,
+   "j": 0.26,
+   "jl": 0.09
+  },
+  {
+   "t": 5.85,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into",
+   "a": "electron capture",
+   "p": 0.93,
+   "lat": 1.09,
+   "ok": true,
+   "j": 0.87,
+   "jl": 0.081
+  },
+  {
+   "t": 6.57,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron",
+   "a": "electron capture",
+   "p": 0.97,
+   "lat": 1.13,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.132
+  },
+  {
+   "t": 7.29,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and image",
+   "a": "electron capture",
+   "p": 0.93,
+   "lat": 1.22,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.106
+  },
+  {
+   "t": 8.01,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and emit an electron",
+   "a": "Electron capture",
+   "p": 0.93,
+   "lat": 1.3,
+   "ok": true,
+   "j": 0.41,
+   "jl": 0.121
+  },
+  {
+   "t": 8.73,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and emit an electron neutrino?",
+   "a": "electron capture",
+   "p": 0.72,
+   "lat": 0.69,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.102
+  },
+  {
+   "t": 9.45,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and emit an electron neutrino? w",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 1.94,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and emit an electron neutrino, w beta",
+   "a": "W",
+   "p": 0.45,
+   "lat": 0.58,
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "physics multiple choice. By which are the following decay modes does a proton and electron turn into a neutron and emit an electron neutrino, w beta...",
+   "a": "Y",
+   "p": 0.4,
+   "lat": 2.04,
+   "ok": true
+  }
+ ],
+ "31": [
+  {
+   "t": 3.93,
+   "heard": "Biology multiple choice, hybrid breakdown, and lack of high",
+   "a": "Hybrid breakdown is when first-generation hybrids are viable and fertile, but their offspring are inviable or sterile (a postzygotic reproductive barrier)",
+   "p": 0.3,
+   "lat": 0.89,
+   "ok": true
+  },
+  {
+   "t": 4.65,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robust",
+   "a": "Postzygotic reproductive barriers",
+   "p": 0.92,
+   "lat": 1.5,
+   "ok": true,
+   "j": 0.71,
+   "jl": 0.125
+  },
+  {
+   "t": 5.37,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are",
+   "a": "postzygotic reproductive barriers (postzygotic isolation)",
+   "p": 0.82,
+   "lat": 1.4,
+   "ok": true,
+   "j": 0.93,
+   "jl": 0.084
+  },
+  {
+   "t": 6.09,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of",
+   "a": "Postzygotic reproductive isolating barriers",
+   "p": 0.62,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.125
+  },
+  {
+   "t": 6.81,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type the",
+   "a": "Postzygotic (reproductive isolating) barrier",
+   "p": 0.72,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.099
+  },
+  {
+   "t": 7.53,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive",
+   "a": "Postzygotic (postzygotic reproductive isolation/barrier)",
+   "p": 0.93,
+   "lat": 0.71,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.096
+  },
+  {
+   "t": 8.25,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation.",
+   "a": "Postzygotic",
+   "p": 0.9,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.096
+  },
+  {
+   "t": 8.97,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation, w",
+   "a": "Postzygotic",
+   "p": 0.95,
+   "lat": 1.01,
+   "ok": true,
+   "j": 0.97,
+   "jl": 0.11
+  },
+  {
+   "t": 9.69,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical",
+   "a": "Z",
+   "p": 0.4,
+   "lat": 1.64,
+   "ok": true
+  },
+  {
+   "t": 10.41,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation",
+   "a": "Postzygotic",
+   "p": 0.93,
+   "lat": 0.78,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.09
+  },
+  {
+   "t": 11.13,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x,",
+   "a": "Z",
+   "p": 0.6,
+   "lat": 1.43,
+   "ok": true,
+   "j": 0.26,
+   "jl": 0.11
+  },
+  {
+   "t": 11.85,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x, allied",
+   "a": "Z",
+   "p": 0.4,
+   "lat": 2.13,
+   "ok": true
+  },
+  {
+   "t": 12.57,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x, allopatric speech",
+   "a": "Y",
+   "p": 0.6,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.35,
+   "jl": 0.089
+  },
+  {
+   "t": 13.29,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x, allopatric speciation,",
+   "a": "Z",
+   "p": 0.72,
+   "lat": 1.19,
+   "ok": true,
+   "j": 0.36,
+   "jl": 0.1
+  },
+  {
+   "t": 14.01,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x, allopatric speciation, y,",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.18,
+   "jl": 0.12
+  },
+  {
+   "t": 14.73,
+   "heard": "Biology multiple choice, hybrid breakdown and lack of hybrid robustness are examples of which type of reproductive isolation. w, mechanical isolation, x, allopatric speciation. y, pre",
+   "a": "Y",
+   "p": 0.9,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.17,
+   "jl": 0.112
+  }
+ ],
+ "32": [
+  {
+   "t": 5.61,
+   "heard": "map. Short answer, what is the value of long",
+   "a": "2",
+   "p": 0.08,
+   "lat": 1.21,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "map. Short answer, what is the value of log base two",
+   "a": "5",
+   "p": 0.12,
+   "lat": 0.95,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "map. Short answer, what is the value of log base two of four",
+   "a": "2",
+   "p": 0.5,
+   "lat": 1.37,
+   "ok": false,
+   "j": 0.98,
+   "jl": 0.117
+  },
+  {
+   "t": 7.77,
+   "heard": "map. Short answer, what is the value of log base two of four times",
+   "a": "5",
+   "p": 0.3,
+   "lat": 0.96,
+   "ok": false
+  },
+  {
+   "t": 8.49,
+   "heard": "map. Short answer, what is the value of log base two of four times log",
+   "a": "4",
+   "p": 0.18,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 9.21,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of",
+   "a": "4",
+   "p": 0.3,
+   "lat": 1.22,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six",
+   "a": "log base 2 of 6",
+   "p": 0.87,
+   "lat": 0.97,
+   "ok": false,
+   "j": 0.74,
+   "jl": 0.12
+  },
+  {
+   "t": 10.65,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times",
+   "a": "3",
+   "p": 0.77,
+   "lat": 1.56,
+   "ok": false,
+   "j": 0.22,
+   "jl": 0.114
+  },
+  {
+   "t": 11.37,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base",
+   "a": "3",
+   "p": 0.85,
+   "lat": 1.14,
+   "ok": false,
+   "j": 0.35,
+   "jl": 0.089
+  },
+  {
+   "t": 12.09,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of",
+   "a": "3",
+   "p": 0.8,
+   "lat": 1.21,
+   "ok": false,
+   "j": 0.63,
+   "jl": 0.118
+  },
+  {
+   "t": 12.81,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of eight",
+   "a": "3",
+   "p": 0.97,
+   "lat": 0.83,
+   "ok": false,
+   "j": 0.89,
+   "jl": 0.108
+  },
+  {
+   "t": 13.53,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of eight times log",
+   "a": "4",
+   "p": 0.55,
+   "lat": 2.17,
+   "ok": true,
+   "j": 0.67,
+   "jl": 0.126
+  },
+  {
+   "t": 14.25,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of eight times log base eight",
+   "a": "4",
+   "p": 0.3,
+   "lat": 2.17,
+   "ok": true
+  },
+  {
+   "t": 14.97,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of eight times log base eight of six",
+   "a": "log base 2 of 6",
+   "p": 0.85,
+   "lat": 1.01,
+   "ok": false,
+   "j": 0.68,
+   "jl": 0.142
+  },
+  {
+   "t": 15.69,
+   "heard": "map. Short answer, what is the value of log base two of four times log base four of six times log base six of eight times log base eight of sixteen?",
+   "a": "4",
+   "p": 0.99,
+   "lat": 0.79,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.108
+  }
+ ],
+ "37": [
+  {
+   "t": 4.45,
+   "heard": "Biology, multiple choice. Which of the following instruments would",
+   "a": "Spectrophotometer",
+   "p": 0.3,
+   "lat": 1.1,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used for",
+   "a": "Sphygmomanometer",
+   "p": 0.2,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 5.89,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to reform a",
+   "a": "Hemocytometer",
+   "p": 0.12,
+   "lat": 1.46,
+   "ok": false
+  },
+  {
+   "t": 6.61,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase",
+   "a": "Thermal cycler (PCR machine)",
+   "p": 0.96,
+   "lat": 0.91,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.09
+  },
+  {
+   "t": 7.33,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction",
+   "a": "Thermal cycler",
+   "p": 0.7,
+   "lat": 0.67,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.081
+  },
+  {
+   "t": 8.05,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a",
+   "a": "Thermal cycler",
+   "p": 0.85,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.095
+  },
+  {
+   "t": 8.77,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a molecular biology",
+   "a": "thermal cycler",
+   "p": 0.92,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.98,
+   "jl": 0.11
+  },
+  {
+   "t": 9.49,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a molecular biology lab?",
+   "a": "Thermal cycler",
+   "p": 0.93,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.125
+  },
+  {
+   "t": 10.21,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a molecular biology lab? w",
+   "a": "Thermal cycler",
+   "p": 0.93,
+   "lat": 1.54,
+   "ok": true,
+   "j": 0.99,
+   "jl": 0.119
+  },
+  {
+   "t": 10.93,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a molecular biology lab? w, micro",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.65,
+   "ok": false
+  },
+  {
+   "t": 11.65,
+   "heard": "Biology, multiple choice. Which of the following instruments would be used to perform a polymerase chain reaction in a molecular biology lab? w, mic...",
+   "a": "W",
+   "p": 0.35,
+   "lat": 0.57,
+   "ok": false
+  }
+ ],
+ "29": [
+  {
+   "t": 4.65,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the",
+   "a": "Mass of the Earth, about 6 × 10^24 kilograms",
+   "p": 0.25,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object set",
+   "a": "4 million solar masses",
+   "p": 0.45,
+   "lat": 1.56,
+   "ok": true
+  },
+  {
+   "t": 6.09,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius",
+   "a": "4 million solar masses",
+   "p": 0.85,
+   "lat": 0.69,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.077
+  },
+  {
+   "t": 6.81,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star",
+   "a": "About 4 million solar masses (roughly 8 × 10^36 kg)",
+   "p": 0.88,
+   "lat": 0.8,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.107
+  },
+  {
+   "t": 7.53,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in so",
+   "a": "4 million solar masses",
+   "p": 0.93,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.106
+  },
+  {
+   "t": 8.25,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses?",
+   "a": "4 million solar masses",
+   "p": 0.93,
+   "lat": 0.68,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.107
+  },
+  {
+   "t": 8.97,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? Deputy",
+   "a": "about 4 million solar masses",
+   "p": 0.66,
+   "lat": 1.42,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.086
+  },
+  {
+   "t": 9.69,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four",
+   "a": "X",
+   "p": 0.52,
+   "lat": 3.1,
+   "ok": true,
+   "j": 0.37,
+   "jl": 0.103
+  },
+  {
+   "t": 10.41,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to",
+   "a": "W",
+   "p": 0.88,
+   "lat": 0.54,
+   "ok": false,
+   "j": 0.12,
+   "jl": 0.113
+  },
+  {
+   "t": 11.13,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power.",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.6,
+   "ok": false,
+   "j": 0.12,
+   "jl": 0.114
+  },
+  {
+   "t": 11.85,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power. n",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.62,
+   "ok": false,
+   "j": 0.12,
+   "jl": 0.121
+  },
+  {
+   "t": 12.57,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 0.65,
+   "ok": false,
+   "j": 0.1,
+   "jl": 0.099
+  },
+  {
+   "t": 13.29,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to",
+   "a": "Y",
+   "p": 0.93,
+   "lat": 0.87,
+   "ok": false,
+   "j": 0.18,
+   "jl": 0.104
+  },
+  {
+   "t": 14.01,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power,",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.53,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.112
+  },
+  {
+   "t": 14.97,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.54,
+   "ok": true,
+   "j": 0.82,
+   "jl": 0.102
+  },
+  {
+   "t": 15.69,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.76,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.072
+  },
+  {
+   "t": 16.41,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.6,
+   "ok": true,
+   "j": 0.82,
+   "jl": 0.096
+  },
+  {
+   "t": 17.13,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power,",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.69,
+   "jl": 0.072
+  },
+  {
+   "t": 17.85,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power, z",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.105
+  },
+  {
+   "t": 18.57,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power, z four",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.66,
+   "jl": 0.103
+  },
+  {
+   "t": 19.33,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power, z four times ten",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.56,
+   "jl": 0.13
+  },
+  {
+   "t": 20.25,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power, z four times ten to the sixteenth power,",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.108
+  },
+  {
+   "t": 20.97,
+   "heard": "Earth and space, multiple choice. What is the approximate mass of the object Sagittarius a star in solar masses? w four times ten to the second power, x four times ten to the sixth power, y four times ten to the tenth power, z four times ten to the sixteenth",
+   "a": "X",
+   "p": 0.99,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.77,
+   "jl": 0.112
+  }
+ ],
+ "40": [
+  {
+   "t": 4.62,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which",
+   "a": "Olivine",
+   "p": 0.22,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 5.34,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following",
+   "a": "Olivine",
+   "p": 0.5,
+   "lat": 1.13,
+   "ok": true,
+   "j": 0.25,
+   "jl": 0.097
+  },
+  {
+   "t": 6.06,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would Chris",
+   "a": "Olivine",
+   "p": 0.58,
+   "lat": 1.52,
+   "ok": true,
+   "j": 0.18,
+   "jl": 0.081
+  },
+  {
+   "t": 6.78,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would crystallize",
+   "a": "Olivine",
+   "p": 0.55,
+   "lat": 1.48,
+   "ok": true,
+   "j": 0.44,
+   "jl": 0.1
+  },
+  {
+   "t": 7.5,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would crystallize at the highest",
+   "a": "Olivine",
+   "p": 0.55,
+   "lat": 0.55,
+   "ok": true,
+   "j": 0.94,
+   "jl": 0.1
+  },
+  {
+   "t": 8.22,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would crystallize at the highest temperature?",
+   "a": "Olivine",
+   "p": 0.8,
+   "lat": 0.96,
+   "ok": true,
+   "j": 0.96,
+   "jl": 0.114
+  },
+  {
+   "t": 8.94,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would crystallize at the highest temperature? w",
+   "a": "W",
+   "p": 0.3,
+   "lat": 0.54,
+   "ok": true
+  },
+  {
+   "t": 10.86,
+   "heard": "earth and space multiple choice. According to Bowen's reaction series, which are the following minerals would crystallize at the highest temperature? w l...",
+   "a": "Olivine",
+   "p": 0.62,
+   "lat": 0.56,
+   "ok": true,
+   "j": 0.9,
+   "jl": 0.129
+  }
+ ],
+ "38": [
+  {
+   "t": 5.1,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two",
+   "a": "6 sin^2(2x) cos(2x)",
+   "p": 0.75,
+   "lat": 1.27,
+   "ok": true,
+   "j": 0.76,
+   "jl": 0.093
+  },
+  {
+   "t": 5.82,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with",
+   "a": "6 sin²(2θ) cos(2θ)",
+   "p": 0.72,
+   "lat": 1.46,
+   "ok": true,
+   "j": 0.73,
+   "jl": 0.115
+  },
+  {
+   "t": 6.54,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta",
+   "a": "6 sin^2(2θ) cos(2θ)",
+   "p": 0.85,
+   "lat": 1.04,
+   "ok": true,
+   "j": 0.84,
+   "jl": 0.097
+  },
+  {
+   "t": 7.26,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is",
+   "a": "6 sin²(2θ) cos(2θ)",
+   "p": 0.92,
+   "lat": 0.99,
+   "ok": true,
+   "j": 0.84,
+   "jl": 0.094
+  },
+  {
+   "t": 7.98,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which",
+   "a": "6 sin²(2θ) cos(2θ)",
+   "p": 0.9,
+   "lat": 0.91,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.121
+  },
+  {
+   "t": 8.7,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following",
+   "a": "6 sin²(2θ) cos(2θ)",
+   "p": 0.88,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.122
+  },
+  {
+   "t": 9.42,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? De",
+   "a": "6 sin²(2θ) cos(2θ)",
+   "p": 0.8,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.8,
+   "jl": 0.107
+  },
+  {
+   "t": 10.14,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w co",
+   "a": "Y",
+   "p": 0.25,
+   "lat": 1.42,
+   "ok": true
+  },
+  {
+   "t": 10.86,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed",
+   "a": "Z",
+   "p": 0.58,
+   "lat": 1.9,
+   "ok": false,
+   "j": 0.2,
+   "jl": 0.101
+  },
+  {
+   "t": 11.58,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta",
+   "a": "Y",
+   "p": 0.46,
+   "lat": 1.5,
+   "ok": true
+  },
+  {
+   "t": 12.3,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta, and",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.23,
+   "ok": true
+  },
+  {
+   "t": 13.02,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta x",
+   "a": "Z",
+   "p": 0.57,
+   "lat": 2.43,
+   "ok": false,
+   "j": 0.06,
+   "jl": 0.125
+  },
+  {
+   "t": 13.74,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta x three sine",
+   "a": "Z",
+   "p": 0.67,
+   "lat": 2.39,
+   "ok": false,
+   "j": 0.1,
+   "jl": 0.108
+  },
+  {
+   "t": 14.46,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta x three sine squared of two",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 2.6,
+   "ok": true,
+   "j": 0.22,
+   "jl": 0.114
+  },
+  {
+   "t": 15.18,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta x three sine squared of two theta",
+   "a": "Z",
+   "p": 0.8,
+   "lat": 2.3,
+   "ok": false,
+   "j": 0.27,
+   "jl": 0.107
+  },
+  {
+   "t": 15.9,
+   "heard": "Math, multiple choice. The derivative of sine cubed of two theta with respect to theta is equal to which of the following? w cosine cubed of two theta x three sine squared of two theta y",
+   "a": "Z",
+   "p": 0.8,
+   "lat": 2.26,
+   "ok": false,
+   "j": 0.21,
+   "jl": 0.126
+  }
+ ],
+ "34": [
+  {
+   "t": 3.69,
+   "heard": "energy short answer, indicate all of the following three",
+   "a": "1, 2, 3",
+   "p": 0.3,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 4.41,
+   "heard": "energy short answer, indicate all of the following three statements that",
+   "a": "1, 2, 3",
+   "p": 0.18,
+   "lat": 0.88,
+   "ok": true
+  },
+  {
+   "t": 5.13,
+   "heard": "energy short answer, indicate all of the following three statements that are true",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 5.85,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding by",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 6.57,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels.",
+   "a": "1, 3",
+   "p": 0.15,
+   "lat": 1.03,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One,",
+   "a": "1, 3",
+   "p": 0.18,
+   "lat": 1.08,
+   "ok": false
+  },
+  {
+   "t": 8.49,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, use",
+   "a": "1, 3",
+   "p": 0.22,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 9.21,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable",
+   "a": "1, 2, 3",
+   "p": 0.3,
+   "lat": 1.24,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be",
+   "a": "1, 2",
+   "p": 0.28,
+   "lat": 1.7,
+   "ok": false
+  },
+  {
+   "t": 10.65,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into bio",
+   "a": "1, 2, 3",
+   "p": 0.36,
+   "lat": 1.33,
+   "ok": true
+  },
+  {
+   "t": 11.37,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel.",
+   "a": "1, 2, 3",
+   "p": 0.3,
+   "lat": 1.49,
+   "ok": true
+  },
+  {
+   "t": 12.09,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two,",
+   "a": "1, 2, 3",
+   "p": 0.45,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 12.81,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethical",
+   "a": "1, 2",
+   "p": 0.4,
+   "lat": 1.19,
+   "ok": false
+  },
+  {
+   "t": 13.53,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as",
+   "a": "1, 2, 3",
+   "p": 0.45,
+   "lat": 1.61,
+   "ok": true
+  },
+  {
+   "t": 14.25,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane rating",
+   "a": "1, 2, 3",
+   "p": 0.45,
+   "lat": 1.81,
+   "ok": true
+  },
+  {
+   "t": 14.97,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers.",
+   "a": "1, 2",
+   "p": 0.5,
+   "lat": 1.49,
+   "ok": false,
+   "j": 0.14,
+   "jl": 0.146
+  },
+  {
+   "t": 15.69,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three,",
+   "a": "1, 2, 3",
+   "p": 0.48,
+   "lat": 1.94,
+   "ok": true
+  },
+  {
+   "t": 16.41,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, at",
+   "a": "1 and 2",
+   "p": 0.42,
+   "lat": 1.63,
+   "ok": false
+  },
+  {
+   "t": 17.13,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, ethanol contains",
+   "a": "1 and 2",
+   "p": 0.5,
+   "lat": 1.9,
+   "ok": false,
+   "j": 0.29,
+   "jl": 0.166
+  },
+  {
+   "t": 17.85,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, ethanol contains less energy",
+   "a": "1, 2, 3",
+   "p": 0.8,
+   "lat": 1.18,
+   "ok": true,
+   "j": 0.71,
+   "jl": 0.137
+  },
+  {
+   "t": 18.57,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, ethanol contains less energy per unit of",
+   "a": "1, 2, 3",
+   "p": 0.92,
+   "lat": 1.14,
+   "ok": true,
+   "j": 0.61,
+   "jl": 0.159
+  },
+  {
+   "t": 19.29,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, ethanol contains less energy per unit of volume than gasoline",
+   "a": "1, 2, 3",
+   "p": 0.9,
+   "lat": 0.61,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.15
+  },
+  {
+   "t": 20.01,
+   "heard": "energy short answer, indicate all of the following three statements that are true regarding biofuels. One, used vegetable oil can be processed into biodiesel. Two, bioethers act as octane radiant enhancers. Three, ethanol contains less energy per unit of volume than gasoline.",
+   "a": "1, 2, 3",
+   "p": 0.93,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.91,
+   "jl": 0.107
+  }
+ ],
+ "33": [
+  {
+   "t": 5.37,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um,",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 6.81,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.61,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the action",
+   "a": "W",
+   "p": 0.24,
+   "lat": 0.57,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state",
+   "a": "+6",
+   "p": 0.12,
+   "lat": 0.59,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium",
+   "a": "+6",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false,
+   "j": 0.14,
+   "jl": 0.114
+  },
+  {
+   "t": 9.69,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in",
+   "a": "+6",
+   "p": 0.63,
+   "lat": 0.91,
+   "ok": false,
+   "j": 0.18,
+   "jl": 0.116
+  },
+  {
+   "t": 10.41,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination",
+   "a": "+3",
+   "p": 0.55,
+   "lat": 0.92,
+   "ok": false,
+   "j": 0.06,
+   "jl": 0.117
+  },
+  {
+   "t": 11.13,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound",
+   "a": "+3",
+   "p": 0.7,
+   "lat": 0.89,
+   "ok": false,
+   "j": 0.03,
+   "jl": 0.113
+  },
+  {
+   "t": 11.85,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of",
+   "a": "+3",
+   "p": 0.75,
+   "lat": 1.22,
+   "ok": false,
+   "j": 0.02,
+   "jl": 0.129
+  },
+  {
+   "t": 12.57,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus",
+   "a": "+3",
+   "p": 0.66,
+   "lat": 1.15,
+   "ok": false,
+   "j": 0.1,
+   "jl": 0.115
+  },
+  {
+   "t": 13.29,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is",
+   "a": "+3",
+   "p": 0.3,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 14.01,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed",
+   "a": "+3",
+   "p": 0.55,
+   "lat": 0.58,
+   "ok": false,
+   "j": 0.45,
+   "jl": 0.106
+  },
+  {
+   "t": 14.73,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction",
+   "a": "+3",
+   "p": 0.85,
+   "lat": 1.42,
+   "ok": false,
+   "j": 0.33,
+   "jl": 0.117
+  },
+  {
+   "t": 15.45,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of",
+   "a": "+3",
+   "p": 0.62,
+   "lat": 0.57,
+   "ok": false,
+   "j": 0.39,
+   "jl": 0.099
+  },
+  {
+   "t": 16.17,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five of",
+   "a": "+3",
+   "p": 0.7,
+   "lat": 1.7,
+   "ok": false,
+   "j": 0.44,
+   "jl": 0.101
+  },
+  {
+   "t": 16.89,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia light",
+   "a": "+3",
+   "p": 0.85,
+   "lat": 1.15,
+   "ok": false,
+   "j": 0.88,
+   "jl": 0.126
+  },
+  {
+   "t": 17.61,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands",
+   "a": "+3",
+   "p": 0.8,
+   "lat": 1.83,
+   "ok": false,
+   "j": 0.79,
+   "jl": 0.089
+  },
+  {
+   "t": 18.33,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one",
+   "a": "+3",
+   "p": 0.82,
+   "lat": 1.54,
+   "ok": false,
+   "j": 0.85,
+   "jl": 0.125
+  },
+  {
+   "t": 19.05,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one chloride",
+   "a": "+3",
+   "p": 0.5,
+   "lat": 0.61,
+   "ok": false,
+   "j": 0.78,
+   "jl": 0.119
+  },
+  {
+   "t": 19.77,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one chloride ligand",
+   "a": "+4",
+   "p": 0.82,
+   "lat": 1.78,
+   "ok": true,
+   "j": 0.23,
+   "jl": 0.084
+  },
+  {
+   "t": 20.49,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one chloride ligand with the central",
+   "a": "+4",
+   "p": 0.9,
+   "lat": 1.43,
+   "ok": true,
+   "j": 0.13,
+   "jl": 0.091
+  },
+  {
+   "t": 21.21,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one chloride ligand with the central chromium ion",
+   "a": "+4",
+   "p": 0.77,
+   "lat": 2.3,
+   "ok": true,
+   "j": 0.4,
+   "jl": 0.12
+  },
+  {
+   "t": 21.93,
+   "heard": "Chemistry, multiple choice. What re... I'm I'm sorry. Um, chemistry, multiple choice. What is the oxidation state of chromium in the coordination compound of charge plus three that is formed from the reaction of five ammonia ligands and one chloride ligand with the central chromium ion?",
+   "a": "+4",
+   "p": 0.87,
+   "lat": 1.52,
+   "ok": true,
+   "j": 0.2,
+   "jl": 0.149
+  }
+ ],
+ "39": [
+  {
+   "t": 4.14,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.75,
+   "lat": 1.44,
+   "ok": true,
+   "j": 0.63,
+   "jl": 0.102
+  },
+  {
+   "t": 4.86,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.8,
+   "lat": 1.22,
+   "ok": true,
+   "j": 0.81,
+   "jl": 0.084
+  },
+  {
+   "t": 5.58,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere,",
+   "a": "sodium peroxide (Na2O2)",
+   "p": 0.62,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.83,
+   "jl": 0.112
+  },
+  {
+   "t": 6.3,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.88,
+   "lat": 1.19,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.116
+  },
+  {
+   "t": 7.02,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed.",
+   "a": "sodium peroxide (Na2O2)",
+   "p": 0.72,
+   "lat": 1.07,
+   "ok": true,
+   "j": 0.85,
+   "jl": 0.147
+  },
+  {
+   "t": 7.74,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following",
+   "a": "sodium peroxide (Na2O2)",
+   "p": 0.77,
+   "lat": 1.29,
+   "ok": true,
+   "j": 0.88,
+   "jl": 0.109
+  },
+  {
+   "t": 8.46,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.85,
+   "lat": 0.62,
+   "ok": true,
+   "j": 0.92,
+   "jl": 0.106
+  },
+  {
+   "t": 9.18,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of the",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.92,
+   "lat": 0.88,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.092
+  },
+  {
+   "t": 9.9,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, death",
+   "a": "sodium peroxide (Na2O2)",
+   "p": 0.82,
+   "lat": 1.41,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.093
+  },
+  {
+   "t": 10.62,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w",
+   "a": "Sodium peroxide (Na2O2)",
+   "p": 0.93,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.89,
+   "jl": 0.111
+  },
+  {
+   "t": 11.34,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w, n a two,",
+   "a": "Na2O2",
+   "p": 0.72,
+   "lat": 0.57,
+   "ok": true,
+   "j": 0.92,
+   "jl": 0.101
+  },
+  {
+   "t": 12.06,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o.",
+   "a": "X",
+   "p": 0.8,
+   "lat": 1.05,
+   "ok": true,
+   "j": 0.47,
+   "jl": 0.103
+  },
+  {
+   "t": 12.78,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x",
+   "a": "X",
+   "p": 0.92,
+   "lat": 1.03,
+   "ok": true,
+   "j": 0.52,
+   "jl": 0.103
+  },
+  {
+   "t": 13.5,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a",
+   "a": "W",
+   "p": 0.5,
+   "lat": 0.6,
+   "ok": false,
+   "j": 0.17,
+   "jl": 0.118
+  },
+  {
+   "t": 14.22,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two o",
+   "a": "X",
+   "p": 0.85,
+   "lat": 1.22,
+   "ok": true,
+   "j": 0.35,
+   "jl": 0.126
+  },
+  {
+   "t": 14.94,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two",
+   "a": "X",
+   "p": 0.55,
+   "lat": 0.58,
+   "ok": true,
+   "j": 0.04,
+   "jl": 0.115
+  },
+  {
+   "t": 15.66,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y",
+   "a": "X",
+   "p": 0.62,
+   "lat": 0.64,
+   "ok": true,
+   "j": 0.05,
+   "jl": 0.102
+  },
+  {
+   "t": 16.38,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y n a",
+   "a": "X",
+   "p": 0.85,
+   "lat": 0.59,
+   "ok": true,
+   "j": 0.09,
+   "jl": 0.098
+  },
+  {
+   "t": 17.1,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y n a o two",
+   "a": "Y",
+   "p": 0.5,
+   "lat": 0.58,
+   "ok": false,
+   "j": 0.21,
+   "jl": 0.129
+  },
+  {
+   "t": 17.82,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y n a o two z",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.86,
+   "ok": true,
+   "j": 0.06,
+   "jl": 0.142
+  },
+  {
+   "t": 18.54,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y n a o two z n a o",
+   "a": "X",
+   "p": 0.98,
+   "lat": 0.82,
+   "ok": true,
+   "j": 0.08,
+   "jl": 0.106
+  },
+  {
+   "t": 19.26,
+   "heard": "Chemistry multiple choice. If molten sodium is burned in a pure oxygen atmosphere, a salt is formed, which of the following is the likely identity of this salt, w n a two o x n a two zero two y n a o two z n a o three.",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.97,
+   "ok": true,
+   "j": 0.23,
+   "jl": 0.13
+  }
+ ],
+ "41": [
+  {
+   "t": 3.9,
+   "heard": "physics, short answer. A cylinder contains twelve liters of",
+   "a": "24 atmospheres",
+   "p": 0.04,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 4.62,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas",
+   "a": "4 atmospheres",
+   "p": 0.04,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 5.34,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two",
+   "a": "4 liters",
+   "p": 0.18,
+   "lat": 1.26,
+   "ok": false
+  },
+  {
+   "t": 6.06,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty thousand",
+   "a": "420,000 pascals",
+   "p": 0.08,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 6.78,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen",
+   "a": "7.8 moles",
+   "p": 0.12,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 7.5,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres.",
+   "a": "7.8 moles",
+   "p": 0.3,
+   "lat": 1.54,
+   "ok": false
+  },
+  {
+   "t": 8.22,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature",
+   "a": "25 atmospheres",
+   "p": 0.08,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 8.94,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to",
+   "a": "30 atmospheres",
+   "p": 0.08,
+   "lat": 1.2,
+   "ok": false
+  },
+  {
+   "t": 9.66,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and",
+   "a": "18.75 atm",
+   "p": 0.15,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 10.38,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin,",
+   "a": "16.5 atm",
+   "p": 0.62,
+   "lat": 1.69,
+   "ok": false,
+   "j": 0.26,
+   "jl": 0.116
+  },
+  {
+   "t": 11.1,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume of",
+   "a": "24.75 atmospheres",
+   "p": 0.15,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 11.82,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to",
+   "a": "49.5 atmospheres",
+   "p": 0.25,
+   "lat": 2.05,
+   "ok": false
+  },
+  {
+   "t": 12.54,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters.",
+   "a": "24.75 atm",
+   "p": 0.96,
+   "lat": 1.13,
+   "ok": false,
+   "j": 0.74,
+   "jl": 0.101
+  },
+  {
+   "t": 13.26,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is",
+   "a": "24.75 atmospheres",
+   "p": 0.92,
+   "lat": 0.82,
+   "ok": false,
+   "j": 0.76,
+   "jl": 0.091
+  },
+  {
+   "t": 13.98,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is the final pressure",
+   "a": "24.75 atmospheres",
+   "p": 0.99,
+   "lat": 1.07,
+   "ok": false,
+   "j": 0.64,
+   "jl": 0.087
+  },
+  {
+   "t": 14.7,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is the final pressure of the gas in",
+   "a": "24.75 atmospheres",
+   "p": 0.88,
+   "lat": 0.86,
+   "ok": false,
+   "j": 0.83,
+   "jl": 0.098
+  },
+  {
+   "t": 15.42,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is the final pressure of the gas in atmospheres with",
+   "a": "24.75",
+   "p": 0.97,
+   "lat": 0.84,
+   "ok": false,
+   "j": 0.75,
+   "jl": 0.147
+  },
+  {
+   "t": 16.14,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is the final pressure of the gas in atmospheres with two significant",
+   "a": "25",
+   "p": 0.98,
+   "lat": 0.84,
+   "ok": true,
+   "j": 0.83,
+   "jl": 0.122
+  },
+  {
+   "t": 16.86,
+   "heard": "physics, short answer. A cylinder contains twelve liters of an ideal gas at two hundred and eighty Kelvin and fifteen atmospheres. The temperature is raised to three hundred and eight Kelvin and the volume reduced to eight liters. What is the final pressure of the gas in atmospheres with two significant figures?",
+   "a": "25",
+   "p": 0.99,
+   "lat": 0.86,
+   "ok": true,
+   "j": 0.86,
+   "jl": 0.098
+  }
+ ]
+}

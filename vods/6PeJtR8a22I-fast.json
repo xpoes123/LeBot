@@ -1,0 +1,649 @@
+{
+ "title": "2016 LADWP final (fast)",
+ "url": "https://www.youtube.com/watch?v=6PeJtR8a22I",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 256.93333333333334,
+   "end": 275.6962962962963,
+   "gold": "Z) 11",
+   "buzzes": [
+    [
+     275.7037037037037,
+     "?",
+     false
+    ],
+    [
+     279.35555555555555,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 286.9555555555555,
+   "end": 308.17777777777775,
+   "gold": "W) magnetic confinement",
+   "buzzes": [
+    [
+     308.074074074074,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 336.57037037037037,
+   "end": 353.3407407407407,
+   "gold": "W) palynology",
+   "buzzes": [
+    [
+     353.2814814814815,
+     "?",
+     false
+    ],
+    [
+     355.63703703703703,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 360.00740740740736,
+   "end": null,
+   "gold": "1, 2, and 4 (all but plasmodesmata)",
+   "buzzes": [
+    [
+     370.0740740740741,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "MATH",
+   "mc": true,
+   "start": 401.59999999999997,
+   "end": null,
+   "gold": "if not q then not p",
+   "buzzes": [
+    [
+     406.9481481481481,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 433.88888888888886,
+   "end": 438.2,
+   "gold": "trigonal pyramidal",
+   "buzzes": [
+    [
+     441.41481481481475,
+     "?",
+     false
+    ],
+    [
+     444.2444444444444,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "MATH",
+   "mc": false,
+   "start": 477.76296296296294,
+   "end": null,
+   "gold": "-12/13",
+   "buzzes": [
+    [
+     484.6074074074074,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 516.7407407407408,
+   "end": null,
+   "gold": "spin",
+   "buzzes": [
+    [
+     524.6592592592592,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 529.3777777777777,
+    "end": 536.9777777777778,
+    "buzz": [
+     539.1407407407407,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 544.6444444444444,
+   "end": 550.7629629629629,
+   "gold": "microtubules",
+   "buzzes": [
+    [
+     550.9703703703703,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 581.3185185185184,
+   "end": null,
+   "gold": "W) carbon dioxide",
+   "buzzes": [
+    [
+     586.4,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 592.2148148148148,
+    "end": 600.8222222222222,
+    "buzz": [
+     601.0962962962963,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 637.5555555555555,
+   "end": null,
+   "gold": "reverse osmosis",
+   "buzzes": [
+    [
+     646.4444444444445,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 804.0222222222222,
+   "end": 811.548148148148,
+   "gold": "sulfuric acid",
+   "buzzes": [
+    [
+     812.325925925926,
+     "?",
+     false
+    ],
+    [
+     816.3259259259258,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 845.2222222222222,
+   "end": null,
+   "gold": "Y) prominence",
+   "buzzes": [
+    [
+     856.2148148148149,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 893.8888888888888,
+   "end": 897.8148148148147,
+   "gold": "sarcoma",
+   "buzzes": [
+    [
+     899.4962962962962,
+     "?",
+     false
+    ],
+    [
+     903.9185185185185,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 910.3555555555555,
+   "end": 918.7259259259258,
+   "gold": "Boltzmann constant",
+   "buzzes": [
+    [
+     919.5185185185184,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "MATH",
+   "mc": false,
+   "start": 982.1777777777778,
+   "end": 991.7407407407406,
+   "gold": "48",
+   "buzzes": [
+    [
+     993.7037037037036,
+     "?",
+     false
+    ],
+    [
+     997.9407407407407,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1025.1999999999998,
+   "end": 1034.6370370370369,
+   "gold": "(objective) working distance",
+   "buzzes": [
+    [
+     1035.0222222222221,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1045.585185185185,
+   "end": 1068.3037037037036,
+   "gold": "W) alkyl groups elevate the energy of nitrogen's nonbonding HOMO",
+   "buzzes": [
+    [
+     1069.5185185185185,
+     "?",
+     false
+    ],
+    [
+     1072.274074074074,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1076.762962962963,
+   "end": 1086.0814814814814,
+   "gold": "pulsars",
+   "buzzes": [
+    [
+     1085.948148148148,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1460.8370370370371,
+   "end": 1467.1777777777777,
+   "gold": "1/3",
+   "buzzes": [
+    [
+     1467.3333333333333,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1504.274074074074,
+   "end": null,
+   "gold": "Gauss's law",
+   "buzzes": [
+    [
+     1509.4888888888888,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1527.1703703703702,
+   "end": 1536.4148148148147,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     1536.074074074074,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1578.2666666666664,
+   "end": 1583.1407407407405,
+   "gold": "microfilaments",
+   "buzzes": [
+    [
+     1583.1703703703704,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1623.2296296296297,
+   "end": null,
+   "gold": "X) trigonal pyramidal",
+   "buzzes": [
+    [
+     1637.5777777777778,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1642.3703703703702,
+    "end": 1655.3629629629627,
+    "buzz": [
+     1656.4740740740738,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 25,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 1661.5185185185185,
+   "end": 1677.1925925925925,
+   "gold": "Z) 5,000,000,000",
+   "buzzes": [
+    [
+     1677.0666666666666,
+     "?",
+     false
+    ],
+    [
+     1680.0,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1685.6148148148147,
+   "end": 1702.2074074074073,
+   "gold": "Y) four",
+   "buzzes": [
+    [
+     1702.0222222222221,
+     "?",
+     false
+    ],
+    [
+     1707.4444444444446,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 1743.8888888888887,
+   "end": 1756.0296296296294,
+   "gold": "X) ascomycete",
+   "buzzes": [
+    [
+     1755.7555555555555,
+     "?",
+     false
+    ],
+    [
+     1758.822222222222,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 1788.362962962963,
+   "end": null,
+   "gold": "Z) hackers can gain access to smart grid control software",
+   "buzzes": [
+    [
+     1800.659259259259,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1805.6296296296293,
+    "end": 1822.5259259259258,
+    "buzz": [
+     1822.6888888888889,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 29,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1904.8666666666666,
+   "end": null,
+   "gold": "Z) barium hydroxide",
+   "buzzes": [
+    [
+     1916.3703703703702,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1922.2296296296297,
+    "end": 1931.7925925925924,
+    "buzz": [
+     1931.6814814814813,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 30,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1966.9555555555553,
+   "end": null,
+   "gold": "Pleistocene",
+   "buzzes": [
+    [
+     1973.8,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1979.3407407407408,
+    "end": 1984.8666666666666,
+    "buzz": [
+     1985.2518518518518,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 31,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 2017.622222222222,
+   "end": null,
+   "gold": "Z) hoop about a central axis",
+   "buzzes": [
+    [
+     2032.9703703703703,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "cat": "MATH",
+   "mc": false,
+   "start": 2062.585185185185,
+   "end": 2069.118518518518,
+   "gold": "65 pi",
+   "buzzes": [
+    [
+     2069.822222222222,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 2111.896296296296,
+   "end": null,
+   "gold": "Y) binding to histidine",
+   "buzzes": [
+    [
+     2126.0074074074073,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 2131.2666666666664,
+    "end": 2149.340740740741,
+    "buzz": [
+     2150.1925925925925,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 34,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 2177.9703703703703,
+   "end": 2195.511111111111,
+   "gold": "X) solar heating",
+   "buzzes": [
+    [
+     2195.4666666666667,
+     "?",
+     false
+    ],
+    [
+     2199.185185185185,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 2236.0888888888885,
+   "end": null,
+   "gold": "Bernoulli's equation",
+   "buzzes": [
+    [
+     2240.525925925926,
+     "?",
+     true
+    ]
+   ]
+  }
+ ]
+}
