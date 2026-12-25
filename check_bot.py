@@ -1,4 +1,4 @@
-"""Scoring and buzz order of the Discord game, with a fake call.   <bot venv>/python test_bot.py"""
+"""Scoring and buzz order of the Discord game, with a fake call.   <bot venv>/python check_bot.py"""
 import asyncio, types
 import numpy as np
 import bot

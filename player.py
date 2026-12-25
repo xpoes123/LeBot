@@ -103,7 +103,7 @@ MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
 
 
 _START = re.compile(r"(?i)\b(?:biology|chemistry|physics|math(?:ematics)?|energy|earth(?: and| &)? space(?: science)?|general science|computer science|astronomy)\W+(?:short answer|multiple choice)\b")
-_NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|lebeau|lebo|go ahead)\b")
+_NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|liba|lebeau|lebo|lebow|go ahead)\b")
 
 
 def from_head(txt):

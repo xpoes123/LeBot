@@ -11,7 +11,9 @@
 - Where the 68 lost races go (final version, NSBA 1): right answer already back but not sure enough 34, on its way 19, right only later 9, never right 6.
   The "waits for silence" losses were an artifact: the recording stops when the human buzzes.
 - **Discord bot** (`bot.py`): `/duel [player]`, `/stop`. Runs on the desktop as user units `lebot-discord` + `lebot-tunnel`, against the VPS test copy. Own venv `~/data/lebot/dcvenv` (`requirements-bot.txt`; davey must stay 0.1.7).
-  Tested: audio path with Discord-style packets, buttons and score (`test_bot.py`), joining and speaking in the real channel. NOT yet tested: hearing a real person through Discord's end-to-end encryption.
+  Hears real people through Discord's encryption (David read 5 questions, 2026-12-25). It beeps, waits to be called on ("LeBot"), answers, hears "correct"/"incorrect", keeps score, goes on by itself; Undo; `bonuses:True` = 10 points to whoever got the tossup.
+  Those last parts passed with synthetic speech through the test copy and a fake call (`check_bot.py`), not yet with a person.
+  Next: multiple choice, "I know the content" as its own number, separate from "I know the exact words", so it can buzz as the right choice starts. Only lowering the bar on today's number: extra buzzes right 14 of 19, not worth it.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next
