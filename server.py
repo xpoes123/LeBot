@@ -232,6 +232,8 @@ async def play(ws: WebSocket):
     bar = ws.query_params.get("bar", "")            # ?bar=75: buzz once it is 75% likely to be right (default 88)
     bar = min(95, max(30, int(bar))) / 100 if bar.isdigit() else None
     p, cat, turns, jobs, count = player.Player(_early[window], window, strong=bool(ws.query_params.get("strong")), bar=bar), ws.query_params.get("cat", "")[:20], {}, set(), 0
+    if ws.query_params.get("recognize"):
+        p.run = 1.5                                     # until it is called on, words the reader still says are fair game
     model, _, usd_in, usd_out = odds.BRAINS["sonnet"]
     t0 = time.perf_counter()
     now = lambda: time.perf_counter() - t0
@@ -396,7 +398,7 @@ async def play(ws: WebSocket):
                         j.add_done_callback(jobs.discard)
                 if p.buzz and named is None:
                     if t < p.buzz["t"] + RECOGNIZE_S:
-                        back = [c for c in p.plan if c["t"] <= p.buzz["t"] + player.RUN]
+                        back = [c for c in p.plan if c["t"] <= p.buzz["t"] + p.run]
                         best = p.buzz["sure"] or back and player.newest(back)
                         if best and (g := player.letter(best["a"]) or best["a"]) != drafted:
                             drafted = g

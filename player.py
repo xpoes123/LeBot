@@ -312,6 +312,7 @@ class Player:
     def __init__(self, model, window=1.5, lists=True, strong=False, bar=None):
         self.strong, self.voice = strong, -9.0          # voice: when the reader was last heard talking (raw audio only); the transcript can lag a second behind
         self.model, self.window, self.bar, self.lists = model, window, bar or BARS[window], lists
+        self.run = RUN                                  # how long after the buzz new words still count; the Discord game gives more: the reader is often still talking
         self.over, self.sure = min(OVER, self.bar), SURE if self.bar >= .75 else {q: self.bar + .1 for q in SURE}        # below 75 the models' own word counts for more too
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
@@ -347,7 +348,7 @@ class Player:
         if x == self.seen or len(HEAD.sub("", x).split()) < MIN_WORDS:
             return None
         if self.buzz:
-            due = not self.buzz["sure"] and t <= self.buzz["t"] + RUN
+            due = not self.buzz["sure"] and t <= self.buzz["t"] + self.run
         else:
             due = t - self.sent >= STEP or self.lists and last_item(x) is not None
         if due:
@@ -361,7 +362,7 @@ class Player:
         if self.buzz:
             return
         if c["p"] >= self.sure[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
-            self._buzz(t, "sure", c)
+            self._buzz(t, "sure", c if c["p"] >= SURE[c["quick"]] else None)        # a hunch (low bar) may still be replaced
         else:
             self._decide(t)
 
@@ -383,11 +384,11 @@ class Player:
         """after the buzz: the check to answer with, once nothing newer can make it into the window; else None"""
         if self.buzz["sure"]:
             return self.buzz["sure"]
-        have = [c for c in self.plan if c["t"] <= self.buzz["t"] + RUN and c["a"].upper() != "UNKNOWN"]
+        have = [c for c in self.plan if c["t"] <= self.buzz["t"] + self.run and c["a"].upper() != "UNKNOWN"]
         if have and self.buzz["why"] == "pause" and B.is_mc(self.text) and not (letter(have[-1]["a"]) or one_way(have[-1]["a"]) or have[-1].get("form")):
             have = [c for c in have if letter(c["a"])] or have           # no choice is a free sentence: a letter has a chance
         late = t >= self.buzz["t"] + self.window - slack
-        busy = t < self.buzz["t"] + RUN or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
+        busy = t < self.buzz["t"] + self.run or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
         return newest(have) if have and (late or not busy) else None
 
 
@@ -483,6 +484,9 @@ if __name__ == "__main__":
     for bar, buzz in ((None, False), (.75, True)):
         assert Player(None).sure == SURE and Player(None, bar=.5).sure[True] == .6
         p = Player(lambda X: [.8], bar=bar); p.hear(1, q); p.result(2, {"t": 1, "lat": 1, "heard": q, "a": "ohm", "p": .8, "quick": False}); assert bool(p.buzz) == buzz
+    p = Player(lambda X: [.5], bar=.4); p.run = 1.5; q = "Chemistry, short answer. What is the noble gas electron configuration"
+    p.hear(1, q); p.result(1.2, {"t": 1, "lat": .2, "heard": q, "a": "argon", "p": .55, "quick": True}); assert p.buzz and not p.buzz["sure"]
+    p.hear(2.1, q + " of vanadium"); assert p.want(2.1); p.window = 2.1; p.result(2.6, {"t": 2.1, "lat": .5, "heard": q + " of vanadium", "a": "[Ar] 4s2 3d3", "p": .9, "quick": True}); assert p.answer(3.25)["a"] == "[Ar] 4s2 3d3"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
