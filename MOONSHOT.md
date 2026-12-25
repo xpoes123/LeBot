@@ -150,3 +150,15 @@ question rerun, 0-4. As first run: 112-48. About $1.09 of API credit.
 Real Flux transcripts, Sonnet by claude -p, LeBot's end rules including false ends. Points vs both teams together, bar 92%: 64-32, 52-28, 36-52 = 152-112, won 33 of 62.
 Buzz time = 0.7 s before the moderator says the name (assumed). Two of the games share questions. Public since 2022, so the questions may be in training data.
 Heard in full: right on 40 of 44 clean, 38 of 44 on Flux. Transcription costs little; speed is what loses.
+
+## Buzz first, answer after (`vod_quick.py`, `vod_terse.py`, `vod_early.py`)
+Two Sonnet streams: thinking (today's) and quick (answer only: 0.71 s median vs 0.93 s side by side, 89% vs 73% inside 1.5 s, right 50% vs 54%, 70 of 76 right when 92%+ sure).
+Haiku 5.5 was slower (1.57-2.04 s) and worse. A local model (logistic + boosted trees, 431 tossups, no call) predicts "if I buzz now, is the answer right inside the window?",
+counting checks in flight and 0.5 s of words after the buzz. Settings picked on the four matches (each left out of training), then NSBA season 1 (62 tossups):
+| answer window | today's rule | early buzz, one stream | two streams, no early buzz | both |
+|---|---|---|---|---|
+| 1.5 s | 148-112 | 148-112 | 164-100 | 168-96 (early bar 90%) |
+| 2.2 s | 156-108 | 160-108 | 168-100 | 180-92 (early bar 86%) |
+Quick stream alone may buzz at 95%. The lost game (SB vs ST, 36-52) becomes 48-40 / 56-32. Holds with human buzzes shifted 0.3 s either way. Early buzzes right 21 of 25 / 56 of 64.
+Four matches: 400-176 -> 408-168 / 416-160. Caveats: simulated; quick delays scaled x1.09 to the old recordings; NSBA was looked at in earlier, simpler versions of
+this test, so it is held out of fitting but not pristine; 62 tossups, so a few questions decide it. About 70% more API cost per question.

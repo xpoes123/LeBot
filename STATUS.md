@@ -13,7 +13,7 @@
 - Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. Flux + Sonnet 5.6 at 92% is live on the test copy (`/listen?ears=flux`): 112-44 on the 2016 replay. NSBA season 1 games: 152-112 against both teams, losses are mostly on speed. Next: faster checks.
+1. Flux + Sonnet 5.6 at 92% is live on the test copy (`/listen?ears=flux`): 112-44 on the 2016 replay. NSBA season 1 games: 152-112 against both teams, losses are mostly on speed. Next: put buzz-first on the test copy: two Sonnet streams + local early-buzz model (`vod_early.py`), simulated 168-96 (1.5 s window) / 180-92 (2.2 s) on NSBA.
    Then read.html (must read Flux TurnInfo messages, `Odds.on_message`), then ask David before prod.
 2. Choices without a comma after W ("W 500, x 5,000") aren't recognised, so the end buzz waits for silence.
 3. Nationals benchmark (`rNc2Kflrm9k` audio is downloaded).
