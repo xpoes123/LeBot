@@ -6,7 +6,7 @@
 - Simulated on NSBA 4 (49 games): 38 won; 26 if students answer the instant the question ends. Older "41 of 49" was graded too kindly.
 - It loses on speed: of 68 tossups a human won first, it had the right answer on 54.
 - `/duel`: 1v1 tossups page (space bar buzz, score, undo). Browser-tested with replayed server messages; not yet played by a person.
-- PR #66 open. The live site still runs the old player (7f5be98).
+- PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next
 1. David: OK to put the new player and `/duel` on the live site? Then play a real person; remove `lebot-staging` afterwards.
