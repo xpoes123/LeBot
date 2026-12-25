@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
-from fastapi import FastAPI, File, Form, Request, UploadFile, WebSocket
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile, WebSocket
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel
@@ -21,6 +21,7 @@ from sklearn.linear_model import LogisticRegression
 
 import answerer
 import jev
+import odds
 import upload
 from buzzer import load_rows, CATS
 
@@ -106,6 +107,8 @@ class AnalyzeReq(BaseModel):
     history: list[_Step] = []
     fast: bool = False   # live bot: Haiku-only anticipation (~0.4s vs ~2-7s)
     mode: str = "balanced"   # live buzz mode, see MODES
+    brain: str = ""          # "sonnet" or "opus": the own-odds buzzer (odds.py) instead of Jev + the running guess
+    bonus: bool = False      # with brain: a full bonus question, just answer it
     final: bool = False      # the answer the bot will SAY (after a buzz / at the end): computes if it's a calc question
 
 
@@ -260,6 +263,12 @@ async def upload_packet(
 
 @app.post("/analyze")
 def analyze(req: AnalyzeReq):
+    if req.brain:
+        if req.brain not in odds.BRAINS:
+            raise HTTPException(400, "unknown brain")
+        d = odds.ask(answerer._get_client(), req.prefix, req.category, req.brain, req.bonus)
+        return {"guess": d["a"], "reasoning": d.get("work", ""), "mode": "odds", "agrees": None, "p_jev": None, "p_gate": d["p"],
+                "gate_T": odds.BRAINS[req.brain][1], "gate_buzz": d["buzz"], "ms": d["ms"], "usd": d["usd"], "stop": d["stop"], "out": d["out"]}
     if req.fast:  # low-latency live path: Sonnet lean + independent Haiku confirm, no verbose/calc
         if req.final and not answerer.is_mc(req.prefix) and (
                 answerer.is_computational(req.prefix, req.category)

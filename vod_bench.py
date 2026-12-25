@@ -219,8 +219,10 @@ class Replay:
         if ws:
             self.word_end = ws[-1]["end"]
         quiet = d["start"] + d["duration"] - self.word_end if self.word_end else 0
-        if self.buzz:
-            return
+        if not self.buzz:
+            self.decide(d, tr, n, quiet)
+
+    def decide(self, d, tr, n, quiet):
         if n >= 6 and quiet >= (1.0 if ends_question(self.text()) else 1.8):
             self.spawn(self.end_question())
         elif n >= 6 and d.get("speech_final") and ends_question(self.text()):
