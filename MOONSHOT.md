@@ -22,3 +22,8 @@ between hearing words and having an answer. Budget: 3 hours or 15 iterations. No
 | 2 | odds every 0.7 s, buzz at >= 85% | +25.3 | +18.7 | |
 | 3 | + presets ("if I hear X next, the answer is Y") at >= 90% | +25.3 | +20.0 | |
 | 4 | one odds bar per stage of the question: REJECTED, +27 fitted but +12 on left-out matches vs +22 for one bar | | | |
+| 5 | asking twice and needing agreement: REJECTED, no gain. Same rule on a second recording: +13 / +12, so noise is ~8 points | | | |
+| 6 | Opus 5.6 instead of 4.8 (no hidden thinking; 1.2 s vs 1.8 s on one identical request) | +45.3 | +24.0 | |
+
+**FROZEN before scoring any new match (2012 Nevada, 2016 LADWP):** Opus 5.6, buzz at own odds >= 85%, presets >= 90%,
+known end of question, 1.0 s delay. Compared with the same rule on Opus 4.8 and with today's bot. One run, reported as is.

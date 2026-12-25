@@ -6,7 +6,8 @@
    "a": "the category is Earth and space",
    "p": 0.2,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 3.35,
@@ -18,24 +19,29 @@
     {
      "hear": "red planet",
      "a": "Mars",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "largest planet",
      "a": "Jupiter",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     },
     {
      "hear": "closest star",
      "a": "the Sun",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "innermost planet",
      "a": "Mercury",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.89,
@@ -47,24 +53,29 @@
     {
      "hear": "scratch glass",
      "a": "quartz",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "hardest",
      "a": "diamond",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "softest",
      "a": "talc",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "carbonate",
      "a": "calcite",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.38,
@@ -76,19 +87,23 @@
     {
      "hear": "in igneous rocks",
      "a": "halite",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "in granite",
      "a": "olivine",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "sedimentary",
      "a": "olivine",
-     "p": 0.5
+     "p": 0.5,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.39,
@@ -100,14 +115,17 @@
     {
      "hear": "granite",
      "a": "olivine",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "basalt",
      "a": "quartz",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 10.73,
@@ -119,19 +137,23 @@
     {
      "hear": "olivine",
      "a": "W",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     },
     {
      "hear": "calcite",
      "a": "W",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     },
     {
      "hear": "hornblende",
      "a": "W",
-     "p": 0.4
+     "p": 0.4,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.05,
@@ -143,19 +165,23 @@
     {
      "hear": "quartz",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "feldspar",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "mica",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.95,
@@ -167,19 +193,23 @@
     {
      "hear": "quartz",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "feldspar",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "mica",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.96,
@@ -187,7 +217,8 @@
    "a": "olivine",
    "p": 0.85,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 14.72,
@@ -199,24 +230,29 @@
     {
      "hear": "quartz",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "muscovite",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "feldspar",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "biotite",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.83,
@@ -224,7 +260,8 @@
    "a": "olivine",
    "p": 0.97,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 16.83,
@@ -236,9 +273,11 @@
     {
      "hear": "hornblende",
      "a": "Z",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 17.75,
@@ -246,7 +285,8 @@
    "a": "W",
    "p": 0.95,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 20.71,
@@ -254,7 +294,8 @@
    "a": "W",
    "p": 0.9,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "2": [
@@ -268,24 +309,29 @@
     {
      "hear": "Balmer series",
      "a": "n=2",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "color of",
      "a": "visible light",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "Lyman series",
      "a": "ultraviolet",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "sodium D",
      "a": "3p to 3s",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.22,
@@ -297,14 +343,17 @@
     {
      "hear": "light emitting diodes",
      "a": "W",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     },
     {
      "hear": "fluorescent",
      "a": "mercury vapor excitation",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.2,
@@ -316,14 +365,17 @@
     {
      "hear": "lowest energy",
      "a": "Z",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     },
     {
      "hear": "highest energy",
      "a": "W",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.22,
@@ -335,14 +387,17 @@
     {
      "hear": "of femtoseconds",
      "a": "Z",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "nanoseconds",
      "a": "nanoseconds",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.1,
@@ -354,14 +409,17 @@
     {
      "hear": "to the minus eight",
      "a": "Z",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "to the minus nine",
      "a": "Y",
-     "p": 0.5
+     "p": 0.5,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.8,
@@ -373,19 +431,23 @@
     {
      "hear": "spectral lines",
      "a": "X",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     },
     {
      "hear": "uncertainty",
      "a": "X",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "natural line width",
      "a": "X",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 13.8,
@@ -397,14 +459,17 @@
     {
      "hear": "spectral line width",
      "a": "X",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "uncertainty",
      "a": "line broadening / natural linewidth",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.8,
@@ -416,19 +481,23 @@
     {
      "hear": "linewidth",
      "a": "about 10^7 to 10^8 Hz",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "frequency uncertainty",
      "a": "about 10^8 Hz",
-     "p": 0.5
+     "p": 0.5,
+     "ok": true
     },
     {
      "hear": "coherence length",
      "a": "about 3 meters",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.52,
@@ -440,9 +509,11 @@
     {
      "hear": "width of the",
      "a": "X",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 16.41,
@@ -454,14 +525,17 @@
     {
      "hear": "ten to the seventh",
      "a": "ten to the seventh hertz",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "16 megahertz",
      "a": "~16 MHz",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 17.3,
@@ -473,14 +547,17 @@
     {
      "hear": "ten to the seventh",
      "a": "the ~1.6e7 Hz choice",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "10 to the eight",
      "a": "the ~1e8 choice",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 18.3,
@@ -492,14 +569,17 @@
     {
      "hear": "ten to the seventh",
      "a": "ten to the seventh hertz",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "one point six",
      "a": "1.6 times ten to the seventh",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 19.6,
@@ -511,14 +591,17 @@
     {
      "hear": "ten to the seventh",
      "a": "W",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "X",
      "a": "X",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 20.6,
@@ -530,14 +613,17 @@
     {
      "hear": "ten to the seventh",
      "a": "X",
-     "p": 0.78
+     "p": 0.78,
+     "ok": false
     },
     {
      "hear": "ten to the eighth",
      "a": "Y",
-     "p": 0.5
+     "p": 0.5,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 21.4,
@@ -549,14 +635,17 @@
     {
      "hear": "ten to the eight",
      "a": "X",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "ten to the seven",
      "a": "X",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 22.42,
@@ -568,14 +657,17 @@
     {
      "hear": "ten to the eight",
      "a": "X",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "ten to the seventh",
      "a": "ten to the seventh",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 23.4,
@@ -587,14 +679,17 @@
     {
      "hear": "10 to the eight",
      "a": "Z",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "ten to the seven",
      "a": "ten to the seven",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 24.4,
@@ -606,14 +701,17 @@
     {
      "hear": "ten to the eight",
      "a": "Z",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "ten to the seven",
      "a": "Z",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 25.72,
@@ -625,14 +723,17 @@
     {
      "hear": "ten to the seventh",
      "a": "ten to the seventh",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "three times ten",
      "a": "three times ten to the seventh",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 26.72,
@@ -644,9 +745,11 @@
     {
      "hear": "negative eight",
      "a": "Y",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 29.0,
@@ -654,7 +757,8 @@
    "a": "Y",
    "p": 0.8,
    "work": "Natural line width Δν ≈ 1/(2π·τ) ≈ 1/(2π·10^-8) ≈ 1.6×10^7 Hz. Closest order of magnitude is 10^8.",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "3": [
@@ -664,7 +768,8 @@
    "a": "X",
    "p": 0.25,
    "work": "no expression read yet",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 5.7,
@@ -676,14 +781,17 @@
     {
      "hear": "two theta",
      "a": "X",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "cosine",
      "a": "X",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.11,
@@ -695,19 +803,23 @@
     {
      "hear": "cosine of sixty six",
      "a": "cosine of sixty six",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "cosine of 66",
      "a": "cosine of 66",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "sine of 156",
      "a": "sine of 156",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.4,
@@ -719,19 +831,23 @@
     {
      "hear": "cosine of 66",
      "a": "W",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "cosine of 24",
      "a": "cosine of 66 degrees",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "sine of 156",
      "a": "sine of 156 degrees",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.22,
@@ -743,14 +859,17 @@
     {
      "hear": "cosine of 24",
      "a": "one half sine of 48 degrees",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "cosine of 66",
      "a": "sine of 24 cosine of 66 plus",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.7,
@@ -762,14 +881,17 @@
     {
      "hear": "sine of 41",
      "a": "one half sin41 plus one half sin7",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "one half",
      "a": "X",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.0,
@@ -781,14 +903,17 @@
     {
      "hear": "one half",
      "a": "(1/2)(sin 41° + sin 7°)",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "W",
      "a": "W",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.92,
@@ -800,14 +925,17 @@
     {
      "hear": "cosine of 24",
      "a": "sin(41 degrees)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "sine of 17",
      "a": "sin(41 degrees)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.69,
@@ -819,14 +947,17 @@
     {
      "hear": "sine of 24",
      "a": "sine of 41 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "cosine of 24",
      "a": "sine of 41 degrees",
-     "p": 0.82
+     "p": 0.82,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.7,
@@ -838,14 +969,17 @@
     {
      "hear": "sine of 17",
      "a": "sine of 41 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "cosine of 17",
      "a": "cosine of 41 degrees",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.6,
@@ -857,14 +991,17 @@
     {
      "hear": "sine of 17",
      "a": "sine of 41 degrees",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     },
     {
      "hear": "times sine",
      "a": "sine of 41 degrees",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.4,
@@ -876,9 +1013,11 @@
     {
      "hear": "sine of 17",
      "a": "sine of 41 degrees",
-     "p": 0.93
+     "p": 0.93,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 17.4,
@@ -890,9 +1029,11 @@
     {
      "hear": "of 17 degrees",
      "a": "sine of 41 degrees",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 18.7,
@@ -904,14 +1045,17 @@
     {
      "hear": "sine of 41",
      "a": "W",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "cosine of 41",
      "a": "answer with sin 41",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 20.12,
@@ -923,14 +1067,17 @@
     {
      "hear": "sine of 41",
      "a": "W",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "cosine of 49",
      "a": "X",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 21.12,
@@ -942,19 +1089,23 @@
     {
      "hear": "sine of 41",
      "a": "X",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     },
     {
      "hear": "cosine of 49",
      "a": "X",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "sine of 41 degrees",
      "a": "X",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 22.7,
@@ -966,19 +1117,23 @@
     {
      "hear": "sine of 41",
      "a": "X",
-     "p": 0.96
+     "p": 0.96,
+     "ok": false
     },
     {
      "hear": "cosine of 49",
      "a": "the choice sin(41°)=cos(49°)",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "sine of 41 degrees",
      "a": "X",
-     "p": 0.96
+     "p": 0.96,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 23.82,
@@ -990,19 +1145,23 @@
     {
      "hear": "cosine of forty nine",
      "a": "Y",
-     "p": 0.97
+     "p": 0.97,
+     "ok": true
     },
     {
      "hear": "sine of forty one",
      "a": "sine 41",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     },
     {
      "hear": "sine of forty one degrees",
      "a": "sine 41",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 24.92,
@@ -1014,19 +1173,23 @@
     {
      "hear": "sine of 41",
      "a": "sine of 41 degrees",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     },
     {
      "hear": "cosine of 49",
      "a": "cosine of 49 degrees",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "sine of 49",
      "a": "cosine of 41 degrees",
-     "p": 0.2
+     "p": 0.2,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 25.7,
@@ -1038,19 +1201,23 @@
     {
      "hear": "cosine of 49",
      "a": "Z",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "sine of 41",
      "a": "Y",
-     "p": 0.95
+     "p": 0.95,
+     "ok": true
     },
     {
      "hear": "cosine of seven",
      "a": "Z",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 26.7,
@@ -1062,14 +1229,17 @@
     {
      "hear": "sine of forty one",
      "a": "Y",
-     "p": 0.98
+     "p": 0.98,
+     "ok": true
     },
     {
      "hear": "cosine of forty nine",
      "a": "Z",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 27.82,
@@ -1077,7 +1247,8 @@
    "a": "Y",
    "p": 0.98,
    "work": "sin24·cos17+cos24·sin17 = sin(24+17) = sin41",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 29.41,
@@ -1085,7 +1256,8 @@
    "a": "Y",
    "p": 0.98,
    "work": "sin A cos B + cos A sin B = sin(A+B) = sin(41)",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 30.61,
@@ -1093,7 +1265,8 @@
    "a": "Y",
    "p": 0.99,
    "work": "sin24·cos17 + cos24·sin17 = sin(24+17) = sin41",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "4": [
@@ -1103,7 +1276,8 @@
    "a": "the false statement choice",
    "p": 0.25,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 6.4,
@@ -1111,7 +1285,8 @@
    "a": "Z",
    "p": 0.2,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 8.21,
@@ -1119,7 +1294,8 @@
    "a": "X",
    "p": 0.25,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 9.22,
@@ -1127,7 +1303,8 @@
    "a": "the reaction is spontaneous",
    "p": 0.15,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 10.0,
@@ -1135,7 +1312,8 @@
    "a": "W",
    "p": 0.2,
    "work": "a_g = acceleration due to gravity context unclear; likely activity coefficient",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 11.02,
@@ -1147,14 +1325,17 @@
     {
      "hear": "equilibrium constant",
      "a": "X",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     },
     {
      "hear": "rate",
      "a": "X",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.1,
@@ -1166,9 +1347,11 @@
     {
      "hear": "entropy decreases",
      "a": "that statement (false one)",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 13.6,
@@ -1180,14 +1363,17 @@
     {
      "hear": "pressure",
      "a": "adding inert gas shifts equilibrium",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "solid",
      "a": "amount of solid affects equilibrium",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.6,
@@ -1199,14 +1385,17 @@
     {
      "hear": "entropy",
      "a": "the statement that entropy increases",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     },
     {
      "hear": "equilibrium expression",
      "a": "the statement including [B] solid in K",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 15.7,
@@ -1218,14 +1407,17 @@
     {
      "hear": "entropy increases",
      "a": "entropy increases (the false statement)",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "delta s is positive",
      "a": "that statement",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 16.41,
@@ -1237,14 +1429,17 @@
     {
      "hear": "entropy increases",
      "a": "the choice claiming entropy increases",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "delta s is positive",
      "a": "that choice (false, gas consumed means entropy decreases)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 17.42,
@@ -1256,14 +1451,17 @@
     {
      "hear": "increases rate",
      "a": "X",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "equilibrium shifts left",
      "a": "the false statement about shift direction",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 19.12,
@@ -1275,14 +1473,17 @@
     {
      "hear": "increases",
      "a": "W",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "decreases",
      "a": "X",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 19.92,
@@ -1294,14 +1495,17 @@
     {
      "hear": "equilibrium does not shift",
      "a": "equilibrium shifts statement",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "solid b",
      "a": "changing amount of solid b changes rate",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 20.82,
@@ -1313,14 +1517,17 @@
     {
      "hear": "increasing amount of b",
      "a": "X",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     },
     {
      "hear": "solid b increases",
      "a": "X",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 21.8,
@@ -1332,14 +1539,17 @@
     {
      "hear": "temperature decreases reaction rate increases",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "increasing surface area",
      "a": "the surface-area statement if it says no effect",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 22.8,
@@ -1351,14 +1561,17 @@
     {
      "hear": "adding more b",
      "a": "adding more solid B increases the reaction rate",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "surface area",
      "a": "the false statement about surface area",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 23.8,
@@ -1370,14 +1583,17 @@
     {
      "hear": "surface area",
      "a": "Z",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "concentration of b",
      "a": "concentration of B affects rate",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 24.81,
@@ -1389,19 +1605,23 @@
     {
      "hear": "adding c",
      "a": "adding a solid C increases reaction rate",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "surface area",
      "a": "decreasing surface area of B increases rate",
-     "p": 0.68
+     "p": 0.68,
+     "ok": true
     },
     {
      "hear": "catalyst",
      "a": "a catalyst shifts equilibrium",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 26.22,
@@ -1413,14 +1633,17 @@
     {
      "hear": "has no effect",
      "a": "Y",
-     "p": 0.75
+     "p": 0.75,
+     "ok": true
     },
     {
      "hear": "increases reaction rate decreases",
      "a": "Y",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 27.22,
@@ -1432,19 +1655,23 @@
     {
      "hear": "reaction rate decreases",
      "a": "Z",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "reaction rate increases",
      "a": "Y",
-     "p": 0.6
+     "p": 0.6,
+     "ok": true
     },
     {
      "hear": "catalyst",
      "a": "Z",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 28.21,
@@ -1456,14 +1683,17 @@
     {
      "hear": "surface area increases reaction rate decreases",
      "a": "Y",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     },
     {
      "hear": "z as concentration",
      "a": "Y",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 29.5,
@@ -1475,19 +1705,23 @@
     {
      "hear": "surface area increases",
      "a": "Y",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     },
     {
      "hear": "catalyst is added",
      "a": "Y",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     },
     {
      "hear": "when a catalyst",
      "a": "Y",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 30.5,
@@ -1499,9 +1733,11 @@
     {
      "hear": "catalyst is added",
      "a": "Y",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 31.94,
@@ -1513,14 +1749,17 @@
     {
      "hear": "reaction rate increases",
      "a": "Y",
-     "p": 0.97
+     "p": 0.97,
+     "ok": true
     },
     {
      "hear": "reaction rate stays",
      "a": "Y",
-     "p": 0.96
+     "p": 0.96,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 33.23,
@@ -1528,7 +1767,8 @@
    "a": "Y",
    "p": 0.97,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "5": [
@@ -1542,14 +1782,17 @@
     {
      "hear": "dissolved",
      "a": "leaching",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "ground",
      "a": "grinding",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.21,
@@ -1561,19 +1804,23 @@
     {
      "hear": "then leached",
      "a": "sulfuric acid",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "producing",
      "a": "yellowcake",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "concentrated into",
      "a": "yellowcake",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.31,
@@ -1585,19 +1832,23 @@
     {
      "hear": "sulfuric acid",
      "a": "yellowcake",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "leaching",
      "a": "yellowcake",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "to produce what",
      "a": "yellowcake",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 10.3,
@@ -1609,14 +1860,17 @@
     {
      "hear": "sulfuric acid",
      "a": "sulfuric acid",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "acid",
      "a": "sulfuric acid",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.11,
@@ -1628,19 +1882,23 @@
     {
      "hear": "to produce",
      "a": "yellowcake",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "sulfuric acid",
      "a": "leaching",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "yellow",
      "a": "yellowcake",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.11,
@@ -1652,14 +1910,17 @@
     {
      "hear": "solutions",
      "a": "alkaline leaching",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     },
     {
      "hear": "in situ",
      "a": "in-situ leaching",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 13.32,
@@ -1671,19 +1932,23 @@
     {
      "hear": "extract",
      "a": "leach out the uranium",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     },
     {
      "hear": "dissolve",
      "a": "dissolve/leach the uranium",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     },
     {
      "hear": "yellow",
      "a": "yellowcake",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.32,
@@ -1695,19 +1960,23 @@
     {
      "hear": "what is this product",
      "a": "yellowcake",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "precipitate",
      "a": "yellowcake",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "name of",
      "a": "yellowcake",
-     "p": 0.6
+     "p": 0.6,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.62,
@@ -1719,14 +1988,17 @@
     {
      "hear": "name of the",
      "a": "yellowcake",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "product",
      "a": "yellowcake",
-     "p": 0.82
+     "p": 0.82,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 17.01,
@@ -1738,14 +2010,17 @@
     {
      "hear": "material",
      "a": "tailings",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "waste",
      "a": "tailings",
-     "p": 0.78
+     "p": 0.78,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 18.02,
@@ -1757,9 +2032,11 @@
     {
      "hear": "tailings",
      "a": "tailings",
-     "p": 0.88
+     "p": 0.88,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   }
  ],
  "6": [
@@ -1773,29 +2050,35 @@
     {
      "hear": "in citrus",
      "a": "vitamin C",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "scurvy",
      "a": "vitamin C",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "beriberi",
      "a": "thiamine (B1)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "coenzyme in",
      "a": "a B vitamin",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "collagen",
      "a": "vitamin C",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 5.3,
@@ -1807,9 +2090,11 @@
     {
      "hear": "deficiency causes",
      "a": "niacin (B3)",
-     "p": 0.35
+     "p": 0.35,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 6.9,
@@ -1821,19 +2106,23 @@
     {
      "hear": "energy metabolism",
      "a": "niacin (B3)",
-     "p": 0.45
+     "p": 0.45,
+     "ok": true
     },
     {
      "hear": "carboxylase",
      "a": "biotin",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "decarboxylation",
      "a": "thiamine (B1)",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 8.51,
@@ -1845,24 +2134,29 @@
     {
      "hear": "coenzyme a",
      "a": "pantothenic acid (B5)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "nad",
      "a": "niacin (B3)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "fad",
      "a": "riboflavin (B2)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "transketolase",
      "a": "thiamine (B1)",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 9.51,
@@ -1874,14 +2168,17 @@
     {
      "hear": "A D",
      "a": "niacin",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     },
     {
      "hear": "coenzyme A",
      "a": "pantothenic acid",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 10.3,
@@ -1889,7 +2186,8 @@
    "a": "niacin",
    "p": 0.92,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 11.31,
@@ -1897,7 +2195,8 @@
    "a": "niacin",
    "p": 0.96,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "7": [
@@ -1911,14 +2210,17 @@
     {
      "hear": "describe a vector",
      "a": "magnitude, direction",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     },
     {
      "hear": "specify an air mass",
      "a": "temperature, humidity, pressure",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.21,
@@ -1930,19 +2232,23 @@
     {
      "hear": "motion of a wave",
      "a": "amplitude, wavelength, and frequency",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "a planet's orbit",
      "a": "semi-major axis, eccentricity, inclination",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     },
     {
      "hear": "a vector",
      "a": "magnitude, direction, and point of application",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.81,
@@ -1950,7 +2256,8 @@
    "a": "mass, charge, angular momentum (spin)",
    "p": 0.9,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "8": [
@@ -1964,19 +2271,23 @@
     {
      "hear": "fringe shift",
      "a": "wavelength",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "index of refraction",
      "a": "index of refraction",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "path length difference",
      "a": "wavelength times fringe count",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.13,
@@ -1988,14 +2299,17 @@
     {
      "hear": "find the wavelength",
      "a": "calculate from path difference",
-     "p": 0.2
+     "p": 0.2,
+     "ok": false
     },
     {
      "hear": "path length difference",
      "a": "half wavelength",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.11,
@@ -2007,14 +2321,17 @@
     {
      "hear": "maximum intensity of",
      "a": "visibility calculation",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     },
     {
      "hear": "visibility",
      "a": "(Imax-Imin)/(Imax+Imin)",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.71,
@@ -2026,9 +2343,11 @@
     {
      "hear": "maximum intensity",
      "a": "fringe visibility (contrast)",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 13.1,
@@ -2040,14 +2359,17 @@
     {
      "hear": "nine watts",
      "a": "0.5",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "visibility",
      "a": "(Imax-Imin)/(Imax+Imin)",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.1,
@@ -2059,14 +2381,17 @@
     {
      "hear": "visibility",
      "a": "0.8",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "ratio of the amplitudes",
      "a": "2",
-     "p": 0.78
+     "p": 0.78,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 15.11,
@@ -2078,14 +2403,17 @@
     {
      "hear": "visibility",
      "a": "0.63",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "amplitude ratio",
      "a": "2.18",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 15.91,
@@ -2097,19 +2425,23 @@
     {
      "hear": "visibility",
      "a": "0.9",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "fringe contrast",
      "a": "0.9",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "ratio of amplitudes",
      "a": "about 1.43 (ratio of the two amplitudes)",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.93,
@@ -2121,14 +2453,17 @@
     {
      "hear": "visibility",
      "a": "0.9",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "ratio of the amplitudes",
      "a": "sqrt(19) ≈ 4.36",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 18.1,
@@ -2136,7 +2471,8 @@
    "a": "0.9",
    "p": 0.94,
    "work": "V=(Imax-Imin)/(Imax+Imin)=(19-1)/(19+1)=18/20=0.9",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "9": [
@@ -2146,7 +2482,8 @@
    "a": "the category is math",
    "p": 0.6,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 3.34,
@@ -2158,14 +2495,17 @@
     {
      "hear": "short answer",
      "a": "short answer question",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "multiple choice",
      "a": "multiple choice question",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.84,
@@ -2177,24 +2517,29 @@
     {
      "hear": "is thirty six",
      "a": "ten (decagon)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "is forty five",
      "a": "eight (octagon)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "is sixty",
      "a": "six (hexagon)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "is seventy two",
      "a": "five (pentagon)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.85,
@@ -2206,9 +2551,11 @@
     {
      "hear": "isosceles triangle is",
      "a": "isosceles triangle",
-     "p": 0.15
+     "p": 0.15,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.44,
@@ -2220,14 +2567,17 @@
     {
      "hear": "degrees",
      "a": "vertex angle",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     },
     {
      "hear": "measures 100",
      "a": "40 degrees",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.44,
@@ -2239,19 +2589,23 @@
     {
      "hear": "what is the vertex",
      "a": "102 degrees",
-     "p": 0.75
+     "p": 0.75,
+     "ok": true
     },
     {
      "hear": "measure of the vertex",
      "a": "102 degrees",
-     "p": 0.75
+     "p": 0.75,
+     "ok": true
     },
     {
      "hear": "base",
      "a": "39 degrees",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.53,
@@ -2263,19 +2617,23 @@
     {
      "hear": "vertex",
      "a": "102 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "base angle",
      "a": "39 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "measure of each",
      "a": "39 degrees (base)",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.32,
@@ -2287,24 +2645,29 @@
     {
      "hear": "vertex angle",
      "a": "102 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "measure of the vertex",
      "a": "102 degrees",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "other base",
      "a": "39 degrees",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "measure of each base",
      "a": "39 degrees",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.01,
@@ -2312,7 +2675,8 @@
    "a": "102 degrees",
    "p": 0.9,
    "work": "exterior of base angle 141 so base angle=39, two base angles=78, vertex=180-78=102",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 15.93,
@@ -2320,7 +2684,8 @@
    "a": "102 degrees",
    "p": 0.92,
    "work": "Exterior angle of base = 141, so base angle = 39. Isosceles: two base angles = 39 each. Vertex = 180 - 78 = 102.",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 16.83,
@@ -2328,7 +2693,8 @@
    "a": "102 degrees",
    "p": 0.96,
    "work": "base angle = 180-141 = 39; two base angles = 78; vertex = 180-78 = 102",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "10": [
@@ -2342,14 +2708,17 @@
     {
      "hear": "is aromatic",
      "a": "benzene",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "is ionic",
      "a": "the ionic compound",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 5.36,
@@ -2361,9 +2730,11 @@
     {
      "hear": "in water",
      "a": "barium sulfate",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.37,
@@ -2375,14 +2746,17 @@
     {
      "hear": "nonpolar solvent",
      "a": "ionic salt (e.g. NaCl)",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "aqueous",
      "a": "nonpolar compound",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.38,
@@ -2394,14 +2768,17 @@
     {
      "hear": "silver chloride",
      "a": "silver chloride",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "lead",
      "a": "the lead compound",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.38,
@@ -2413,14 +2790,17 @@
     {
      "hear": "silver chloride",
      "a": "silver chloride",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "barium sulfate",
      "a": "barium sulfate",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 9.54,
@@ -2432,19 +2812,23 @@
     {
      "hear": "barium sulfate",
      "a": "barium sulfate",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "silver chloride",
      "a": "silver chloride",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "lead",
      "a": "lead compound",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.04,
@@ -2456,14 +2840,17 @@
     {
      "hear": "barium sulfate",
      "a": "barium sulfate (that choice)",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "carbonate",
      "a": "that carbonate choice",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.06,
@@ -2475,19 +2862,23 @@
     {
      "hear": "barium sulfate",
      "a": "the barium sulfate choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "silver chloride",
      "a": "the silver chloride choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "lead",
      "a": "the lead compound choice",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.85,
@@ -2499,14 +2890,17 @@
     {
      "hear": "barium sulfate",
      "a": "Z",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "silver chloride",
      "a": "the silver chloride choice",
-     "p": 0.65
+     "p": 0.65,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.87,
@@ -2514,7 +2908,8 @@
    "a": "W",
    "p": 0.88,
    "work": "CaSO4 is insoluble; NaNO3 soluble; NH4OH soluble",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 15.15,
@@ -2526,14 +2921,17 @@
     {
      "hear": "potassium chloride",
      "a": "W",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     },
     {
      "hear": "potassium nitrate",
      "a": "W",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.66,
@@ -2541,7 +2939,8 @@
    "a": "W",
    "p": 0.9,
    "work": "CaSO4 is insoluble (sparingly soluble)",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "11": [
@@ -2551,7 +2950,8 @@
    "a": "Z",
    "p": 0.25,
    "work": "'not' - negative multiple choice, need the list",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 4.3,
@@ -2563,14 +2963,17 @@
     {
      "hear": "of the Chernobyl",
      "a": "X",
-     "p": 0.3
+     "p": 0.3,
+     "ok": true
     },
     {
      "hear": "of global warming",
      "a": "X",
-     "p": 0.3
+     "p": 0.3,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 5.31,
@@ -2578,7 +2981,8 @@
    "a": "W",
    "p": 0.2,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 6.3,
@@ -2590,19 +2994,23 @@
     {
      "hear": "reduced sulfur dioxide",
      "a": "increased fuel economy",
-     "p": 0.35
+     "p": 0.35,
+     "ok": true
     },
     {
      "hear": "greenhouse gas",
      "a": "reduced carbon dioxide emissions",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "carbon dioxide",
      "a": "reduced carbon dioxide emissions",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 7.31,
@@ -2614,14 +3022,17 @@
     {
      "hear": "lubricity",
      "a": "improved lubricity",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "increased engine",
      "a": "increased engine wear",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 8.31,
@@ -2633,14 +3044,17 @@
     {
      "hear": "energy content",
      "a": "W",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "lubricity",
      "a": "W",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.51,
@@ -2652,19 +3066,23 @@
     {
      "hear": "X it reduced",
      "a": "X",
-     "p": 0.45
+     "p": 0.45,
+     "ok": true
     },
     {
      "hear": "increased the energy",
      "a": "that choice (increased energy density)",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "lubricity",
      "a": "reduced lubricity choice",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.23,
@@ -2676,19 +3094,23 @@
     {
      "hear": "increased engine wear",
      "a": "X",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "reduced lubrication",
      "a": "X",
-     "p": 0.65
+     "p": 0.65,
+     "ok": true
     },
     {
      "hear": "reduced fuel economy",
      "a": "fuel economy choice",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.21,
@@ -2700,14 +3122,17 @@
     {
      "hear": "raised",
      "a": "X",
-     "p": 0.6
+     "p": 0.6,
+     "ok": true
     },
     {
      "hear": "increased carbon",
      "a": "X",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 11.93,
@@ -2719,14 +3144,17 @@
     {
      "hear": "increased gas mileage",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     },
     {
      "hear": "reduced lubricity",
      "a": "W",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.93,
@@ -2738,9 +3166,11 @@
     {
      "hear": "it increased lubricity",
      "a": "it increased lubricity",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.63,
@@ -2752,9 +3182,11 @@
     {
      "hear": "increased nitrous",
      "a": "that choice",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.62,
@@ -2766,14 +3198,17 @@
     {
      "hear": "increased gas mileage",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     },
     {
      "hear": "allowed cleaner",
      "a": "Y",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.02,
@@ -2785,9 +3220,11 @@
     {
      "hear": "increased gas mileage",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 17.01,
@@ -2799,9 +3236,11 @@
     {
      "hear": "it slightly increased",
      "a": "X",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 18.41,
@@ -2813,14 +3252,17 @@
     {
      "hear": "reduced engine wear",
      "a": "X",
-     "p": 0.6
+     "p": 0.6,
+     "ok": true
     },
     {
      "hear": "increased fuel economy",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 19.51,
@@ -2832,9 +3274,11 @@
     {
      "hear": "it reduced the lubricity of the fuel",
      "a": "X",
-     "p": 0.6
+     "p": 0.6,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 20.51,
@@ -2842,7 +3286,8 @@
    "a": "X",
    "p": 0.78,
    "work": "Removing sulfur reduced lubricity (Z true effect), lowered emissions (W true), enabled control systems (Y true). The 'not an effect' is the mileage increase claim.",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 21.72,
@@ -2854,9 +3299,11 @@
     {
      "hear": "it had no effect",
      "a": "Z",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 23.11,
@@ -2864,7 +3311,8 @@
    "a": "X",
    "p": 0.8,
    "work": "Removing sulfur reduced lubricity (Z true effect), lowered NOx/soot (W), allowed emission controls (Y). It did NOT increase gas mileage — actually slightly decreased. So X is the 'not an effect'.",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "12": [
@@ -2878,14 +3326,17 @@
     {
      "hear": "convergent evolution",
      "a": "convergent evolution example",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "genetic drift",
      "a": "the drift example",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.2,
@@ -2897,14 +3348,17 @@
     {
      "hear": "succession",
      "a": "forest regrowth after fire",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "active transport",
      "a": "Z",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.2,
@@ -2916,14 +3370,17 @@
     {
      "hear": "euglena",
      "a": "W/X euglena choice",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "red alga",
      "a": "that choice",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.91,
@@ -2935,9 +3392,11 @@
     {
      "hear": "chloroplast",
      "a": "the organism with a secondary plastid",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.93,
@@ -2949,19 +3408,23 @@
     {
      "hear": "dinoflagellate",
      "a": "dinoflagellates",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "euglena",
      "a": "euglena",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "chloroplast with",
      "a": "euglenid/dinoflagellate chloroplast",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.21,
@@ -2973,19 +3436,23 @@
     {
      "hear": "chloroplast",
      "a": "a chloroplast derived from engulfing a photosynthetic eukaryote",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "euglena",
      "a": "euglena acquiring a chloroplast",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "dinoflagellate",
      "a": "dinoflagellate plastid",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.21,
@@ -2997,24 +3464,29 @@
     {
      "hear": "dinoflagellate",
      "a": "that choice",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "euglena",
      "a": "that euglena choice",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "engulfing a red alga",
      "a": "that choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "engulfing a green alga",
      "a": "that choice",
-     "p": 0.78
+     "p": 0.78,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 13.21,
@@ -3026,19 +3498,23 @@
     {
      "hear": "euglena",
      "a": "the euglena choice",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "engulfing a green alga",
      "a": "that choice (eukaryote engulfing a green alga)",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "dinoflagellate",
      "a": "the dinoflagellate choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 14.5,
@@ -3050,14 +3526,17 @@
     {
      "hear": "red alga",
      "a": "the eukaryote engulfing a red alga",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "engulfs a green",
      "a": "that choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 15.51,
@@ -3069,19 +3548,23 @@
     {
      "hear": "engulfed by a eukaryote",
      "a": "that choice (eukaryote engulfing a eukaryotic alga)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "dinoflagellate",
      "a": "that choice",
-     "p": 0.72
+     "p": 0.72,
+     "ok": false
     },
     {
      "hear": "euglena",
      "a": "that choice",
-     "p": 0.72
+     "p": 0.72,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 16.53,
@@ -3093,19 +3576,23 @@
     {
      "hear": "engulfs a green alga",
      "a": "that choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "engulfs another eukaryote",
      "a": "that choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "eukaryotic alga",
      "a": "that choice",
-     "p": 0.78
+     "p": 0.78,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 17.91,
@@ -3117,14 +3604,17 @@
     {
      "hear": "eukaryotic alga",
      "a": "the choice with a eukaryote engulfing a photosynthetic eukaryote/alga",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "red alga",
      "a": "the choice describing engulfment of a red/green alga",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 19.52,
@@ -3136,14 +3626,17 @@
     {
      "hear": "eukaryote engulfs",
      "a": "Y",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "algae engulfed",
      "a": "Y",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 20.52,
@@ -3155,14 +3648,17 @@
     {
      "hear": "engulfs another",
      "a": "a eukaryote engulfing another eukaryote with a plastid",
-     "p": 0.82
+     "p": 0.82,
+     "ok": false
     },
     {
      "hear": "engulfs a photosynthetic",
      "a": "eukaryote engulfs a photosynthetic eukaryote",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 21.51,
@@ -3174,14 +3670,17 @@
     {
      "hear": "green alga",
      "a": "Y",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "photosynthetic eukaryote",
      "a": "Y",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 22.53,
@@ -3193,19 +3692,23 @@
     {
      "hear": "photosynthetic eukaryote",
      "a": "that choice (heterotroph engulfs photosynthetic eukaryote)",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     },
     {
      "hear": "engulfs a green alga",
      "a": "that choice",
-     "p": 0.88
+     "p": 0.88,
+     "ok": false
     },
     {
      "hear": "engulfs a red alga",
      "a": "that choice",
-     "p": 0.88
+     "p": 0.88,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 24.03,
@@ -3213,7 +3716,8 @@
    "a": "Y",
    "p": 0.88,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 25.01,
@@ -3221,7 +3725,8 @@
    "a": "Y",
    "p": 0.9,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 25.82,
@@ -3229,7 +3734,8 @@
    "a": "Y",
    "p": 0.9,
    "work": "secondary endosymbiosis = a eukaryote engulfs another eukaryote that already had a plastid (e.g. green/red alga)",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "13": [
@@ -3243,14 +3749,17 @@
     {
      "hear": "over the course of a year",
      "a": "analemma",
-     "p": 0.88
+     "p": 0.88,
+     "ok": false
     },
     {
      "hear": "figure eight",
      "a": "analemma",
-     "p": 0.92
+     "p": 0.92,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.24,
@@ -3262,19 +3771,23 @@
     {
      "hear": "traces out",
      "a": "analemma",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "throughout the year",
      "a": "analemma",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "figure eight",
      "a": "analemma",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.2,
@@ -3286,14 +3799,17 @@
     {
      "hear": "figure eight",
      "a": "analemma",
-     "p": 0.92
+     "p": 0.92,
+     "ok": false
     },
     {
      "hear": "over the course of a year",
      "a": "analemma",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.21,
@@ -3305,14 +3821,17 @@
     {
      "hear": "analemma",
      "a": "W",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     },
     {
      "hear": "figure eight",
      "a": "analemma",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.4,
@@ -3324,14 +3843,17 @@
     {
      "hear": "is called",
      "a": "analemma",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     },
     {
      "hear": "is known as",
      "a": "analemma",
-     "p": 0.95
+     "p": 0.95,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.23,
@@ -3343,14 +3865,17 @@
     {
      "hear": "resembles",
      "a": "figure eight (analemma)",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     },
     {
      "hear": "figure",
      "a": "figure eight",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 11.2,
@@ -3362,19 +3887,23 @@
     {
      "hear": "figure",
      "a": "figure-eight (analemma)",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     },
     {
      "hear": "W",
      "a": "W",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "X",
      "a": "X",
-     "p": 0.5
+     "p": 0.5,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.2,
@@ -3386,14 +3915,17 @@
     {
      "hear": "figure eight",
      "a": "W",
-     "p": 0.88
+     "p": 0.88,
+     "ok": false
     },
     {
      "hear": "W",
      "a": "figure eight",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.11,
@@ -3405,14 +3937,17 @@
     {
      "hear": "figure eight",
      "a": "W",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     },
     {
      "hear": "figure 8",
      "a": "W",
-     "p": 0.9
+     "p": 0.9,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.12,
@@ -3424,19 +3959,23 @@
     {
      "hear": "figure eight",
      "a": "figure eight (analemma)",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     },
     {
      "hear": "figure 8",
      "a": "figure eight",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     },
     {
      "hear": "line",
      "a": "figure eight",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.9,
@@ -3448,19 +3987,23 @@
     {
      "hear": "figure eight",
      "a": "figure eight",
-     "p": 0.96
+     "p": 0.96,
+     "ok": true
     },
     {
      "hear": "figure 8",
      "a": "figure eight",
-     "p": 0.96
+     "p": 0.96,
+     "ok": true
     },
     {
      "hear": "analemma",
      "a": "figure eight",
-     "p": 0.93
+     "p": 0.93,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.0,
@@ -3472,9 +4015,11 @@
     {
      "hear": "figure eight",
      "a": "X",
-     "p": 0.94
+     "p": 0.94,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 17.02,
@@ -3482,7 +4027,8 @@
    "a": "X",
    "p": 0.96,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 18.6,
@@ -3490,7 +4036,8 @@
    "a": "X",
    "p": 0.94,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 19.4,
@@ -3498,7 +4045,8 @@
    "a": "X",
    "p": 0.96,
    "work": "Sun's noon position over a year traces an analemma = figure eight",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "14": [
@@ -3512,19 +4060,23 @@
     {
      "hear": "changing magnetic",
      "a": "induces electric field",
-     "p": 0.55
+     "p": 0.55,
+     "ok": false
     },
     {
      "hear": "no magnetic monopoles",
      "a": "magnetic monopoles do not exist",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "divergence of B",
      "a": "is zero",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.22,
@@ -3536,14 +4088,17 @@
     {
      "hear": "not allow",
      "a": "magnetic monopoles",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     },
     {
      "hear": "divergence of B",
      "a": "zero / no monopoles",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 8.21,
@@ -3555,14 +4110,17 @@
     {
      "hear": "monopole",
      "a": "magnetic monopoles",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "magnetic",
      "a": "magnetic monopole choice",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 9.7,
@@ -3574,19 +4132,23 @@
     {
      "hear": "magnetic monopole",
      "a": "magnetic monopole",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     },
     {
      "hear": "isolated magnetic",
      "a": "magnetic monopole",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     },
     {
      "hear": "single magnetic pole",
      "a": "magnetic monopole",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 11.2,
@@ -3598,14 +4160,17 @@
     {
      "hear": "magnetic monopole",
      "a": "magnetic monopoles",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "monopole",
      "a": "magnetic monopole",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.21,
@@ -3617,14 +4182,17 @@
     {
      "hear": "magnetic monopole",
      "a": "magnetic monopoles",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "monopole",
      "a": "magnetic monopoles",
-     "p": 0.82
+     "p": 0.82,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.22,
@@ -3636,14 +4204,17 @@
     {
      "hear": "monopole",
      "a": "X",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     },
     {
      "hear": "magnetic monopole",
      "a": "X",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.9,
@@ -3655,14 +4226,17 @@
     {
      "hear": "magnetically isolated",
      "a": "X",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "field lines that end",
      "a": "X",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.9,
@@ -3674,9 +4248,11 @@
     {
      "hear": "monopoles",
      "a": "X",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 16.6,
@@ -3684,7 +4260,8 @@
    "a": "X",
    "p": 0.9,
    "work": "Maxwell's eqs: no magnetic monopoles (div B = 0)",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 17.41,
@@ -3696,9 +4273,11 @@
     {
      "hear": "superconductor",
      "a": "X",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 18.4,
@@ -3706,7 +4285,8 @@
    "a": "X",
    "p": 0.9,
    "work": "Maxwell's equations imply no magnetic monopoles (div B = 0)",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "15": [
@@ -3716,7 +4296,8 @@
    "a": "answer as a fraction",
    "p": 0.1,
    "work": "",
-   "next": []
+   "next": [],
+   "ok": false
   },
   {
    "t": 6.2,
@@ -3728,9 +4309,11 @@
     {
      "hear": "probability",
      "a": "probability fraction",
-     "p": 0.15
+     "p": 0.15,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.2,
@@ -3742,14 +4325,17 @@
     {
      "hear": "two children",
      "a": "1/3",
-     "p": 0.4
+     "p": 0.4,
+     "ok": false
     },
     {
      "hear": "boy girl",
      "a": "1/3",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.22,
@@ -3761,14 +4347,17 @@
     {
      "hear": "three children",
      "a": "1/2",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     },
     {
      "hear": "all boys",
      "a": "1/8",
-     "p": 0.35
+     "p": 0.35,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.51,
@@ -3780,19 +4369,23 @@
     {
      "hear": "all the same",
      "a": "1/8",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "two boys and two girls",
      "a": "3/8",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "at least one",
      "a": "15/16",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.7,
@@ -3804,24 +4397,29 @@
     {
      "hear": "two boys and two girls",
      "a": "3/8",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "at least one",
      "a": "7/8",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     },
     {
      "hear": "all the same",
      "a": "1/8",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "equal number",
      "a": "3/8",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 11.69,
@@ -3833,24 +4431,29 @@
     {
      "hear": "two boys and two girls",
      "a": "3/8",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     },
     {
      "hear": "all",
      "a": "1/8",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "at least",
      "a": "depends",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     },
     {
      "hear": "three",
      "a": "1/4",
-     "p": 0.55
+     "p": 0.55,
+     "ok": true
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 12.71,
@@ -3862,19 +4465,23 @@
     {
      "hear": "three boys",
      "a": "1/4",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "three girls",
      "a": "1/4",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "at least three",
      "a": "5/16",
-     "p": 0.7
+     "p": 0.7,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.7,
@@ -3886,9 +4493,11 @@
     {
      "hear": "one boy",
      "a": "1/4",
-     "p": 0.9
+     "p": 0.9,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.7,
@@ -3896,7 +4505,8 @@
    "a": "1/4",
    "p": 0.95,
    "work": "4 children, exactly 3 girls 1 boy: C(4,3)/2^4 = 4/16 = 1/4.",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ],
  "16": [
@@ -3910,19 +4520,23 @@
     {
      "hear": "strongest acid",
      "a": "the strongest acid",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     },
     {
      "hear": "most electronegative",
      "a": "fluorine",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     },
     {
      "hear": "largest atomic radius",
      "a": "the largest-radius element",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 4.31,
@@ -3934,9 +4548,11 @@
     {
      "hear": "grams of",
      "a": "moles divided by liters",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 6.21,
@@ -3948,14 +4564,17 @@
     {
      "hear": "grams",
      "a": "compute mol/L",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     },
     {
      "hear": "percent",
      "a": "compute from density",
-     "p": 0.25
+     "p": 0.25,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 7.21,
@@ -3967,9 +4586,11 @@
     {
      "hear": "moles",
      "a": "moles divided by 3.0",
-     "p": 0.6
+     "p": 0.6,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 8.61,
@@ -3981,9 +4602,11 @@
     {
      "hear": "grams of",
      "a": "compute mol/3.0",
-     "p": 0.3
+     "p": 0.3,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 9.61,
@@ -3995,19 +4618,23 @@
     {
      "hear": "sodium chloride",
      "a": "0.12 M",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "sodium hydroxide",
      "a": "0.175 M",
-     "p": 0.5
+     "p": 0.5,
+     "ok": false
     },
     {
      "hear": "potassium nitrate",
      "a": "0.069 M",
-     "p": 0.45
+     "p": 0.45,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 10.6,
@@ -4019,14 +4646,17 @@
     {
      "hear": "point four four",
      "a": "0.44 M",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "point four three",
      "a": "0.44 M",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 11.6,
@@ -4038,19 +4668,23 @@
     {
      "hear": "point four four",
      "a": "0.44 M",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "point four three",
      "a": "0.4375 M",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "zero point four",
      "a": "the ~0.44 M choice",
-     "p": 0.7
+     "p": 0.7,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 12.61,
@@ -4062,14 +4696,17 @@
     {
      "hear": "0.44",
      "a": "that choice (~0.44)",
-     "p": 0.8
+     "p": 0.8,
+     "ok": true
     },
     {
      "hear": "0.4375",
      "a": "that choice",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 13.81,
@@ -4081,14 +4718,17 @@
     {
      "hear": "0.44",
      "a": "0.44",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "0.4",
      "a": "that choice (~0.44)",
-     "p": 0.75
+     "p": 0.75,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 14.61,
@@ -4100,19 +4740,23 @@
     {
      "hear": "zero point four four",
      "a": "that 0.44 choice",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "0.44",
      "a": "that choice",
-     "p": 0.85
+     "p": 0.85,
+     "ok": false
     },
     {
      "hear": "0.4",
      "a": "that choice",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 15.42,
@@ -4124,14 +4768,17 @@
     {
      "hear": "point four four",
      "a": "0.44",
-     "p": 0.85
+     "p": 0.85,
+     "ok": true
     },
     {
      "hear": "zero point four",
      "a": "Z",
-     "p": 0.75
+     "p": 0.75,
+     "ok": false
     }
-   ]
+   ],
+   "ok": false
   },
   {
    "t": 16.62,
@@ -4143,14 +4790,17 @@
     {
      "hear": "zero point four",
      "a": "Z",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     },
     {
      "hear": "0.44",
      "a": "Z",
-     "p": 0.8
+     "p": 0.8,
+     "ok": false
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 17.72,
@@ -4162,9 +4812,11 @@
     {
      "hear": "Z",
      "a": "Y",
-     "p": 0.88
+     "p": 0.88,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 18.91,
@@ -4176,9 +4828,11 @@
     {
      "hear": "zero point four",
      "a": "Y",
-     "p": 0.92
+     "p": 0.92,
+     "ok": true
     }
-   ]
+   ],
+   "ok": true
   },
   {
    "t": 19.91,
@@ -4186,7 +4840,8 @@
    "a": "Y",
    "p": 0.92,
    "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44.",
-   "next": []
+   "next": [],
+   "ok": true
   },
   {
    "t": 20.92,
@@ -4194,7 +4849,8 @@
    "a": "Y",
    "p": 0.96,
    "work": "21 g CH4 / 16 g/mol = 1.3125 mol; /3.0 L = 0.4375 M ≈ 0.44",
-   "next": []
+   "next": [],
+   "ok": true
   }
  ]
 }
