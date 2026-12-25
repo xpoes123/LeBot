@@ -317,6 +317,10 @@ class Player:
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
 
+    def low(self, x):
+        """may a lowered bar be used? Not on multiple choice before the first choice: the answer must be a letter or the choice word for word"""
+        return not B.is_mc(x) or C.choice_at(x, 0) is not None
+
     def _buzz(self, t, why, c=None):
         self.buzz = {"t": t, "why": why, "sure": c, "heard": self.text}
 
@@ -335,7 +339,7 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
-        elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= (self.over if over(x) else self.bar):
+        elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= ((self.over if over(x) else self.bar) if self.low(x) else max(self.bar, BARS[self.window])):
             self._buzz(t, "early")
         elif O.started(x) and steady(self.plan, x):
             self._buzz(t, "steady")
@@ -361,7 +365,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= self.sure[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
+        if c["p"] >= (self.sure if self.low(c["heard"]) else SURE)[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
             self._buzz(t, "sure", c if c["p"] >= SURE[c["quick"]] else None)        # a hunch (low bar) may still be replaced
         else:
             self._decide(t)
@@ -385,7 +389,7 @@ class Player:
         if self.buzz["sure"]:
             return self.buzz["sure"]
         have = [c for c in self.plan if c["t"] <= self.buzz["t"] + self.run and c["a"].upper() != "UNKNOWN"]
-        if have and self.buzz["why"] == "pause" and B.is_mc(self.text) and not (letter(have[-1]["a"]) or one_way(have[-1]["a"]) or have[-1].get("form")):
+        if have and B.is_mc(self.text) and not (letter(newest(have)["a"]) or one_way(newest(have)["a"]) or have[-1].get("form")) and (self.buzz["why"] == "pause" or len(newest(have)["a"].split()) > 4):
             have = [c for c in have if letter(c["a"])] or have           # no choice is a free sentence: a letter has a chance
         late = t >= self.buzz["t"] + self.window - slack
         busy = t < self.buzz["t"] + self.run or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
@@ -487,6 +491,10 @@ if __name__ == "__main__":
     p = Player(lambda X: [.5], bar=.4); p.run = 1.5; q = "Chemistry, short answer. What is the noble gas electron configuration"
     p.hear(1, q); p.result(1.2, {"t": 1, "lat": .2, "heard": q, "a": "argon", "p": .55, "quick": True}); assert p.buzz and not p.buzz["sure"]
     p.hear(2.1, q + " of vanadium"); assert p.want(2.1); p.window = 2.1; p.result(2.6, {"t": 2.1, "lat": .5, "heard": q + " of vanadium", "a": "[Ar] 4s2 3d3", "p": .9, "quick": True}); assert p.answer(3.25)["a"] == "[Ar] 4s2 3d3"
+    q = "Energy, multiple choice. Which of the following properties of a covalent bond makes this type of drug effective?"
+    say = lambda a, p, h, quick=False: {"t": 1, "lat": .5, "heard": h, "a": a, "p": p, "quick": quick}
+    p = Player(lambda X: [.5], bar=.4); p.hear(1, q); p.result(1.5, say("X", .6, q, True)); p.result(1.5, say("It is strong and essentially irreversible", .8, q)); assert not p.buzz
+    p.hear(2, q + " W, low electrical conductivity. X,"); assert p.buzz and p.answer(9)["a"] == "X"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
