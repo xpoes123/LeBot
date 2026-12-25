@@ -175,3 +175,19 @@ Two Sonnet streams + early buzz, settings frozen before these seven extra rooms 
 Weak spot: "identify all" and ordering questions, first against the field on 3 of 55; short answer 41%.
 Answer keys joined across rooms (majority ruling); "red" was Y in one room's labels and is Z, which moves SB vs ST to 44-48 (1.5 s) / 52-40 (2.2 s) from 48-40 / 56-32.
 Caveats: NSBA 1 buzz times assume 0.7 s from buzz to name call; NSBA 4 reads at an assumed 2.7 words/s without mis-hearing; both sets are public, so they may be in training data.
+
+## List questions: buzz at the last item (`vod_lists.py`)
+"Identify all" and ordering questions have no "?", so LeBot used to wait for silence. New rule: buzz one word into the LAST item and answer from what has been heard. The
+"+1 word" was picked on 90 ISOBowl Oct 2026 lists at 1.5 s (1704-2848 before, 3436-1288 after; at 2.2 s "+0" was slightly better there), then used on NSBA:
+| | 1.5 s window | 2.2 s window |
+|---|---|---|
+| NSBA 4, 55 list questions | 520-800 -> 840-528 | 596-724 -> 840-528 |
+| NSBA 4, all 49 games | 33 -> 41 won, 3484-2180 | 33 -> 39 won, 3432-2256 |
+| ... students answer 0.0 s after the last word | 26 -> 27 won | 28 -> 28 won |
+| NSBA 1, 10 games, all tossups | 608-332 -> 620-336 | 628-328 -> 640-328 |
+Answering in words BEFORE the items are read ("all but hydroboration", "1, blueschist, the other one"): prompts that allow it, answers judged by Opus against the full
+list. Every threshold tried (70-97% sure, once or twice in a row) scored worse than never doing it on the October lists. The model is overconfident there: 80%+ sure was right 56 of 77.
+Its usual miss is a true member that isn't on the list, or answering another part of the question. The prompt that allows words also did worse than the numbers-only prompt on NSBA 4 (764-580), so it is not used.
+2027 rules: list answers may be names, numbers or positions ("the last one"), enough to tell the choices apart (appendix f); the rule speaks of "all choices that satisfy a
+property", ordering isn't mentioned. MULTIPLE CHOICE is stricter (3-3): the letter, or the choice exactly as read, so no paraphrased choice before it is read.
+After being recognised a player gets a natural pause of up to 2 s (5-3), so the 1.5 s window is on the safe side.

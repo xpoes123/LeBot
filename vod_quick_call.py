@@ -4,6 +4,12 @@ import odds
 
 TERSE = odds.ASK.replace('For calculations put the brief arithmetic in "work", otherwise leave "work" out. ', '').replace('{"work": "...", "a": "answer", "p": 0-100}', '{"a": "answer", "p": 0-100}') + " Answer instantly from recall, in as few words as possible."
 WAYS = {"sonnet now": ("claude-sonnet-5-6", odds.ASK), "sonnet terse": ("claude-sonnet-5-6", TERSE), "haiku now": ("claude-haiku-5-5", odds.ASK), "haiku terse": ("claude-haiku-5-5", TERSE)}
+NUMBERS = '"Identify all" and ordering questions: answer with the numbers.'
+FREE = ('"Identify all" and ordering questions: do not wait for the items. Once every item is known, answer with the numbers. Before that, answer in words that will single out the right answer whatever items '
+        'are read: name the specific exception or members from what you know the writer is likely to list ("all but hydroboration", "only the Coriolis and centrifugal forces"), or mix numbers, names and "the other one" '
+        '("1, blueschist, the other one"). It must be definite: restating the question ("the ones that are elastic") is wrong. p is the chance that this picks out exactly the right set or order once all the items are read.')
+WAYS |= {"think free": ("claude-sonnet-5-6", odds.ASK.replace(NUMBERS, FREE)), "quick free": ("claude-sonnet-5-6", TERSE.replace(NUMBERS, FREE))}
+assert all(FREE in WAYS[w][1] for w in ("think free", "quick free"))
 assert TERSE.count("work") == 1, TERSE       # only "work out the right content" remains
 
 
