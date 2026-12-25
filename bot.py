@@ -469,7 +469,7 @@ async def check(wav):
     t0 = time.monotonic()
 
     async def event(d):
-        if d["type"] != "check":
+        if d["type"] != "check" or os.environ.get("CHECKS"):
             out.append(d); print(f"{time.monotonic() - t0:5.2f}", {k: v for k, v in d.items() if k != "type"} if d["type"] != "heard" else d["text"][-70:])
     q = Question(event, *sys.argv[3:4], wait=len(sys.argv) > 3)
     e = Ears(lambda: key, lambda: {7: 42}, lambda: None, lambda u, x: q.feed(x) if u == 42 else None)

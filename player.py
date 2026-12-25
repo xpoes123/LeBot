@@ -138,8 +138,8 @@ ASK_FORM = odds.ASK.replace(_LETTERS, ("Multiple choice: if the right choice has
 
 def patterned(x):
     """multiple choice, the first choice has been read to its end and Y has not started: the pattern of the choices shows, so the thinking stream gets ASK_FORM"""
-    a = C.choice_at(x, 0) if B.is_mc(x) else None
-    return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.;]\s*$|[.,;:?]\s*x[,.:)]", x[a:], re.I))
+    a = (C.choice_at(x, 0) or (m := re.search(r"(?i)\?\s*w\s+\S", x)) and m.end() - 1) if B.is_mc(x) else None      # "...respectively? w negative negative."
+    return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.;]\s*$|[.,;:?]\s*x\b", x[a:], re.I))
 
 
 def one_way(a):
@@ -329,7 +329,7 @@ if __name__ == "__main__":
     assert from_head("Correct. Next one, Earth and space, multiple choice. Which") == "Earth and space, multiple choice. Which" and from_head("What is chemistry") == "What is chemistry"
     assert recognized("which robot is", "which robot is the best LeBot") and not recognized("which robot is", "Which robot is the")
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
-    assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
+    assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
     p.result(6, dict(c)); assert not p.buzz; p.result(6.1, {**c, "form": True}); assert p.buzz["why"] == "sure"
     assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("What is the".split()) is None
