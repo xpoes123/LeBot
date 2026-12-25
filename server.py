@@ -235,6 +235,7 @@ async def play(ws: WebSocket):
     now = lambda: time.perf_counter() - t0
     lock = asyncio.Lock()
     named = None if ws.query_params.get("recognize") else 0.0        # when the reader called on LeBot; it may not answer before that
+    closed, latest, base = bool(ws.query_params.get("gate")), "", None      # ?gate=1: nothing is a question until its opening is heard ("physics, short answer") or the client says "open"
     human, bonus = asyncio.Event(), bool(ws.query_params.get("bonus"))
     extra = [] if named == 0.0 else ["LeBot", "incorrect"]
 
@@ -280,11 +281,15 @@ async def play(ws: WebSocket):
     _hints = _hints or await asyncio.to_thread(ears.Hints)
     async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT + extra), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
-            nonlocal named
+            nonlocal named, closed
             level, raw = 0.0, ws.query_params.get("pcm")
             while (m := await ws.receive())["type"] != "websocket.disconnect":
                 if m.get("text") == "go" and p.buzz and named is None:
                     named = now()
+                if m.get("text") == "open" and closed:
+                    closed, base = False, len(latest)          # the question starts with the next word
+                if m.get("text") == "human" and closed:     # what was said so far is no ruling
+                    closed, p.text, p.changed = False, latest, now()
                 if m.get("text") == "human":            # a person buzzed: only the reader's ruling matters now
                     human.set()
                 if m.get("bytes"):
@@ -297,7 +302,7 @@ async def play(ws: WebSocket):
                     await dg.send(m["bytes"])
 
         async def down():
-            nonlocal cat, named
+            nonlocal cat, named, closed, latest, base
             hinted, busy, last = None, False, 0.0       # Flux takes one new hint list at a time
             async for raw in dg:
                 d = json.loads(raw)
@@ -311,7 +316,15 @@ async def play(ws: WebSocket):
                 text = " ".join(x for _, x in sorted(turns.items()) if x)
                 if not text:
                     continue
-                text = player.from_head(text)
+                latest = text
+                if ws.query_params.get("gate") and not p.buzz and not human.is_set():
+                    at = player.opening(text)
+                    if at is not None and (closed or base is None or at > base + 25):       # a new opening: what came before was talk
+                        closed, base = False, at
+                        p.plan.clear(); p.out.clear()
+                    if closed:
+                        continue
+                text = player.from_head(text[base or 0:])
                 if p.buzz and named is None and player.recognized(p.buzz["heard"], text):
                     named = now()
                 cat = next((c for rx, c in vod_bench.CATS if re.search(rx, " ".join(text.split()[:6]), re.I)), cat)

@@ -88,8 +88,8 @@ class Ears:
 
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False):
-        self.strong, self.think = strong, think
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False):
+        self.strong, self.think, self.gate = strong, think, gate
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
         self.level, self.voice_at = 0.0, 0.0            # how loud the reader usually is, when they last spoke
@@ -129,7 +129,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}{'&gate=1' * self.gate}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -257,7 +257,7 @@ class Game:
 
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public))
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread)      # a reread may start anywhere
         if mode != "human":
             self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "thoughts": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
@@ -275,7 +275,7 @@ class Game:
         self.n += not reread
         self.drafts = {}
         self.listen("tossup")
-        await self.show(f"{note}Question {self.n}: listening. {self.reader.display_name}, " + ("reread it for LeBot." if reread else "read now."), Reading(self), new=True)
+        await self.show(f"{note}Question {self.n}: " + (f"listening. {self.reader.display_name}, reread it for LeBot." if reread else "talk freely. LeBot starts when it hears \"toss-up\" or \"physics, short answer\"."), Reading(self), new=True)
 
     async def start_bonus(self, side, note):
         self.phase, self.bonus, self.active, self.interrupt, self.last = "bot" if side == "LeBot" else "human", side, time.monotonic(), False, "(spoken)"
@@ -363,6 +363,9 @@ class Game:
         elif k != "heard" or not q.logged:
             q.logged = True
             log.info("Q%d %s | packets %s", self.n, d, dict(self.ears.n))
+        if k == "heard" and q.gate and self.phase == "reading" and not getattr(q, "opened", False):
+            q.opened = True
+            asyncio.create_task(self.show(f"Question {self.n}: LeBot is listening.", Reading(self)))
         if k == "Error" and not q.done:
             self.phase, self.q = "idle", None
             await self.show(f"Something broke ({d['error'][:120]}). Press Next question and reread it.", Idle(self))
@@ -490,7 +493,16 @@ BUZZ = ("BUZZ", S.success, lambda g, i: g.human(i.user), False)
 async def cancel(g, i):
     if g.phase == "reading":
         g.quiet(); g.phase = "idle"
-        await g.show(f"Question {g.n} cancelled.", Idle(g))
+        if not g.reread:
+            g.n -= 1
+        if g.traces:
+            g.traces.pop()
+        await g.show("Paused: LeBot hears nothing. Press Resume when you're ready to read.", Paused(g))
+
+
+async def open_up(g, i):
+    if g.phase == "reading" and g.q:
+        await g.q.tell("open")
 
 
 async def go(g, i):
@@ -500,7 +512,8 @@ async def go(g, i):
 UNDO = ("Undo last ruling", S.secondary, lambda g, i: g.take_back())
 RULE = lambda label, style, kind: (label, style, lambda g, i: g.judge(kind))
 Idle = view(NEXT, UNDO)
-Reading = view(BUZZ, ("Cancel", S.secondary, cancel), UNDO)
+Paused = view(("Resume", S.primary, lambda g, i: g.start(reread=g.reread)), UNDO)
+Reading = view(BUZZ, ("Pause", S.secondary, cancel), ("Question started", S.secondary, open_up), UNDO)
 Called = view(("LeBot, go", S.primary, go))
 Judge = view(RULE("Right +4", S.success, "right"), RULE("Wrong", S.secondary, "wrong"), RULE("Wrong interrupt", S.danger, "neg"))
 JudgeBonus = view(RULE("Right +10", S.success, "right"), RULE("Wrong", S.secondary, "wrong"), UNDO)

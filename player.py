@@ -114,6 +114,19 @@ _START = re.compile(r"(?i)\b(?:biology|chemistry|physics|math(?:ematics)?|energy
 _NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|liba|lebeau|lebo|lebow|go ahead)\b")
 
 
+_OPEN = re.compile(r"(?i)\btoss[ -]?(?:up|of)\b|\b(?:multiple|model|muscle) choice\b|\b(?:short|chart) answer|\b(?:biology|chemistry|physics|math|maths|energy|space|science|files|toss-up)\W+(?:[\w']+\W+){0,3}?(?:answer|answered|choice)\b")
+
+
+def opening(txt):
+    """where the question being read starts, or None while people are only talking: "toss-up", "physics, short answer" and what the transcriber makes of them. The last one counts"""
+    at = None
+    for m in _OPEN.finditer(txt):
+        if at is None or m.start() - end > 40:
+            at = m.start()
+        end = m.end()
+    return at
+
+
 def from_head(txt):
     """drop chatter before "Biology, short answer": the microphone is already open while the reader says "correct, next one" """
     m = _START.search(txt)
@@ -449,6 +462,8 @@ if __name__ == "__main__":
     lac = [{"a": a, "p": p, "quick": q} for a, p, q in (("Lactate", .96, False), ("lactate", .3, True), ("Lactate", .95, False), ("Lactate (sodium lactate)", .9, False))]
     assert steady(lac, long) and not steady(lac, "Chemistry, short answer. This") and not steady(lac, long.replace("short answer", "multiple choice"))
     assert not steady([*lac[:3], {"a": "Sulfate", "p": .5, "quick": False}], long) and not steady(lac[:2], long)
+    assert opening("so that toss was funny, good choice, what do you think?") is None and opening("Also seventeen, Math chart answered. What is") == 16 and opening("Toss-up chemistry model choice: the") == 0
+    assert opening("that toss-up was so hard I thought, no way anyone gets it. Okay. Physics, short answer. What") == 65
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

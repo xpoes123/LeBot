@@ -68,6 +68,10 @@ async def main():
     b = [x for x in bot.Reading(g).children if isinstance(x, bot.Insights)][0]; await b.callback(I()); await asyncio.sleep(.05); assert len(sent) == 2 and sent[0]["ephemeral"] and sent[1]["embeds"]
     assert hasattr(bot.discord.Interaction, "edit_original_response")
     await g.close(); g.watchers[2].cancel(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y." and bot.spoken("A–B (90°) < C–C (120°)") == "A–B, then C–C"
+    # pause keeps the question number; a reread is never held back until an opening is heard
+    g = bot.Game(VC(), CH(), who(1, "Reader")); i = types.SimpleNamespace(user=who(1, "Reader")); await g.start(); assert g.q.gate; await bot.cancel(g, i); assert g.q is None and g.phase == "idle" and g.n == 0
+    g.audio(1, loud); await g.start(reread=g.reread); assert g.n == 1 and g.q.gate; await ev(type="heard", t=1, text="Physics"); assert "LeBot is listening" in CH.said[-1]
+    await g.human(who(2, "Player")); await ev(type="verdict", right=False); assert g.reread and not g.q.gate; await bot.cancel(g, i); await g.start(reread=g.reread); assert g.n == 1 and g.reread and not g.q.gate; await g.close()
     # insights:True puts the panel on the question's own message, for everyone, and the ruling still reaches it after the next question opened
     g = bot.Game(VC(), CH(), who(1, "Reader"), insights=True); await g.start(); assert g.q.think; await ev(type="check", t=2.5, quick=False, a="Light", p=.9, n=1); await ev(type="thought", t=2.9, text="Nothing is *faster*.", a="Light", p=.9)
     await ev(type="buzz", why="steady", heard="x", finished=False, t=3); await ev(type="answer", guess="Light", p=.9, t=5); await ev(type="verdict", right=True); assert g.n == 2 and len(g.panels) == 2
