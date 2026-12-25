@@ -244,7 +244,7 @@ async def play(ws: WebSocket):
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
 
     _hints = _hints or await asyncio.to_thread(ears.Hints)
-    async with websockets.connect(_FLUX + "".join("&keyterm=" + quote(w) for w in ears.FORMAT), additional_headers={"Authorization": f"Token {key}"}) as dg:
+    async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
             while (m := await ws.receive())["type"] != "websocket.disconnect":
                 if m.get("bytes"):
