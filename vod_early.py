@@ -11,7 +11,7 @@ import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
 from vod_dense import HEAD
-from player import ASKS, newest, really, ONEWORD, one_way, Early, feats, letter, named_choice, over
+from player import ASKS, newest, really, steady, ONEWORD, one_way, Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -121,6 +121,7 @@ def Model(items):
     return vod_brain.make(items)
 
 
+STEADY = True
 QSURE = .92        # how sure the quick stream must be to buzz on its own word (2 = never)
 
 
@@ -178,6 +179,10 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
             hit = np.nonzero(p >= np.array([QBAR if over(x) else bar for _, x in ms]))[0]
             if len(hit):
                 k, why = ms[hit[0]][0], "early"
+    if bar is not None and STEADY:
+        t = next((t for t, x in moments(plan, heard) if t < k and steady([c for c in plan if c["t"] + c["lat"] <= t], x)), None)
+        if t is not None:
+            k, why = t, "steady"
     if k > 1e8:
         return None, False, why
     if why == "heard choice":

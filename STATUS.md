@@ -19,6 +19,7 @@
   A misheard "incorrect" ("Dim correct") no longer counts as correct; an unclear ruling waits for the button. The first question after a server restart is slow.
   **First game against people (2026-12-25, two humans, buttons, strong mode, tossups): LeBot 96, humans 64.** LeBot 22 right, 7 misses: 5 were buzzing on chatter, 2 too-early buzzes ("in order to", ", which"), all fixed after. Of the humans' 14, 4 came after a LeBot miss.
   In 3 more LeBot's right answer came back as they buzzed, in 3 it was not sure enough, in 4 it had nothing yet.
+  **Steady rule:** before anything is asked it may now buzz when the slow model gives the same answer three checks running (each 80%+) and the quick one agrees (70%+). 29/31 on written questions, 8/8 new buzzes in replays, score about even. Came from five quizbowl questions, where the ask is the last words. Tried, not used: answering with a surer slightly older guess (mixed).
   From David's questions the same day: a pause needs real silence in the sound; the slower model's surer answer beats a newer quick guess; "wants to find out which" is not an ask;
   pattern answers from the end of W (56 of 60 exact at 93%+); lists may be answered in words once item 1 is read (7 of 8, rare). Tried, not used: two- and three-word names before the choices (about half are not word for word),
   the fast model naming a read choice (64-75% right), no early buzz while the models disagree (-8).

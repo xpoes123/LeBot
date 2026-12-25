@@ -33,7 +33,7 @@ GUILD = 1477512815580545197        # the only server it answers in: the bot is p
 WINDOW = 1.5
 QUIET_LEAVE_S = 1200
 SILENCE = b"\xf8\xff\xfe"
-WHY = {"sure": "sure of the answer", "early": "expects to have it in time", "last item": "last item started", "heard choice": "heard its choice", "both agree": "both models agree", "choice Z": "choice Z started",
+WHY = {"sure": "sure of the answer", "early": "expects to have it in time", "last item": "last item started", "heard choice": "heard its choice", "both agree": "both models agree", "steady": "same answer three times running", "choice Z": "choice Z started",
        "question mark": "question over", "pause": "reader stopped"}
 log = logging.getLogger("lebot")
 
