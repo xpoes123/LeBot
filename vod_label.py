@@ -51,5 +51,5 @@ def label(v):
 
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(7) as ex:
         print(*ex.map(label, sys.argv[1:]))

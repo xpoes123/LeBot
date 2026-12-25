@@ -171,7 +171,7 @@
    "mc": false,
    "start": 514.31,
    "end": 526.18,
-   "gold": "1, 3, 2 (n-pentane, isopentane, neopentane)",
+   "gold": "1, 3, 2",
    "buzzes": [
     [
      525.64,
@@ -191,7 +191,7 @@
    "mc": true,
    "start": 555.11,
    "end": null,
-   "gold": "fluorine",
+   "gold": "W) fluorine",
    "buzzes": [
     [
      570.6,
@@ -276,7 +276,7 @@
    "mc": true,
    "start": 968.36,
    "end": null,
-   "gold": "phenolphthalein",
+   "gold": "W) phenolphthalein",
    "buzzes": [
     [
      978.81,

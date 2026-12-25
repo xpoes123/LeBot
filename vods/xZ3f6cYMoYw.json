@@ -1,0 +1,314 @@
+{
+ "title": "NSBA season 1 (2022) xZ3f6cYMoYw",
+ "url": "https://www.youtube.com/watch?v=xZ3f6cYMoYw",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 67.21,
+   "end": 72.32,
+   "gold": "hexokinase",
+   "buzzes": [
+    [
+     72.27,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "MATH",
+   "mc": false,
+   "start": 113.23,
+   "end": 123.74,
+   "gold": "28",
+   "buzzes": [
+    [
+     124.0,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 176.01,
+   "end": 190.72,
+   "gold": "0",
+   "buzzes": [
+    [
+     191.77,
+     "?",
+     false
+    ],
+    [
+     197.22,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 253.12,
+   "end": null,
+   "gold": "W) low velocity, low Reynolds number",
+   "buzzes": [
+    [
+     263.86,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 326.32,
+   "end": null,
+   "gold": "Y) diagonal straight line followed by a horizontal line",
+   "buzzes": [
+    [
+     341.11,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 348.11,
+    "end": 368.19,
+    "buzz": [
+     368.77,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 432.16,
+   "end": null,
+   "gold": "W) orthologous",
+   "buzzes": [
+    [
+     443.7,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 449.41,
+    "end": 467.07,
+    "buzz": [
+     467.66,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "cat": "MATH",
+   "mc": false,
+   "start": 539.2,
+   "end": 544.07,
+   "gold": "pi/6",
+   "buzzes": [
+    [
+     544.33,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 707.9,
+   "end": null,
+   "gold": "continental shelf, continental slope, continental rise (1, 2, 3)",
+   "buzzes": [
+    [
+     718.29,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 772.8,
+   "end": null,
+   "gold": "electron holes",
+   "buzzes": [
+    [
+     780.31,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 989.45,
+   "end": null,
+   "gold": "125%",
+   "buzzes": [
+    [
+     996.25,
+     "?",
+     false
+    ],
+    [
+     1008.65,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1135.36,
+   "end": 1148.72,
+   "gold": "X) 211",
+   "buzzes": [
+    [
+     1148.02,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1235.17,
+   "end": 1255.44,
+   "gold": "Z) it has a higher vapor pressure than predicted by Raoult's law",
+   "buzzes": [
+    [
+     1255.63,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1301.65,
+   "end": 1315.38,
+   "gold": "ethanol",
+   "buzzes": [
+    [
+     1314.84,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1372.17,
+   "end": 1381.07,
+   "gold": "1 only (Rayleigh)",
+   "buzzes": [
+    [
+     1381.25,
+     "?",
+     false
+    ],
+    [
+     1388.29,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1463.25,
+   "end": 1472.52,
+   "gold": "1 and 2 (earthworm and cockroach)",
+   "buzzes": [
+    [
+     1471.9,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1517.69,
+   "end": null,
+   "gold": "1",
+   "buzzes": [
+    [
+     1530.18,
+     "?",
+     false
+    ],
+    [
+     1538.5,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1576.53,
+   "end": null,
+   "gold": "Y) carbon monoxide",
+   "buzzes": [
+    [
+     1585.42,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1749.49,
+   "end": 1758.42,
+   "gold": "1, 2, 3 (trimethylamine, diethyl ether, ethanol)",
+   "buzzes": [
+    [
+     1758.36,
+     "?",
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -6,15 +6,19 @@ from pathlib import Path
 import vod_nsba as N, vod_ready as R
 import vod_quick_call as K
 
+SETS = ("iso", "ssb", "nsba4")
 LV = Path.home() / "data/lebot/levels"
-src = lambda v: LV / f"{v}.json" if v in ("iso", "ssb") else N.F(v, "odds-flux")
-dst = lambda v: LV / f"{v}-terse.json" if v in ("iso", "ssb") else N.F(v, "odds-terse")
+src = lambda v: LV / f"{v}.json" if v in SETS else N.F(v, "odds-flux")
+dst = lambda v: LV / f"{v}-terse.json" if v in SETS else N.F(v, "odds-terse")
 
 
 def questions(v):
     if v == "iso":
         import iso_levels as I
         return {str(k): q for k, q in I.load()[0].items()}
+    if v == "nsba4":
+        import nsba4
+        return nsba4.questions()
     if v == "ssb":
         import vod_levels as L
         return {"|".join(k): q for k, q in L.load()[0].items()}
@@ -26,7 +30,7 @@ if __name__ == "__main__":
     for v in sys.argv[1:]:
         Q, P = questions(v), json.loads(src(v).read_text())
         out[v] = json.loads(dst(v).read_text()) if dst(v).exists() else {k: [{"t": c["t"], "heard": c["heard"]} for c in p] for k, p in P.items() if not k.endswith("|clean")}
-        todo += [(Q[k if v in ("iso", "ssb") else k.split("|")[0]], c) for k, p in out[v].items() for c in p]
+        todo += [(Q[k if v in SETS else k.split("|")[0]], c) for k, p in out[v].items() for c in p]
     with ThreadPoolExecutor(24) as ex:
         list(ex.map(lambda a: K.one(("sonnet terse", a[0], a[1]["heard"], a[1])) if "lat" not in a[1] else None, todo))
     save = lambda: [dst(v).write_text(json.dumps(o, ensure_ascii=False)) for v, o in out.items()]

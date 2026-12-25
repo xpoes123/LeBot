@@ -1,0 +1,363 @@
+{
+ "title": "NSBA season 1 (2022) ne22Z4u0z8U",
+ "url": "https://www.youtube.com/watch?v=ne22Z4u0z8U",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 134.41,
+   "end": 158.21,
+   "gold": "Z) they both have exonuclease activity",
+   "buzzes": [
+    [
+     159.02,
+     "?",
+     false
+    ],
+    [
+     163.99,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 229.05,
+   "end": null,
+   "gold": "Y) mudflow",
+   "buzzes": [
+    [
+     238.8,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 296.34,
+   "end": 304.04,
+   "gold": "magnesium-26",
+   "buzzes": [
+    [
+     303.34,
+     "?",
+     false
+    ],
+    [
+     315.05,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 419.14,
+   "end": null,
+   "gold": "lambda phage",
+   "buzzes": [
+    [
+     429.97,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 466.11,
+   "end": 474.8,
+   "gold": "temperature",
+   "buzzes": [
+    [
+     474.34,
+     "?",
+     false
+    ],
+    [
+     481.29,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 666.89,
+   "end": null,
+   "gold": "adaptive radiation",
+   "buzzes": [
+    [
+     673.97,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "MATH",
+   "mc": false,
+   "start": 727.03,
+   "end": 735.98,
+   "gold": "3",
+   "buzzes": [
+    [
+     736.78,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 863.09,
+   "end": null,
+   "gold": "1, 3, 2",
+   "buzzes": [
+    [
+     874.3,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 886.01,
+    "end": 897.14,
+    "buzz": [
+     899.41,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 944.94,
+   "end": 964.74,
+   "gold": "W) fluorine",
+   "buzzes": [
+    [
+     964.52,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1086.88,
+   "end": null,
+   "gold": "0",
+   "buzzes": [
+    [
+     1098.02,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1105.76,
+    "end": 1116.69,
+    "buzz": [
+     1122.23,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1141.86,
+   "end": 1154.81,
+   "gold": "3 only",
+   "buzzes": [
+    [
+     1154.96,
+     "?",
+     false
+    ],
+    [
+     1160.48,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1224.21,
+   "end": 1231.63,
+   "gold": "6√6",
+   "buzzes": [
+    [
+     1236.52,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1303.76,
+   "end": 1308.27,
+   "gold": "inverse seconds (1/s)",
+   "buzzes": [
+    [
+     1308.21,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1375.8,
+   "end": null,
+   "gold": "W) phenolphthalein",
+   "buzzes": [
+    [
+     1389.06,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1435.34,
+   "end": 1454.9,
+   "gold": "condensation",
+   "buzzes": [
+    [
+     1455.41,
+     "?",
+     false
+    ],
+    [
+     1463.88,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1516.0,
+   "end": 1524.86,
+   "gold": "14",
+   "buzzes": [
+    [
+     1525.12,
+     "?",
+     false
+    ],
+    [
+     1538.93,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1560.76,
+   "end": 1567.87,
+   "gold": "scutellum",
+   "buzzes": [
+    [
+     1569.66,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1633.62,
+   "end": null,
+   "gold": "W) it is acute",
+   "buzzes": [
+    [
+     1647.12,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1674.13,
+    "end": 1690.73,
+    "buzz": [
+     1691.55,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 2129.99,
+   "end": null,
+   "gold": "first order",
+   "buzzes": [
+    [
+     2137.21,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 2481.72,
+   "end": null,
+   "gold": "Late Heavy Bombardment",
+   "buzzes": [
+    [
+     2492.13,
+     "?",
+     true
+    ]
+   ]
+  }
+ ]
+}

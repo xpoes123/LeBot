@@ -852,7 +852,7 @@
    "a": "Red (and far-red) light",
    "p": 0.93,
    "lat": 1.14,
-   "ok": true
+   "ok": false
   },
   {
    "t": 7.33,
@@ -868,7 +868,7 @@
    "a": "Y",
    "p": 0.38,
    "lat": 1.51,
-   "ok": true
+   "ok": false
   },
   {
    "t": 9.01,
@@ -876,7 +876,7 @@
    "a": "Y",
    "p": 0.75,
    "lat": 0.63,
-   "ok": true
+   "ok": false
   }
  ],
  "18|first": [

@@ -162,3 +162,16 @@ counting checks in flight and 0.5 s of words after the buzz. Settings picked on 
 Quick stream alone may buzz at 95%. The lost game (SB vs ST, 36-52) becomes 48-40 / 56-32. Holds with human buzzes shifted 0.3 s either way. Early buzzes right 21 of 25 / 56 of 64.
 Four matches: 400-176 -> 408-168 / 416-160. Caveats: simulated; quick delays scaled x1.09 to the old recordings; NSBA was looked at in earlier, simpler versions of
 this test, so it is held out of fitting but not pristine; 62 tossups, so a few questions decide it. About 70% more API cost per question.
+
+## 1 v everybody: NSBA season 1 and NSBA 4 (`nsba_field.py`, `nsba4.py`)
+Two Sonnet streams + early buzz, settings frozen before these seven extra rooms and NSBA 4 were looked at. Points vs both teams combined.
+| | 1.5 s window | 2.2 s window |
+|---|---|---|
+| NSBA 1 (10 rooms, 2 packets, real audio through Flux) | 9 of 10 games won | 10 of 10 |
+| NSBA 1, earliest right buzz against all 5 rooms of a packet (~40 students) | 12 of 44 tossups | 13 of 44 |
+| NSBA 4 (49 games, exact buzz words, perfect text) | 33 of 49 games, 3140-2460 | 33 of 49, 3164-2460 |
+| ... students answer 0.0 s after the last word instead of 0.5 | 26 of 49, 2892-2708 | 28 of 49, 2924-2700 |
+| NSBA 4, earliest right buzz against the whole field (up to 6 rooms) | 73 of 239 (31%) | 77 of 239 (32%) |
+Weak spot: "identify all" and ordering questions, first against the field on 3 of 55; short answer 41%.
+Answer keys joined across rooms (majority ruling); "red" was Y in one room's labels and is Z, which moves SB vs ST to 44-48 (1.5 s) / 52-40 (2.2 s) from 48-40 / 56-32.
+Caveats: NSBA 1 buzz times assume 0.7 s from buzz to name call; NSBA 4 reads at an assumed 2.7 words/s without mis-hearing; both sets are public, so they may be in training data.
