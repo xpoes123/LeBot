@@ -13,7 +13,7 @@
 - Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. On the test copy: switch the ears to Deepgram Flux (v2/listen) and the buzzer to Sonnet 5.6 at 95% (`odds.py` still says 90%).
+1. On the test copy: switch the ears to Deepgram Flux (v2/listen) and the buzzer to Sonnet 5.6 at 92% (now set in `odds.py`; staging not updated). Fixed bar: neither opponent strength nor score is worth adapting to (`strength.py`).
    Offline: +66 a match vs +50 with nova-3. Then a live replay, then read.html, then ask David before prod.
 2. Choices without a comma after W ("W 500, x 5,000") aren't recognised, so the end buzz waits for silence.
 3. Nationals benchmark (`rNc2Kflrm9k` audio is downloaded).

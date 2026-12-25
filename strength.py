@@ -1,13 +1,17 @@
 """How strong is the opponent? Real students (ISOBowl, Oct 2026) sorted into levels; belief over levels = David's rating, then Bayes after every tossup; the belief picks the buzz bar.
   python3 strength.py          best bar per level, how fast it learns, preset / learning / both vs a flat 92%, all on held-out questions
 1 v 1, no bonuses. Rooms hold up to 8 players and only the first buzz is seen, so each player's own timing is a competing-risks estimate."""
-import collections, json, math, sys
+import collections, json, math, os, sys
 import numpy as np
 import iso_levels as I
 
 BARS = (.98, .95, .92, .9, .85, .8, .7, .6, .5)
 NB, WPS, N = 20, I.WPS, 23              # NB bins of the question + one for "after it ends"
-NAMES = (*I.NAMES, "elite x2")          # elite x2: invented, buzzes at twice the elite rate
+TOP = tuple(float(x) for x in os.environ.get("TOP", "2,4").split(","))      # invented levels above the data: elite timing at 2x / 4x the rate
+END0, END1 = (float(x) for x in os.environ.get("END", ".3,.5").split(","))      # assumed: seconds after the last word a student buzzes = END0 + random(END1)
+SURE = float(os.environ.get("SURE", 0))                                        # added to the invented levels' accuracy
+FASTER = float(os.environ.get("FASTER", 0))                                    # what if every check came back this many seconds sooner
+NAMES = (*I.NAMES, *(f"elite x{x:g}" for x in TOP))
 
 
 def fit(Q, L, lv, keep):
@@ -36,13 +40,13 @@ def fit(Q, L, lv, keep):
         x = sum(h[l, :b + 1].sum() for l, b, _ in r)
         ease[i] = (sum(e is not None for *_, e in r) + 3) / (x + 3)
     right = (ok[:, :, 1] + 6) / (ok.sum(2) + 10)
-    return np.vstack([h, 2 * h[-1]]), np.vstack([right, right[-1:]]), ease
+    return np.vstack([h, *(x * h[-1] for x in TOP)]), np.vstack([right, *(np.minimum(.97, right[-1:] + SURE) for _ in TOP)]), ease
 
 
 def bot(q, plan, bar):
     """-> (interrupt time or inf, right?, right at the end?), seconds from the first word"""
     end = len(q["words"]) / WPS
-    c = [x for x in plan if "lat" in x and "ok" in x]
+    c = [{**x, "lat": max(.2, x["lat"] - FASTER)} for x in plan if "lat" in x and "ok" in x]
     fin = [x for x in c if x["t"] + x["lat"] <= end + .4 + 2.2]
     f = bool(fin and fin[-1]["ok"])
     hit = [(x["t"] + x["lat"], x["ok"]) for x in c if x["p"] >= bar and x["t"] + x["lat"] < end + .4]
@@ -68,7 +72,7 @@ def sample(W, rng, lev, q):
         return math.inf, False, False, know
     b, end = hit[0], W["end"][q]
     early = b < NB
-    t = end * (b + rng.random()) / NB if early else end + .3 + rng.exponential(.5)
+    t = end * (b + rng.random()) / NB if early else end + END0 + rng.exponential(END1)
     return t, rng.random() < W["r"][lev, int(not early)], early, know
 
 
@@ -120,10 +124,10 @@ def job(seed, matches=250, n=700):
     A = world(Q, res, sorted(half), *fit(Q, L, lv, half)); rest = set(ids) - half
     Z = world(Q, res, sorted(rest), *fit(Q, L, lv, rest))
     VA, VZ = values(A, rng, n), values(Z, rng, n)
-    K, flat = len(NAMES), BARS.index(.92)
+    K, flat, f95 = len(NAMES), BARS.index(.92), BARS.index(.95)
     out, belief = {}, np.zeros((K, N + 1, K))
     for l in range(K):
-        for name, p0, learn in (("flat 92%", None, 0), ("right preset", prior(l, .01), 0), ("preset one too low", prior(max(0, l - 1), .01), 0), ("learns, no preset", np.ones(K) / K, 1),
+        for name, p0, learn in (("flat 92%", None, 0), ("flat 95%", "95", 0), ("right preset", prior(l, .01), 0), ("preset one too low", prior(max(0, l - 1), .01), 0), ("learns, no preset", np.ones(K) / K, 1),
                                 ("preset + learns", prior(l), 1), ("one too low + learns", prior(max(0, l - 1)), 1)):
             pts = []
             for g in range(matches):
@@ -131,7 +135,7 @@ def job(seed, matches=250, n=700):
                 for k, q in enumerate(r.choice(len(Z["end"]), N, replace=len(Z["end"]) < N)):
                     if name == "learns, no preset":
                         belief[l, k] += p / matches
-                    bi = flat if p is None else int((p @ VA).argmax())
+                    bi = flat if p is None else f95 if isinstance(p, str) else int((p @ VA).argmax())
                     d, seen = tossup(Z, np.random.default_rng([seed, l, g, k]), l, q, bi)
                     s += d
                     if learn:

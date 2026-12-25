@@ -118,3 +118,22 @@ Opponent = Opus's recorded guesses with human reaction time (a model, not real p
 **Bar that moves with the score** (`vod_scorebar.py`, `vod_scorerule.py`, 23 tossups, no bonuses, maximising P(win), student also adapts):
 hold 92% until late; lower it only when trailing late. Worth +0.5 to +1.7 points of win chance over one bar tuned on the same half of the
 questions, and the fully tuned table loses to a flat 92% on unseen questions, so use a simple rule, not the table.
+
+## Real opponents: how strong, and should the bar follow? (`iso_levels.py`, `vod_levels.py`, `strength.py`)
+Data: ISOBowl Oct 2026 (922 tossups, 397 students with 40+ tossups, in `~/data/lebot`, not committed: names) and Stanford/JHU/DASONI 2026
+(794 tossups, teams). Level = right minus wrong first buzzes per tossup. Alone, a strong student interrupts about 19% of tossups, an elite one
+(top 4%, 16 students) 26%, and buzzes at all on 61% / 78%.
+Sonnet (claude -p, text only, 150 of those tossups, checks every 2 words, 2.7 words/s, no audio errors) vs simulated students, 23 tossups, 1 v 1,
+no bonuses, held-out questions. Points / chance to win:
+| student | after-the-end reaction as assumed first: 92% / 95% bar | harsh: anticipates the end; invented levels 20 points more accurate |
+|---|---|---|
+| strong | +66 / +70, 100% | +59 / +60, 100% |
+| elite | +61 / +63, 100% | +51 / +49, 100% |
+| invented: elite, 2x the rate | +50 / +50, about 100% | +20 / +12, 84% / 72% |
+| invented: elite, 4x the rate | +35 / +33, 95% | -4 / -15, 43% / 21% |
+- Preset, learning, or both: -0.3 to +3.8 points on average over flat 92%, all of it against weak students it beats anyway; against the two
+  hardest levels every version is WORSE than flat 92%. Rejected. It is also slow to learn: right level only 24-43% of the time after 23 tossups.
+- Speed pays: harsh case at 92%, 0.25 / 0.5 / 1 s faster checks give 88 / 92 / 93% vs 2x, 50 / 59 / 65% vs 4x (from 84% and 43%).
+- Too rosy: no transcription errors, buzz times after the end are assumed, one student's timing is inferred from rooms of up to 8.
+- Memorised? Middle-school tossups written Dec 2026 (after the cutoff): 93% right with the whole question vs 95% on public sets to 2022; right
+  when 92%+ sure 187/202 vs 177/190. No sign of it.
