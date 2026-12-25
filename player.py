@@ -3,7 +3,7 @@ Two streams (Sonnet 5.6 thinking; quick = Opus 5 with thinking off, 0.46 s) chec
   sure       a check comes back sure enough (92%) and the words have asked something: answer with it
   early      the local model says a buzz now will have the right answer inside the window
   last item  one word into the last item of an "identify all" or ordering question
-  pattern    multiple choice: once the first choice shows how they are worded, the right one said that way ("positive, positive"), 90% sure (server: ASK_FORM)
+  pattern    multiple choice: once the first choice shows how they are worded, the right one said that way ("positive, positive"), 93% sure (server: ASK_FORM)
   heard choice   the answer is known in words and a choice that says it has just been read: buzz with its letter, no model call
   end        choice Z started, a "?" and 0.4 s of quiet, or 1.5 s of silence
 Multiple choice: an answer in words must be the choice word for word (rule 3-3), so it never buzzes by its own certainty.
@@ -30,7 +30,7 @@ from vod_dense import HEAD, MIN_WORDS, STEP
 
 TRAIN = Path(__file__).parent / "player_train.npz"
 BARS = {1.5: .88, 2.2: .88}      # answer window: early-buzz bar, picked in vod_mc.py
-FORM = .90                        # multiple choice, first choice read: the right one said in the same pattern ("positive, positive") may buzz at this confidence
+FORM = .93                        # multiple choice, first choice read: the right one said in the same pattern ("positive, positive") may buzz at this confidence
 ONEWORD = .95                     # multiple choice: a one-word answer may buzz before the choices at this confidence
 OVER = .60                        # early bar once a short-answer question ends in "?": nothing left to interrupt
 SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
@@ -146,7 +146,7 @@ ASK_FORM = odds.ASK.replace(_LETTERS, ("Multiple choice: if the right choice has
 def patterned(x):
     """multiple choice, the first choice has been read to its end and Y has not started: the pattern of the choices shows, so the thinking stream gets ASK_FORM"""
     a = (C.choice_at(x, 0) or (m := re.search(r"(?i)\?\s*w\s+\S", x)) and m.end() - 1) if B.is_mc(x) else None      # "...respectively? w negative negative."
-    return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.;]\s*$|[.,;:?]\s*x\b", x[a:], re.I))
+    return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.,;]\s*$|[.,;:?]\s*x\b", x[a:], re.I))
 
 
 def one_way(a):
