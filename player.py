@@ -103,8 +103,8 @@ UNREAD = re.compile(r"(?i)following (?:two|three|four|five|[2-5])\b")       # ".
 
 
 def pause(txt, short=1.5):
-    """how long a silence means the question is over: longer while choices are still to come"""
-    return 3.0 if B.is_mc(txt) and C.choice_at(txt, 3) is None else short       # also before W: the transcriber may have missed it
+    """how long a silence means the question is over: longer while choices are still to come, or when nothing has been asked yet ("The gold lab at UC Berkeley ...")"""
+    return 3.0 if (C.choice_at(txt, 3) is None if B.is_mc(txt) else not really(txt)) else short       # also before W: the transcriber may have missed it
 
 
 MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
@@ -114,10 +114,12 @@ _START = re.compile(r"(?i)\b(?:biology|chemistry|physics|math(?:ematics)?|energy
 _NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|liba|lebeau|lebo|lebow|go ahead)\b")
 
 
-_OPEN = re.compile(r"(?i)\btoss[ -]?(?:up|of)\b|\b(?:multiple|model|muscle) choice\b|\b(?:short|chart) answer|\b(?:biology|chemistry|physics|math|maths|energy|space|science|files|toss-up)\W+(?:[\w']+\W+){0,3}?(?:answer|answered|choice)\b")
+_OPEN = re.compile(r"(?i)\btoss[ -]?(?:up|of)\b|\b(?:multiple|model|muscle) choice\b|\b(?:short|chart) answer|\b(?:biology|chemistry|physics|math|maths|energy|space|science|files|toss-up)\W+(?:[\w']+\W+){0,3}?(?:answer|answered|choice)\b"
+                   r"|\bmaster\w*(?:'s)?\W+(?:short\W+)?(?:answer|dancer|dance)s?\b|\b(?:also|toss\w*)\W+(?:\w+teen|ten|eleven|twelve|twenty(?:\W?(?:one|two|three|four|five))?|\d\d?)\b")
 
 
-_MISHEARD = ((re.compile(r"(?i)\b(?:model|muscle) choice\b"), "multiple choice"),
+_MISHEARD = ((re.compile(r"(?i)\bmaster\w*(?:'s)?\W+(?:short\W+)?(?:answer|dancer|dance)s?\b"), "math short answer"),
+             (re.compile(r"(?i)\b(?:model|muscle) choice\b"), "multiple choice"),
              (re.compile(r"(?i)\b((?:biology|chemistry|physics|maths?|energy|space|science)\W+)(?:chart|should|food|showed|for) answer(?:ed)?\b"), r"\1short answer"))
 
 
@@ -473,9 +475,9 @@ if __name__ == "__main__":
     lac = [{"a": a, "p": p, "quick": q} for a, p, q in (("Lactate", .96, False), ("lactate", .3, True), ("Lactate", .95, False), ("Lactate (sodium lactate)", .9, False))]
     assert steady(lac, long) and not steady(lac, "Chemistry, short answer. This") and not steady(lac, long.replace("short answer", "multiple choice"))
     assert not steady([*lac[:3], {"a": "Sulfate", "p": .5, "quick": False}], long) and not steady(lac[:2], long)
-    assert opening("so that toss was funny, good choice, what do you think?") is None and opening("Also seventeen, Math chart answered. What is") == 16 and opening("Toss-up chemistry model choice: the") == 0
+    assert opening("so that toss was funny, good choice, what do you think?") is None and opening("Also seventeen, Math chart answered. What is") == 0 and opening("Toss-up chemistry model choice: the") == 0
     assert opening("that toss-up was so hard I thought, no way anyone gets it. Okay. Physics, short answer. What") == 65
-    assert B.is_mc(tidy("physics model choice, a rowboat")) and tidy("Toss-up math should answer. What") == "Toss-up math short answer. What" and tidy("What should answer the model") == "What should answer the model"
+    assert B.is_mc(tidy("physics model choice, a rowboat")) and tidy("Toss-up math should answer. What") == "Toss-up math short answer. What" and tidy("Also seventeen master dancers, while the") == "Also seventeen math short answer, while the" and opening("You're very confident. Also seventeen math short answer, while") == 23 and pause("energy short answer. The gold lab at UC Berkeley") == 3 and pause("energy short answer. What is the gold lab") == 1.5 and tidy("What should answer the model") == "What should answer the model"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
