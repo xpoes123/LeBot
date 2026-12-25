@@ -21,6 +21,7 @@ from sklearn.preprocessing import StandardScaler
 
 import os
 import ears
+import odds
 import vod_bench as B
 import vod_cuts as C
 import vod_odds as O
@@ -28,6 +29,7 @@ from vod_dense import HEAD, MIN_WORDS, STEP
 
 TRAIN = Path(__file__).parent / "player_train.npz"
 BARS = {1.5: .88, 2.2: .88}      # answer window: early-buzz bar, picked in vod_mc.py
+FORM = .90                        # multiple choice, first choice read: the right one said in the same pattern ("positive, positive") may buzz at this confidence
 ONEWORD = .95                     # multiple choice: a one-word answer may buzz before the choices at this confidence
 OVER = .60                        # early bar once a short-answer question ends in "?": nothing left to interrupt
 SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
@@ -127,6 +129,17 @@ def finished(b):
     """had the reader finished when this buzz came? Otherwise it was an interrupt. b = Player.buzz or {why, heard}"""
     x = b["heard"].rstrip()
     return b["why"] in ("question mark", "pause") or x.endswith("?") and not B.is_mc(x) and not UNREAD.search(x) or x.endswith(".") and (B.is_mc(x) and C.choice_at(x, 3) is not None or (last_item(x) or 0) >= 1)
+
+
+_LETTERS = re.search(r"Multiple choice: if choices are being read, answer with the letter W, X, Y or Z only.*?; if no choice", odds.ASK)[0]
+ASK_FORM = odds.ASK.replace(_LETTERS, ("Multiple choice: if the right choice has been read, answer with its letter only (work out the right content from knowledge first). If it has not been read yet but the choices so far show the pattern they all follow (\"negative, negative\"; \"increases, decreases\"; "
+ "\"3 to 1\"; a bare name or number), answer with the right choice in that same pattern, exactly as it will be read, no letter, no explanation; p is then the chance that a choice says exactly those words. If its wording can't be known, bet on the letter it will be; if no choice"))
+
+
+def patterned(x):
+    """multiple choice, the first choice has been read to its end and Y has not started: the pattern of the choices shows, so the thinking stream gets ASK_FORM"""
+    a = C.choice_at(x, 0) if B.is_mc(x) else None
+    return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.;]\s*$|[.,;:?]\s*x[,.:)]", x[a:], re.I))
 
 
 def one_way(a):
@@ -231,7 +244,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"])) and ASKS.search(HEAD.sub("", c["heard"])):
+        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and ASKS.search(HEAD.sub("", c["heard"])):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
@@ -315,6 +328,10 @@ if __name__ == "__main__":
     check()
     assert from_head("Correct. Next one, Earth and space, multiple choice. Which") == "Earth and space, multiple choice. Which" and from_head("What is chemistry") == "What is chemistry"
     assert recognized("which robot is", "which robot is the best LeBot") and not recognized("which robot is", "Which robot is the")
+    signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
+    assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
+    p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
+    p.result(6, dict(c)); assert not p.buzz; p.result(6.1, {**c, "form": True}); assert p.buzz["why"] == "sure"
     assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("What is the".split()) is None
     assert not REALLY.search("Lucas is studying transcription, the process where DNA is converted into mRNA, which can later be used") and REALLY.search("In which organelle") and REALLY.search("Water does what") and REALLY.search("At night, how")
     assert finished({"why": "sure", "heard": "What gas is this?"}) and not finished({"why": "sure", "heard": "What gas is"}) and not finished({"why": "choice Z", "heard": "Multiple choice. Which gas? W, neon. X, argon. Y, xenon. Z,"})

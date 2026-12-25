@@ -202,7 +202,7 @@ def _bonus_client(_c=[]):
 
 
 BONUS_BRAIN = "sonnet"     # 118 of 122 recorded bonuses, Opus 116, and faster
-RECOGNIZE_S = 10      # /play?recognize=1: answer anyway after this long
+RECOGNIZE_S = 6      # /play?recognize=1: answer anyway after this long
 
 
 @app.websocket("/play")
@@ -246,10 +246,11 @@ async def play(ws: WebSocket):
         c, r = None, {}
         try:
             s = time.perf_counter()
-            a = odds.args(*(WAYS["opus5"] if quick else (model, odds.ASK)), heard, cat, 8)
+            form = not quick and player.patterned(heard)
+            a = odds.args(*(WAYS["opus5"] if quick else (model, player.ASK_FORM if form else odds.ASK)), heard, cat, 8)
             a["extra_body"] |= {"thinking": {"type": "disabled"}} if quick else {}
             r = odds.read(await _claude.messages.create(**a), heard, *((5, 25) if quick else (usd_in, usd_out)), s)
-            c = {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": r["p"], "quick": quick}
+            c = {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": r["p"], "quick": quick, "form": form}
         except Exception as e:
             r = {"error": repr(e)[:200]}
         p.out.pop(n, None)
@@ -331,7 +332,7 @@ async def play(ws: WebSocket):
             nonlocal count, named
             if bonus:
                 return await whole_bonus()
-            told = False
+            told, drafted = False, None
             while True:
                 t = now()
                 if human.is_set():
@@ -350,6 +351,10 @@ async def play(ws: WebSocket):
                         j.add_done_callback(jobs.discard)
                 if p.buzz and named is None:
                     if t < p.buzz["t"] + RECOGNIZE_S:
+                        best = p.buzz["sure"] or next((c for c in reversed(p.plan) if c["t"] <= p.buzz["t"] + player.RUN), None)
+                        if best and (g := player.letter(best["a"]) or best["a"]) != drafted:
+                            drafted = g
+                            await say(type="draft", guess=g)
                         await asyncio.sleep(.02); continue
                     named = t                               # nobody called on it, or the transcriber missed it
                 if p.buzz and named:

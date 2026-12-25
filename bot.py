@@ -91,9 +91,32 @@ class Question:
     def __init__(self, on_event, mode="tossup", wait=True):
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
+        self.level, self.voice_at = 0.0, 0.0            # how loud the reader usually is, when they last spoke
 
     def feed(self, pcm):
         self.buf.append(pcm); self.heard_at = time.monotonic()
+        x = np.frombuffer(pcm, np.int16).astype(float)
+        loud = float(np.sqrt((x * x).mean())) if len(x) else 0
+        if loud > max(150, .25 * self.level):
+            self.voice_at = self.heard_at
+            self.level += .05 * (loud - self.level) if self.level else loud
+
+    async def called_on(self):
+        """after the buzz: the reader falls silent, then says something short. That is LeBot's name, however the transcriber spells it; no need to wait for the text"""
+        await asyncio.sleep(.5)                         # the beep may come back through the reader's microphone
+        quiet, began = False, None
+        while not self.done:
+            now, talking = time.monotonic(), time.monotonic() - self.voice_at < .15
+            if not quiet:
+                quiet = now - self.voice_at >= .3
+            elif talking:
+                began = began or now
+            elif began:
+                if self.voice_at - began >= .12:        # shorter is a click
+                    log.info("called on (voice)")
+                    return await self.tell("go")
+                began = None
+            await asyncio.sleep(.02)
 
     async def tell(self, word):
         if word == "human":
@@ -119,12 +142,14 @@ class Question:
                         x = bytes(1280)
                     if x:
                         await ws.send(x)
-            task = asyncio.create_task(up())
+            task, ear = asyncio.create_task(up()), None
             try:
                 async for m in ws:
                     d = json.loads(m)
                     if d["type"] == "heard":
                         self.text = d["text"]
+                    if d["type"] == "buzz" and self.wait:
+                        ear = asyncio.create_task(self.called_on())
                     if d["type"] == "answer":
                         self.done = True
                     await self.on_event(d)
@@ -132,6 +157,8 @@ class Question:
                     await self.on_event({"type": "Error", "error": "the server hung up"})
             finally:
                 task.cancel()
+                if ear:
+                    ear.cancel()
 
 
 def beep(hz, s=.22):
@@ -149,6 +176,7 @@ class Game:
     """Everything about one duel; at most one per server."""
     def __init__(self, vc, channel, reader, player, bonuses=False):
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
+        self.drafts = {}
         self.vc, self.channel, self.reader, self.player = vc, channel, reader, player
         self.loop, self.http = asyncio.get_running_loop(), httpx.AsyncClient(timeout=4)
         self.score, self.n, self.phase, self.q, self.task, self.msg, self.who, self.loud = {"LeBot": 0, "Humans": 0}, 0, "idle", None, None, None, None, 0
@@ -171,14 +199,24 @@ class Game:
             self.vc.stop()
         self.vc.play(discord.PCMAudio(io.BytesIO(pcm)))
 
+    async def voice(self, text):
+        r = await self.http.post("https://api.deepgram.com/v1/speak?model=aura-2-thalia-en&encoding=linear16&sample_rate=48000&container=none",
+                                 headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY']}"}, json={"text": spoken(text)})
+        r.raise_for_status()
+        return np.repeat(np.frombuffer(r.content[:len(r.content) // 2 * 2], np.int16), 2).tobytes()
+
+    def draft(self, text):
+        """have the likely answer spoken already by the time LeBot is called on"""
+        if text not in self.drafts:
+            self.drafts[text] = asyncio.create_task(self.voice(text))
+        return self.drafts[text]
+
     async def say(self, text):
         try:
-            r = await self.http.post("https://api.deepgram.com/v1/speak?model=aura-2-thalia-en&encoding=linear16&sample_rate=48000&container=none",
-                                     headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY']}"}, json={"text": spoken(text)})
-            r.raise_for_status()
+            pcm = await self.draft(text)
             while self.vc.is_playing():
                 await asyncio.sleep(.02)
-            self.play(np.repeat(np.frombuffer(r.content[:len(r.content) // 2 * 2], np.int16), 2).tobytes())
+            self.play(pcm)
         except Exception as e:
             log.warning("could not speak the answer: %r", e)
 
@@ -208,6 +246,7 @@ class Game:
             return
         self.phase, self.who, self.loud, self.active, self.reread, self.bonus = "reading", None, 0, time.monotonic(), reread, None
         self.n += not reread
+        self.drafts = {}
         self.listen("tossup")
         await self.show(f"{note}Question {self.n}: listening. {self.reader.display_name}, " + ("reread it for LeBot." if reread else "read now."), Reading(self), new=True)
 
@@ -238,6 +277,8 @@ class Game:
         k = d["type"]
         if k == "check":
             log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
+        elif k == "heard" and self.phase == "bot" and not self.bonus and not q.done:
+            log.info("Q%d   after the buzz: %s", self.n, d["text"][q.at:])
         elif k != "heard" or not q.logged:
             q.logged = True
             log.info("Q%d %s | packets %s", self.n, d, dict(self.ears.n))
@@ -248,6 +289,8 @@ class Game:
             self.phase, self.who, self.interrupt, q.why, q.at = "bot", "LeBot", not d.get("finished"), WHY.get(d["why"], d["why"]), len(d["heard"])
             self.play(beep(880))
             await self.show(f"🔔 **LeBot buzzed** ({q.why}). Say \"LeBot\" to call on it.\n> {d['heard']} **[buzz]**", Called(self))
+        elif k == "draft" and self.phase == "bot" and d["guess"] != "UNKNOWN":
+            self.draft(d["guess"])
         elif k == "answer" and self.phase == "bot":
             self.last = a = "no answer" if d["guess"] == "UNKNOWN" else d["guess"]
             asyncio.create_task(self.say(a))
