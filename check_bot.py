@@ -49,6 +49,6 @@ async def main():
     await g.start(); await ev(type="buzz", why="sure", heard="x", finished=True); await ev(type="answer", guess="7", p=.9); await ev(type="verdict", right=True); assert g.bonus == "LeBot" and g.q.mode == "bonus"
     await ev(type="answer", guess="8", p=.9); await ev(type="verdict", right=True); assert g.score["LeBot"] == 26 and g.phase == "reading" and not g.bonus
     await g.human(who(2, "Player")); await ev(type="verdict", right=True); assert g.bonus == "Humans" and g.q.mode == "human"; await ev(type="verdict", right=False); assert g.score["Humans"] == 12 and g.phase == "reading"
-    await g.close(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y."
+    await g.close(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y." and bot.spoken("A–B (90°) < C–C (120°)") == "A–B, then C–C"
     print("game ok")
 asyncio.run(main())

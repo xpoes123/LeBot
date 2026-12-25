@@ -170,6 +170,7 @@ def beep(hz, s=.22):
 
 def spoken(answer):
     a = re.sub(r"\s*\(.*?\)", "", answer).strip()
+    a = re.sub(r"\s*(?:<|→|->)\s*", ", then ", a)
     return a.replace("^", " to the ").replace("√", "root ") if len(a) > 1 else a + "."
 
 
