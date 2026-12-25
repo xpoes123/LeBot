@@ -13,7 +13,9 @@
 - **Discord bot** (`bot.py`): `/duel [player]`, `/stop`. Runs on the desktop as user units `lebot-discord` + `lebot-tunnel`, against the VPS test copy. Own venv `~/data/lebot/dcvenv` (`requirements-bot.txt`; davey must stay 0.1.7).
   Hears real people through Discord's encryption (David read 5 questions, 2026-12-25). It beeps, waits to be called on ("LeBot"), answers, hears "correct"/"incorrect", keeps score, goes on by itself; Undo; `bonuses:True` = 10 points to whoever got the tossup.
   Those last parts passed with synthetic speech through the test copy and a fake call (`check_bot.py`), not yet with a person.
-  Next: multiple choice, "I know the content" as its own number, separate from "I know the exact words", so it can buzz as the right choice starts. Only lowering the bar on today's number: extra buzzes right 14 of 19, not worth it.
+  First real games (2026-12-25): 16 of 16 ruled questions right. Called on by voice (silence, then a short word), not by spelling; it had waited up to 8 s. Not yet tried by a person since that fix.
+  Multiple choice in the choices' pattern: right wording about 59 of 62 when 85%+ sure after hearing only W (130 bank questions).
+  Next: `strong:True` for top students: both models agree before the ask at 95% (28 of 33 right, 1-2 s sooner), or agree after it at 70/80% (11 of 12).
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next

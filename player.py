@@ -3,6 +3,7 @@ Two streams (Sonnet 5.6 thinking; quick = Opus 5 with thinking off, 0.46 s) chec
   sure       a check comes back sure enough (92%) and the words have asked something: answer with it
   early      the local model says a buzz now will have the right answer inside the window
   last item  one word into the last item of an "identify all" or ordering question
+  pattern    multiple choice: once the first choice shows how they are worded, the right one said that way ("positive, positive"), 90% sure (server: ASK_FORM)
   heard choice   the answer is known in words and a choice that says it has just been read: buzz with its letter, no model call
   end        choice Z started, a "?" and 0.4 s of quiet, or 1.5 s of silence
 Multiple choice: an answer in words must be the choice word for word (rule 3-3), so it never buzzes by its own certainty.
@@ -128,7 +129,9 @@ def verdict(words):
 def finished(b):
     """had the reader finished when this buzz came? Otherwise it was an interrupt. b = Player.buzz or {why, heard}"""
     x = b["heard"].rstrip()
-    return b["why"] in ("question mark", "pause") or x.endswith("?") and not B.is_mc(x) and not UNREAD.search(x) or x.endswith(".") and (B.is_mc(x) and C.choice_at(x, 3) is not None or (last_item(x) or 0) >= 1)
+    if B.is_mc(x):                                  # a pause between choices is not the end
+        return C.choice_at(x, 3) is not None and (b["why"] == "pause" or x.endswith("."))
+    return b["why"] in ("question mark", "pause") or x.endswith("?") and not UNREAD.search(x) or x.endswith(".") and (last_item(x) or 0) >= 1
 
 
 _LETTERS = re.search(r"Multiple choice: if choices are being read, answer with the letter W, X, Y or Z only.*?; if no choice", odds.ASK)[0]
@@ -334,6 +337,7 @@ if __name__ == "__main__":
     p.result(6, dict(c)); assert not p.buzz; p.result(6.1, {**c, "form": True}); assert p.buzz["why"] == "sure"
     assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("What is the".split()) is None
     assert not REALLY.search("Lucas is studying transcription, the process where DNA is converted into mRNA, which can later be used") and REALLY.search("In which organelle") and REALLY.search("Water does what") and REALLY.search("At night, how")
+    assert not finished({"why": "pause", "heard": signs}) and finished({"why": "sure", "heard": signs + " X: a b. Y: c d. Z: e f."})
     assert finished({"why": "sure", "heard": "What gas is this?"}) and not finished({"why": "sure", "heard": "What gas is"}) and not finished({"why": "choice Z", "heard": "Multiple choice. Which gas? W, neon. X, argon. Y, xenon. Z,"})
     ws = [float(x) for x in sys.argv[1:]] or BARS
     sys.argv = ["x", "1.5", ".5"]
