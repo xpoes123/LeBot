@@ -61,6 +61,7 @@ class Replay:
     """One question; the state and rules mirror read.html. All times are seconds since the clip's first sample."""
 
     LISTEN = ""      # extra /listen parameters
+    SOCKET = "listen"
 
     def __init__(self, http, pcm, category, mode, observe=False, ears=False):
         self.ears = ears             # transcript timing only: no model calls at all
@@ -243,7 +244,7 @@ class Replay:
             "ffmpeg", "-v", "error", "-probesize", "32", "-analyzeduration", "0", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
             "-i", "pipe:0", "-c:a", "libopus", "-b:a", "48k", "-flush_packets", "1", "-cluster_time_limit", "100",
             "-f", "webm", "pipe:1", stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE)
-        async with websockets.connect(f"ws{BASE[4:]}/listen?key={key}{self.LISTEN}", max_size=None) as ws:
+        async with websockets.connect(f"ws{BASE[4:]}/{self.SOCKET}?key={key}{self.LISTEN}", max_size=None) as ws:
             self.t0 = time.perf_counter()
 
             async def feed():

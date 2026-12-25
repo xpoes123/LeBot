@@ -184,6 +184,114 @@ async def listen(ws: WebSocket):
         pass
 
 
+_early, _claude = {}, None
+CHECKS_MAX = 120     # per question, both streams: caps the spend on /play
+
+
+@app.websocket("/play")
+async def play(ws: WebSocket):
+    """One tossup, played on the server where the words arrive first (player.py): browser audio in, {type: heard | check | buzz | answer} out."""
+    import time
+    import anthropic
+    import websockets
+    import player
+    import vod_bench
+    from vod_quick_call import TERSE
+    global _claude
+    if not _key_ok(ws.query_params.get("key", "")):
+        return await ws.close(code=1008)
+    window = 2.2 if ws.query_params.get("window") == "2.2" else 1.5
+    await ws.accept()
+    key = os.environ.get("DEEPGRAM_API_KEY", "")
+    if not key:
+        await ws.send_text(json.dumps({"type": "Error", "error": "server has no DEEPGRAM_API_KEY"}))
+        return await ws.close()
+    if window not in _early:
+        _early[window] = await asyncio.to_thread(player.load, window)
+    _claude = _claude or anthropic.AsyncAnthropic(max_retries=0)
+    p, cat, turns, jobs, count = player.Player(_early[window], window), ws.query_params.get("cat", "")[:20], {}, set(), 0
+    model, _, usd_in, usd_out = odds.BRAINS["sonnet"]
+    t0 = time.perf_counter()
+    now = lambda: time.perf_counter() - t0
+    lock = asyncio.Lock()
+
+    async def say(**d):
+        async with lock:
+            await ws.send_text(json.dumps(d))
+
+    async def check(n, quick, heard, sent):
+        c, r = None, {}
+        try:
+            s = time.perf_counter()
+            r = odds.read(await _claude.messages.create(**odds.args(model, TERSE if quick else odds.ASK, heard, cat, 8)), heard, usd_in, usd_out, s)
+            c = {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": r["p"], "quick": quick}
+        except Exception as e:
+            r = {"error": repr(e)[:200]}
+        p.out.pop(n, None)
+        if c:
+            p.result(now(), c)
+        await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
+
+    async with websockets.connect(_FLUX, additional_headers={"Authorization": f"Token {key}"}) as dg:
+        async def up():
+            while (m := await ws.receive())["type"] != "websocket.disconnect":
+                if m.get("bytes"):
+                    await dg.send(m["bytes"])
+
+        async def down():
+            nonlocal cat
+            async for raw in dg:
+                d = json.loads(raw)
+                if d.get("type") == "Error":
+                    return await say(type="Error", error=str(d)[:300])
+                if d.get("type") != "TurnInfo":
+                    continue
+                turns[d["turn_index"]] = d.get("transcript") or ""
+                text = " ".join(x for _, x in sorted(turns.items()) if x)
+                if not text:
+                    continue
+                cat = next((c for rx, c in vod_bench.CATS if re.search(rx, " ".join(text.split()[:6]), re.I)), cat)
+                new = text != p.text
+                p.hear(now(), text)
+                if new:
+                    await say(type="heard", t=round(now(), 2), text=text)
+
+        async def clock():
+            nonlocal count
+            told = False
+            while True:
+                t = now()
+                if turns:
+                    p.tick(t)
+                if p.buzz and not told:
+                    told = True
+                    await say(type="buzz", t=round(p.buzz["t"], 2), why=p.buzz["why"], heard=p.buzz["heard"])
+                if (heard := p.want(t)) and count < CHECKS_MAX:
+                    for quick in (True, False):
+                        count += 1
+                        p.out[count] = t
+                        j = asyncio.create_task(check(count, quick, heard, t))
+                        jobs.add(j)
+                        j.add_done_callback(jobs.discard)
+                if p.buzz and (c := p.answer(t)):
+                    return await say(type="answer", t=round(t, 2), guess=c["a"], p=c["p"], quick=c["quick"])
+                if p.buzz and t > p.buzz["t"] + 6:
+                    return await say(type="answer", t=round(t, 2), guess="UNKNOWN", p=0, quick=False)
+                await asyncio.sleep(.02)
+        tasks = [asyncio.create_task(x()) for x in (up, down, clock)]
+        done, _ = await asyncio.wait(tasks, timeout=LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)
+        failed = next((t.exception() for t in done if t.exception()), None)
+        for t in [*tasks, *jobs]:
+            t.cancel()
+        await asyncio.gather(*tasks, *jobs, return_exceptions=True)
+    try:
+        if failed:
+            await say(type="Error", error=repr(failed)[:300])
+        await ws.close()
+    except Exception:
+        pass
+
+
 RELISTEN_MAX = 2_000_000   # ~2 min of browser opus; a tossup is ~15 s (~130 KB)
 
 

@@ -1,0 +1,215 @@
+"""The live tossup player: buzz first, answer after. Same rules as the simulations in vod_early.py and vod_lists.py, which import their features and rules from here.
+Two Sonnet streams (thinking, and quick = answer only) check the transcript every STEP seconds. Whichever comes first buzzes:
+  sure       a check comes back sure enough (thinking 92%, quick 95%): answer with it
+  early      the local model says a buzz now will have the right answer inside the window
+  last item  one word into the last item of an "identify all" or ordering question
+  end        choice Z started, a "?" and 0.4 s of quiet, or 1.5 s of silence
+After a buzz the newest check inside the window is the answer.
+  python3 player.py export     player_train.npz from the recorded tossups (needs ~/data/lebot)
+  python3 player.py [window]   self-check: same decisions as vod_early.play on recorded games"""
+import re
+import sys
+from pathlib import Path
+
+import numpy as np
+from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+import vod_bench as B
+import vod_cuts as C
+import vod_odds as O
+from vod_dense import HEAD, MIN_WORDS, STEP
+
+TRAIN = Path(__file__).parent / "player_train.npz"
+BARS = {1.5: .90, 2.2: .86}      # answer window: early-buzz bar, picked in vod_early.py
+SURE = {False: .92, True: .95}   # quick stream?: how sure one check must be to buzz on its own
+RUN = .5                         # the reader finishes the word after a buzz
+
+norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
+ASKS = re.compile(r"(?i)\b(what|which|who|how|where|when|identify|order|name|evaluate|find|rank)\b")
+LIST = re.compile(r"(?i)\b(identify all|identify which|(?:order|rank|arrange)\b.{0,40}\bfollowing)")
+COUNT = {"two": 2, "three": 3, "four": 4, "five": 5, "2": 2, "3": 3, "4": 4, "5": 5}
+SAY = {1: "one|1", 2: "two|2", 3: "three|3", 4: "four|4", 5: "five|5"}
+
+
+def last_item(txt):
+    """-> words heard since the last item's number (0 = only the number so far), or None if it has not started"""
+    m = LIST.search(txt)
+    if not m:
+        return None
+    c = re.search(r"(?i)following\s+(two|three|four|five|[2-5])\b", txt[m.start():])
+    n, at = COUNT[c[1].lower()] if c else 3, m.start() + (c.end() if c else 0)
+    for i in range(1, n + 1):              # the numbers must come in order: "one, ... two, ... three, ..."
+        k = re.compile(rf"(?i)(?:^|[\s.,;:?])(?:{SAY[i]})[).,:]?(?=\s|$)").search(txt, at)
+        if not k:
+            return None
+        at = k.end()
+    return len(re.findall(r"\w+", txt[at:]))
+
+
+def feats(plan, txt, t):
+    """what the early-buzz model sees at time t; plan = checks {t sent, lat, heard, a, p, quick} in sending order"""
+    back = [c for c in plan if c["t"] + c["lat"] <= t]
+    a = back[-1] if back else None
+    q = HEAD.sub("", txt).strip()
+    w, mc = q.split(), B.is_mc(txt)
+    m = list(ASKS.finditer(q))
+    same = 0
+    for c in reversed(back):
+        if norm(c["a"])[:12] != norm(a["a"])[:12]:
+            break
+        same += 1
+    k, f = next((c for c in reversed(back) if not c.get("quick")), None), next((c for c in reversed(back) if c.get("quick")), None)
+    choices = next((i for i in (3, 2, 1, 0) if mc and C.choice_at(txt, i) is not None), -1) + 1
+    return [a["p"] if a else 0, max((c["p"] for c in back), default=0), same, back[-2]["p"] if len(back) > 1 else 0, len(back),
+            t - a["t"] if a else 5, len(w), len(q[m[-1].start():].split()) if m else 0, len(m), txt.rstrip().endswith("?"), bool(mc), choices,
+            bool(re.search(r"(?i)identify all|order the|rank", q)), len(re.findall(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b", q)),
+            len(w) - len(HEAD.sub("", a["heard"]).split()) if a else len(w), bool(a and re.fullmatch(r"[WXYZ]", str(a["a"]).strip())),
+            k["p"] if k else 0, f["p"] if f else 0, bool(k and f and norm(k["a"])[:12] == norm(f["a"])[:12])]
+
+
+class Early:
+    """P(the answer is right inside the window | buzz now): logistic regression and boosted trees, averaged"""
+    def __init__(self, X, y, w):
+        self.m = [make_pipeline(StandardScaler(), LogisticRegression(C=.3, max_iter=2000)).fit(X, y, logisticregression__sample_weight=w),
+                  HistGradientBoostingClassifier(max_depth=3, learning_rate=.05, max_iter=120, min_samples_leaf=60, l2_regularization=5, random_state=0).fit(X, y, sample_weight=w)]
+
+    def __call__(self, X):
+        return np.mean([m.predict_proba(np.array(X, float))[:, 1] for m in self.m], 0)
+
+
+def load(window):
+    d = np.load(TRAIN)
+    return Early(d["X"].astype(float), d[f"y{window}"], d["w"])
+
+
+class Player:
+    """One question. hear() / result() / tick() with the time in seconds; .buzz is set once it buzzes. No I/O, so recordings replay exactly."""
+    def __init__(self, model, window=1.5, lists=True):
+        self.model, self.window, self.bar, self.lists = model, window, BARS[window], lists
+        self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
+        self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
+
+    def _buzz(self, t, why, c=None):
+        self.buzz = {"t": t, "why": why, "sure": c, "heard": self.text}
+
+    def hear(self, t, text):
+        if text != self.text:
+            self.text, self.changed = text, t
+        if not self.buzz:
+            self._decide(t)
+
+    def _decide(self, t):
+        x = self.text
+        if B.is_mc(x) and C.choice_at(x, 3) is not None:
+            self._buzz(t, "choice Z")
+        elif self.lists and (last_item(x) or 0) >= 1:
+            self._buzz(t, "last item")
+        elif O.started(x) and self.model([feats(self.plan, x, t)])[0] >= self.bar:
+            self._buzz(t, "early")
+
+    def want(self, t):
+        """the text to send to both streams now, or None"""
+        x = self.text
+        if x == self.seen or len(HEAD.sub("", x).split()) < MIN_WORDS:
+            return None
+        if self.buzz:
+            due = not self.buzz["sure"] and t <= self.buzz["t"] + RUN
+        else:
+            due = t - self.sent >= STEP or self.lists and last_item(x) is not None
+        if due:
+            self.sent, self.seen = t, x
+            return x
+
+    def result(self, t, c):
+        """a check came back: c = {t sent, lat, heard, a, p, quick}"""
+        self.plan.append(c)
+        self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
+        if self.buzz:
+            return
+        if c["p"] >= SURE[c["quick"]]:
+            self._buzz(t, "sure", c)
+        else:
+            self._decide(t)
+
+    def tick(self, t):
+        x = self.text
+        if self.buzz or not x:
+            return
+        if B.ends_question(x) and len(x.split()) >= 10 and t - self.changed >= O.QUIET_S:
+            self._buzz(t, "question mark")
+        elif O.started(x) and t - self.changed >= 1.5:
+            self._buzz(t, "pause")
+
+    def answer(self, t, slack=.1):
+        """after the buzz: the check to answer with, once nothing newer can make it into the window; else None"""
+        if self.buzz["sure"]:
+            return self.buzz["sure"]
+        have = [c for c in self.plan if c["t"] <= self.buzz["t"] + RUN and c["a"].upper() != "UNKNOWN"]
+        late = t >= self.buzz["t"] + self.window - slack
+        busy = t < self.buzz["t"] + RUN or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
+        return have[-1] if have and (late or not busy) else None
+
+
+def export():
+    sys.argv = ["x", "1.5", ".5"]
+    import vod_early as E
+    items, out = E.text_sets() + [x for v in E.FOUR for x in E.match(v).values()], {}
+    for w in BARS:
+        E.WIN = w
+        out["X"], out[f"y{w}"], out["w"] = E.rows(items)
+    np.savez_compressed(TRAIN, **{**out, "X": out["X"].astype(np.float32)})
+    print(len(items), "tossups,", len(out["X"]), "moments,", TRAIN.stat().st_size // 1024, "KB")
+
+
+def replay(plan, heard, model, window, lists=False):
+    """recorded transcript + recorded checks through Player -> (buzz time, why)"""
+    p = Player(model, window, lists)
+    ev = sorted([(h[0], 0, h[1]) for h in heard] + [(c["t"] + c["lat"], 1, {**c, "quick": bool(c.get("quick"))}) for c in plan], key=lambda e: e[:2])
+    end = ev[-1][0] + 3
+    for i, (t, kind, x) in enumerate(ev):
+        p.hear(t, x) if kind == 0 else p.result(t, x)
+        nxt = ev[i + 1][0] if i + 1 < len(ev) else end
+        while not p.buzz and t + .01 < nxt:
+            t += .01; p.tick(t)
+        if p.buzz:
+            return p.buzz["t"], p.buzz["why"]
+    return None, "never"
+
+
+def check():
+    T = "Physics short answer. Identify all of the following three types of scattering that are elastic. One, Rayleigh. Two, Raman."
+    assert last_item(T) is None and last_item(T + " Three") == 0 and last_item(T + " Three, Compton.") == 1
+    assert last_item("Biology, short answer. Order the following three compounds by point: 1) A one; 2) B; 3) C d") == 2
+    assert last_item("Math, short answer. What are three of the one, two, three") is None
+    p = Player(lambda X: [0.0])
+    p.hear(1, T); assert p.want(1) == T and p.want(1.1) is None and not p.buzz
+    p.out = {1: 1, 2: 1}
+    p.hear(1.8, T + " Three, Compton"); assert p.buzz["why"] == "last item" and p.want(1.8) and p.answer(2) is None
+    p.out = {3: 1.8, 4: 1.8}
+    p.result(2.4, {"t": 1.8, "lat": .6, "heard": T, "a": "1", "p": .5, "quick": True}); p.out = {4: 1.8}
+    assert p.answer(2.5) is None and p.answer(3.25)["a"] == "1"            # waits for the thinking stream until the window closes
+    p.result(2.8, {"t": 1.8, "lat": 1, "heard": T, "a": "1, 3", "p": .5, "quick": False}); p.out = {}
+    assert p.answer(2.85)["a"] == "1, 3"
+    print("rules ok")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["export"]:
+        export(); sys.exit()
+    check()
+    ws = [float(x) for x in sys.argv[1:]] or BARS
+    sys.argv = ["x", "1.5", ".5"]
+    import vod_early as E
+    E.QSURE = SURE[True]
+    for w in ws:
+        E.WIN, m, n, bad = w, load(w), 0, []
+        for v in E.NSBA:
+            for k, (plan, heard) in E.match(v).items():
+                a, b = E.play(plan, heard, m, BARS[w]), replay(plan, heard, m, w)
+                n += 1
+                if (a[0] is None) != (b[0] is None) or a[0] is not None and (abs(a[0] - b[0]) > .03 or a[2] != b[1]):
+                    bad.append((v, k, a, b))
+        print(f"window {w}: {n - len(bad)} of {n} recorded questions buzz at the same moment for the same reason as the simulation", *bad[:6], sep="\n   ")

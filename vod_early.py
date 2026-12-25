@@ -6,23 +6,17 @@ quick = answer-only Sonnet (vod_terse.py); its delays are scaled to the conditio
 import json, re, sys
 from pathlib import Path
 import numpy as np
-from sklearn.ensemble import HistGradientBoostingClassifier
-from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
 import vod_bench as B
 import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
-from vod_dense import HEAD
+from player import Early, feats
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
 FOUR = ("8tAr9lY8zuk", "6PeJtR8a22I", "pzFvU09-qNQ", "xBDoz923OHg")
 NSBA = ("7V2sxvkgr4Y", "L54LJ48LI54", "PG1B47M-ZJ0")
 LV = Path.home() / "data/lebot/levels"
-norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
-ASKS = re.compile(r"(?i)\b(what|which|who|how|where|when|identify|order|name|evaluate|find|rank)\b")
 
 
 def scale():
@@ -49,26 +43,6 @@ def answer(plan, t):
     """right or not, if the buzz goes in at t"""
     have = [c for c in plan if c["t"] <= t + RUN and c["t"] + c["lat"] <= t + WIN]
     return bool(have and have[-1]["ok"])
-
-
-def feats(plan, txt, t):
-    back = [c for c in plan if c["t"] + c["lat"] <= t]
-    a = back[-1] if back else None
-    q = HEAD.sub("", txt).strip()
-    w, mc = q.split(), B.is_mc(txt)
-    m = list(ASKS.finditer(q))
-    same = 0
-    for c in reversed(back):
-        if norm(c["a"])[:12] != norm(a["a"])[:12]:
-            break
-        same += 1
-    k, f = next((c for c in reversed(back) if not c.get("quick")), None), next((c for c in reversed(back) if c.get("quick")), None)
-    choices = next((i for i in (3, 2, 1, 0) if mc and C.choice_at(txt, i) is not None), -1) + 1
-    return [a["p"] if a else 0, max((c["p"] for c in back), default=0), same, back[-2]["p"] if len(back) > 1 else 0, len(back),
-            t - a["t"] if a else 5, len(w), len(q[m[-1].start():].split()) if m else 0, len(m), txt.rstrip().endswith("?"), bool(mc), choices,
-            bool(re.search(r"(?i)identify all|order the|rank", q)), len(re.findall(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b", q)),
-            len(w) - len(HEAD.sub("", a["heard"]).split()) if a else len(w), bool(a and re.fullmatch(r"[WXYZ]", str(a["a"]).strip())),
-            k["p"] if k else 0, f["p"] if f else 0, bool(k and f and norm(k["a"])[:12] == norm(f["a"])[:12])]
 
 
 def moments(plan, heard):
@@ -116,14 +90,8 @@ def match(v):
 SCALE = scale()
 
 
-class Model:
-    def __init__(self, items):
-        X, y, w = rows(items)
-        self.m = [make_pipeline(StandardScaler(), LogisticRegression(C=.3, max_iter=2000)).fit(X, y, logisticregression__sample_weight=w),
-                  HistGradientBoostingClassifier(max_depth=3, learning_rate=.05, max_iter=120, min_samples_leaf=60, l2_regularization=5, random_state=0).fit(X, y, sample_weight=w)]
-
-    def __call__(self, X):
-        return np.mean([m.predict_proba(np.array(X, float))[:, 1] for m in self.m], 0)
+def Model(items):
+    return Early(*rows(items))
 
 
 QSURE = .92        # how sure the quick stream must be to buzz on its own word (2 = never)

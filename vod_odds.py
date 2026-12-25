@@ -1,6 +1,7 @@
 """One full match through the live server with the own-odds buzzer (odds.py): real-time audio, real API delays, timed bonuses.
   BENCH_URL=http://127.0.0.1:PORT ./botvenv/bin/python vod_odds.py run <id> [--only 3,7] [--cap 7.5]   (spends API credit)
   --brains sonnet --ears flux --no-bonus: one model, Flux transcripts, tossups only -> vods/<id>.odds-sonnet-flux.results.json (same flags for grade and score)
+  --play 1.5: the server-side player (/play) instead -> vods/<id>.odds-sonnet-play1.5.results.json (same flag for grade and score)
   python3 vod_odds.py grade <id>      (claude -p)      python3 vod_odds.py score <id>
 Both models hear every question at the same time. -> vods/<id>.odds-<brain>.results.json, vods/<id>.odds-bonus.json
 Rule: a check about every 0.7 s; buzz when one comes back at or over the model's bar, or when the question is plainly over
@@ -17,7 +18,7 @@ import vod_cuts as C
 from vod_dense import HEAD, MIN_WORDS, STEP
 
 BRAINS = ("sonnet", "opus")
-TAG, BONUS = "", True
+TAG, BONUS, PLAY = "", True, False
 B.WINDOW_S = 2.2    # 75th percentile of human buzz-to-answer times
 QUIET_S = 0.4      # a "?" can land on a mid-question revision: wait this long for more words
 SPENT = {"usd": 0.0, "cap": 7.5, "errors": 0}
@@ -136,6 +137,35 @@ class Odds(B.Replay):
         self.done.set()
 
 
+class Play(B.Replay):
+    """/play: the server decides, this only streams the audio and writes down what comes back. Times are when messages reach this end."""
+    SOCKET = "play"
+
+    def __init__(self, http, pcm, category, brain):
+        super().__init__(http, pcm, category, "balanced")
+        self.LISTEN = f"&cat={category}&window={B.WINDOW_S}"
+
+    async def silence(self):
+        pass
+
+    def on_message(self, d):
+        now, kind = self.now(), d["type"]
+        if kind == "Error":
+            raise RuntimeError(f"/play: {d}")
+        if kind == "heard":
+            self.interim = d["text"]
+            self.heard.append([round(now, 2), d["text"]])
+        elif kind == "check":
+            SPENT["usd"] += d.get("usd", .005)      # a failed call may still have been billed
+            SPENT["errors"] += "error" in d
+            self.ticks.append({**{k: v for k, v in d.items() if k not in ("type", "a", "ms")}, **({"guess": d["a"], "ms": d["ms"]} if "a" in d else {})})
+        elif kind == "buzz":
+            self.buzz = {"t": round(now, 2), "word": len(d["heard"].split()), "kind": d["why"], "guess": "UNKNOWN", "heard": d["heard"]}
+        elif kind == "answer":
+            self.buzz |= {"guess": d["guess"], "p": d["p"], "answered": round(now, 2), "quick": d["quick"]}
+            self.done.set()
+
+
 def bonuses(vid):
     """{tossup number: the bonus read right after it}, with the time its reading ended."""
     toss = json.load(open(C.HERE / f"vods/{vid}.json"))["tossups"]
@@ -172,7 +202,7 @@ async def run(a):
                 rec = {b: {} for b in BRAINS}
                 for name, s, cut in B.passes(q):
                     pcm = B.clip(a.vid, s, cut)
-                    for b, r in zip(BRAINS, await asyncio.gather(*(Odds(http, pcm, q["cat"], b).run() for b in BRAINS))):
+                    for b, r in zip(BRAINS, await asyncio.gather(*((Play if PLAY else Odds)(http, pcm, q["cat"], b).run() for b in BRAINS))):
                         rec[b][name] = r
                         z, ms = r["buzz"] or {}, sorted(t["ms"] for t in r["ticks"] if "ms" in t)
                         print(f"Q{q['n']} {name} {b:6}: cut {cut - s:.1f}s, buzz {z.get('t')}s ({z.get('kind')} {z.get('p')}) {str(z.get('guess'))[:50]!r} "
@@ -213,10 +243,11 @@ def grade(vid):
         for n, r in R[b].items():
             for name, x in r.items():
                 g = (x["buzz"] or {}).get("guess", "UNKNOWN").strip()
-                if qs[n]["mc"] and re.fullmatch(r"[WXYZ]", g):
-                    x["ok"] = g == qs[n]["gold"][0]
-                elif g in ("UNKNOWN", "…"):
+                late = PLAY and x["buzz"] and x["buzz"].get("answered", 1e9) - x["buzz"]["t"] > B.WINDOW_S + .05      # .05: clock grain
+                if g in ("UNKNOWN", "…") or late:
                     x["ok"] = False
+                elif qs[n]["mc"] and re.fullmatch(r"[WXYZ]", g):
+                    x["ok"] = g == qs[n]["gold"][0]
                 else:
                     todo[f"{b}|{n}|{name}"] = (x, {"question": full.get(n, ""), "correct": qs[n]["gold"], "answer": g})
         for n, x in bon.items():
@@ -269,7 +300,10 @@ if __name__ == "__main__":
     p.add_argument("--brains", default="sonnet,opus")
     p.add_argument("--ears", choices=["nova", "flux"], default="nova")
     p.add_argument("--no-bonus", action="store_true")
+    p.add_argument("--play", type=float, choices=[1.5, 2.2], help="the server-side player (/play, player.py) with this answer window; Sonnet, Flux, tossups only")
     a = p.parse_args()
+    if a.play:
+        a.brains, a.no_bonus, PLAY, B.WINDOW_S, TAG = "sonnet", True, True, a.play, f"-play{a.play}"
     BRAINS, BONUS = tuple(a.brains.split(",")), not a.no_bonus
     if a.ears == "flux":
         TAG, B.Replay.LISTEN = "-flux", "&ears=flux"

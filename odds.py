@@ -33,13 +33,22 @@ def fix_letter(answer, heard):
     return answer
 
 
+def args(model, prompt, heard, category, timeout):
+    return dict(model=model, max_tokens=3000, system=prompt, messages=[{"role": "user", "content": json.dumps({"category": category, "heard": heard})}],
+                extra_body={"output_config": {"effort": "low"}}, timeout=timeout)
+
+
 def ask(client, heard, category, brain, bonus=False):
     """-> {a, p, buzz, ms, usd, think}. A refusal, a cut-off reply or bad JSON is 'UNKNOWN' at 0, never a buzz."""
     model, bar, usd_in, usd_out = BRAINS[brain]
     t0 = time.perf_counter()
-    m = client.with_options(max_retries=0).messages.create(model=model, max_tokens=3000, system=BONUS if bonus else ASK,
-                               messages=[{"role": "user", "content": json.dumps({"category": category, "heard": heard})}],
-                               extra_body={"output_config": {"effort": "low"}}, timeout=20 if bonus else 8)
+    m = client.with_options(max_retries=0).messages.create(**args(model, BONUS if bonus else ASK, heard, category, 20 if bonus else 8))
+    out = read(m, heard, usd_in, usd_out, t0)
+    out["buzz"] = out["a"].upper() != "UNKNOWN" and out["p"] >= bar
+    return out
+
+
+def read(m, heard, usd_in, usd_out, t0):
     u = m.usage
     out = {"a": "UNKNOWN", "p": 0.0, "ms": round((time.perf_counter() - t0) * 1000), "stop": m.stop_reason,
            "usd": (u.input_tokens * usd_in + u.output_tokens * usd_out) / 1e6, "out": u.output_tokens}
@@ -49,7 +58,6 @@ def ask(client, heard, category, brain, bonus=False):
         out.update(a=fix_letter(str(d["a"]), heard), p=min(1.0, max(0.0, float(d["p"]) / 100)), work=str(d.get("work", "")))
     except (TypeError, ValueError, KeyError):
         pass
-    out["buzz"] = out["a"].upper() != "UNKNOWN" and out["p"] >= bar
     return out
 
 

@@ -13,28 +13,10 @@ import iso_levels as I
 import nsba4
 import vod_ready
 import nsba_field as NF
+from player import LIST, last_item
 E, B, N = NF.E, NF.B, NF.N
 
 LV, WPS = E.LV, I.WPS
-LIST = re.compile(r"(?i)\b(identify all|identify which|(?:order|rank|arrange)\b.{0,40}\bfollowing)")
-COUNT = {"two": 2, "three": 3, "four": 4, "five": 5, "2": 2, "3": 3, "4": 4, "5": 5}
-SAY = {2: "two|2", 3: "three|3", 4: "four|4", 5: "five|5"}
-
-
-def last_item(txt):
-    """-> words heard since the last item's number (0 = only the number so far), or None if it has not started"""
-    m = LIST.search(txt)
-    if not m:
-        return None
-    c = re.search(r"(?i)following\s+(two|three|four|five|[2-5])\b", txt[m.start():])
-    n, at = COUNT[c[1].lower()] if c else 3, m.start() + (c.end() if c else 0)
-    for i in range(1, n + 1):              # the numbers must come in order: "one, ... two, ... three, ..."
-        k = re.compile(r"(?i)(?:^|[\s.,;:?])(?:" + ("one|1" if i == 1 else SAY[i]) + r")[).,:]?(?=\s|$)").search(txt, at)
-        if not k:
-            return None
-        at = k.end()
-    return len(re.findall(r"\w+", txt[at:]))
-
 
 def dev():
     """-> Q {id: question}, BZ {id: {room: [(words, right, player, team)]}}"""
@@ -337,10 +319,6 @@ def rooms(model):
 
 
 if __name__ == "__main__":
-    T = "Physics short answer. Identify all of the following three types of scattering that are elastic. One, Rayleigh. Two, Raman."
-    assert last_item(T) is None and last_item(T + " Three") == 0 and last_item(T + " Three, Compton.") == 1
-    assert last_item("Biology, short answer. Order the following three compounds by point: 1) A one; 2) B; 3) C d") == 2
-    assert last_item("Math, short answer. What are three of the one, two, three") is None
     if A[0] == "ask":
         ask(A[1])
     elif A[0] == "free":
