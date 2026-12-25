@@ -58,7 +58,11 @@ if __name__ == "__main__":
         rows = []
         grid = [(q, b, False, .6) for q in ((.88, .9, .92) if "o" in E.FAST else (.95,)) for b in (.92, .9, .88, .86, .84)]
         grid = [g + (.4, 1.5) for g in grid] if not ENDS else [(.92 if "o" in E.FAST else .95, .88, False, .6, a, b) for a in (0, .1, .2, .4) for b in (.4, .6, .8, 1.0, 1.5)]
-        for E.QSURE, bar, E.WORDS, E.MATCH, E.O.QUIET_S, E.N.PAUSE_S in grid:
+        if len(sys.argv) > 4 and sys.argv[4] == "qbar":
+            grid = [(.92, .88, False, .6, .4, 1.5, x) for x in (.88, .8, .7, .6, .5, .4, .3, .2, 0)]
+        else:
+            grid = [g + (E.QBAR,) for g in grid]
+        for E.QSURE, bar, E.WORDS, E.MATCH, E.O.QUIET_S, E.N.PAUSE_S, E.QBAR in grid:
             why_n = collections.Counter()
             s, sm = [0, 0], [0, 0]
             for k in ks:
@@ -70,4 +74,4 @@ if __name__ == "__main__":
                         sm[0] += a[0]; sm[1] += a[1]
             p, l, _ = E.score(E.FOUR, MV, bar)
             rows.append((sum(a - b for a, b in p), s[0] - s[1], sm[0] - sm[1], E.QSURE, bar, E.WORDS, E.MATCH, sum(a for a, _ in p), sum(b for _, b in p)))
-            print(f"  quick alone {E.QSURE:4} early {bar} words {E.WORDS!s:5} match {E.MATCH:3} | matches {rows[-1][7]}-{rows[-1][8]} net {rows[-1][0]:+4} | ISOBowl net {rows[-1][1]:+5}, mc {rows[-1][2]:+5}" + (f" | ? {E.O.QUIET_S} pause {E.N.PAUSE_S} wrong int. {l.count('bot wrong interrupt')} {dict(why_n)}" if ENDS else ""), flush=True)
+            print(f"  quick alone {E.QSURE:4} early {bar} at ? {E.QBAR} words {E.WORDS!s:5} match {E.MATCH:3} | matches {rows[-1][7]}-{rows[-1][8]} net {rows[-1][0]:+4} | ISOBowl net {rows[-1][1]:+5}, mc {rows[-1][2]:+5}" + (f" | ? {E.O.QUIET_S} pause {E.N.PAUSE_S} wrong int. {l.count('bot wrong interrupt')} {dict(why_n)}" if ENDS else ""), flush=True)

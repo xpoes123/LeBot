@@ -26,6 +26,7 @@ from vod_dense import HEAD, MIN_WORDS, STEP
 
 TRAIN = Path(__file__).parent / "player_train.npz"
 BARS = {1.5: .88, 2.2: .88}      # answer window: early-buzz bar, picked in vod_mc.py
+OVER = .60                        # early bar once a short-answer question ends in "?": nothing left to interrupt
 SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
 MATCH = .6                       # how sure an answer in words must be for the heard-choice rule
 RUN = .5                         # the reader finishes the word after a buzz
@@ -78,6 +79,11 @@ def named_choice(answer, txt):
         if both and (whole and both == len(said) and both >= .3 * len(want)) or both and both >= .6 * len(want) and both >= .6 * len(said):
             return "WXYZ"[k]
     return None
+
+
+def over(txt):
+    """the words end in the question mark of a short-answer question"""
+    return O.started(txt) and B.ends_question(txt) and len(txt.split()) >= 10
 
 
 def feats(plan, txt, t):
@@ -141,7 +147,7 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
-        elif O.started(x) and self.model([feats(self.plan, x, t)])[0] >= self.bar:
+        elif O.started(x) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
             self._buzz(t, "early")
 
     def want(self, t):

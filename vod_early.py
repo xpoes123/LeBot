@@ -10,7 +10,7 @@ import vod_bench as B
 import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
-from player import Early, feats, letter, named_choice
+from player import Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -113,6 +113,7 @@ def Model(items):
 QSURE = .92        # how sure the quick stream must be to buzz on its own word (2 = never)
 
 
+QBAR = float(os.environ.get("QBAR", .6))      # early bar once the words end in a "?": no interrupt penalty any more
 MATCH, WORDS = .6, False       # knowledge needed to buzz on hearing the known choice (2 = never); may an answer in words buzz a multiple choice question on its own?
 
 
@@ -146,7 +147,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
         ms = [(t, x) for t, x in moments(plan, heard) if t < k]
         if ms:
             p = model([feats(plan, x, t) for t, x in ms])
-            hit = np.nonzero(p >= bar)[0]
+            hit = np.nonzero(p >= np.array([QBAR if over(x) else bar for _, x in ms]))[0]
             if len(hit):
                 k, why = ms[hit[0]][0], "early"
     if k > 1e8:

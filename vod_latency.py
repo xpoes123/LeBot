@@ -13,6 +13,9 @@ WAYS = {"sonnet think": (S, odds.ASK, LOW), "sonnet quick": (S, W["quick exact"]
 OFF, Q = {"thinking": {"type": "disabled"}}, W["quick exact"][1]
 MORE = {"sonnet 5.5, no up-front thinking": ("claude-sonnet-5-5", Q, {"thinking": {"type": "between_tools"}, **LOW}), "sonnet 5, no thinking": ("claude-sonnet-5", Q, {**OFF, **LOW}),
         "opus 5, no thinking": ("claude-opus-5", Q, {**OFF, **LOW}), "opus 4.8, no thinking": ("claude-opus-4-8", Q, {**OFF, **LOW})}
+SLOW = {"sonnet 5.6 think": (S, odds.ASK, LOW), "opus 5, no thinking, may write work": ("claude-opus-5", odds.ASK, {**OFF, **LOW}), "opus 5.6 think": ("claude-opus-5-6", odds.ASK, LOW), "opus 5.5 think": ("claude-opus-5-5", odds.ASK, LOW)}
+if "slow" in sys.argv:
+    WAYS = SLOW
 if "more" in sys.argv:
     WAYS = MORE
 
