@@ -190,6 +190,7 @@ async def listen(ws: WebSocket):
 
 
 _early, _claude = {}, None
+_hints = None      # question-bank words for the transcriber (ears.py), loaded on the first game
 CHECKS_MAX = 120     # per question, both streams: caps the spend on /play
 
 
@@ -199,10 +200,12 @@ async def play(ws: WebSocket):
     import time
     import anthropic
     import websockets
+    from urllib.parse import quote
+    import ears
     import player
     import vod_bench
     from vod_quick_call import WAYS
-    global _claude
+    global _claude, _hints
     if not _key_ok(ws.query_params.get("key", "")):
         return await ws.close(code=1008)
     window = 2.2 if ws.query_params.get("window") == "2.2" else 1.5
@@ -240,7 +243,8 @@ async def play(ws: WebSocket):
             p.result(now(), c)
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
 
-    async with websockets.connect(_FLUX, additional_headers={"Authorization": f"Token {key}"}) as dg:
+    _hints = _hints or await asyncio.to_thread(ears.Hints)
+    async with websockets.connect(_FLUX + "".join("&keyterm=" + quote(w) for w in ears.FORMAT), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
             while (m := await ws.receive())["type"] != "websocket.disconnect":
                 if m.get("bytes"):
@@ -248,8 +252,11 @@ async def play(ws: WebSocket):
 
         async def down():
             nonlocal cat
+            hinted, busy, last = None, False, 0.0       # Flux takes one new hint list at a time
             async for raw in dg:
                 d = json.loads(raw)
+                if d.get("type") in ("ConfigureSuccess", "ConfigureFailure"):
+                    busy = False
                 if d.get("type") == "Error":
                     return await say(type="Error", error=str(d)[:300])
                 if d.get("type") != "TurnInfo":
@@ -261,6 +268,9 @@ async def play(ws: WebSocket):
                 cat = next((c for rx, c in vod_bench.CATS if re.search(rx, " ".join(text.split()[:6]), re.I)), cat)
                 new = text != p.text
                 p.hear(now(), text)
+                if new and not busy and now() - last > .5 and (w := _hints.words(text, cat)) and w != hinted:
+                    hinted, busy, last = w, True, now()
+                    await dg.send(json.dumps({"type": "Configure", "keyterms": w + ears.FORMAT[-4:]}))
                 if new:
                     await say(type="heard", t=round(now(), 2), text=text)
 

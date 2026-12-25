@@ -11,7 +11,7 @@ import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
 from vod_dense import HEAD
-from player import ASKS, Early, feats, letter, named_choice, over
+from player import ASKS, ONEWORD, one_way, Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -147,6 +147,9 @@ SECOND = float(os.environ.get("SECOND", 2))       # buzz at this lower confidenc
 SHARE = float(os.environ.get("SHARE", .05))      # ... and they carry at least this share of the likeness
 
 
+ONEWORD = float(os.environ.get("ONEWORD", ONEWORD))
+
+
 def second_opinion(c, _seen={}, _ix=[]):
     import player
     if not _ix:
@@ -161,7 +164,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
     """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
     ok = lambda c: WORDS or letter(c["a"]) or not B.is_mc(c["heard"])
-    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and ok(c) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
+    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and (ok(c) or c["p"] >= ONEWORD and one_way(c["a"])) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
     if t < k:
         k, why = t, "sure"
     if MATCH <= 1:

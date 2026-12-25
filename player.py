@@ -28,6 +28,7 @@ from vod_dense import HEAD, MIN_WORDS, STEP
 
 TRAIN = Path(__file__).parent / "player_train.npz"
 BARS = {1.5: .88, 2.2: .88}      # answer window: early-buzz bar, picked in vod_mc.py
+ONEWORD = .95                     # multiple choice: a one-word answer may buzz before the choices at this confidence
 OVER = .60                        # early bar once a short-answer question ends in "?": nothing left to interrupt
 SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
 MATCH = .6                       # how sure an answer in words must be for the heard-choice rule
@@ -97,6 +98,12 @@ def pause(txt, short=1.5):
 
 
 MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
+
+
+def one_way(a):
+    """an answer that can only be read one way (one word or a number): safe to say before the choices, rule 3-3 wants them exactly as read"""
+    a = re.sub(r"\s*\(.*?\)", "", str(a)).strip(" .")
+    return not letter(a) and bool(re.fullmatch(r"[A-Za-z-]{3,}|[-+]?[\d.,/]+%?", a))
 
 
 def memory(a, txt, ix=None):
@@ -195,7 +202,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"])) and ASKS.search(HEAD.sub("", c["heard"])):
+        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"])) and ASKS.search(HEAD.sub("", c["heard"])):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
