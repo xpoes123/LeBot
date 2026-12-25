@@ -104,6 +104,8 @@ UNREAD = re.compile(r"(?i)following (?:two|three|four|five|[2-5])\b")       # ".
 
 def pause(txt, short=1.5):
     """how long a silence means the question is over: longer while choices are still to come, or when nothing has been asked yet ("The gold lab at UC Berkeley ...")"""
+    if B.is_mc(txt) and C.choice_at(txt, 0) is not None and C.choice_at(txt, 2) is None:
+        return 8.0                                      # only W or X so far: the reader is not done, or the connection hangs
     return 3.0 if (C.choice_at(txt, 3) is None if B.is_mc(txt) else not really(txt)) else short       # also before W: the transcriber may have missed it
 
 
@@ -452,7 +454,7 @@ def check():
         p.hear(i, h); p.result(i + .5, {"t": i, "lat": .5, "heard": h, "a": "Water", "p": .97, "quick": True}); assert bool(p.buzz) == buzz
     p = Player(lambda X: [0.0])
     p.hear(0, "Physics, multiple choice. Which of the following is heavier than the proton? W, muon. X"); p.tick(2); assert not p.buzz
-    p.tick(3.1); assert p.buzz["why"] == "pause"
+    p.tick(3.1); assert not p.buzz; p.tick(8.1); assert p.buzz["why"] == "pause"
     print("rules ok")
 
 
@@ -504,6 +506,8 @@ if __name__ == "__main__":
     q = "math short answer: what is the exact value of the sine of fifteen degrees times the"
     p = Player(lambda X: [0]); p.run, p.window = 1.5, 2.3; p.hear(1, q); p.result(1.5, say("0.2588", .92, q, True)); assert p.buzz["sure"] and p.answer(1.6)["a"] == "0.2588"
     q += " cosine of fifteen"; p.hear(2.1, q); assert p.want(2.1); p.result(2.6, {**say("1/4", .95, q, True), "t": 2.1}); assert p.answer(3.75)["a"] == "1/4"
+    q = "earth and space multiple choice. Which of the following statements about tropical cyclones is true? W, they typically"
+    assert pause(q) == 8 and pause(q + " form there. X, they do. Y, they") == 3 and pause(q[:-19]) == 3
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
