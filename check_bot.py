@@ -79,9 +79,10 @@ async def main():
         async def send(t, **k): told.append(t)
         return types.SimpleNamespace(id=int((at * 1000 - 1420070400000)) << 22, user=user, response=types.SimpleNamespace(is_done=lambda: True), followup=types.SimpleNamespace(send=send))
     g = bot.Game(VC(), CH(), who(1, "Reader")); await g.start(); await ev(type="buzz", why="sure", heard="x", finished=False)
-    await g.buzz(press(who(2, "Player"), time.time() + .2)); await asyncio.sleep(.01); assert g.phase == "bot" and "LeBot was first" in told[-1]
-    await g.buzz(press(who(2, "Player"), g.buzzed_at - .1)); assert g.phase == "human" and g.who.id == 2 and g.q.mode == "human"
-    await g.buzz(press(who(3, "Other"), time.time())); await asyncio.sleep(.01); assert told[-1] == "Player was first." and g.who.id == 2; await ev(type="answer", guess="7", p=.9); assert g.phase == "human"; await g.close()
+    await g.buzz(press(who(2, "Player"), time.time() + .2), who(2, "Player")); await asyncio.sleep(.01); assert g.phase == "bot" and "LeBot was first" in told[-1]
+    await g.buzz(press(who(2, "Player"), g.buzzed_at - .1), who(2, "Player")); assert g.phase == "human" and g.who.id == 2 and g.q.mode == "human"
+    await g.buzz(press(who(3, "Other"), time.time()), who(3, "Other")); await asyncio.sleep(.01); assert told[-1] == "Player was first." and g.who.id == 2; await ev(type="answer", guess="7", p=.9); assert g.phase == "human"; await g.close()
+    assert all(bot.TYPED.fullmatch(x) for x in ("b", "Buzz", "BUZZZ!", " buz ")) and not any(bot.TYPED.fullmatch(x) for x in ("", "bro", "buzz him", "I buzzed"))
     # insights:True puts the panel on the question's own message, for everyone, and the ruling still reaches it after the next question opened
     g = bot.Game(VC(), CH(), who(1, "Reader"), insights=True); await g.start(); assert g.q.think; await ev(type="check", t=2.5, quick=False, a="Light", p=.9, n=1); await ev(type="thought", t=2.9, text="Nothing is *faster*.", a="Light", p=.9)
     await ev(type="buzz", why="steady", heard="x", finished=False, t=3); await ev(type="answer", guess="Light", p=.9, t=5); await ev(type="verdict", right=True); assert g.n == 2 and len(g.panels) == 2

@@ -35,6 +35,7 @@ QUIET_LEAVE_S = 1200
 SILENCE = b"\xf8\xff\xfe"
 WHY = {"sure": "sure of the answer", "early": "expects to have it in time", "last item": "last item started", "heard choice": "heard its choice", "both agree": "both models agree", "steady": "its answer is holding", "choice Z": "choice Z started",
        "question mark": "question over", "pause": "reader stopped"}
+TYPED = re.compile(r"(?i)\W*b(?:u+z+)?\W*")               # b, buzz, BUZZZ!
 log = logging.getLogger("lebot")
 
 
@@ -391,20 +392,22 @@ class Game:
             if q is self.q:
                 await self.judge("right" if right else "neg" if self.interrupt else "wrong")
 
-    async def buzz(self, i):
-        """a press of BUZZ. Discord stamps the click when it gets it; LeBot's own buzz has no such trip, so a click stamped before LeBot's buzz wins even if it arrives after"""
+    async def buzz(self, i, user, typed=False):
+        """a press of BUZZ, or "buzz" typed in the channel (i: the click or the message). Discord stamps it when it gets it; LeBot's own buzz has no such trip, so one stamped before LeBot's buzz wins even if it arrives after"""
         at, lost = discord.utils.snowflake_time(i.id).timestamp(), time.time() - self.buzzed_at
         early = self.phase == "bot" and not self.bonus and self.q and not self.q.done and at < self.buzzed_at
-        log.info("Q%d BUZZ pressed by %s: %.0f ms to get here, phase %s%s", self.n, i.user.display_name, (time.time() - at) * 1000, self.phase, f", {(at - self.buzzed_at) * 1000:+.0f} ms from LeBot's" if self.phase == "bot" else "")
+        log.info("Q%d BUZZ %s by %s: %.0f ms to get here, phase %s%s", self.n, "typed" if typed else "pressed", user.display_name, (time.time() - at) * 1000, self.phase, f", {(at - self.buzzed_at) * 1000:+.0f} ms from LeBot's" if self.phase == "bot" else "")
         if early:
             self.phase = "reading"
-        if not await self.human(i.user):
+        if not await self.human(user):
             text = (f"LeBot was first, by {at - self.buzzed_at:.2f} s." if self.phase == "bot" and lost < 30 else f"{self.who.display_name} was first." if self.phase == "human" and self.who and not isinstance(self.who, str) else "Nothing to buzz on right now.")
             self.tell_later(i, text)
 
     def tell_later(self, i, text):
         async def send():
             try:
+                if isinstance(i, discord.Message):
+                    return await i.reply(text, mention_author=False)
                 while not i.response.is_done():
                     await asyncio.sleep(.02)
                 await i.followup.send(text, ephemeral=True)
@@ -511,7 +514,7 @@ def view(*buttons):
 
 S = discord.ButtonStyle
 NEXT = ("Next question", S.primary, lambda g, i: g.start())
-BUZZ = ("BUZZ", S.success, lambda g, i: g.buzz(i), False)
+BUZZ = ("BUZZ", S.success, lambda g, i: g.buzz(i, i.user), False)
 
 
 async def cancel(g, i):
@@ -546,7 +549,15 @@ Rebound = view(BUZZ, NEXT, UNDO)
 
 def make_bot():
     intents = discord.Intents.default()
+    intents.message_content = True                      # "buzz" typed in the game's channel is a buzz
     bot, games = discord.Bot(intents=intents), {}
+
+    @bot.event
+    async def on_message(m):
+        g = m.guild and games.get(m.guild.id)
+        if g and not m.author.bot and m.channel.id == g.channel.id and TYPED.fullmatch(m.content) and g.phase in ("reading", "rebound", "bot", "human"):
+            async with g.lock:
+                await g.buzz(m, m.author, typed=True)
 
     @bot.event
     async def on_ready():
@@ -572,7 +583,7 @@ def make_bot():
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
             return await ctx.respond(f"I couldn't join the voice channel ({type(e).__name__}).")
-        await ctx.respond(f"I'm in. {ctx.author.display_name} reads. Everyone else buzzes with the BUZZ button."
+        await ctx.respond(f"I'm in. {ctx.author.display_name} reads. Everyone else buzzes with the BUZZ button, or by sending \"buzz\" (or just \"b\") in this channel."
                           + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). Insights shows you, privately, what LeBot hears and thinks: live for the reader, after each question for everyone else." + " This game shows it to everyone, live." * insights + " I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
         await g.show("Ready.", Idle(g), new=True)
 
