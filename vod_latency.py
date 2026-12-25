@@ -10,6 +10,11 @@ LOW = {"output_config": {"effort": "low"}}
 S, H = "claude-sonnet-5-6", "claude-haiku-5-5"
 WAYS = {"sonnet think": (S, odds.ASK, LOW), "sonnet quick": (S, W["quick exact"][1], LOW),
         "haiku quick, no thinking": (H, W["quick exact"][1], {"thinking": {"type": "disabled"}}), "haiku quick, low": (H, W["quick exact"][1], LOW)}
+OFF, Q = {"thinking": {"type": "disabled"}}, W["quick exact"][1]
+MORE = {"sonnet 5.5, no up-front thinking": ("claude-sonnet-5-5", Q, {"thinking": {"type": "between_tools"}, **LOW}), "sonnet 5, no thinking": ("claude-sonnet-5", Q, {**OFF, **LOW}),
+        "opus 5, no thinking": ("claude-opus-5", Q, {**OFF, **LOW}), "opus 4.8, no thinking": ("claude-opus-4-8", Q, {**OFF, **LOW})}
+if "more" in sys.argv:
+    WAYS = MORE
 
 
 def sample(n):
