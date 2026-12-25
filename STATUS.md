@@ -13,9 +13,9 @@
 - Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. Build the moonshot rule in the test copy (MOONSHOT.md, branch `moonshot`): Sonnet 5.6 at low effort returns answer + own
-   odds every ~0.7 s, buzz at >= 90% or at the known end. No presets. Four untouched matches: Sonnet +38, Opus 5.6 +33, today -3.
-2. One paid live-API match (with timed bonuses) to confirm delay and cost before switching it on.
+1. Decide: switch the live site to the own-odds buzzer (`odds.py`, `brain=sonnet`). On the test copy it beat both 2016 LADWP
+   teams 272-68 (Opus 264-68), about $0.02 a question. read.html still needs to call it; prod is unchanged.
+2. Choices without a comma after W ("W 500, x 5,000") aren't recognised, so the end buzz waits for silence.
 3. Nationals benchmark (`rNc2Kflrm9k` audio is downloaded).
 
 ## Parked

@@ -72,3 +72,13 @@ question answered 3, 2, 1 as asked; pH of an equal buffer is 4.2, moderator said
 **Sonnet 5.6 vs Opus 5.6, head to head** (`vod_duel.py`, four untouched matches, no humans): Sonnet wins 3 of 4, 278-234 on tossups,
 about 910-708 with bonuses. It is decided by speed: slow Sonnet by 0.3 s and Opus wins 276-232. Measured delays come from
 `claude -p`, so the live API could flip it.
+
+**Live match through the real API** (`vod_odds.py`, test copy, 2016 LADWP, real-time audio, timed bonuses, one run each):
+| | tossups | with bonuses | tossups won | bonuses | check delay median / 90th | cost |
+|---|---|---|---|---|---|---|
+| Sonnet 5.6 at 90% | 112-48 | 272-68 | 24 of 35 | 26/26, median 1.4 s | 1.5 / 2.5 s | $0.83 |
+| Opus 5.6 at 85% | 104-48 | 264-68 | 23 of 35 | 26/26, median 1.8 s | 2.1 / 3.4 s | $1.75 |
+
+Sonnet buzzed first on 19 of 35, Opus on 16; against each other 84-68 on tossups. The 0.6 s speed gap from `claude -p` holds on the API.
+Not a fresh match: Sonnet's bar was picked partly on it. 700 checks, no failed calls. Prompt has no presets.
+Known miss: "W 500, x 5,000" (no comma after W) isn't seen as choices starting, so Q25 waited for silence.

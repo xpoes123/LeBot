@@ -1,0 +1,626 @@
+{
+ "2": {
+  "start": 422.0,
+  "end": 432.70502,
+  "exact": true,
+  "question": "What unrefined chemical byproduct of biodiesel production has potential uses in the manufacture of industrial chemicals and fuel additives.",
+  "correct": "Glycerin or glycerol",
+  "human": false,
+  "sonnet": {
+   "a": "Crude glycerol (glycerin)",
+   "work": "Transesterification of fats with alcohol makes biodiesel and leaves unrefined glycerol as a byproduct.",
+   "ms": 1427,
+   "stop": "end_turn",
+   "usd": 0.001246,
+   "ok": true
+  },
+  "opus": {
+   "a": "Crude glycerol (glycerin)",
+   "work": "Transesterification of triglycerides yields biodiesel plus crude glycerol (glycerin) as the byproduct.",
+   "ms": 1818,
+   "stop": "end_turn",
+   "usd": 0.002292,
+   "ok": true
+  }
+ },
+ "4": {
+  "start": 509.0,
+  "end": 522.365,
+  "exact": true,
+  "question": "Identify all of the following three statements that are true regarding E. Coli. One, gram negative. Two, forms spores. Three, rod shaped.",
+  "correct": "One and three",
+  "human": false,
+  "sonnet": {
+   "a": "1 and 3",
+   "work": "E. coli is gram negative (true), does not form spores (false), and is rod shaped (true).",
+   "ms": 1284,
+   "stop": "end_turn",
+   "usd": 0.000982,
+   "ok": true
+  },
+  "opus": {
+   "a": "1 and 3",
+   "work": "E. coli is a gram-negative, rod-shaped bacterium that does not form spores, so statements 1 and 3 are true.",
+   "ms": 1788,
+   "stop": "end_turn",
+   "usd": 0.002204,
+   "ok": true
+  }
+ },
+ "5": {
+  "start": 557.0,
+  "end": 565.49005,
+  "exact": true,
+  "question": "What is the area of a triangle with sides of length 11, eight, and five?",
+  "correct": "Four root 21",
+  "human": true,
+  "sonnet": {
+   "a": "4√21",
+   "work": "Heron: s = 12, area = √(12·1·4·7) = √336 = 4√21",
+   "ms": 1444,
+   "stop": "end_turn",
+   "usd": 0.00134,
+   "ok": true
+  },
+  "opus": {
+   "a": "4√21",
+   "work": "s=12; area = sqrt(12*1*4*7) = sqrt(336) = 4 sqrt 21",
+   "ms": 1751,
+   "stop": "end_turn",
+   "usd": 0.00196,
+   "ok": true
+  }
+ },
+ "7": {
+  "start": 660.0,
+  "end": 672.73,
+  "exact": true,
+  "question": "Express the fraction with numerator three minus two I and denominator one plus four I in standard a plus b I form.",
+  "correct": "Minus five over 17 minus 14 over 17 I",
+  "human": false,
+  "opus": {
+   "a": "-5/17 - (14/17)i",
+   "work": "(3-2i)(1-4i)/17 = (3 -12i -2i +8i^2)/17 = (-5-14i)/17",
+   "ms": 1148,
+   "stop": "end_turn",
+   "usd": 0.00232,
+   "ok": true
+  },
+  "sonnet": {
+   "a": "-5/17 - (14/17)i",
+   "work": "(3-2i)(1-4i)/17 = (3-12i-2i-8)/17 = (-5-14i)/17",
+   "ms": 1237,
+   "stop": "end_turn",
+   "usd": 0.00112,
+   "ok": true
+  }
+ },
+ "9": {
+  "start": 750.0,
+  "end": 764.04,
+  "exact": true,
+  "question": "Which of the following amino acids is encoded by a single codon? W, leucine, X, glycine, Y, methionine, Z, phenylalanine.",
+  "correct": "Y, methionine",
+  "human": false,
+  "sonnet": {
+   "a": "Y) Methionine",
+   "work": "In the standard genetic code, methionine (AUG) has a single codon. Leucine has 6, glycine 4, and phenylalanine 2.",
+   "ms": 1484,
+   "stop": "end_turn",
+   "usd": 0.001176,
+   "ok": true
+  },
+  "opus": {
+   "a": "Y, methionine",
+   "work": "Methionine is encoded only by AUG; Leu has 6 codons, Gly 4, Phe 2.",
+   "ms": 1783,
+   "stop": "end_turn",
+   "usd": 0.002112,
+   "ok": true
+  }
+ },
+ "10": {
+  "start": 816.0,
+  "end": 840.72003,
+  "exact": true,
+  "question": "The theoretical maximum power that can be extracted from a wind turbine is dictated by Betz's law. Which of the following is closest to the maximum percentage of kinetic energy that can be captured by a turbine? W, 33.9. X, 59.3. Y, 74.6. Z, 85.1.",
+  "correct": "X, 59.3",
+  "human": true,
+  "sonnet": {
+   "a": "X, 59.3",
+   "work": "Betz limit is 16/27 ≈ 59.3%.",
+   "ms": 998,
+   "stop": "end_turn",
+   "usd": 0.001,
+   "ok": true
+  },
+  "opus": {
+   "a": "X, 59.3",
+   "work": "The Betz limit is 16/27, which is about 59.3%.",
+   "ms": 1476,
+   "stop": "end_turn",
+   "usd": 0.002,
+   "ok": true
+  }
+ },
+ "11": {
+  "start": 879.0,
+  "end": 913.95496,
+  "exact": true,
+  "question": "NASA's Aquamodus satellite instrument senses the color of Earth's surface oceans. Identify all of the following three statements relevant to Aquamodus data that are true. One, the greenest seawater is found at the centers of ocean gyres or gyres. Two, a bloom of coccolithophores increases seawater albedo. Three, a bloom of cyanobacteria absorbs light in the 430 to 450 nanometer band.",
+  "correct": "Two and three",
+  "human": false,
+  "sonnet": {
+   "a": "2 and 3",
+   "work": "1 false: gyre centres are nutrient-poor and deep blue. 2 true: coccolith calcite plates scatter light and raise albedo. 3 true: cyanobacteria chlorophyll a absorbs strongly near 440 nm.",
+   "ms": 1702,
+   "stop": "end_turn",
+   "usd": 0.002176,
+   "ok": true
+  },
+  "opus": {
+   "a": "2 and 3",
+   "work": "Aqua MODIS ocean color. 1: gyre centers are oligotrophic, so they are the bluest, not greenest: false. 2: coccolithophore calcite plates scatter light and raise albedo: true. 3: cyanobacteria contain chlorophyll a, which absorbs at about 430-450 nm: true.",
+   "ms": 1953,
+   "stop": "end_turn",
+   "usd": 0.003912,
+   "ok": true
+  }
+ },
+ "12": {
+  "start": 1107.0,
+  "end": 1119.5399,
+  "exact": true,
+  "question": "What is the name for the phenomenon in which electrons move from an atomic orbital on one atom to the pi star antibody orbital of another when available?",
+  "correct": "Pi backbonding or back donation",
+  "human": false,
+  "sonnet": {
+   "a": "Pi back-bonding (back-donation)",
+   "work": "Electron donation from a filled atomic orbital (e.g. a metal d orbital) into an empty pi* antibonding orbital is back-bonding.",
+   "ms": 1764,
+   "stop": "end_turn",
+   "usd": 0.001964,
+   "ok": true
+  },
+  "opus": {
+   "a": "Pi backbonding (back-donation)",
+   "work": "\"Antibody\" = antibonding. Electrons donated from an atomic (metal d) orbital on one atom into the pi* antibonding orbital of another (ligand, e.g. CO) is pi backbonding.",
+   "ms": 2209,
+   "stop": "end_turn",
+   "usd": 0.003848,
+   "ok": true
+  }
+ },
+ "13": {
+  "start": 1162.0,
+  "end": 1185.2101,
+  "exact": true,
+  "question": "Green schists and blue schists both derive from mafic parent rocks. Why do they have different mineral compositions? W, they formed at different pressures and temperatures. X, they crystallized at different rates. Y, green are acidic. Z, blue schists were exposed to oxygen.",
+  "correct": "W, they formed at different pressures and temperatures",
+  "human": false,
+  "sonnet": {
+   "a": "W) They formed at different pressures and temperatures",
+   "work": "Same mafic protolith; blueschist forms at high pressure and low temperature, greenschist at moderate pressure and temperature. So the answer is W.",
+   "ms": 1329,
+   "stop": "end_turn",
+   "usd": 0.001362,
+   "ok": true
+  },
+  "opus": {
+   "a": "W, they formed at different pressures and temperatures",
+   "work": "Greenschist forms at low-moderate pressure and temperature; blueschist forms at high pressure and low temperature (subduction zones). The same mafic protolith gives different minerals because of different P-T conditions.",
+   "ms": 1911,
+   "stop": "end_turn",
+   "usd": 0.003104,
+   "ok": true
+  }
+ },
+ "15": {
+  "start": 1247.0,
+  "end": 1253.795,
+  "exact": true,
+  "question": "What is the molecular geometry about the nitrogen atoms in hydrazine?",
+  "correct": "Trigonal pyramidal",
+  "human": false,
+  "sonnet": {
+   "a": "Trigonal pyramidal",
+   "work": "Hydrazine is N2H4. Each nitrogen has three bonding pairs (two H, one N) and one lone pair, giving trigonal pyramidal geometry.",
+   "ms": 1740,
+   "stop": "end_turn",
+   "usd": 0.001256,
+   "ok": true
+  },
+  "opus": {
+   "a": "Trigonal pyramidal",
+   "work": "Hydrazine is N2H4. Each N has 3 bonding pairs (two N-H, one N-N) and 1 lone pair, so AX3E, which is trigonal pyramidal.",
+   "ms": 1821,
+   "stop": "end_turn",
+   "usd": 0.002652,
+   "ok": true
+  }
+ },
+ "16": {
+  "start": 1353.0,
+  "end": 1362.075,
+  "exact": true,
+  "question": "What is the standard deviation of the following list of four numbers? Three, three, nine, 17.",
+  "correct": "Root 33",
+  "human": false,
+  "sonnet": {
+   "a": "√33",
+   "work": "Mean = 8; squared deviations 25, 25, 1, 81 sum to 132; population variance 132/4 = 33.",
+   "ms": 1362,
+   "stop": "end_turn",
+   "usd": 0.00148,
+   "ok": true
+  },
+  "opus": {
+   "a": "√33",
+   "work": "Mean = 32/4 = 8. Squared deviations: 25+25+1+81 = 132. Population variance = 132/4 = 33, so SD = √33 (sample version would be √44).",
+   "ms": 2083,
+   "stop": "end_turn",
+   "usd": 0.00504,
+   "ok": true
+  }
+ },
+ "19": {
+  "start": 1472.0,
+  "end": 1493.45,
+  "exact": true,
+  "question": "A Brescia lens, shatter cones, telltite... I'm sorry, tektites, and spherulites can be found in which of the following areas? W, Cape Cod, Massachusetts. X, Chesapeake Bay, Virginia. Y, Honolulu, Hawaii. Z, Yellowstone, Wyoming.",
+  "correct": "X, Chesapeake Bay, Virginia",
+  "human": false,
+  "sonnet": {
+   "a": "X) Chesapeake Bay, Virginia",
+   "work": "Breccia lenses, shatter cones, tektites and spherules are signatures of an impact structure; the Chesapeake Bay impact crater in Virginia is one.",
+   "ms": 1474,
+   "stop": "end_turn",
+   "usd": 0.001842,
+   "ok": true
+  },
+  "opus": {
+   "a": "X, Chesapeake Bay, Virginia",
+   "work": "Breccia lens, shatter cones, tektites and spherules are impact crater features; the Chesapeake Bay impact crater (about 35 Ma) fits, and is the source of the North American tektites.",
+   "ms": 1887,
+   "stop": "end_turn",
+   "usd": 0.003144,
+   "ok": true
+  }
+ },
+ "20": {
+  "start": 1986.0,
+  "end": 2004.66,
+  "exact": true,
+  "question": "A regular decagon is inscribed in a circle with radius eight. Which of the following is the length of one of its sides? W, eight sine of 36 degrees, x, eight cosine of 36 degrees, y, 16 sine of 18 degrees. Z, 16 cosine of 18 degrees.",
+  "correct": "Y, 16 sine of 18 degrees",
+  "human": false,
+  "sonnet": {
+   "a": "Y) 16 sin 18°",
+   "work": "Side = 2R sin(180°/10) = 16 sin 18°.",
+   "ms": 1278,
+   "stop": "end_turn",
+   "usd": 0.001296,
+   "ok": true
+  },
+  "opus": {
+   "a": "Y) 16 sine of 18 degrees",
+   "work": "Each side subtends a central angle of 36 degrees, so side = 2r sin(18°) = 16 sin 18°.",
+   "ms": 1499,
+   "stop": "end_turn",
+   "usd": 0.002552,
+   "ok": true
+  }
+ },
+ "21": {
+  "start": 2044.0,
+  "end": 2056.615,
+  "exact": true,
+  "question": "When a material transitions into a superconducting state, it actively excludes magnetic fields from its interior. What is the name of this electromagnetic phenomenon?",
+  "correct": "Meissner effect",
+  "human": true,
+  "opus": {
+   "a": "Meissner effect",
+   "work": "Expulsion of magnetic field from the interior on transition to the superconducting state is the Meissner effect.",
+   "ms": 1052,
+   "stop": "end_turn",
+   "usd": 0.002076,
+   "ok": true
+  },
+  "sonnet": {
+   "a": "Meissner effect",
+   "work": "Expulsion of magnetic fields by a superconductor is the Meissner effect (Meissner-Ochsenfeld).",
+   "ms": 1249,
+   "stop": "end_turn",
+   "usd": 0.001108,
+   "ok": true
+  }
+ },
+ "22": {
+  "start": 2079.0,
+  "end": 2108.385,
+  "exact": true,
+  "question": "As Earth's temperature rises, sea levels will also rise due to the melting of continental ice. Why won't this effect be canceled by increased evaporation of seawater from the oceans? W, the thermohaline circulation will slow down. X, when ice sheets melt, they release latent heat. Y, saltwater evaporates much more slowly than freshwater. Z, the atmosphere is a much smaller water reservoir than the ocean.",
+  "correct": "Z, the atmosphere is a much smaller water reservoir than the ocean",
+  "human": false,
+  "sonnet": {
+   "a": "Z) The atmosphere is a much smaller water reservoir than the ocean",
+   "work": "Extra evaporated water has to be held in the atmosphere, which stores only about 0.001% of Earth's water, far less than the ocean or ice sheets. It therefore cannot absorb enough meltwater to offset sea level rise.",
+   "ms": 1618,
+   "stop": "end_turn",
+   "usd": 0.001914,
+   "ok": true
+  },
+  "opus": {
+   "a": "Z, the atmosphere is a much smaller water reservoir than the ocean",
+   "work": "The atmosphere holds only about 0.001% of Earth's water (roughly 2.5 cm sea level equivalent), so added evaporation cannot offset ice melt that could raise sea level by many meters.",
+   "ms": 2114,
+   "stop": "end_turn",
+   "usd": 0.003488,
+   "ok": true
+  }
+ },
+ "23": {
+  "start": 2143.0,
+  "end": 2179.85,
+  "exact": true,
+  "question": "Which of the following is true regarding the differences between New World and Old World monkeys? W, New World monkeys evolved from prosimians, while Old World monkeys evolved from anthropoids. X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species. Y, New World monkeys lack prehensile tails, while Old World monkeys have prehensile tails. Z, New World monkeys have downward pointed noses, while Old World monkeys have flat spreading noses.",
+  "correct": "X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species",
+  "human": false,
+  "sonnet": {
+   "a": "X: New World monkeys are all arboreal, while Old World monkeys include some ground-dwelling species",
+   "work": "New World monkeys are all arboreal; Old World monkeys include terrestrial species such as baboons. The other choices are false.",
+   "ms": 1322,
+   "stop": "end_turn",
+   "usd": 0.001594,
+   "ok": true
+  },
+  "opus": {
+   "a": "X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species",
+   "work": "Both groups are anthropoids, so W is false. Prehensile tails occur in some New World monkeys, not Old World, so Y is reversed. New World monkeys have flat noses with sideways nostrils, while Old World monkeys have downward-pointing nostrils, so Z is reversed. New World monkeys are all arboreal, while Old World monkeys include ground dwellers such as baboons, so X is true.",
+   "ms": 2433,
+   "stop": "end_turn",
+   "usd": 0.005048,
+   "ok": true
+  }
+ },
+ "26": {
+  "start": 2312.0,
+  "end": 2323.84,
+  "exact": true,
+  "question": "Find the product of the following three complex numbers: 2i, negative 11 plus 2i, four minuteus 5i.",
+  "correct": "Minus 126 minus 68 I",
+  "human": false,
+  "sonnet": {
+   "a": "-126 - 68i",
+   "work": "2i(-11+2i) = -4-22i; (-4-22i)(4-5i) = -126-68i",
+   "ms": 1552,
+   "stop": "end_turn",
+   "usd": 0.001738,
+   "ok": true
+  },
+  "opus": {
+   "a": "-126 - 68i",
+   "work": "2i(-11+2i) = -22i + 4i^2 = -4 - 22i. Times (4-5i): -16 + 20i - 88i + 110i^2 = -16 - 110 - 68i = -126 - 68i.",
+   "ms": 1928,
+   "stop": "end_turn",
+   "usd": 0.002876,
+   "ok": true
+  }
+ },
+ "27": {
+  "start": 2380.0,
+  "end": 2390.655,
+  "exact": true,
+  "question": "In the process of peptide synthesis by ribosomes, what specific macromolecule catalyzes the amide bond formation?",
+  "correct": "RNA",
+  "human": false,
+  "sonnet": {
+   "a": "Ribosomal RNA (rRNA): the 23S rRNA in prokaryotes (28S in eukaryotes) of the large subunit, acting as a ribozyme (peptidyl transferase)",
+   "work": "Peptidyl transferase activity of the large ribosomal subunit is carried out by rRNA, a ribozyme.",
+   "ms": 1752,
+   "stop": "end_turn",
+   "usd": 0.0019,
+   "ok": true
+  },
+  "opus": {
+   "a": "Ribosomal RNA (rRNA) – the 23S rRNA in prokaryotes / 28S rRNA in eukaryotes (peptidyl transferase ribozyme)",
+   "work": "Peptide bond formation is catalyzed by the peptidyl transferase center, which is made of rRNA (a ribozyme): 23S rRNA in prokaryotes, 28S in eukaryotes.",
+   "ms": 2198,
+   "stop": "end_turn",
+   "usd": 0.00382,
+   "ok": true
+  }
+ },
+ "28": {
+  "start": 2466.0,
+  "end": 2481.4448,
+  "exact": true,
+  "question": "Research and development on next generation nuclear plants at Department of Energy Labs demonstrates the technical viability of very high temperature gas cooled reactors. What gas will be used to cool the reactors?",
+  "correct": "Helium",
+  "human": false,
+  "sonnet": {
+   "a": "Helium",
+   "work": "DOE's Next Generation Nuclear Plant is a very high temperature gas-cooled reactor, and it uses helium as the coolant.",
+   "ms": 1387,
+   "stop": "end_turn",
+   "usd": 0.001154,
+   "ok": true
+  },
+  "opus": {
+   "a": "Helium",
+   "work": "The Next Generation Nuclear Plant (NGNP) very high temperature reactor is graphite-moderated and helium-cooled.",
+   "ms": 1578,
+   "stop": "end_turn",
+   "usd": 0.002268,
+   "ok": true
+  }
+ },
+ "29": {
+  "start": 2613.0,
+  "end": 2630.475,
+  "exact": true,
+  "question": "Identify all of the following three compounds or ions that contain atoms that violate the octet rule. One, azide ion. Two, triiodide ion. Three, carbon dioxide.",
+  "correct": "Two, triiodide ion",
+  "human": false,
+  "sonnet": {
+   "a": "2",
+   "work": "Azide (N=N=N)⁻ satisfies octets on all N. Triiodide's central I has 10 electrons (expanded octet). CO2 (O=C=O) satisfies octets.",
+   "ms": 1623,
+   "stop": "end_turn",
+   "usd": 0.001786,
+   "ok": true
+  },
+  "opus": {
+   "a": "2",
+   "work": "Azide N3-: 16 valence e-, all octets satisfied. Triiodide I3-: central I has 10 electrons, an expanded octet. CO2: all octets satisfied. Only 2 violates.",
+   "ms": 2235,
+   "stop": "end_turn",
+   "usd": 0.002712,
+   "ok": true
+  }
+ },
+ "30": {
+  "start": 2686.0,
+  "end": 2702.76,
+  "exact": true,
+  "question": "Which of the following would best approximate the temperature in Kelvins of a star with very strong bulmer absorption lines. W, 30,000, x, 20,000, y, 10,000, z, 5,000.",
+  "correct": "Y, 10,000",
+  "human": true,
+  "sonnet": {
+   "a": "Y) 10,000 K",
+   "work": "Balmer absorption lines are strongest in A-type stars, at about 10,000 K.",
+   "ms": 1043,
+   "stop": "end_turn",
+   "usd": 0.001054,
+   "ok": true
+  },
+  "opus": {
+   "a": "Y, 10,000",
+   "work": "Balmer absorption lines are strongest in A-type stars, at about 10,000 K.",
+   "ms": 1718,
+   "stop": "end_turn",
+   "usd": 0.002068,
+   "ok": true
+  }
+ },
+ "31": {
+  "start": 2750.0,
+  "end": 2761.36,
+  "exact": true,
+  "question": "What type of spectroscopy relies on the inelastic scattering of monochromatic light in order to gather information about the vibrational modes of a system?",
+  "correct": "Raman spectroscopy",
+  "human": false,
+  "sonnet": {
+   "a": "Raman spectroscopy",
+   "work": "Inelastic scattering of monochromatic light that probes vibrational modes is the Raman effect.",
+   "ms": 1303,
+   "stop": "end_turn",
+   "usd": 0.00116,
+   "ok": true
+  },
+  "opus": {
+   "a": "Raman spectroscopy",
+   "work": "Inelastic scattering of monochromatic light (usually from a laser) that probes vibrational modes is Raman scattering.",
+   "ms": 1302,
+   "stop": "end_turn",
+   "usd": 0.00224,
+   "ok": true
+  }
+ },
+ "32": {
+  "start": 2800.0,
+  "end": 2812.15,
+  "exact": true,
+  "question": "Find the derivative with respect to x of the product of the two binomials four x cubed minus twelve and eight x to the fourth plus seven.",
+  "correct": "224 x to the sixth minus 384 x to the third plus 84 x squared",
+  "human": false,
+  "sonnet": {
+   "a": "224x^6 - 384x^3 + 84x^2",
+   "work": "Expand: 32x^7 - 96x^4 + 28x^3 - 84. Differentiate term by term.",
+   "ms": 1574,
+   "stop": "end_turn",
+   "usd": 0.00179,
+   "ok": true
+  },
+  "opus": {
+   "a": "224x^6 - 384x^3 + 84x^2",
+   "work": "(4x^3-12)(8x^4+7) = 32x^7 + 28x^3 - 96x^4 - 84. Derivative: 224x^6 - 384x^3 + 84x^2.",
+   "ms": 1513,
+   "stop": "end_turn",
+   "usd": 0.00292,
+   "ok": true
+  }
+ },
+ "33": {
+  "start": 2908.0,
+  "end": 2923.93,
+  "exact": true,
+  "question": "Which of the following is the most superficial layer of the epidermis? W, stratum lucidum. X, stratum corneum. Y, stratum spinosum. Z, stratum granulosum.",
+  "correct": "X, stratum corneum",
+  "human": true,
+  "sonnet": {
+   "a": "X, stratum corneum",
+   "work": "Epidermal layers from superficial to deep: corneum, lucidum, granulosum, spinosum, basale.",
+   "ms": 1248,
+   "stop": "end_turn",
+   "usd": 0.001212,
+   "ok": true
+  },
+  "opus": {
+   "a": "X, stratum corneum",
+   "work": "From superficial to deep: corneum, lucidum, granulosum, spinosum, basale. The most superficial is the corneum.",
+   "ms": 1656,
+   "stop": "end_turn",
+   "usd": 0.002304,
+   "ok": true
+  }
+ },
+ "34": {
+  "start": 2974.0,
+  "end": 2994.81,
+  "exact": true,
+  "question": "Identify all of the following three statements that are true regarding biodiesel. One, B 20 is commonly used in diesel equipment without modifications. Two, water is a common biodiesel additive to reduce corrosion. Three, biodiesel is produced by the Fischer Troopsch process.",
+  "correct": "One only",
+  "human": true,
+  "sonnet": {
+   "a": "1",
+   "work": "B20 works in most diesel equipment unmodified (true). Water promotes corrosion, so it is not an additive (false). Biodiesel is made by transesterification, not Fischer-Tropsch (false).",
+   "ms": 1611,
+   "stop": "end_turn",
+   "usd": 0.00174,
+   "ok": true
+  },
+  "opus": {
+   "a": "1",
+   "work": "1: B20 is commonly used in diesel equipment without modification, true. 2: Water is a contaminant that promotes corrosion, false. 3: Biodiesel is made by transesterification, not Fischer-Tropsch, false.",
+   "ms": 1666,
+   "stop": "end_turn",
+   "usd": 0.00298,
+   "ok": true
+  }
+ },
+ "35": {
+  "start": 3030.0,
+  "end": 3071.725,
+  "exact": true,
+  "question": "Two loudspeakers, a and b, are placed four meters apart and facing each other. The loudspeakers produce sound at 171 hertz in phase with one another. A microphone is moved with varying speed along a straight line that joins a and b. Which of the following statements is true? W, the microphone detects sound with no amplitude fluctuations as it moves. X, the microphone detects sound with amplitude fluctuations that increase as its speed decreases. Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases. Z, the microphone detects no sound.",
+  "correct": "Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases",
+  "human": true,
+  "sonnet": {
+   "a": "Y. The microphone detects sound with amplitude fluctuations that increase (in frequency) as its speed increases",
+   "work": "Opposing coherent waves form a standing wave with wavelength about 2 m, so nodes are about 1 m apart. A moving microphone passes through them, and the fluctuations become more frequent as its speed increases.",
+   "ms": 2098,
+   "stop": "end_turn",
+   "usd": 0.002782,
+   "ok": true
+  },
+  "opus": {
+   "a": "Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases",
+   "work": "The wavelength is about 343/171 ≈ 2 m, so a standing wave forms between the speakers, with nodes and antinodes. A moving microphone passes through these, so the detected amplitude fluctuates at a rate of 2v/λ, which increases with speed.",
+   "ms": 2261,
+   "stop": "end_turn",
+   "usd": 0.005744,
+   "ok": true
+  }
+ }
+}

@@ -174,7 +174,7 @@ async def run(a):
 
 def grade(vid):
     qs = {str(q["n"]): q for q in json.load(open(C.HERE / f"vods/{vid}.json"))["tossups"]}
-    full = {n: c[-1]["heard"] for n, c in json.load(open(C.HERE / f"vods/{vid}.dense.json")).items() if c}
+    full = {n: c[-1]["heard"] for n, c in json.load(open(C.HERE / f"vods/{vid}.plan.live.json")).items() if c}
     R = {b: json.load(open(C.HERE / f"vods/{vid}.odds-{b}.results.json")) for b in BRAINS}
     bf = C.HERE / f"vods/{vid}.odds-bonus.json"
     bon, todo = json.load(open(bf)), {}

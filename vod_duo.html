@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sonnet vs Opus: a full match, live</title>
+<link rel="stylesheet" href="https://share.djiang.xyz/ui/ui.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 var(--font-sans)}
+main{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;line-height:1.2;margin:0 0 4px}h2{font-size:16px;margin:0 0 8px}
+p{margin:0 0 10px}.dim{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-top:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px}
+.vid{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}.vid>*{width:100%;height:100%;border:0;display:block}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.score div{display:flex;justify-content:space-between;align-items:baseline;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 14px}
+.score b{font-size:28px;font-variant-numeric:tabular-nums}
+.lamps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lamp{border:2px solid var(--line);border-radius:8px;padding:8px 10px;min-height:78px;color:var(--muted)}
+.lamp strong{display:block}.lamp span{font-size:14px;display:block;overflow-wrap:anywhere}
+.lamp.on{border-color:var(--warn);color:var(--text)}.lamp.ok{border-color:var(--ok);color:var(--text)}.lamp.bad{border-color:var(--bad);color:var(--text)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:12px 0 0}
+button{font:inherit;color:var(--text);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:40px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}input{accent-color:var(--accent);width:18px;height:18px}
+.now{font-size:19px;font-weight:600;line-height:1.35;min-height:2.7em}
+.heard{min-height:5.6em;font-size:15px;color:var(--text)}
+.meter{height:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;position:relative;margin:26px 0 6px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:5px;width:0}.meter.pass i{background:var(--ok)}
+.meter u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--text)}
+.meter u span{position:absolute;bottom:100%;right:-2px;font-size:12px;white-space:nowrap;text-decoration:none;color:var(--muted)}
+.guess{font-size:22px;font-weight:650;min-height:1.4em;overflow-wrap:anywhere}
+.feed{list-style:none;margin:0;padding:0;height:230px;overflow:auto;font-size:14px}
+.feed li{padding:6px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:48px 1fr;gap:8px}
+.feed time{color:var(--muted);font-variant-numeric:tabular-nums}.feed .key{font-weight:600}
+.sec{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.note{border:1px solid var(--accent);margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;border:0}tr.cur td{background:var(--surface-2)}td button{padding:4px 10px;min-height:32px;white-space:nowrap}
+.g{color:var(--ok)}.r{color:var(--bad)}.scroll{overflow-x:auto}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:8px}
+main{padding:12px 12px 50px}.score{margin:8px 0}.score div{padding:2px 12px;font-size:14px}.score b{font-size:22px}.lamp{padding:6px 8px;min-height:70px;font-size:14px}.lamp span{font-size:12px}.hide{display:none}
+.feed{height:auto;max-height:260px}}
+
+.score{grid-template-columns:1fr 1fr}.score .bot{display:block}.score small{color:var(--muted);font-size:13px;display:block}
+.score .bot span{font-weight:600}.score b i{font-style:normal;color:var(--muted);font-size:18px;font-weight:500}
+.brains{display:grid;grid-template-columns:1fr 1fr;gap:16px}.brains h2{margin-bottom:4px}.brains .guess{font-size:18px;min-height:2.8em;line-height:1.35}
+.feed{height:260px}.feed li{grid-template-columns:44px 1fr}.tag{font-weight:600;color:var(--accent)}
+.bon{min-height:3em}
+@media(max-width:860px){.score .bot{padding:4px 10px}.brains{gap:12px}.brains .guess{font-size:16px}}
+</style></head><body><main>
+<h1>Sonnet vs Opus: a full match, live</h1>
+<p class="dim">2016 LADWP Science Bowl final. Both versions of LeBot heard the same audio at real speed on the test copy, through the real API. Each one plays its own game against both teams.</p>
+<div class="grid">
+ <section>
+  <div class="sticky"><div class="vid"><div id="yt"></div></div>
+  <div class="score"><div class="bot"><span>Sonnet 5.6</span> vs teams<br><b id="s0">0 – 0</b></div><div class="bot"><span>Opus 5.6</span> vs teams<br><b id="s1">0 – 0</b></div></div>
+  <div class="lamps"><div class="lamp" id="l0"></div><div class="lamp" id="l1"></div><div class="lamp" id="lH"></div></div></div>
+  <div class="ctl"><button id="prev">Previous</button><button id="again">Replay question</button><button id="next">Next question</button>
+   <label><input type="checkbox" id="skip" checked>Skip the gaps</label><label><input type="checkbox" id="bonus" checked>Play bonuses</label><label><input type="checkbox" id="snd" checked>Buzzer sounds</label></div>
+  <div class="card note" id="note" hidden><h2 id="nh"></h2><p id="nt" style="margin:0"></p></div>
+ </section>
+ <section class="card">
+  <div class="dim" id="qn"></div>
+  <div class="now" id="now" aria-live="polite">Press play to start.</div>
+  <div class="sec brains">
+   <div><h2>Sonnet 5.6</h2><div class="dim">Best guess</div><div class="guess" id="g0">None yet</div><div class="meter" id="m0"><i></i><u><span></span></u></div><div class="dim" id="c0"></div></div>
+   <div><h2>Opus 5.6</h2><div class="dim">Best guess</div><div class="guess" id="g1">None yet</div><div class="meter" id="m1"><i></i><u><span></span></u></div><div class="dim" id="c1"></div></div>
+  </div>
+  <div class="sec"><div class="dim" id="hl">What they have heard</div><div class="heard" id="heard"></div></div>
+  <div class="sec"><div class="dim">What is happening, newest first</div><ul class="feed" id="feed"></ul></div>
+ </section>
+</div>
+<section class="card" style="margin-top:16px"><h2>Every tossup and its bonus</h2><p class="dim">Times compare each buzz with the first human buzz.</p><div class="scroll"><table><thead><tr><th>#</th><th>Question</th><th>Sonnet 5.6</th><th>Opus 5.6</th><th>Bonus read next</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="card" style="margin-top:16px"><h2>How to read this</h2>
+<p><b>Human buzzes are real.</b> They are timed from the buzzer tones in the video. The video doesn't make clear which team buzzed, so both teams count as one side.</p>
+<p><b>Neither model hears a human's answer.</b> The audio goes silent when a human buzzes. If a model answers after that, you see what it would have said.</p>
+<p><b>When they buzz.</b> About every 0.7 seconds each model gives its best answer and how sure it is. Sonnet buzzes at 90%, Opus at 85%, or when the question is plainly over.</p>
+<p><b>Tossups.</b> 4 points for the first right answer, and 4 to the other side for a wrong interrupt.</p>
+<p style="margin:0"><b>Bonuses.</b> 10 points, only for whoever won the tossup, with 20 seconds to answer. __NOBONUS__ tossups had no bonus read in the real match, because no team got them, so a model that wins one gets no bonus points here.</p>
+<p style="margin:10px 0 0"><b>One match, and not a fresh one.</b> Both models had already played it in simulation, and Sonnet's 90% bar was picked partly on it. On multiple choice, a right answer in the model's own words counts, where a strict moderator might want the exact choice. The match is from 2016, so the models may have seen some questions in training.</p></section>
+</main>
+<script>
+const D=__DATA__, $=i=>document.getElementById(i), pc=x=>Math.round(x*100)+'%', NM=['Sonnet','Opus'];
+const isG=g=>g&&g!=='…'&&g.toUpperCase()!=='UNKNOWN', clk=t=>{t=Math.max(0,Math.floor(t));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const RES={'bot first':['beat the humans','g'],'bot only':['only one to get it','g'],'bot (rebound)':['got the rebound','g'],
+ 'human first':['humans won it','r'],'human first (rebound)':['humans won the rebound','r'],'bot wrong interrupt':['buzzed early and missed','r'],'bot wrong':['missed','r'],'bot wrong on rebound':['missed the rebound','r']};
+const WHY={'choice-z':'Choice Z has started, so the question is over','question-mark':'The question has been asked','end':'The reader has stopped'};
+for(const q of D.qs){
+  q.story=[];const s=(t,x,k,who)=>q.story.push({t,x,k,who});
+  s(q.start,'New tossup.');
+  q.bots.forEach((b,i)=>b.passes.forEach((p,pi)=>{
+    if(pi&&!i)s(p.start,'Wrong interrupt, so the question is read again. Both models get another shot.');
+    let last='';
+    for(const [t,g,pr,T] of p.ticks){
+      if((p.buzz&&t>=p.buzz.t)||(p.cut&&t>p.cut))break;
+      if(!isG(g)||g.toLowerCase()===last)continue;
+      last=g.toLowerCase();s(t,`${g}, ${pc(pr)} sure.`,0,i);
+    }
+    if(p.buzz){const z=p.buzz,late=p.cut&&z.t>=p.cut;
+      s(z.t,(late?'BUZZ, but a human was already in. ':'BUZZ. ')+(z.kind==='odds'?`${pc(z.p)} sure of "${z.guess}".`:WHY[z.kind]+'.'),1,i);
+      if(z.answered)s(Math.max(z.answered,z.t+.01),`Answer: ${z.guess}. ${p.ok?'Correct.':'Wrong.'}`,1,i)}
+  }));
+  for(const h of q.humans)s(h.t,'A human buzzes. The models stop hearing the match here.'),s(h.t+1.5,h.ok?'The human is correct.':'The human is wrong.');
+  const z=q.bonus;if(z){s(z.start,'Bonus question.');
+    z.bots.forEach((b,i)=>b&&s(z.end+b.s,`Bonus answer after ${b.s.toFixed(1)} s: ${b.a}. ${b.ok?'Correct':'Wrong'}${q.bots[i].won?(b.ok?', +10.':'.'):', but it did not win the tossup.'}`,1,i));
+    s(z.end+21,`In the real match the team was ${z.human?'right':'wrong'}. Answer: ${z.correct}.`)}
+  q.story.sort((a,b)=>a.t-b.t);
+}
+let player,ready=false,cur=-2,lastT=-1,feedN=-1,ac,base=0,baseAt=0;
+const seek=q=>{if(!ready)return;player.seekTo(q.start-.5,true);player.playVideo()};
+D.qs.forEach((q,i)=>{const tr=el('tr'),a=el('td'),go=el('button','Watch '+q.n);go.onclick=()=>{seek(q);scrollTo({top:0,behavior:'smooth'})};a.append(go);
+  const cell=b=>{const z=b.passes[0].buzz,h=q.humans[0],d=z&&h?h.t-z.t:null,r=RES[b.how]||[b.how,''],td=el('td');
+    td.append(el('div',!z?'never buzzed':d==null?'no human buzzed':d>=0?`${d.toFixed(1)} s earlier`:`${(-d).toFixed(1)} s later`),el('div',r[0],r[1]));return td};
+  const z=q.bonus,bt=el('td');if(!z)bt.textContent='None read';else{bt.append(el('div',z.correct,'dim'));z.bots.forEach((b,k)=>b&&bt.append(el('div',`${NM[k]}: ${b.ok?'right':'wrong'} in ${b.s.toFixed(1)} s`,b.ok?'g':'r')));bt.append(el('div',`Team: ${z.human?'right':'wrong'}`,z.human?'g':'r'))}
+  tr.append(a,el('td',`${q.cat}, ${q.mc?'multiple choice':'short answer'}`),cell(q.bots[0]),cell(q.bots[1]),bt);tr.id='r'+i;$('rows').append(tr)});
+function beep(f){if(!$('snd').checked)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.value=f;g.gain.value=.06;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.25)}catch(e){}}
+function lamp(id,name,b,t){const e=$(id);let c='lamp',x='Listening';if(b&&t>=b.t){const done=t>=b.a;c+=done?(b.ok?' ok':' bad'):' on';x=done?(b.said?`${b.said} (${b.ok?'right':'wrong'})`:b.ok?'Right':'Wrong'):'Buzzed!'}
+  if(e.className!==c)e.className=c;const k=name+x;if(e.dataset.k!==k){e.dataset.k=k;e.replaceChildren(el('strong',name),el('span',x))}}
+function set(id,x){if($(id).textContent!==x)$(id).textContent=x}
+const inBonus=(q,t)=>q.bonus&&t>=q.bonus.start-1;
+function render(t){
+  let i=-1;D.qs.forEach((q,k)=>{if(t>=q.start-.6)i=k});
+  for(const k of [0,1]){let a=0,h=0;for(const q of D.qs){const b=q.bots[k];if(t>=b.done){a+=b.pts;h+=b.room}const z=q.bonus;if(z){if(z.bots[k]&&t>=z.end+z.bots[k].s)a+=b.bb;if(t>=z.end+21)h+=b.hb}}set('s'+k,`${a} – ${h}`)}
+  if(i!==cur){if(cur>=0)$('r'+cur).className='';if(i>=0)$('r'+i).className='cur';cur=i;feedN=-1}
+  if(i<0){lamp('l0','Sonnet',null,t);lamp('l1','Opus',null,t);lamp('lH','Humans',null,t);return}
+  const q=D.qs[i],bon=inBonus(q,t);
+  set('qn',`${bon?'Bonus after question':'Question'} ${q.n} of ${D.qs.length}: ${q.cat}, ${q.mc?'multiple choice':'short answer'}`);
+  const h=q.humans.filter(x=>x.t<=t).pop();lamp('lH','Humans',h&&{t:h.t,a:h.t+1.5,ok:h.ok},t);
+  q.bots.forEach((b,k)=>{let p=b.passes[0];for(const x of b.passes)if(t>=x.start)p=x;const z=p.buzz;
+    lamp('l'+k,NM[k],z&&{t:z.t,a:z.answered||1e9,ok:p.ok,said:z.guess},t);
+    if(bon){const y=q.bonus.bots[k],d=y&&t>=q.bonus.end+y.s;set('g'+k,d?y.a:t<q.bonus.end?'Listening to the bonus':'Working on it');$('m'+k).style.visibility='hidden';
+      set('c'+k,d?`${y.ok?'Right':'Wrong'}, in ${y.s.toFixed(1)} s. ${b.won?'':'No points: it did not win the tossup.'}`:'');return}
+    $('m'+k).style.visibility='';
+    let tk=null;for(const x of p.ticks)if(x[0]<=t&&isG(x[1])&&(!z||x[0]<=z.t+.02)&&(!p.cut||x[0]<=p.cut))tk=x;
+    const fin=z&&t>=z.t;set('g'+k,fin&&z.answered&&t>=z.answered?z.guess:tk?tk[1]:'None yet');
+    const T=D.bars[k],v=fin&&z.kind==='odds'?z.p:tk?tk[2]:0,m=$('m'+k);m.firstElementChild.style.width=v*100+'%';m.className='meter'+(v>=T?' pass':'');
+    const u=m.children[1];u.style.left=T*100+'%';u.firstElementChild.textContent='buzz at '+pc(T);
+    set('c'+k,fin?(z.kind==='odds'?`Buzzed at ${pc(z.p)} sure`:WHY[z.kind]):v?pc(v)+' sure':'Not sure of anything yet')});
+  if(bon){set('hl','The bonus question');set('heard',q.bonus.question)}
+  else{set('hl','What they have heard');let p=q.bots[0].passes[0];for(const x of q.bots[0].passes)if(t>=x.start)p=x;let w='';for(const x of p.heard)if(x[0]<=t&&(!p.cut||x[0]<=p.cut+1.5))w=x[1];set('heard',w||'…')}
+  const n=q.story.filter(s=>s.t<=t).length;
+  if(n!==feedN){feedN=n;const vis=q.story.slice(0,n).reverse();$('feed').replaceChildren(...vis.map(s=>{const li=el('li',null,s.k?'key':''),sp=el('span');if(s.who!=null)sp.append(el('span',NM[s.who]+': ','tag'));sp.append(s.x);li.append(el('time',clk(s.t)),sp);return li}));
+    const top=vis.find(s=>s.k||s.who==null);set('now',top?(top.who!=null?NM[top.who]+': ':'')+top.x:'Tossup coming up.')}
+  const over=!bon&&t>=q.over;$('note').hidden=!over;
+  if(over){set('nh','Answer: '+q.gold);set('nt',q.bots.map((b,k)=>`${NM[k]} ${(RES[b.how]||[b.how])[0]}.`).join(' '))}
+}
+function loop(){
+  requestAnimationFrame(loop);if(!ready||!player.getCurrentTime)return;
+  const raw=player.getCurrentTime(),playing=player.getPlayerState()===1,now=performance.now()/1000;
+  if(raw!==base){base=raw;baseAt=now}   // YouTube updates its clock only a few times a second
+  const t=playing?raw+Math.min(now-baseAt,.4)*(player.getPlaybackRate?player.getPlaybackRate():1):raw;
+  if(playing&&t>lastT&&t-lastT<1)for(const q of D.qs)q.bots.forEach((b,k)=>b.passes.forEach(p=>{if(p.buzz&&lastT<p.buzz.t&&t>=p.buzz.t)beep(k?330:520)}));
+  if(playing&&$('skip').checked){const q=[...D.qs].reverse().find(x=>t>=x.start-.6),z=q&&$('bonus').checked&&q.bonus;
+    const nx=q?D.qs[D.qs.indexOf(q)+1]:D.qs[0];let to=null;
+    if(!q)to=nx.start-1;else if(z&&t>q.last&&t<z.start-2)to=z.start-1;else if((!z&&t>q.last)||(z&&t>z.end+24))to=nx?nx.start-1:null;
+    if(to!=null&&to-t>2){player.seekTo(to,true);lastT=t;return}}
+  lastT=t;render(t);
+}
+$('next').onclick=()=>seek(D.qs[Math.min(cur+1,D.qs.length-1)]||D.qs[0]);
+$('prev').onclick=()=>seek(D.qs[Math.max(cur-1,0)]);$('again').onclick=()=>seek(D.qs[Math.max(cur,0)]);
+window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{videoId:D.vid,playerVars:{playsinline:1,rel:0,start:Math.floor(D.qs[0].start-1)},events:{onReady:()=>{ready=true;loop()},
+  onError:e=>set('now','YouTube would not play this video here (error '+e.data+').')}})};
+window.__render=render;window.__D=D;render(0);
+const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
+</script></body></html>
