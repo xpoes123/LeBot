@@ -35,6 +35,7 @@ ONEWORD = .95                     # multiple choice: a one-word answer may buzz 
 OVER = .60                        # early bar once a short-answer question ends in "?": nothing left to interrupt
 SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
 MATCH = .6                       # how sure an answer in words must be for the heard-choice rule
+PAUSE_VOICE = 1.2                 # silence in the sound itself before a pause counts as the end
 RUN = .5                         # the reader finishes the word after a buzz
 
 norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
@@ -99,7 +100,7 @@ UNREAD = re.compile(r"(?i)following (?:two|three|four|five|[2-5])\b")       # ".
 
 def pause(txt, short=1.5):
     """how long a silence means the question is over: longer while choices are still to come"""
-    return 3.0 if B.is_mc(txt) and C.choice_at(txt, 0) is not None and C.choice_at(txt, 3) is None else short
+    return 3.0 if B.is_mc(txt) and C.choice_at(txt, 3) is None else short       # also before W: the transcriber may have missed it
 
 
 MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
@@ -218,7 +219,7 @@ def both_sure(plan, txt):
 class Player:
     """One question. hear() / result() / tick() with the time in seconds; .buzz is set once it buzzes. No I/O, so recordings replay exactly."""
     def __init__(self, model, window=1.5, lists=True, strong=False):
-        self.strong = strong
+        self.strong, self.voice = strong, -9.0          # voice: when the reader was last heard talking (raw audio only); the transcript can lag a second behind
         self.model, self.window, self.bar, self.lists = model, window, BARS[window], lists
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
@@ -276,7 +277,7 @@ class Player:
             return
         if over(x) and t - self.changed >= O.QUIET_S:
             self._buzz(t, "question mark")
-        elif O.started(x) and t - self.changed >= pause(x):
+        elif O.started(x) and t - self.changed >= pause(x) and t - self.voice >= PAUSE_VOICE:
             self._buzz(t, "pause")
 
     def answer(self, t, slack=.1):
@@ -284,6 +285,8 @@ class Player:
         if self.buzz["sure"]:
             return self.buzz["sure"]
         have = [c for c in self.plan if c["t"] <= self.buzz["t"] + RUN and c["a"].upper() != "UNKNOWN"]
+        if have and self.buzz["why"] == "pause" and B.is_mc(self.text) and not (letter(have[-1]["a"]) or one_way(have[-1]["a"]) or have[-1].get("form")):
+            have = [c for c in have if letter(c["a"])] or have           # no choice is a free sentence: a letter has a chance
         late = t >= self.buzz["t"] + self.window - slack
         busy = t < self.buzz["t"] + RUN or any(s > (have[-1]["t"] if have else -1) or s == have[-1]["t"] and have[-1]["quick"] for s in self.out.values())
         return have[-1] if have and (late or not busy) else None
@@ -353,6 +356,10 @@ if __name__ == "__main__":
     early = "Physics, short answer. The integral of the Lagrangian with respect to"
     assert both_sure(two, early) and not both_sure([two[0], {**two[1], "p": .9}], early) and both_sure([two[0], {**two[1], "p": .75}], early + " time is what")
     assert not both_sure([two[0], {**two[1], "a": "work"}], early) and not both_sure(two, "Physics, multiple choice. " + early[23:])
+    p = Player(lambda X: [0], 1.5); mc = "Chemistry, multiple choice. Which of the following is true about carbocations in SN1 and"
+    p.hear(5, mc); p.voice = 11; p.tick(11.5); p.tick(12.1); assert not p.buzz; p.tick(12.3); assert p.buzz["why"] == "pause"
+    p.plan = [{"t": 11, "lat": .5, "a": "W", "p": .3, "quick": True}, {"t": 12, "lat": .2, "a": "They are sp2 hybridized and planar", "p": .4, "quick": False}]
+    assert p.answer(14)["a"] == "W"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

@@ -262,12 +262,19 @@ async def play(ws: WebSocket):
     async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT + extra), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
             nonlocal named
+            level, raw = 0.0, ws.query_params.get("pcm")
             while (m := await ws.receive())["type"] != "websocket.disconnect":
                 if m.get("text") == "go" and p.buzz and named is None:
                     named = now()
                 if m.get("text") == "human":            # a person buzzed: only the reader's ruling matters now
                     human.set()
                 if m.get("bytes"):
+                    if raw:                                 # is the reader talking right now?
+                        x = np.frombuffer(m["bytes"][:len(m["bytes"]) // 2 * 2], np.int16).astype(float)
+                        loud = float(np.sqrt((x * x).mean())) if len(x) else 0.0
+                        if loud > max(150, .25 * level):
+                            p.voice = now()
+                            level += .05 * (loud - level) if level else loud
                     await dg.send(m["bytes"])
 
         async def down():

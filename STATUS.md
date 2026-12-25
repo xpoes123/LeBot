@@ -15,7 +15,7 @@
   Those last parts passed with synthetic speech through the test copy and a fake call (`check_bot.py`), not yet with a person.
   First real games (2026-12-25): 16 of 16 ruled questions right. Called on by voice (silence, then a short word), not by spelling; it had waited up to 8 s. Not yet tried by a person since that fix.
   Multiple choice in the choices' pattern: right wording about 59 of 62 when 85%+ sure after hearing only W (130 bank questions).
-  Next: `strong:True` for top students: both models agree before the ask at 95% (28 of 33 right, 1-2 s sooner), or agree after it at 70/80% (11 of 12).
+  `strong:True` buzzes when both models agree: new buzzes right 23 of 27 on NSBA 4 text, 0.7 s sooner, but no gain in replayed matches even with humans 1.5 s faster. Off by default.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next
