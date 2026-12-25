@@ -10,6 +10,8 @@
   Two rooms replayed live: 104-80 vs 112-68 before, so no live gain shown. Everything runs without errors.
 - Where the 68 lost races go (final version, NSBA 1): right answer already back but not sure enough 34, on its way 19, right only later 9, never right 6.
   The "waits for silence" losses were an artifact: the recording stops when the human buzzes.
+- **Discord bot** (`bot.py`): `/duel [player]`, `/stop`. Runs on the desktop as user units `lebot-discord` + `lebot-tunnel`, against the VPS test copy. Own venv `~/data/lebot/dcvenv` (`requirements-bot.txt`; davey must stay 0.1.7).
+  Tested: audio path with Discord-style packets, buttons and score (`test_bot.py`), joining and speaking in the real channel. NOT yet tested: hearing a real person through Discord's end-to-end encryption.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next

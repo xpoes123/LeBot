@@ -72,6 +72,8 @@ class Ears:
                 self.n["unknown speaker"] += 1; return
             if x == SILENCE:
                 return
+            if s is not None and s.protocol_version and not s.ready:
+                self.n["encryption not ready"] += 1; return
             if s is not None and s.ready:
                 x = s.decrypt(user, davey.MediaType.audio, x)
             if self.last.get(ssrc) is not None and not 0 < (seq - self.last[ssrc]) % 65536 < 32768:
