@@ -209,6 +209,7 @@ async def play(ws: WebSocket):
     if window not in _early:
         _early[window] = await asyncio.to_thread(player.load, window)
     _claude = _claude or anthropic.AsyncAnthropic(max_retries=0)
+    warm = [asyncio.create_task(_claude.models.retrieve(odds.BRAINS["sonnet"][0], timeout=5)) for _ in range(6)]      # free; opens the connections before the first check
     p, cat, turns, jobs, count = player.Player(_early[window], window), ws.query_params.get("cat", "")[:20], {}, set(), 0
     model, _, usd_in, usd_out = odds.BRAINS["sonnet"]
     t0 = time.perf_counter()
@@ -281,9 +282,9 @@ async def play(ws: WebSocket):
         tasks = [asyncio.create_task(x()) for x in (up, down, clock)]
         done, _ = await asyncio.wait(tasks, timeout=LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)
         failed = next((t.exception() for t in done if t.exception()), None)
-        for t in [*tasks, *jobs]:
+        for t in [*tasks, *jobs, *warm]:
             t.cancel()
-        await asyncio.gather(*tasks, *jobs, return_exceptions=True)
+        await asyncio.gather(*tasks, *jobs, *warm, return_exceptions=True)
     try:
         if failed:
             await say(type="Error", error=repr(failed)[:300])
