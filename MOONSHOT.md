@@ -68,3 +68,7 @@ The first +44 was on the kinder pair. Honest expectation: +30 to +40.
 
 **Bonus misses:** of the 7 bonuses either model ever missed, 3 were the grader or the moderator (limit = 36 marked wrong once; "imide"
 question answered 3, 2, 1 as asked; pH of an equal buffer is 4.2, moderator said 3.2). -1.5 V vs "1.5" is a sign the reader dropped.
+
+**Sonnet 5.6 vs Opus 5.6, head to head** (`vod_duel.py`, four untouched matches, no humans): Sonnet wins 3 of 4, 278-234 on tossups,
+about 910-708 with bonuses. It is decided by speed: slow Sonnet by 0.3 s and Opus wins 276-232. Measured delays come from
+`claude -p`, so the live API could flip it.
