@@ -149,6 +149,18 @@ def patterned(x):
     return a is not None and C.choice_at(x, 2) is None and bool(re.search(r"[.,;]\s*$|[.,;:?]\s*x\b", x[a:], re.I))
 
 
+def first_item(x):
+    """an "identify all" or ordering question, somewhere in its first item: the thinking stream may answer in words ("axial-equatorial, then ...", server: "think free")"""
+    m = LIST.search(x)
+    k = m and re.compile(rf"(?i)(?:^|[\s.,;:?])(?:{SAY[1]})[).,:]?\s+\S").search(x, m.end())
+    return bool(k) and not re.search(rf"(?i)[\s.,;:?](?:{SAY[2]})\b", x[k.end() - 1:])
+
+
+def blind(c):
+    """numbers for list items nobody has heard yet"""
+    return bool(c.get("form") and not B.is_mc(c["heard"]) and re.match(r"\W*(?:[1-5]\b|all\b|none\b)", str(c["a"]), re.I))
+
+
 def one_way(a):
     """an answer that can only be read one way (one word or a number): safe to say before the choices, rule 3-3 wants them exactly as read"""
     a = re.sub(r"\s*\(.*?\)", "", str(a)).strip(" .")
@@ -280,7 +292,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and ASKS.search(HEAD.sub("", c["heard"])):
+        if c["p"] >= SURE[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and ASKS.search(HEAD.sub("", c["heard"])):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
@@ -378,6 +390,10 @@ if __name__ == "__main__":
     assert not really(horses) and really(horses + " takes. What is the") and really("Find the") and really("By name or number, order the following")
     six, five = {"t": 14.8, "a": "6", "p": .92, "quick": False}, {"t": 15.2, "a": "5", "p": .7, "quick": True}
     assert newest([six, five]) is six and newest([six, {**five, "p": .9}])["a"] == "5" and newest([five]) is five and newest([{**six, "t": 11}, five]) is five
+    tri = "Chemistry, short answer. By name or number, rank the following three pairs of neighboring atoms by increasing bond angle: "
+    assert first_item(tri + "one, axial axial") and not first_item(tri + "one") and not first_item(tri + "one, axial axial two, axial") and not first_item("What is one half of six")
+    for a, buzzes in (("axial-equatorial (90), then equatorial-equatorial, then axial-axial", True), ("2, 3, 1", False)):
+        p = Player(lambda X: [0], 1.5); p.hear(5, tri + "one, axial axial"); p.result(6, {"t": 5, "lat": 1, "heard": p.text, "a": a, "p": .95, "quick": False, "form": True}); assert bool(p.buzz) == buzzes
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

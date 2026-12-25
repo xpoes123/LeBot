@@ -246,8 +246,9 @@ async def play(ws: WebSocket):
         c, r = None, {}
         try:
             s = time.perf_counter()
-            form = not quick and player.patterned(heard)
-            a = odds.args(*(WAYS["opus5"] if quick else (model, player.ASK_FORM if form else odds.ASK)), heard, cat, 8)
+            words = not quick and player.first_item(heard)
+            form = words or not quick and player.patterned(heard)
+            a = odds.args(*(WAYS["opus5"] if quick else (model, WAYS["think free"][1] if words else player.ASK_FORM if form else odds.ASK)), heard, cat, 8)
             a["extra_body"] |= {"thinking": {"type": "disabled"}} if quick else {}
             r = odds.read(await _claude.messages.create(**a), heard, *((5, 25) if quick else (usd_in, usd_out)), s)
             c = {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": r["p"], "quick": quick, "form": form}
