@@ -146,6 +146,10 @@ _DG = ("wss://api.deepgram.com/v1/listen?model=nova-3&interim_results=true&punct
                                             "short%20answer")))   # hear the choice letters
 
 
+# Flux: word lag median 0.06 s / p90 0.25 s vs nova-3 0.57 / 1.06 (vod_flux.py). Its messages are TurnInfo, not Results. ?ears=flux
+_FLUX = "wss://api.deepgram.com/v2/listen?model=flux-general-en&eot_threshold=0.9&eot_timeout_ms=10000"
+
+
 @app.websocket("/listen")
 async def listen(ws: WebSocket):
     """/read's mic relay: browser audio chunks -> Deepgram -> transcript JSON back. The key stays here."""
@@ -157,7 +161,7 @@ async def listen(ws: WebSocket):
     if not key:
         await ws.send_text(json.dumps({"type": "Error", "error": "server has no DEEPGRAM_API_KEY"}))
         return await ws.close()
-    async with websockets.connect(_DG, additional_headers={"Authorization": f"Token {key}"}) as dg:
+    async with websockets.connect(_FLUX if ws.query_params.get("ears") == "flux" else _DG, additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
             while True:
                 m = await ws.receive()

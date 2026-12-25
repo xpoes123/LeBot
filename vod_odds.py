@@ -1,5 +1,6 @@
 """One full match through the live server with the own-odds buzzer (odds.py): real-time audio, real API delays, timed bonuses.
   BENCH_URL=http://127.0.0.1:PORT ./botvenv/bin/python vod_odds.py run <id> [--only 3,7] [--cap 7.5]   (spends API credit)
+  --brains sonnet --ears flux --no-bonus: one model, Flux transcripts, tossups only -> vods/<id>.odds-sonnet-flux.results.json (same flags for grade and score)
   python3 vod_odds.py grade <id>      (claude -p)      python3 vod_odds.py score <id>
 Both models hear every question at the same time. -> vods/<id>.odds-<brain>.results.json, vods/<id>.odds-bonus.json
 Rule: a check about every 0.7 s; buzz when one comes back at or over the model's bar, or when the question is plainly over
@@ -16,6 +17,8 @@ import vod_cuts as C
 from vod_dense import HEAD, MIN_WORDS, STEP
 
 BRAINS = ("sonnet", "opus")
+TAG, BONUS = "", True
+B.WINDOW_S = 2.2    # 75th percentile of human buzz-to-answer times
 QUIET_S = 0.4      # a "?" can land on a mid-question revision: wait this long for more words
 SPENT = {"usd": 0.0, "cap": 7.5, "errors": 0}
 
@@ -39,10 +42,31 @@ async def post(http, brain, prefix, cat, bonus=False):
     return d
 
 
+def results(vid, b):
+    return C.HERE / f"vods/{vid}.odds-{b}{TAG}.results.json"
+
+
 class Odds(B.Replay):
     def __init__(self, http, pcm, category, brain):
         super().__init__(http, pcm, category, "balanced")
         self.brain = brain
+        self.turns = {}
+
+    def on_message(self, d):
+        if d.get("type") != "TurnInfo":
+            return super().on_message(d)
+        old, now = self.text(), self.now()
+        self.turns[d["turn_index"]] = d.get("transcript") or ""
+        self.interim = " ".join(t for _, t in sorted(self.turns.items()) if t)
+        t = self.text()
+        self.cat = next((c for p, c in B.CATS if re.search(p, " ".join(t.split()[:6]), re.I)), self.cat)
+        if t != old:
+            self.last_words = now
+            self.heard.append([round(now, 2), t])
+        elif now - self.last_words >= .5:      # Flux repeats itself in silence: the same as nova's endpoint
+            self.endpoint = now
+        if t != old and not self.buzz:
+            self.decide(d, t, len(t.split()), 0)
 
     def decide(self, d, tr, n, quiet):      # buzzing on words arriving: the only no-wait case is choice Z starting
         t = self.text()
@@ -132,7 +156,7 @@ async def run(a):
     SPENT["cap"] = a.cap
     qs = json.load(open(C.HERE / f"vods/{a.vid}.json"))["tossups"]
     only = {int(x) for x in a.only.split(",")} if a.only else None
-    files = {b: C.HERE / f"vods/{a.vid}.odds-{b}.results.json" for b in BRAINS}
+    files = {b: results(a.vid, b) for b in BRAINS}
     res = {b: json.load(open(f)) if f.exists() else {} for b, f in files.items()}
     save = lambda f, d: f.write_text(json.dumps(dict(sorted(d.items(), key=lambda kv: int(kv[0]))), indent=1, ensure_ascii=False))
     async with httpx.AsyncClient(timeout=30, headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}) as http:
@@ -154,7 +178,9 @@ async def run(a):
                 for b in BRAINS:
                     res[b][str(q["n"])] = rec[b]
                     save(files[b], res[b])
-        await asyncio.gather(*(one(q) for q in qs if (q["n"] in only if only else str(q["n"]) not in res["opus"])))
+        await asyncio.gather(*(one(q) for q in qs if (q["n"] in only if only else str(q["n"]) not in res[BRAINS[-1]])))
+        if not BONUS:
+            return print(f"spent ${SPENT['usd']:.2f}, failed calls {SPENT['errors']}")
 
         f = C.HERE / f"vods/{a.vid}.odds-bonus.json"
         bon = json.load(open(f)) if f.exists() else bonuses(a.vid)
@@ -175,9 +201,9 @@ async def run(a):
 def grade(vid):
     qs = {str(q["n"]): q for q in json.load(open(C.HERE / f"vods/{vid}.json"))["tossups"]}
     full = {n: c[-1]["heard"] for n, c in json.load(open(C.HERE / f"vods/{vid}.plan.live.json")).items() if c}
-    R = {b: json.load(open(C.HERE / f"vods/{vid}.odds-{b}.results.json")) for b in BRAINS}
+    R = {b: json.load(open(results(vid, b))) for b in BRAINS}
     bf = C.HERE / f"vods/{vid}.odds-bonus.json"
-    bon, todo = json.load(open(bf)), {}
+    bon, todo = json.load(open(bf)) if BONUS else {}, {}
     for b in BRAINS:
         for n, r in R[b].items():
             for name, x in r.items():
@@ -199,8 +225,9 @@ def grade(vid):
         x["ok"] = bool(got[k])
         print("ok   " if x["ok"] else "WRONG", k, "|", item["answer"][:60], "| gold", item["correct"][:60])
     for b in BRAINS:
-        (C.HERE / f"vods/{vid}.odds-{b}.results.json").write_text(json.dumps(R[b], indent=1, ensure_ascii=False))
-    bf.write_text(json.dumps(bon, indent=1, ensure_ascii=False))
+        results(vid, b).write_text(json.dumps(R[b], indent=1, ensure_ascii=False))
+    if BONUS:
+        bf.write_text(json.dumps(bon, indent=1, ensure_ascii=False))
 
 
 def won(how):
@@ -210,10 +237,10 @@ def won(how):
 def score(vid):
     """Per question: tossup points, then the bonus really read after it (10 points, 20 s to answer). No bonus read = none counted."""
     qs = json.load(open(C.HERE / f"vods/{vid}.json"))["tossups"]
-    bon = json.load(open(C.HERE / f"vods/{vid}.odds-bonus.json"))
+    bon = json.load(open(C.HERE / f"vods/{vid}.odds-bonus.json")) if BONUS else {}
     out = {}
     for b in BRAINS:
-        R = json.load(open(C.HERE / f"vods/{vid}.odds-{b}.results.json"))
+        R = json.load(open(results(vid, b)))
         rows = []
         for q in qs:
             if str(q["n"]) not in R:
@@ -234,7 +261,13 @@ if __name__ == "__main__":
     p.add_argument("--only")
     p.add_argument("--cap", type=float, default=7.5)
     p.add_argument("--jobs", type=int, default=2)
+    p.add_argument("--brains", default="sonnet,opus")
+    p.add_argument("--ears", choices=["nova", "flux"], default="nova")
+    p.add_argument("--no-bonus", action="store_true")
     a = p.parse_args()
+    BRAINS, BONUS = tuple(a.brains.split(",")), not a.no_bonus
+    if a.ears == "flux":
+        TAG, B.Replay.LISTEN = "-flux", "&ears=flux"
     if a.cmd == "run":
         asyncio.run(run(a))
     elif a.cmd == "grade":
@@ -242,7 +275,7 @@ if __name__ == "__main__":
     else:
         for b, rows in score(a.vid).items():
             s = lambda k: sum(r[k] for r in rows)
-            R = json.load(open(C.HERE / f"vods/{a.vid}.odds-{b}.results.json"))
+            R = json.load(open(results(a.vid, b)))
             ms = sorted(t["ms"] for r in R.values() for x in r.values() for t in x["ticks"] if "ms" in t)
             usd = sum(t.get("usd", 0) for r in R.values() for x in r.values() for t in x["ticks"])
             print(f"{b}: tossups {s('bot')}-{s('room')}, with bonuses {s('bot') + s('bbonus')}-{s('room') + s('hbonus')} | won {sum(won(r['how']) for r in rows)} "
