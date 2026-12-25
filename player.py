@@ -352,7 +352,7 @@ class Player:
         if x == self.seen or len(HEAD.sub("", x).split()) < MIN_WORDS:
             return None
         if self.buzz:
-            due = not self.buzz["sure"] and t <= self.buzz["t"] + self.run
+            due = not self.locked() and t <= self.buzz["t"] + self.run
         else:
             due = t - self.sent >= STEP or self.lists and last_item(x) is not None
         if due:
@@ -384,10 +384,16 @@ class Player:
         elif O.started(x) and t - self.changed >= pause(x) and t - self.voice >= PAUSE_VOICE:
             self._buzz(t, "pause")
 
+    def locked(self):
+        """the sure answer it buzzed with, unless the reader has said three more words since ("sine of fifteen degrees" ... "times the cosine of fifteen")"""
+        c = self.buzz["sure"]
+        more = len(self.text.split()) - len(self.buzz["heard"].split())
+        return c if c and (self.run <= RUN or letter(c["a"]) or more < 3) else None
+
     def answer(self, t, slack=.1):
         """after the buzz: the check to answer with, once nothing newer can make it into the window; else None"""
-        if self.buzz["sure"]:
-            return self.buzz["sure"]
+        if self.locked():
+            return self.locked()
         have = [c for c in self.plan if c["t"] <= self.buzz["t"] + self.run and c["a"].upper() != "UNKNOWN"]
         if have and B.is_mc(self.text) and not (letter(newest(have)["a"]) or one_way(newest(have)["a"]) or have[-1].get("form")) and (self.buzz["why"] == "pause" or len(newest(have)["a"].split()) > 4):
             have = [c for c in have if letter(c["a"])] or have           # no choice is a free sentence: a letter has a chance
@@ -495,6 +501,9 @@ if __name__ == "__main__":
     say = lambda a, p, h, quick=False: {"t": 1, "lat": .5, "heard": h, "a": a, "p": p, "quick": quick}
     p = Player(lambda X: [.5], bar=.4); p.hear(1, q); p.result(1.5, say("X", .6, q, True)); p.result(1.5, say("It is strong and essentially irreversible", .8, q)); assert not p.buzz
     p.hear(2, q + " W, low electrical conductivity. X,"); assert p.buzz and p.answer(9)["a"] == "X"
+    q = "math short answer: what is the exact value of the sine of fifteen degrees times the"
+    p = Player(lambda X: [0]); p.run, p.window = 1.5, 2.3; p.hear(1, q); p.result(1.5, say("0.2588", .92, q, True)); assert p.buzz["sure"] and p.answer(1.6)["a"] == "0.2588"
+    q += " cosine of fifteen"; p.hear(2.1, q); assert p.want(2.1); p.result(2.6, {**say("1/4", .95, q, True), "t": 2.1}); assert p.answer(3.75)["a"] == "1/4"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

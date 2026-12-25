@@ -399,7 +399,7 @@ async def play(ws: WebSocket):
                 if p.buzz and named is None:
                     if t < p.buzz["t"] + RECOGNIZE_S:
                         back = [c for c in p.plan if c["t"] <= p.buzz["t"] + p.run]
-                        best = p.buzz["sure"] or back and player.newest(back)
+                        best = p.locked() or back and player.newest(back)
                         if best and (g := player.letter(best["a"]) or best["a"]) != drafted:
                             drafted = g
                             await say(type="draft", guess=g)
