@@ -114,3 +114,7 @@ Opponent = Opus's recorded guesses with human reaction time (a model, not real p
 | knows 75%, 0.5 s slower | 85% (with 25% preemptive), 0 | 70%, +46 |
 | knows 90%, no thinking time | 60%, -49 | 50%, -67 |
 92% is within about 2 points of the best against the first two without bonuses. The bar matters less than speed.
+
+**Bar that moves with the score** (`vod_scorebar.py`, `vod_scorerule.py`, 23 tossups, no bonuses, maximising P(win), student also adapts):
+hold 92% until late; lower it only when trailing late. Worth +0.5 to +1.7 points of win chance over one bar tuned on the same half of the
+questions, and the fully tuned table loses to a flat 92% on unseen questions, so use a simple rule, not the table.
