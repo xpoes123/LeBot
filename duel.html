@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LeBot duel</title>
+<link rel="stylesheet" href="/tokyo-night.css">
+<style>
+  body { background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0; } .k { color: var(--muted); font-size: 14px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+  button { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 10px 16px; font: inherit; font-weight: 600; cursor: pointer; }
+  button.main { background: var(--blue); color: var(--bg); } button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+  .score { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: center; } .score b { display: block; font-size: 52px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  #heard { font-size: 20px; line-height: 1.6; min-height: 5em; overflow-wrap: anywhere; } #heard mark { background: var(--yellow); color: var(--bg); border-radius: 4px; padding: 0 5px; font-size: 14px; font-weight: 700; }
+  #big { font-size: 34px; font-weight: 800; line-height: 1.2; min-height: 1.2em; overflow-wrap: anywhere; } #big.bot { color: var(--yellow); } #big.you { color: var(--green); }
+  .warn { color: var(--yellow); } table { width: 100%; border-collapse: collapse; font-size: 14px; } td { padding: 4px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  @media (max-width: 600px) { #big { font-size: 26px; } .score b { font-size: 40px; } }
+</style></head>
+<body><main>
+  <h1>LeBot duel</h1>
+  <p class="k">Tossups only. Press Start, then read the question aloud. The player buzzes with the space bar or the big button. Keep reading the word you're on when LeBot beeps.</p>
+  <p class="warn" id="warn" role="alert" hidden></p>
+  <div class="score"><div class="card">LeBot<b id="sb">0</b></div><div class="card"><span id="nm">Player</span><b id="sp">0</b></div></div>
+  <div class="bar">
+    <button class="main" id="go">Start question</button> <button id="hb" disabled>Player buzz (space)</button> <button id="again" disabled>Reread for LeBot</button>
+    <label class="k">answer time <select id="win"><option value="1.5">1.5 s</option><option value="2.2">2.2 s</option></select></label>
+    <button id="undo" disabled>Undo last score</button>
+  </div>
+  <div class="card"><div id="big" aria-live="assertive">Ready</div><div class="k" id="why"></div>
+    <div class="bar" id="judge" hidden><button id="ok">Right, +4</button> <button id="no">Wrong, question was over</button> <button id="neg">Wrong interrupt, +4 other side</button></div></div>
+  <div class="card"><div class="k">heard</div><div id="heard"></div></div>
+  <div class="card"><div class="k">questions</div><table><tbody id="rows"></tbody></table></div>
+</main>
+<script>
+const $ = id => document.getElementById(id), q = new URLSearchParams(location.search).get('key');
+let key = q || ''; try { if (q) { localStorage.setItem('lebot-key', q); history.replaceState(0, '', location.pathname); } else key = localStorage.getItem('lebot-key') || ''; } catch (e) {}
+const WHY = { sure: 'sure of the answer', early: 'expects to have it in time', 'last item': 'last item started', 'heard choice': 'heard the choice it wanted', 'choice Z': 'choice Z started', 'question mark': 'question over', pause: 'reader stopped' };
+let mic = null, sock = null, rec = null, who = null, text = '', at = null, answer = '', log = [], ac = null;
+const warn = m => { $('warn').textContent = m; $('warn').hidden = !m; };
+const beep = f => { const o = ac.createOscillator(), g = ac.createGain(); g.gain.value = .15; o.frequency.value = f; o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + .25); };
+function draw() {
+  $('heard').textContent = at === null ? text : text.slice(0, at);
+  if (at !== null) { const m = document.createElement('mark'); m.textContent = who === 'bot' ? 'LeBot buzz' : 'player buzz'; $('heard').append(' ', m, ' ' + text.slice(at)); }
+}
+function scores() {
+  $('sb').textContent = log.reduce((a, r) => a + r.b, 0); $('sp').textContent = log.reduce((a, r) => a + r.p, 0); $('undo').disabled = !log.length;
+  $('rows').replaceChildren(...log.map((r, i) => { const tr = document.createElement('tr'); for (const x of [i + 1, r.who, r.a, r.how]) { const td = document.createElement('td'); td.textContent = x; tr.append(td); } return tr; }).reverse());
+}
+function stop() {
+  try { if (rec && rec.state !== 'inactive') rec.stop(); } catch (e) {}
+  if (sock) { sock.onclose = sock.onmessage = null; sock.close(); } sock = null; $('go').textContent = 'Start question'; $('hb').disabled = true;
+}
+async function start() {
+  stop(); warn(''); who = null; text = answer = ''; at = null; $('judge').hidden = true; $('why').textContent = ''; $('big').className = ''; $('again').disabled = true; draw();
+  ac = ac || new AudioContext();
+  try { mic = mic && mic.active ? mic : await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return warn('Microphone blocked: ' + e.message + '. Allow it for this site, then press Start.'); }
+  const s = sock = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/play?window=' + $('win').value + '&key=' + encodeURIComponent(key));
+  $('big').textContent = 'Connecting…';
+  s.onopen = () => {
+    rec = new MediaRecorder(mic, { mimeType: 'audio/webm;codecs=opus' });
+    rec.ondataavailable = e => { if (e.data.size && s.readyState === 1) s.send(e.data); };
+    rec.start(100); $('big').textContent = 'Listening. Read now.'; $('go').textContent = 'Stop'; $('hb').disabled = false;
+  };
+  s.onclose = e => { stop(); if (e.code === 1008) { warn('Access key missing or wrong: open this page once with ?key=...'); $('big').textContent = 'Ready'; } else if (!answer) { warn('Connection lost. Press Start and reread the question.'); $('big').textContent = 'Ready'; } };
+  s.onmessage = m => {
+    const d = JSON.parse(m.data);
+    if (d.type === 'Error') { warn('Error: ' + d.error); }
+    else if (d.type === 'heard') { text = d.text; draw(); }
+    else if (d.type === 'buzz' && !who) { who = 'bot'; beep(880); at = d.heard.length; $('hb').disabled = true; $('big').className = 'bot'; $('big').textContent = 'BUZZ'; $('why').textContent = WHY[d.why] || d.why; draw(); }
+    else if (d.type === 'answer' && who === 'bot') {
+      answer = d.guess === 'UNKNOWN' ? 'no answer' : d.guess; $('big').textContent = answer; $('why').textContent += ' · ' + Math.round(d.p * 100) + '% sure'; $('judge').hidden = false; stop();
+    }
+  };
+}
+function human() {
+  if (!sock || who) return;
+  who = 'you'; at = text.length; beep(440); stop(); draw(); $('big').className = 'you'; $('big').textContent = 'Player buzzed'; $('why').textContent = 'Say the answer, then mark it.'; answer = '(spoken)'; $('judge').hidden = false;
+}
+function mark(kind) {
+  const bot = who === 'bot', me = kind === 'ok' ? 4 : 0, other = kind === 'neg' ? 4 : 0;
+  log.push({ who: bot ? 'LeBot' : 'Player', a: answer, how: { ok: 'right', no: 'wrong', neg: 'wrong interrupt' }[kind], b: bot ? me : other, p: bot ? other : me });
+  $('judge').hidden = true; $('again').disabled = bot || kind === 'ok'; $('big').className = ''; $('big').textContent = kind === 'ok' ? 'Next question' : bot ? 'Player may answer. Mark it with Player buzz if right.' : 'Reread the question for LeBot'; scores();
+  if (bot && kind !== 'ok') { $('hb').disabled = false; $('hb').onclick = () => { $('hb').onclick = human; $('hb').disabled = true; who = 'you'; answer = '(rebound)'; $('big').textContent = 'Player rebound'; $('judge').hidden = false; }; }
+}
+$('go').onclick = () => { $('hb').onclick = human; sock ? (stop(), $('big').textContent = 'Stopped') : start(); }; $('again').onclick = start; $('hb').onclick = human;
+$('ok').onclick = () => mark('ok'); $('no').onclick = () => mark('no'); $('neg').onclick = () => mark('neg'); $('undo').onclick = () => { log.pop(); scores(); };
+addEventListener('keydown', e => { if (e.code === 'Space' && sock && !who) { e.preventDefault(); human(); } });
+</script></body></html>

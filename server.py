@@ -133,6 +133,11 @@ def watch():
     return HTMLResponse(Path("watch.html").read_text())
 
 
+@app.get("/duel")
+def duel():
+    return HTMLResponse(Path("duel.html").read_text())
+
+
 @app.get("/read")
 def read_page():
     return HTMLResponse(Path("read.html").read_text())
