@@ -242,7 +242,25 @@ async def play(ws: WebSocket):
         async with lock:
             await ws.send_text(json.dumps(d))
 
+    explain, explaining = bool(ws.query_params.get("think")), set()
+
+    async def thought(heard, sent):
+        """for watching only (?think=1): the same question to the same model once more, asking for a summary of its reasoning. Not on the real checks: the summary makes them .36 s slower"""
+        try:
+            s = time.perf_counter()
+            a = odds.args(model, odds.ASK, heard, cat, 10)
+            a["extra_body"] |= {"thinking": {"type": "adaptive", "display": "summarized"}}
+            m = await _claude.messages.create(**a)
+            text = " ".join(b.thinking for b in m.content if b.type == "thinking").strip()
+            if text:
+                d = odds.read(m, heard, usd_in, usd_out, s)
+                await say(type="thought", t=round(now(), 2), sent=round(sent, 2), text=text[:600], a=d["a"], p=d["p"], usd=d["usd"])
+        except Exception as e:
+            print("thought:", repr(e)[:200], flush=True)
+
     async def check(n, quick, heard, sent):
+        if explain and not quick and not explaining and not human.is_set():         # one at a time
+            explaining.add(k := asyncio.create_task(thought(heard, sent))); k.add_done_callback(explaining.discard)
         c, r = None, {}
         try:
             s = time.perf_counter()
@@ -382,9 +400,9 @@ async def play(ws: WebSocket):
         tasks = [asyncio.create_task(x()) for x in (up, down, clock)]
         done, _ = await asyncio.wait(tasks, timeout=LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)
         failed = next((t.exception() for t in done if t.exception()), None)
-        for t in [*tasks, *jobs, *warm]:
+        for t in [*tasks, *jobs, *warm, *explaining]:
             t.cancel()
-        await asyncio.gather(*tasks, *jobs, *warm, return_exceptions=True)
+        await asyncio.gather(*tasks, *jobs, *warm, *explaining, return_exceptions=True)
     try:
         if failed:
             await say(type="Error", error=repr(failed)[:300])

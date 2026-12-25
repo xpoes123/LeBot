@@ -88,8 +88,8 @@ class Ears:
 
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True, strong=False):
-        self.strong = strong
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False):
+        self.strong, self.think = strong, think
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
         self.level, self.voice_at = 0.0, 0.0            # how loud the reader usually is, when they last spoke
@@ -129,7 +129,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -188,11 +188,12 @@ def insight(tr, live=False):
             continue                                    # nothing new from this model
         prev[quick] = a.lower(), p
         rows.append(f"{t:5.1f}s {'fast  ' if quick else 'strong'} {round(p * 100):3}%  {a[:20]:20} | {' '.join(words[max(0, n - 2):n])[-16:]}")
-    cut = len(rows) > 22
-    table = "\n".join((["   ..."] if cut else []) + rows[-22:]).replace("`", "'")
+    cut = len(rows) > 18
+    table = "\n".join((["   ..."] if cut else []) + rows[-18:]).replace("`", "'")
     e = discord.Embed(title=f"{tr['title']}{' (live)' if live else ''}", color=0x7aa2f7 if live else 0x565f89)
-    heard = discord.utils.escape_markdown(tr["text"][-1200:])
-    e.description = f"**Heard**\n> {heard or '(nothing yet)'}\n**Thinking** (time, model, how sure, answer | last words it had heard)\n```\n{table or 'nothing yet'}\n```\n" + "\n".join(tr["results"])
+    heard = discord.utils.escape_markdown(tr["text"])[-700:]
+    why = "\n".join(f"`{t:.1f}s` {discord.utils.escape_markdown(' '.join(x.split()))[:260]} → **{discord.utils.escape_markdown(a)[:40]}**" for t, x, a in tr.get("thoughts", [])[-3:])
+    e.description = f"**Heard**\n> {heard or '(nothing yet)'}\n{'**Reasoning** (strong model)' + chr(10) + why + chr(10) if why else ''}**Guesses** (time, model, how sure, answer | last words it had heard)\n```\n{table or 'nothing yet'}\n```\n" + "\n".join(tr["results"])
     return e
 
 
@@ -256,9 +257,9 @@ class Game:
 
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong)
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public))
         if mode != "human":
-            self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "t": 0.0, "q": q})
+            self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "thoughts": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
 
     def quiet(self):
@@ -299,6 +300,8 @@ class Game:
         tr["t"], k = d.get("t", tr["t"]), d["type"]
         if k == "heard" and not (q.done and self.phase == "human"):          # not the players' answers
             tr["text"] = d["text"]
+        elif k == "thought":
+            tr["thoughts"].append((tr["t"], d["text"], d["a"]))
         elif k == "check" and d.get("a"):
             tr["rows"].append(("check", tr["t"], bool(d["quick"]), d["a"], d.get("p") or 0, d.get("n", 0)))
         elif k == "buzz" and self.phase == "reading":
