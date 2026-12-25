@@ -15,6 +15,8 @@
   Those last parts passed with synthetic speech through the test copy and a fake call (`check_bot.py`), not yet with a person.
   First real games (2026-12-25): 16 of 16 ruled questions right. Called on by voice (silence, then a short word), not by spelling; it had waited up to 8 s. Not yet tried by a person since that fix.
   Multiple choice in the choices' pattern: right wording about 59 of 62 when 85%+ sure after hearing only W (130 bank questions).
+  Human buzzes: BUZZ button (anyone but the reader), or talking (`player`, or `everyone:True` for a team), also after LeBot's miss. Rulings after a human buzz tested through the real server with synthetic speech; no real person has buzzed yet.
+  A misheard "incorrect" ("Dim correct") no longer counts as correct; an unclear ruling waits for the button. The first question after a server restart is slow.
   From David's questions the same day: a pause needs real silence in the sound; the slower model's surer answer beats a newer quick guess; "wants to find out which" is not an ask;
   pattern answers from the end of W (56 of 60 exact at 93%+); lists may be answered in words once item 1 is read (7 of 8, rare). Tried, not used: two- and three-word names before the choices (about half are not word for word),
   the fast model naming a read choice (64-75% right), no early buzz while the models disagree (-8).
