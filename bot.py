@@ -174,12 +174,34 @@ def spoken(answer):
     return a.replace("^", " to the ").replace("√", "root ") if len(a) > 1 else a + "."
 
 
+INSIGHT_S = 14 * 60                # Discord lets a private message be edited for 15 minutes
+
+
+def insight(tr, live=False):
+    """one question as an embed: what it heard and what each model thought, when"""
+    words, rows, prev = tr["text"].split(), [], {}
+    for x in tr["rows"]:
+        if x[0] == "buzz":
+            rows.append(f"{x[1]:5.1f}s  >>> {x[2]}"); continue
+        _, t, quick, a, p, n = x
+        if quick in prev and prev[quick][0] == a.lower() and abs(prev[quick][1] - p) < .08:
+            continue                                    # nothing new from this model
+        prev[quick] = a.lower(), p
+        rows.append(f"{t:5.1f}s {'fast  ' if quick else 'strong'} {round(p * 100):3}%  {a[:20]:20} | {' '.join(words[max(0, n - 2):n])[-16:]}")
+    cut = len(rows) > 22
+    table = "\n".join((["   ..."] if cut else []) + rows[-22:]).replace("`", "'")
+    e = discord.Embed(title=f"{tr['title']}{' (live)' if live else ''}", color=0x7aa2f7 if live else 0x565f89)
+    heard = discord.utils.escape_markdown(tr["text"][-1200:])
+    e.description = f"**Heard**\n> {heard or '(nothing yet)'}\n**Thinking** (time, model, how sure, answer | last words it had heard)\n```\n{table or 'nothing yet'}\n```\n" + "\n".join(tr["results"])
+    return e
+
+
 class Game:
     """Everything about one duel; at most one per server."""
     def __init__(self, vc, channel, reader, bonuses=False, strong=False):
         self.strong = strong
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
-        self.drafts = {}
+        self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
         self.vc, self.channel, self.reader = vc, channel, reader
         self.loop, self.http = asyncio.get_running_loop(), httpx.AsyncClient(timeout=4)
         self.score, self.n, self.phase, self.q, self.task, self.msg, self.who = {"LeBot": 0, "Humans": 0}, 0, "idle", None, None, None, None
@@ -231,6 +253,8 @@ class Game:
     def listen(self, mode):
         self.quiet()
         self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong)
+        if mode != "human":
+            self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
 
     def quiet(self):
@@ -263,6 +287,42 @@ class Game:
             log.exception("question failed")
             await self.event(q, {"type": "Error", "error": type(e).__name__})
 
+    def trace(self, q, d):
+        """keep what insights shows"""
+        tr = self.traces[-1] if self.traces else None
+        if not tr or tr["q"] is not q:
+            return
+        tr["t"], k = d.get("t", tr["t"]), d["type"]
+        if k == "heard" and not (q.done and self.phase == "human"):          # not the players' answers
+            tr["text"] = d["text"]
+        elif k == "check" and d.get("a"):
+            tr["rows"].append(("check", tr["t"], bool(d["quick"]), d["a"], d.get("p") or 0, d.get("n", 0)))
+        elif k == "buzz" and self.phase == "reading":
+            tr["rows"].append(("buzz", tr["t"], f"LEBOT BUZZED: {WHY.get(d['why'], d['why'])}"))
+        elif k == "answer":
+            tr["rows"].append(("buzz", tr["t"], f"LEBOT ANSWERED: {d['guess']}"))
+
+    def insights(self, user):
+        """the last two questions this person may see. LeBot's thinking gives the answer away, so only the reader sees a question that is still being played"""
+        open_ = lambda tr: tr["n"] == self.n and self.phase not in ("idle", "closed")
+        seen = [tr for tr in self.traces if user == self.reader.id or not open_(tr)][-2:]
+        return [insight(tr, open_(tr)) for tr in seen] or [discord.Embed(title="Insights", description="Nothing to show yet. " + ("Start a question." if user == self.reader.id else "Each question shows up here once it's over."))]
+
+    async def watch(self, i):
+        """keep one person's private insights message up to date"""
+        old, end = None, time.monotonic() + INSIGHT_S
+        try:
+            while time.monotonic() < end:
+                e = self.insights(i.user.id); new = [x.to_dict() for x in e]
+                if new != old:
+                    await i.edit_original_response(embeds=e); old = new
+                if self.phase == "closed":
+                    return
+                await asyncio.sleep(1.5)
+            await i.edit_original_response(content="Paused (Discord only allows 15 minutes). Press Insights again to go on.")
+        except discord.HTTPException as e:              # the person dismissed it
+            log.info("insights ended: %s", e)
+
     async def deaf(self, q):
         if self.q is q and q.mode != "human" and not q.heard_at:
             s = self.vc._connection.dave_session
@@ -273,6 +333,7 @@ class Game:
         if q is not self.q:
             return
         k = d["type"]
+        self.trace(q, d)
         if k == "check":
             log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
         elif k == "heard" and self.phase == "bot" and not self.bonus and not q.done:
@@ -309,6 +370,8 @@ class Game:
         self.interrupt = not late and not (q and re.search(r"[.?]$", q.text) and time.monotonic() - (q.heard_at or 0) > .5)       # the reader had stopped: not an interrupt
         self.play(beep(440))
         log.info("Q%d human buzz (%s)%s: %s", self.n, "rebound" if late else "first", " interrupt" if self.interrupt else "", q.text if q else "")
+        if self.traces:
+            self.traces[-1]["rows"].append(("buzz", self.traces[-1]["t"] if q else 0, f"{user.display_name} BUZZED"))
         if q and not late:
             await q.tell("human")
         else:
@@ -329,6 +392,8 @@ class Game:
         line = f"{'Bonus' if self.bonus else 'Q'}{'' if self.bonus else self.n}: {name} {discord.utils.escape_markdown(self.last)}: " + (f"right, +{worth}" if kind == "right" else f"wrong interrupt, +4 {other}" if neg else "wrong")
         done, was_bonus, first = kind == "right" or bool(self.bonus) or late, self.bonus, self.undo
         self.quiet(); self.phase = "idle"
+        if self.traces:
+            self.marked = self.traces[-1]; self.marked["results"].append(line)
         await self.show(line)
         if kind == "right" and self.bonuses and not was_bonus:
             return await self.start_bonus(me, "")
@@ -346,6 +411,8 @@ class Game:
         self.quiet()
         u, self.undo = self.undo, None
         self.__dict__.update(u)
+        if self.marked:
+            self.marked["results"].pop(); del self.traces[self.traces.index(self.marked) + 1:]; self.marked = None
         await self.show(f"Took back the last ruling. {'LeBot' if self.phase == 'bot' else 'Humans'} said {discord.utils.escape_markdown(self.last)}: how was it?", (JudgeBonus if self.bonus else Judge)(self), new=True)
 
     async def close(self, why="Bye."):
@@ -370,12 +437,25 @@ def button(label, style, act, reader_only=True):
     return B(label=label, style=style)
 
 
+class Insights(discord.ui.Button):
+    def __init__(self):
+        super().__init__(label="Insights", style=discord.ButtonStyle.secondary)
+
+    async def callback(self, i):
+        g = self.view.game
+        await i.response.send_message(embeds=g.insights(i.user.id), ephemeral=True)
+        if i.user.id in g.watchers:
+            g.watchers[i.user.id].cancel()
+        g.watchers[i.user.id] = asyncio.create_task(g.watch(i))
+
+
 def view(*buttons):
     def make(game):
         v = discord.ui.View(timeout=None)
         v.game = game
         for b in buttons:
             v.add_item(button(*b))
+        v.add_item(Insights())
         return v
     return make
 
@@ -431,7 +511,7 @@ def make_bot():
             log.exception("could not join")
             return await ctx.respond(f"I couldn't join the voice channel ({type(e).__name__}).")
         await ctx.respond(f"I'm in. {ctx.author.display_name} reads. Everyone else buzzes with the BUZZ button."
-                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
+                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). Insights shows you, privately, what LeBot hears and thinks: live for the reader, after each question for everyone else. I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
         await g.show("Ready.", Idle(g), new=True)
 
     @bot.slash_command(guild_ids=[GUILD], description="Stop the game and leave")

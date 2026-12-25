@@ -50,6 +50,23 @@ async def main():
     await g.start(); await ev(type="buzz", why="sure", heard="x", finished=True); await ev(type="answer", guess="7", p=.9); await ev(type="verdict", right=True); assert g.bonus == "LeBot" and g.q.mode == "bonus"
     await ev(type="answer", guess="8", p=.9); await ev(type="verdict", right=True); assert g.score["LeBot"] == 26 and g.phase == "reading" and not g.bonus
     await g.human(who(2, "Player")); await ev(type="verdict", right=True); assert g.bonus == "Humans" and g.q.mode == "human"; await ev(type="verdict", right=False); assert g.score["Humans"] == 12 and g.phase == "reading"
-    await g.close(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y." and bot.spoken("A–B (90°) < C–C (120°)") == "A–B, then C–C"
+    # insights: live for the reader, only finished questions for players; undo takes the ruling off again
+    g.bonuses = False; n = g.n; await ev(type="heard", t=2, text="Physics short answer what is the `speed`"); await ev(type="check", t=2.5, quick=False, a="Light", p=.9, n=5)
+    await ev(type="check", t=3, quick=False, a="light", p=.92, n=6); txt = lambda u: " ".join(e.title + e.description for e in g.insights(u))
+    assert "Light" in txt(1) and "(live)" in txt(1) and "Light" not in txt(2) and f"Question {n}" not in txt(2)
+    await ev(type="buzz", why="steady", heard="Physics", finished=False, t=3.2); await ev(type="answer", guess="Light", p=.9, t=5); assert "Light" not in txt(2)
+    await ev(type="verdict", right=False); assert g.phase == "rebound" and "Light" not in txt(2)
+    await g.human(who(2, "Player")); await ev(type="verdict", right=True); assert g.n == n + 1 and "LEBOT BUZZED" in txt(2) and "Player BUZZED" in txt(2) and txt(2).count("strong") == 1, txt(2)
+    await g.take_back(); assert "Light" not in txt(2) and g.traces[-1]["n"] == n; await g.judge("right"); assert "Light" in txt(2)
+    g.traces[-2]["rows"] = [("check", i, i % 2 == 0, f"answer {i} " * 9, .5, 9) for i in range(90)]; g.traces[-2]["text"] = "*word* " * 900; assert all(len(e) < 3000 or len(e.description) < 4096 for e in g.insights(1)) and sum(map(len, g.insights(1))) < 6000
+    sent = []
+    class I:
+        user = who(2, "Player")
+        class response:
+            async def send_message(**k): sent.append(k)
+        async def edit_original_response(self, **k): sent.append(k)
+    b = [x for x in bot.Reading(g).children if isinstance(x, bot.Insights)][0]; await b.callback(I()); await asyncio.sleep(.05); assert len(sent) == 2 and sent[0]["ephemeral"] and sent[1]["embeds"]
+    assert hasattr(bot.discord.Interaction, "edit_original_response")
+    await g.close(); g.watchers[2].cancel(); assert bot.spoken("6√6 (six)") == "6root 6" and bot.spoken("Y") == "Y." and bot.spoken("A–B (90°) < C–C (120°)") == "A–B, then C–C"
     print("game ok")
 asyncio.run(main())
