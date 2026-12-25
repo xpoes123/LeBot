@@ -33,7 +33,8 @@ CATS = [(r"\bbio", "BIOLOGY"), (r"\bchem", "CHEMISTRY"), (r"\bphysics", "PHYSICS
 
 
 def is_mc(t):
-    return bool(re.search(r"multiple[- ]?choice", t[:150], re.I) or re.match(r"(?:\W*(?!short|multiple)\w+){1,5}\W+multiple\b", t, re.I) or re.search(r"(?:^|[\s.,;:?])w[,.:)]\s", t, re.I))
+    return bool(re.search(r"multiple[- ]?choice", t[:150], re.I) or re.match(r"(?:\W*(?!short|multiple)\w+){1,5}\W+multiple\b", t, re.I)
+                or re.search(r"which (?:of )?(?:the|these) (?:following|falling|flying)\b", t, re.I) and not re.search(r"short[- ]answer", t[:150], re.I) or re.search(r"(?:^|[\s.,;:?])w[,.:)]\s", t, re.I))
 
 
 def mc_past_y(t):

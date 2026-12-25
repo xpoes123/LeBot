@@ -161,12 +161,21 @@ def free(which):
     print(which, "free:", len(P), "questions, checks", len(todo), "failed", sum("lat" not in c for *_, c in todo))
 
 
+def item_time(plan, heard, j):
+    """when the last-item rule buzzes: j words into the last item, and the newest answer at least LASTP sure"""
+    for t, x in (h[:2] for h in heard):
+        if (last_item(x) if last_item(x) is not None else -1) >= j:
+            back = [c for c in plan if c["t"] + c["lat"] <= t]
+            if not E.LASTP or back and back[-1]["p"] >= E.LASTP:
+                return t
+
+
 def buzz(plan, heard, model, j, gold=None):
     """today's rule, or the last item + j words, whichever is first. j None = today"""
     t, ok, why = NF.lebot(plan, heard, model, gold)
     if j is None:
         return t, ok, why
-    r = next((h[0] for h in heard if (x := last_item(h[1])) is not None and x >= j), None)
+    r = item_time(plan, heard, j)
     if r is None or t is not None and t <= r:
         return t, ok, why
     return r, E.answer(plan, r), "last item"
@@ -285,7 +294,7 @@ def games(model, j=1):
     def lebot(plan, heard, m, gold=None):
         x = next((k for k in key if heard[-1][1].endswith(k)), None)
         t, ok, why = base(plan, heard, m, gold)
-        r = next((h[0] for h in heard if (n := last_item(h[1])) is not None and n >= j), None) if x else None
+        r = item_time(E.good(plan + key[x]), heard, j) if x else None
         used.add(x)
         return (t, ok, why) if r is None or t is not None and t <= r else (r, E.answer(E.good(plan + key[x]), r), "last item")
     NF.lebot = lebot

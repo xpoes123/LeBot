@@ -10,7 +10,8 @@ import vod_bench as B
 import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
-from player import Early, feats, letter, named_choice, over
+from vod_dense import HEAD
+from player import ASKS, Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -56,9 +57,17 @@ def good(plan):
     return sorted((c for c in plan if "ok" in c and "lat" in c), key=lambda c: c["t"])
 
 
+PICK = float(os.environ.get("PICK", 0))          # answer with an older check if it is this much surer than the newest (0 = always the newest)
+ASKED = os.environ.get("ASKED", "1") == "1"      # nothing buzzes before the words ask something
+LASTP = float(os.environ.get("LASTP", 0))        # how sure the newest check must be for the last-item rule
+
+
 def answer(plan, t):
     """right or not, if the buzz goes in at t"""
     have = [c for c in plan if c["t"] <= t + RUN and c["t"] + c["lat"] <= t + WIN]
+    if PICK and have:
+        best = max(have[-6:], key=lambda c: c["p"])
+        return bool((best if best["p"] >= have[-1]["p"] + PICK else have[-1])["ok"])
     return bool(have and have[-1]["ok"])
 
 
@@ -137,7 +146,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
     """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
     ok = lambda c: WORDS or letter(c["a"]) or not B.is_mc(c["heard"])
-    t = min([c["t"] + c["lat"] for c in plan if c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) and ok(c)], default=1e9)
+    t = min([c["t"] + c["lat"] for c in plan if c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) and ok(c) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
     if t < k:
         k, why = t, "sure"
     if MATCH <= 1:

@@ -1,6 +1,6 @@
 """The live tossup player: buzz first, answer after. Same rules as the simulations in vod_early.py and vod_lists.py, which import their features and rules from here.
 Two streams (Sonnet 5.6 thinking; quick = Opus 5 with thinking off, 0.46 s) check the transcript every STEP seconds. Whichever comes first buzzes:
-  sure       a check comes back sure enough (92%): answer with it
+  sure       a check comes back sure enough (92%) and the words have asked something: answer with it
   early      the local model says a buzz now will have the right answer inside the window
   last item  one word into the last item of an "identify all" or ordering question
   heard choice   the answer is known in words and a choice that says it has just been read: buzz with its letter, no model call
@@ -83,7 +83,15 @@ def named_choice(answer, txt):
 
 def over(txt):
     """the words end in the question mark of a short-answer question"""
-    return O.started(txt) and B.ends_question(txt) and len(txt.split()) >= 10
+    return O.started(txt) and B.ends_question(txt) and len(txt.split()) >= 10 and not (UNREAD.search(txt) and last_item(txt) is None)
+
+
+UNREAD = re.compile(r"(?i)following (?:two|three|four|five|[2-5])\b")       # "... the following three isomers?": the items are still to come
+
+
+def pause(txt, short=1.5):
+    """how long a silence means the question is over: longer while choices are still to come"""
+    return 3.0 if B.is_mc(txt) and C.choice_at(txt, 0) is not None and C.choice_at(txt, 3) is None else short
 
 
 def feats(plan, txt, t):
@@ -169,7 +177,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"])):
+        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"])) and ASKS.search(HEAD.sub("", c["heard"])):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
@@ -178,9 +186,9 @@ class Player:
         x = self.text
         if self.buzz or not x:
             return
-        if B.ends_question(x) and len(x.split()) >= 10 and t - self.changed >= O.QUIET_S:
+        if over(x) and t - self.changed >= O.QUIET_S:
             self._buzz(t, "question mark")
-        elif O.started(x) and t - self.changed >= 1.5:
+        elif O.started(x) and t - self.changed >= pause(x):
             self._buzz(t, "pause")
 
     def answer(self, t, slack=.1):
@@ -238,6 +246,12 @@ def check():
     assert p.answer(2.5) is None and p.answer(3.25)["a"] == "1"            # waits for the thinking stream until the window closes
     p.result(2.8, {"t": 1.8, "lat": 1, "heard": T, "a": "1, 3", "p": .5, "quick": False}); p.out = {}
     assert p.answer(2.85)["a"] == "1, 3"
+    p = Player(lambda X: [0.0])
+    for i, (h, buzz) in enumerate((("Chemistry, short answer. Ketones and amines react, expelling a water", False), ("Chemistry, short answer. Ketones and amines react, expelling a water molecule in what", True))):
+        p.hear(i, h); p.result(i + .5, {"t": i, "lat": .5, "heard": h, "a": "Water", "p": .97, "quick": True}); assert bool(p.buzz) == buzz
+    p = Player(lambda X: [0.0])
+    p.hear(0, "Physics, multiple choice. Which of the following is heavier than the proton? W, muon. X"); p.tick(2); assert not p.buzz
+    p.tick(3.1); assert p.buzz["why"] == "pause"
     print("rules ok")
 
 

@@ -6,6 +6,7 @@ import odds
 import vod_bench as B
 import vod_cuts as C
 import vod_odds as O
+import player as P
 import vod_ready as R
 from vod_dense import grid
 
@@ -58,10 +59,11 @@ def end_time(h):
         nxt = next((u for u, x in h[i + 1:] if x != txt), 1e9)
         if B.is_mc(txt) and C.choice_at(txt, 3) is not None:
             return t, "choice Z"
-        if B.ends_question(txt) and len(txt.split()) >= 10 and nxt - t >= O.QUIET_S:
+        if P.over(txt) and nxt - t >= O.QUIET_S:
             return t + O.QUIET_S, "question mark"
-        if O.started(txt) and nxt - t >= PAUSE_S:
-            return t + PAUSE_S, "pause"
+        wait = P.pause(txt, PAUSE_S)
+        if O.started(txt) and nxt - t >= wait:
+            return t + wait, "pause"
     return 1e9, "never"
 
 
