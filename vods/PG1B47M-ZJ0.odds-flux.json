@@ -1,0 +1,2410 @@
+{
+ "1|first": [
+  {
+   "t": 3.41,
+   "heard": "physics short answer. A three ohm external resistor is",
+   "a": "2 amps",
+   "p": 0.08,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 4.13,
+   "heard": "physics short answer. A three ohm external resistor is connected to a",
+   "a": "1 ampere",
+   "p": 0.08,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt",
+   "a": "0.5 ohms",
+   "p": 0.25,
+   "lat": 1.44,
+   "ok": false
+  },
+  {
+   "t": 5.57,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt battery with an internal",
+   "a": "4 amperes",
+   "p": 0.28,
+   "lat": 2.05,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt battery with an internal resistance of",
+   "a": "4 amps",
+   "p": 0.2,
+   "lat": 1.42,
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt battery with an internal resistance of four ohms.",
+   "a": "6 volts",
+   "p": 0.42,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt battery with an internal resistance of four ohms. In glass,",
+   "a": "2",
+   "p": 0.5,
+   "lat": 2.1,
+   "ok": false
+  },
+  {
+   "t": 8.45,
+   "heard": "physics short answer. A three ohm external resistor is connected to a fourteen volt battery with an internal resistance of four ohms. In watts, what is the",
+   "a": "12",
+   "p": 0.72,
+   "lat": 1.19,
+   "ok": true
+  }
+ ],
+ "2|first": [
+  {
+   "t": 3.93,
+   "heard": "Biology, short answer. The majority of glucose six phosphate",
+   "a": "Glycogen",
+   "p": 0.25,
+   "lat": 2.08,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "Biology, short answer. The majority of glucose six phosphate in the body is",
+   "a": "Glycolysis",
+   "p": 0.45,
+   "lat": 1.46,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "Biology, short answer. The majority of glucose six phosphate in the body is produced by one",
+   "a": "Hexokinase",
+   "p": 0.55,
+   "lat": 1.65,
+   "ok": true
+  },
+  {
+   "t": 6.09,
+   "heard": "Biology, short answer. The majority of glucose six phosphate in the body is produced by what enzyme?",
+   "a": "hexokinase",
+   "p": 0.8,
+   "lat": 1.29,
+   "ok": true
+  }
+ ],
+ "8|first": [
+  {
+   "t": 3.21,
+   "heard": "not short answer. In radians, what is the value",
+   "a": "π/4",
+   "p": 0.15,
+   "lat": 1.12,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "not short answer. In radians, what is the value of the inverse",
+   "a": "π/3",
+   "p": 0.15,
+   "lat": 0.81,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "not short answer. In radians, what is the value of the inverse cotangent of",
+   "a": "π/6",
+   "p": 0.25,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 5.37,
+   "heard": "not short answer. In radians, what is the value of the inverse cotangent of the square root",
+   "a": "π/6",
+   "p": 0.75,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 6.73,
+   "heard": "not short answer. In radians, what is the value of the inverse cotangent of the square root of three?",
+   "a": "π/6",
+   "p": 0.99,
+   "lat": 0.7,
+   "ok": true
+  }
+ ],
+ "10|first": [
+  {
+   "t": 3.93,
+   "heard": "chemistry short answer. When a semiconductor is doped with",
+   "a": "n-type",
+   "p": 0.45,
+   "lat": 1.08,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "chemistry short answer. When a semiconductor is doped with p type open",
+   "a": "holes",
+   "p": 0.72,
+   "lat": 1.08,
+   "ok": true
+  },
+  {
+   "t": 5.53,
+   "heard": "chemistry short answer. When a semiconductor is doped with p type dopants, it results in the",
+   "a": "holes (positive charge carriers)",
+   "p": 0.8,
+   "lat": 1.01,
+   "ok": true
+  },
+  {
+   "t": 6.61,
+   "heard": "chemistry short answer. When a semiconductor is doped with p type dopants, it results in the formation",
+   "a": "holes",
+   "p": 0.78,
+   "lat": 1.14,
+   "ok": true
+  },
+  {
+   "t": 7.33,
+   "heard": "chemistry short answer. When a semiconductor is doped with p type dopants, it results in the formation of what quasi particles",
+   "a": "holes",
+   "p": 0.93,
+   "lat": 0.69,
+   "ok": true
+  }
+ ],
+ "9|first": [
+  {
+   "t": 3.93,
+   "heard": "earth and space, short answer. Order the following three features and",
+   "a": "1, 2, 3",
+   "p": 0.14,
+   "lat": 0.92,
+   "ok": true
+  },
+  {
+   "t": 4.65,
+   "heard": "earth and space, short answer. Order the following three features and increasing distance",
+   "a": "1, 2, 3",
+   "p": 0.15,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 5.41,
+   "heard": "earth and space, short answer. Order the following three features in increasing distance from the coastline.",
+   "a": "2, 1, 3",
+   "p": 0.25,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 6.45,
+   "heard": "earth and space, short answer. Order the following three features in increasing distance from the coastline. One",
+   "a": "2, 3, 1",
+   "p": 0.2,
+   "lat": 1.45,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "earth and space, short answer. Order the following three features in increasing distance from the coastline. One, continental shelf.",
+   "a": "1, 3, 2",
+   "p": 0.4,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 8.05,
+   "heard": "earth and space, short answer. Order the following three features in increasing distance from the coastline. One, continental shelf. Two,",
+   "a": "1, 3, 2",
+   "p": 0.4,
+   "lat": 0.72,
+   "ok": false
+  },
+  {
+   "t": 9.01,
+   "heard": "earth and space, short answer. Order the following three features in increasing distance from the coastline. One, continental shelf. Two, continental slope.",
+   "a": "1, 2, 3",
+   "p": 0.9,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "3|first": [
+  {
+   "t": 2.29,
+   "heard": "not your answer. The three year",
+   "a": "12",
+   "p": 0.03,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 3.25,
+   "heard": "not your answer. The three real numbers a",
+   "a": "0",
+   "p": 0.08,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 4.21,
+   "heard": "not your answer. The three real numbers a, b, and c",
+   "a": "0",
+   "p": 0.04,
+   "lat": 1.12,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "not your answer. The three real numbers a, b, and c form both an",
+   "a": "1",
+   "p": 0.08,
+   "lat": 2.33,
+   "ok": false
+  },
+  {
+   "t": 5.89,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and",
+   "a": "1",
+   "p": 0.25,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 6.77,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence",
+   "a": "1",
+   "p": 0.45,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If",
+   "a": "5",
+   "p": 0.08,
+   "lat": 1.42,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If a equals one",
+   "a": "1",
+   "p": 0.93,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If a equals twenty eight, the",
+   "a": "28",
+   "p": 0.67,
+   "lat": 1.9,
+   "ok": true
+  },
+  {
+   "t": 9.77,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If a equals twenty eight, then what is the value of c",
+   "a": "28",
+   "p": 0.99,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 10.65,
+   "heard": "not your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If a equals twenty eight, then what is the value of c?",
+   "a": "28",
+   "p": 0.97,
+   "lat": 0.84,
+   "ok": true
+  }
+ ],
+ "6|first": [
+  {
+   "t": 1.77,
+   "heard": "which is the following best describes",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.75,
+   "ok": false
+  },
+  {
+   "t": 2.53,
+   "heard": "which is the following best describes the shape of a graph",
+   "a": "parabola",
+   "p": 0.33,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 3.45,
+   "heard": "which is the following best describes the shape of a graph of the applied force",
+   "a": "A straight line (linear) through the origin",
+   "p": 0.72,
+   "lat": 1.99,
+   "ok": false
+  },
+  {
+   "t": 4.17,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the",
+   "a": "linear (a straight line through the origin)",
+   "p": 0.65,
+   "lat": 1.82,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force",
+   "a": "Friction rises linearly with applied force (slope 1) up to maximum static friction, then drops slightly and stays constant at kinetic friction",
+   "p": 0.68,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 5.61,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block.",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 6.33,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block, but we",
+   "a": "A straight line rising linearly (slope 1) up to the maximum static friction, then dropping slightly to a constant horizontal line at the kinetic friction value",
+   "p": 0.6,
+   "lat": 1.48,
+   "ok": true
+  },
+  {
+   "t": 7.17,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block, w, straight line",
+   "a": "Y",
+   "p": 0.36,
+   "lat": 1.95,
+   "ok": true
+  },
+  {
+   "t": 8.21,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with non",
+   "a": "Z",
+   "p": 0.38,
+   "lat": 1.69,
+   "ok": false
+  },
+  {
+   "t": 9.01,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope, x,",
+   "a": "W",
+   "p": 0.68,
+   "lat": 2.02,
+   "ok": false
+  },
+  {
+   "t": 9.73,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope, x, horizontal",
+   "a": "W",
+   "p": 0.77,
+   "lat": 1.89,
+   "ok": false
+  },
+  {
+   "t": 10.45,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope. X, horizontal straight line.",
+   "a": "W",
+   "p": 0.55,
+   "lat": 2.93,
+   "ok": false
+  },
+  {
+   "t": 11.17,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope. X, horizontal straight line. Y,",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 2.71,
+   "ok": true
+  },
+  {
+   "t": 11.89,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope. X, horizontal straight line. Y, diagonal",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 2.64,
+   "ok": true
+  },
+  {
+   "t": 12.61,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope. X, horizontal straight line. Y, diagonal straight line, fall",
+   "a": "Y",
+   "p": 0.85,
+   "lat": 1.71,
+   "ok": true
+  },
+  {
+   "t": 13.33,
+   "heard": "which is the following best describes the shape of a graph of the applied force versus the frictional force acting on the block. W, straight line with nonzero slope. X, horizontal straight line. Y, diagonal straight line followed",
+   "a": "Y",
+   "p": 0.8,
+   "lat": 1.87,
+   "ok": true
+  }
+ ],
+ "5|first": [
+  {
+   "t": 5.13,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.71,
+   "ok": true
+  },
+  {
+   "t": 5.85,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying unique",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 6.81,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by model",
+   "a": "Non-Newtonian fluid",
+   "p": 0.12,
+   "lat": 2.1,
+   "ok": false
+  },
+  {
+   "t": 7.53,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as",
+   "a": "Non-Newtonian fluid (Bingham plastic)",
+   "p": 0.25,
+   "lat": 1.35,
+   "ok": false
+  },
+  {
+   "t": 8.25,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow",
+   "a": "Darcy's law",
+   "p": 0.25,
+   "lat": 2.01,
+   "ok": false
+  },
+  {
+   "t": 9.05,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow. We",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in l",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.68,
+   "ok": true
+  },
+  {
+   "t": 10.69,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in laminar flow, double",
+   "a": "16",
+   "p": 0.3,
+   "lat": 2.16,
+   "ok": false
+  },
+  {
+   "t": 11.65,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in laminar flow, w, low velocity",
+   "a": "X",
+   "p": 0.55,
+   "lat": 2.24,
+   "ok": false
+  },
+  {
+   "t": 12.37,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in laminar flow, w, low velocity, low runoff,",
+   "a": "W",
+   "p": 0.85,
+   "lat": 2.03,
+   "ok": true
+  },
+  {
+   "t": 13.09,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in laminar flow, w, low velocity, low Reynolds number,",
+   "a": "W",
+   "p": 0.95,
+   "lat": 1.21,
+   "ok": true
+  },
+  {
+   "t": 13.81,
+   "heard": "energy, multiple choice. Researchers at Pacific Northwest National Lab are studying nuclear waste drainage by modeling the behavior as a laminar flow, which is the volume best described in laminar flow, w, low velocity, low Reynolds number, x.",
+   "a": "W",
+   "p": 0.55,
+   "lat": 0.67,
+   "ok": true
+  }
+ ],
+ "12|first": [
+  {
+   "t": 3.05,
+   "heard": "physics professor, suppose that a spring",
+   "a": "period",
+   "p": 0.12,
+   "lat": 0.75,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "physics professor, suppose that a spring displacement is increased by",
+   "a": "4",
+   "p": 0.35,
+   "lat": 1.65,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent,",
+   "a": "125",
+   "p": 0.77,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 5.41,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent by what per",
+   "a": "125",
+   "p": 0.77,
+   "lat": 0.87,
+   "ok": true
+  },
+  {
+   "t": 6.33,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent, by what percent is the potential",
+   "a": "125",
+   "p": 0.97,
+   "lat": 0.9,
+   "ok": true
+  },
+  {
+   "t": 7.05,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent, by what percent is the potential energy stored in",
+   "a": "125",
+   "p": 0.98,
+   "lat": 0.76,
+   "ok": true
+  },
+  {
+   "t": 7.77,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent, by what percent is the potential energy stored in the",
+   "a": "125",
+   "p": 0.96,
+   "lat": 0.91,
+   "ok": true
+  },
+  {
+   "t": 8.49,
+   "heard": "physics professor, suppose that a spring displacement is increased by fifty percent, by what percent is the potential energy stored in the --",
+   "a": "125",
+   "p": 0.97,
+   "lat": 0.76,
+   "ok": true
+  }
+ ],
+ "4|first": [
+  {
+   "t": 4.41,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature",
+   "a": "metalloid",
+   "p": 0.2,
+   "lat": 2.02,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure for",
+   "a": "covalent network solid",
+   "p": 0.55,
+   "lat": 2.03,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an",
+   "a": "Icosahedron (B12 icosahedral network)",
+   "p": 0.7,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure",
+   "a": "12",
+   "p": 0.65,
+   "lat": 1.72,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure. It",
+   "a": "12",
+   "p": 0.3,
+   "lat": 1.95,
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron",
+   "a": "12",
+   "p": 0.48,
+   "lat": 2.17,
+   "ok": false
+  },
+  {
+   "t": 8.93,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond by",
+   "a": "30",
+   "p": 0.72,
+   "lat": 1.82,
+   "ok": false
+  },
+  {
+   "t": 9.85,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond",
+   "a": "30",
+   "p": 0.48,
+   "lat": 1.63,
+   "ok": false
+  },
+  {
+   "t": 10.57,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three",
+   "a": "9000",
+   "p": 0.15,
+   "lat": 2.53,
+   "ok": false
+  },
+  {
+   "t": 11.37,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per",
+   "a": "9000 kJ/mol",
+   "p": 0.62,
+   "lat": 1.89,
+   "ok": false
+  },
+  {
+   "t": 12.09,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is",
+   "a": "9000 kJ/mol",
+   "p": 0.8,
+   "lat": 1.49,
+   "ok": false
+  },
+  {
+   "t": 12.81,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is the standard molar",
+   "a": "750 kJ/mol",
+   "p": 0.7,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 13.53,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is the standard molar enthalpy of",
+   "a": "750 kJ/mol",
+   "p": 0.7,
+   "lat": 2.17,
+   "ok": false
+  },
+  {
+   "t": 14.25,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is the standard molar enthalpy of formation of icos",
+   "a": "0 kJ/mol (it is the element in its standard state)",
+   "p": 0.68,
+   "lat": 2.49,
+   "ok": true
+  },
+  {
+   "t": 14.97,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is the standard molar enthalpy of formation of icosahedral bor",
+   "a": "0 kJ/mol",
+   "p": 0.85,
+   "lat": 2.44,
+   "ok": true
+  },
+  {
+   "t": 15.69,
+   "heard": "Chemistry. Short answer. Our metal boron at standard temperature and pressure forms an icosahedral structure if each boron boron bond has an enthalpy of formation of three hundred kilojoules per mole, what is the standard molar enthalpy of formation of icosahedral boron?",
+   "a": "0 kJ/mol (it is the element in its standard state)",
+   "p": 0.8,
+   "lat": 2.08,
+   "ok": true
+  }
+ ],
+ "14|first": [
+  {
+   "t": 3.49,
+   "heard": "not multiple choice. Which of the following primes can",
+   "a": "1, 3",
+   "p": 0.08,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 4.21,
+   "heard": "not multiple choice. Which of the following primes cannot be represented",
+   "a": "2",
+   "p": 0.08,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 4.93,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as a",
+   "a": "3",
+   "p": 0.08,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 5.65,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as the sum of two",
+   "a": "11",
+   "p": 0.08,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 6.37,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as the sum of two squares?",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.89,
+   "ok": false
+  },
+  {
+   "t": 7.09,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as the sum of two squares, w one",
+   "a": "2",
+   "p": 0.08,
+   "lat": 1.81,
+   "ok": false
+  },
+  {
+   "t": 7.81,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as the sum of two squares, w one ninety seven",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.91,
+   "ok": false
+  },
+  {
+   "t": 8.53,
+   "heard": "not multiple choice. Which of the following primes cannot be represented as the sum of two squares, w one ninety seven x",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.57,
+   "ok": false
+  }
+ ],
+ "13|first": [
+  {
+   "t": 4.45,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb the",
+   "a": "Red and far-red light",
+   "p": 0.88,
+   "lat": 1.16,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following",
+   "a": "W",
+   "p": 0.35,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 5.89,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following colors of light",
+   "a": "red",
+   "p": 0.55,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 6.61,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following colors of light most intensely",
+   "a": "Red (and far-red) light",
+   "p": 0.93,
+   "lat": 1.14,
+   "ok": true
+  },
+  {
+   "t": 7.33,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following colors of light most intensely, w",
+   "a": "red",
+   "p": 0.88,
+   "lat": 1.1,
+   "ok": true
+  },
+  {
+   "t": 8.05,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following colors of light most intensely, w green,",
+   "a": "Y",
+   "p": 0.38,
+   "lat": 1.51,
+   "ok": true
+  },
+  {
+   "t": 9.01,
+   "heard": "priority multiple choice phytochromes are photoreceptors that absorb which of the following colors of light most intensely, w green, x blue,",
+   "a": "Y",
+   "p": 0.75,
+   "lat": 0.63,
+   "ok": true
+  }
+ ],
+ "18|first": [
+  {
+   "t": 3.69,
+   "heard": "the policky short answer. Identify all the following three animals",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 4.45,
+   "heard": "the policky short answer. Identify all the following three animals. They have an adult",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 1.5,
+   "ok": false
+  },
+  {
+   "t": 5.17,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal.",
+   "a": "2, 3",
+   "p": 0.18,
+   "lat": 1.12,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one or",
+   "a": "2, 3",
+   "p": 0.22,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 6.85,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one earthworm, two",
+   "a": "1, 3",
+   "p": 0.35,
+   "lat": 1.88,
+   "ok": false
+  },
+  {
+   "t": 7.57,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one earthworm, two cockroach",
+   "a": "1, 2",
+   "p": 0.75,
+   "lat": 1.75,
+   "ok": true
+  },
+  {
+   "t": 8.29,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one earthworm, two cockroach, three",
+   "a": "1, 2",
+   "p": 0.77,
+   "lat": 1.64,
+   "ok": true
+  },
+  {
+   "t": 9.01,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one earthworm, two cockroach, three flatworm,",
+   "a": "1, 2",
+   "p": 0.97,
+   "lat": 1.18,
+   "ok": true
+  },
+  {
+   "t": 9.97,
+   "heard": "the policky short answer. Identify all the following three animals. They have an allometric canal, one earthworm, two cockroach, three flatworm.",
+   "a": "1, 2",
+   "p": 0.85,
+   "lat": 0.68,
+   "ok": true
+  }
+ ],
+ "14|reread": [
+  {
+   "t": 3.01,
+   "heard": "app multiple choice. Which of the following primes can",
+   "a": "W",
+   "p": 0.22,
+   "lat": 2.05,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as a",
+   "a": "Y",
+   "p": 0.27,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 1.3,
+   "ok": false
+  },
+  {
+   "t": 5.37,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares?",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 0.78,
+   "ok": false
+  },
+  {
+   "t": 6.09,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares, w one",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 6.85,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.74,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x",
+   "a": "X",
+   "p": 0.34,
+   "lat": 1.54,
+   "ok": true
+  },
+  {
+   "t": 8.53,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven",
+   "a": "X",
+   "p": 0.99,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y",
+   "a": "X",
+   "p": 0.97,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 10.17,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y two forty one",
+   "a": "X",
+   "p": 0.97,
+   "lat": 0.99,
+   "ok": true
+  },
+  {
+   "t": 10.89,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y two forty one z",
+   "a": "X",
+   "p": 0.98,
+   "lat": 1.31,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y two forty one z two",
+   "a": "X",
+   "p": 0.99,
+   "lat": 1.49,
+   "ok": true
+  },
+  {
+   "t": 12.33,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y two forty one z two seventy seven",
+   "a": "X",
+   "p": 0.99,
+   "lat": 1.45,
+   "ok": true
+  },
+  {
+   "t": 13.57,
+   "heard": "app multiple choice. Which of the following primes cannot be represented as the sum of two squares? w one ninety seven x two eleven y two forty one z two seventy seven.",
+   "a": "X",
+   "p": 0.99,
+   "lat": 1.15,
+   "ok": true
+  }
+ ],
+ "15|first": [
+  {
+   "t": 1.81,
+   "heard": "at the spatio dancer. I think",
+   "a": "parsec",
+   "p": 0.03,
+   "lat": 1.28,
+   "ok": false
+  },
+  {
+   "t": 2.73,
+   "heard": "at the spatio dancer. Identify all of",
+   "a": "1, 3",
+   "p": 0.08,
+   "lat": 1.6,
+   "ok": false
+  },
+  {
+   "t": 3.45,
+   "heard": "at the spatio dancer, identify all of the following through",
+   "a": "1, 3",
+   "p": 0.1,
+   "lat": 1.42,
+   "ok": false
+  },
+  {
+   "t": 4.17,
+   "heard": "at the spatio dancer, identify all of the following three locations in",
+   "a": "1, 3",
+   "p": 0.14,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the",
+   "a": "1 and 3",
+   "p": 0.18,
+   "lat": 1.83,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow",
+   "a": "2",
+   "p": 0.12,
+   "lat": 1.88,
+   "ok": true
+  },
+  {
+   "t": 6.37,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water in",
+   "a": "1, 3",
+   "p": 0.12,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increased",
+   "a": "1 and 3",
+   "p": 0.14,
+   "lat": 2.25,
+   "ok": false
+  },
+  {
+   "t": 8.05,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth.",
+   "a": "1 and 3",
+   "p": 0.22,
+   "lat": 2.21,
+   "ok": false
+  },
+  {
+   "t": 8.97,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth, one dropping",
+   "a": "2 and 3",
+   "p": 0.18,
+   "lat": 2.15,
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth, one tropics, two",
+   "a": "1, 3",
+   "p": 0.7,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 10.41,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth, one, tropics, two, poles,",
+   "a": "1, 2",
+   "p": 0.9,
+   "lat": 1.2,
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth, one, tropics, two, poles, three, a",
+   "a": "1, 2",
+   "p": 0.77,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 11.85,
+   "heard": "at the spatio dancer, identify all of the following three locations at which the salinity of shallow water increases with increasing depth, one, tropics, two, poles, three, equator.",
+   "a": "2, 3",
+   "p": 0.9,
+   "lat": 1.41,
+   "ok": false
+  }
+ ],
+ "7|first": [
+  {
+   "t": 4.13,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 4.89,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the",
+   "a": "orthologs",
+   "p": 0.72,
+   "lat": 1.83,
+   "ok": true
+  },
+  {
+   "t": 5.61,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c",
+   "a": "Orthologs (orthologous genes)",
+   "p": 0.9,
+   "lat": 1.62,
+   "ok": true
+  },
+  {
+   "t": 6.33,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their",
+   "a": "W",
+   "p": 0.3,
+   "lat": 2.1,
+   "ok": true
+  },
+  {
+   "t": 7.21,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However,",
+   "a": "Orthologs (orthologous genes)",
+   "p": 0.7,
+   "lat": 1.57,
+   "ok": true
+  },
+  {
+   "t": 8.25,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the c",
+   "a": "orthologous genes (orthologs)",
+   "p": 0.5,
+   "lat": 1.53,
+   "ok": true
+  },
+  {
+   "t": 8.97,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene",
+   "a": "Mutations have accumulated in each lineage since humans and dogs diverged from a common ancestor",
+   "p": 0.4,
+   "lat": 1.58,
+   "ok": false
+  },
+  {
+   "t": 9.69,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which",
+   "a": "The genetic code is degenerate (redundant), so different nucleotide sequences can still code for the same or very similar amino acid sequence and protein function",
+   "p": 0.4,
+   "lat": 2.0,
+   "ok": false
+  },
+  {
+   "t": 10.41,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best",
+   "a": "W",
+   "p": 0.3,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 11.13,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the",
+   "a": "They are orthologs: homologous genes inherited from a common ancestor that diverged through accumulated mutations after speciation",
+   "p": 0.4,
+   "lat": 1.86,
+   "ok": true
+  },
+  {
+   "t": 11.85,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a",
+   "a": "They are orthologs (orthologous genes, homologs that diverged through speciation from a common ancestral gene)",
+   "p": 0.9,
+   "lat": 1.62,
+   "ok": true
+  },
+  {
+   "t": 12.57,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c",
+   "a": "They are orthologs (orthologous genes)",
+   "p": 0.92,
+   "lat": 1.3,
+   "ok": true
+  },
+  {
+   "t": 13.29,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in human",
+   "a": "They are orthologs (orthologous genes, diverged from a common ancestral gene by speciation)",
+   "p": 0.72,
+   "lat": 1.23,
+   "ok": true
+  },
+  {
+   "t": 14.01,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs.",
+   "a": "homologous",
+   "p": 0.72,
+   "lat": 0.73,
+   "ok": false
+  },
+  {
+   "t": 14.73,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs. W",
+   "a": "W",
+   "p": 0.3,
+   "lat": 0.75,
+   "ok": true
+  },
+  {
+   "t": 15.45,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous,",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 16.17,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.89,
+   "ok": true
+  },
+  {
+   "t": 16.89,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, pluralic",
+   "a": "W",
+   "p": 0.97,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 17.61,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous,",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.7,
+   "ok": true
+  },
+  {
+   "t": 18.33,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous, y, co",
+   "a": "W",
+   "p": 0.98,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 19.05,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous, y, homoplasy,",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.77,
+   "ok": true
+  },
+  {
+   "t": 19.77,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous, y, homoplasy, c,",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true
+  },
+  {
+   "t": 20.49,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous, y, homoplasy, c, anabolic",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 21.21,
+   "heard": "biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs, which are the following best describes the relationship between a cytochrome c genes in humans and dogs, w, orthologous, x, paralogous, y, homoplasy, c, anaplasy.",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true
+  }
+ ],
+ "20|first": [
+  {
+   "t": 2.73,
+   "heard": "abreto space muscle choice. The presence of",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 3.45,
+   "heard": "abreto space muscle choice. The presence of monocular",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 4.17,
+   "heard": "abreto space muscle choice. The presence of monocular clouds and a mil",
+   "a": "Chinook (foehn) wind",
+   "p": 0.2,
+   "lat": 3.04,
+   "ok": false
+  },
+  {
+   "t": 4.89,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be",
+   "a": "Carbon monoxide (CO) radio emission",
+   "p": 0.4,
+   "lat": 1.83,
+   "ok": true
+  },
+  {
+   "t": 5.61,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most",
+   "a": "Radio emission from carbon monoxide (CO)",
+   "p": 0.6,
+   "lat": 1.47,
+   "ok": true
+  },
+  {
+   "t": 6.33,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by",
+   "a": "dark regions that block the light of background stars",
+   "p": 0.35,
+   "lat": 1.01,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emission",
+   "a": "molecular clouds (CO emission)",
+   "p": 0.4,
+   "lat": 0.73,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which",
+   "a": "Carbon monoxide (CO)",
+   "p": 0.9,
+   "lat": 0.79,
+   "ok": true
+  },
+  {
+   "t": 8.49,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which the following copper",
+   "a": "carbon monoxide (CO)",
+   "p": 0.85,
+   "lat": 1.49,
+   "ok": true
+  },
+  {
+   "t": 9.21,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which of the following compounds, the",
+   "a": "carbon monoxide (CO)",
+   "p": 0.95,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which of the following compounds, w carbon dioxide",
+   "a": "X",
+   "p": 0.72,
+   "lat": 1.15,
+   "ok": false
+  },
+  {
+   "t": 10.65,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which of the following compounds, w carbon dioxide,",
+   "a": "X",
+   "p": 0.95,
+   "lat": 0.93,
+   "ok": false
+  },
+  {
+   "t": 11.37,
+   "heard": "abreto space muscle choice. The presence of monocular clouds in the Milky Way can be identified most easily by spectral line emissions from which of the following compounds, w carbon dioxide.",
+   "a": "X",
+   "p": 0.65,
+   "lat": 1.1,
+   "ok": false
+  }
+ ],
+ "21|first": [
+  {
+   "t": 2.73,
+   "heard": "chemistry short answer, or do the following to be",
+   "a": "cation",
+   "p": 0.03,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 3.45,
+   "heard": "chemistry short answer, or do the following three compounds by eight",
+   "a": "1, 2, 3",
+   "p": 0.17,
+   "lat": 1.31,
+   "ok": true
+  },
+  {
+   "t": 4.17,
+   "heard": "chemistry short answer, or do the following three compounds by increasing boiling",
+   "a": "1, 2, 3",
+   "p": 0.12,
+   "lat": 0.78,
+   "ok": true
+  },
+  {
+   "t": 4.89,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One",
+   "a": "2, 1, 3",
+   "p": 0.17,
+   "lat": 1.35,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, try my",
+   "a": "1, 3, 2",
+   "p": 0.28,
+   "lat": 2.0,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, trimethylamine,",
+   "a": "1, 2, 3",
+   "p": 0.35,
+   "lat": 1.92,
+   "ok": true
+  },
+  {
+   "t": 7.05,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, trimethylamine. Two, a",
+   "a": "2, 1, 3",
+   "p": 0.4,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, trimethylamine. Two, diethylether",
+   "a": "1, 2, 3",
+   "p": 0.72,
+   "lat": 1.47,
+   "ok": true
+  },
+  {
+   "t": 8.53,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, trimethylamine. Two, diethyl ether. Three,",
+   "a": "1, 2, 3",
+   "p": 0.55,
+   "lat": 2.0,
+   "ok": true
+  },
+  {
+   "t": 9.49,
+   "heard": "chemistry short answer, or do the following three compounds by increasing the boiling point. One, trimethylamine. Two, diethyl ether. Three, ethanol.",
+   "a": "2, 1, 3",
+   "p": 0.5,
+   "lat": 0.64,
+   "ok": false
+  }
+ ],
+ "17|first": [
+  {
+   "t": 3.49,
+   "heard": "energy short answer. Researchers at Argo National Lab have",
+   "a": "battery",
+   "p": 0.12,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 4.21,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the",
+   "a": "lithium-ion batteries",
+   "p": 0.08,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 4.93,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and use",
+   "a": "renewable natural gas",
+   "p": 0.35,
+   "lat": 1.99,
+   "ok": false
+  },
+  {
+   "t": 5.65,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several",
+   "a": "lithium",
+   "p": 0.15,
+   "lat": 1.76,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order",
+   "a": "reduce greenhouse gas emissions",
+   "p": 0.08,
+   "lat": 1.32,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more",
+   "a": "ethanol",
+   "p": 0.22,
+   "lat": 1.44,
+   "ok": true
+  },
+  {
+   "t": 8.01,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally",
+   "a": "Ethanol",
+   "p": 0.3,
+   "lat": 1.9,
+   "ok": true
+  },
+  {
+   "t": 8.73,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available.",
+   "a": "ethanol",
+   "p": 0.3,
+   "lat": 1.65,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What buyer",
+   "a": "butanol",
+   "p": 0.4,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additives",
+   "a": "Butanol (isobutanol)",
+   "p": 0.3,
+   "lat": 1.78,
+   "ok": false
+  },
+  {
+   "t": 11.13,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied",
+   "a": "ethanol",
+   "p": 0.5,
+   "lat": 1.67,
+   "ok": true
+  },
+  {
+   "t": 11.85,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied that is synthesized",
+   "a": "butanol (isobutanol)",
+   "p": 0.3,
+   "lat": 1.83,
+   "ok": false
+  },
+  {
+   "t": 12.57,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied that is synthesized from corn,",
+   "a": "Ethanol",
+   "p": 0.55,
+   "lat": 0.62,
+   "ok": true
+  },
+  {
+   "t": 13.33,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied that is synthesized from corn and cane.",
+   "a": "ethanol",
+   "p": 0.72,
+   "lat": 1.77,
+   "ok": true
+  },
+  {
+   "t": 14.25,
+   "heard": "energy short answer. Researchers at Argo National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied that is synthesized from corn or cane.",
+   "a": "ethanol",
+   "p": 0.85,
+   "lat": 0.62,
+   "ok": true
+  }
+ ],
+ "11|first": [
+  {
+   "t": 3.85,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are",
+   "a": "Lithium-ion batteries",
+   "p": 0.08,
+   "lat": 1.03,
+   "ok": false
+  },
+  {
+   "t": 4.69,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced photo",
+   "a": "Advanced Photon Source X-rays to study batteries",
+   "p": 0.05,
+   "lat": 0.8,
+   "ok": false
+  },
+  {
+   "t": 5.41,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source.",
+   "a": "lithium-ion batteries",
+   "p": 0.25,
+   "lat": 1.22,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to",
+   "a": "batteries",
+   "p": 0.22,
+   "lat": 0.75,
+   "ok": false
+  },
+  {
+   "t": 7.05,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced photon source to study",
+   "a": "batteries",
+   "p": 0.3,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 7.77,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry",
+   "a": "batteries",
+   "p": 0.3,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 8.53,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton",
+   "a": "batteries",
+   "p": 0.15,
+   "lat": 1.19,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study nuclear",
+   "a": "fission",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation development in",
+   "a": "SARS-CoV-2",
+   "p": 0.3,
+   "lat": 1.92,
+   "ok": false
+  },
+  {
+   "t": 10.89,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two",
+   "a": "Spike protein",
+   "p": 0.48,
+   "lat": 1.82,
+   "ok": false
+  },
+  {
+   "t": 11.61,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two due to",
+   "a": "Proofreading errors (faulty RNA proofreading by the exonuclease during replication)",
+   "p": 0.3,
+   "lat": 2.47,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to track",
+   "a": "X-ray crystallography",
+   "p": 0.35,
+   "lat": 2.21,
+   "ok": false
+  },
+  {
+   "t": 13.05,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how the tricuspid and",
+   "a": "spike protein",
+   "p": 0.6,
+   "lat": 1.98,
+   "ok": false
+  },
+  {
+   "t": 13.77,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccine",
+   "a": "T cells",
+   "p": 0.35,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 14.49,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that say",
+   "a": "T cells",
+   "p": 0.4,
+   "lat": 2.18,
+   "ok": false
+  },
+  {
+   "t": 15.21,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibody",
+   "a": "B cells",
+   "p": 0.85,
+   "lat": 1.68,
+   "ok": true
+  },
+  {
+   "t": 15.93,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies.",
+   "a": "B cells",
+   "p": 0.8,
+   "lat": 1.94,
+   "ok": true
+  },
+  {
+   "t": 16.65,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA",
+   "a": "B cells (B lymphocytes)",
+   "p": 0.72,
+   "lat": 2.56,
+   "ok": true
+  },
+  {
+   "t": 17.37,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines",
+   "a": "B cells (plasma cells)",
+   "p": 0.68,
+   "lat": 1.94,
+   "ok": true
+  },
+  {
+   "t": 18.13,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines what live for",
+   "a": "Plasma cells (B cells)",
+   "p": 0.66,
+   "lat": 2.27,
+   "ok": true
+  },
+  {
+   "t": 19.09,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines what lymphocyte is induced",
+   "a": "B cell",
+   "p": 0.93,
+   "lat": 1.56,
+   "ok": true
+  },
+  {
+   "t": 20.05,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines when lymphocyte is induced that... which are",
+   "a": "B cells",
+   "p": 0.93,
+   "lat": 1.68,
+   "ok": true
+  },
+  {
+   "t": 20.77,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines when lymphocyte is induced that matures in the bone marrow",
+   "a": "B cells",
+   "p": 0.97,
+   "lat": 1.67,
+   "ok": true
+  },
+  {
+   "t": 21.69,
+   "heard": "energy, short answer. Researchers at Argonne National Lab are using the advanced proton source to study... wait. Sorry. Advanced proton source to study mutation developments in SARS CoV two to better learn how to target specific immune cells in vaccines that secrete antibodies in mRNA based vaccines when lymphocyte is induced that matures in the bone marrow.",
+   "a": "B cell (B lymphocyte, specifically the plasma cell precursor)",
+   "p": 0.8,
+   "lat": 1.47,
+   "ok": true
+  }
+ ],
+ "16|first": [
+  {
+   "t": 3.25,
+   "heard": "chemistry and multiple choice. Which of the following is false",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 3.97,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 4.93,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope",
+   "a": "Z",
+   "p": 0.28,
+   "lat": 0.86,
+   "ok": true
+  },
+  {
+   "t": 5.65,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty",
+   "a": "W",
+   "p": 0.27,
+   "lat": 2.08,
+   "ok": false
+  },
+  {
+   "t": 6.37,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration",
+   "a": "W",
+   "p": 0.27,
+   "lat": 1.34,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.37,
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL in an eighty per",
+   "a": "It is a minimum-boiling azeotrope (false: HCl and water form a maximum-boiling azeotrope with negative deviation from Raoult's law)",
+   "p": 0.45,
+   "lat": 1.68,
+   "ok": false
+  },
+  {
+   "t": 8.77,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration",
+   "a": "It shows positive deviation from Raoult's law (it is a minimum-boiling azeotrope)",
+   "p": 0.33,
+   "lat": 2.11,
+   "ok": true
+  },
+  {
+   "t": 9.49,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water?",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 10.21,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W",
+   "a": "X",
+   "p": 0.3,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 10.93,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative",
+   "a": "X",
+   "p": 0.36,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 11.65,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeot",
+   "a": "Z",
+   "p": 0.34,
+   "lat": 1.91,
+   "ok": true
+  },
+  {
+   "t": 12.61,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X",
+   "a": "Y",
+   "p": 0.4,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 13.57,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is",
+   "a": "Z",
+   "p": 0.3,
+   "lat": 1.61,
+   "ok": true
+  },
+  {
+   "t": 14.29,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum",
+   "a": "Y",
+   "p": 0.42,
+   "lat": 2.06,
+   "ok": false
+  },
+  {
+   "t": 15.01,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling as",
+   "a": "Y",
+   "p": 0.46,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 15.73,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope.",
+   "a": "Y",
+   "p": 0.48,
+   "lat": 1.63,
+   "ok": false
+  },
+  {
+   "t": 16.45,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y,",
+   "a": "Y",
+   "p": 0.45,
+   "lat": 2.19,
+   "ok": false
+  },
+  {
+   "t": 17.17,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative",
+   "a": "Z",
+   "p": 0.8,
+   "lat": 1.59,
+   "ok": true
+  },
+  {
+   "t": 17.89,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of",
+   "a": "Z",
+   "p": 0.87,
+   "lat": 1.39,
+   "ok": true
+  },
+  {
+   "t": 18.61,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing.",
+   "a": "Z",
+   "p": 0.95,
+   "lat": 1.14,
+   "ok": true
+  },
+  {
+   "t": 19.33,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.22,
+   "ok": true
+  },
+  {
+   "t": 20.05,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it has a higher",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.19,
+   "ok": true
+  },
+  {
+   "t": 20.77,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it has a higher vapor pressure than",
+   "a": "Z",
+   "p": 0.93,
+   "lat": 0.61,
+   "ok": true
+  },
+  {
+   "t": 21.69,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it has a higher vapor pressure than predicted by robo",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 0.59,
+   "ok": true
+  },
+  {
+   "t": 22.45,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a twenty percent concentration of HCL and an eighty percent concentration of water? W, it is a negative azeotrope. X, it it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it has a higher vapor pressure than predicted by",
+   "a": "Z",
+   "p": 0.98,
+   "lat": 0.94,
+   "ok": true
+  }
+ ],
+ "19|first": [
+  {
+   "t": 3.21,
+   "heard": "of math and multiple choice. What is the maximum number of",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "of math and multiple choice. What is the maximum number of negative root",
+   "a": "3",
+   "p": 0.22,
+   "lat": 1.23,
+   "ok": false
+  },
+  {
+   "t": 4.69,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that",
+   "a": "3",
+   "p": 0.28,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 5.65,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial",
+   "a": "X",
+   "p": 0.28,
+   "lat": 1.41,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten",
+   "a": "4",
+   "p": 0.15,
+   "lat": 1.51,
+   "ok": false
+  },
+  {
+   "t": 7.33,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus",
+   "a": "3",
+   "p": 0.2,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 8.29,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine",
+   "a": "3",
+   "p": 0.17,
+   "lat": 1.56,
+   "ok": false
+  },
+  {
+   "t": 9.01,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus",
+   "a": "X",
+   "p": 0.25,
+   "lat": 1.3,
+   "ok": false
+  },
+  {
+   "t": 9.93,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six",
+   "a": "2",
+   "p": 0.3,
+   "lat": 1.52,
+   "ok": false
+  },
+  {
+   "t": 10.69,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x",
+   "a": "2",
+   "p": 0.3,
+   "lat": 2.63,
+   "ok": false
+  },
+  {
+   "t": 11.65,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus",
+   "a": "1",
+   "p": 0.35,
+   "lat": 2.25,
+   "ok": true
+  },
+  {
+   "t": 12.37,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can",
+   "a": "1",
+   "p": 0.85,
+   "lat": 3.47,
+   "ok": true
+  },
+  {
+   "t": 13.09,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have a co",
+   "a": "1",
+   "p": 0.93,
+   "lat": 1.88,
+   "ok": true
+  },
+  {
+   "t": 14.05,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes rule",
+   "a": "1",
+   "p": 0.96,
+   "lat": 1.6,
+   "ok": true
+  },
+  {
+   "t": 14.77,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs,",
+   "a": "1",
+   "p": 0.97,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 15.49,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of science, w four",
+   "a": "Z",
+   "p": 0.72,
+   "lat": 2.29,
+   "ok": true
+  },
+  {
+   "t": 16.45,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of science, w four x",
+   "a": "Z",
+   "p": 0.75,
+   "lat": 2.73,
+   "ok": true
+  },
+  {
+   "t": 17.37,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs, w four x three y",
+   "a": "Z",
+   "p": 0.82,
+   "lat": 2.04,
+   "ok": true
+  },
+  {
+   "t": 18.09,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs, w four x three y two",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.6,
+   "ok": true
+  },
+  {
+   "t": 18.81,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs, w four x three y two z y",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 2.11,
+   "ok": true
+  },
+  {
+   "t": 19.57,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs, w four x three y two z one",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 20.49,
+   "heard": "of math and multiple choice. What is the maximum number of negative roots that the polynomial x to the ten minus three x to the nine plus x to the six minus x cubed plus x can have, according to Descartes' rule of signs, w four x three y two z one.",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 1.56,
+   "ok": true
+  }
+ ],
+ "1|clean": [
+  {
+   "t": 0,
+   "heard": "physics short answer. A three ohm external resistor is connected to a 14 volt battery with an internal resistance of four ohms. In watts, what is the power?",
+   "a": "12",
+   "p": 0.72,
+   "lat": 1.36,
+   "ok": true
+  }
+ ],
+ "2|clean": [
+  {
+   "t": 0,
+   "heard": "biology short answer. The majority of glucose six phosphate in the body is produced by what enzyme?",
+   "a": "hexokinase",
+   "p": 0.82,
+   "lat": 1.46,
+   "ok": true
+  }
+ ],
+ "3|clean": [
+  {
+   "t": 0,
+   "heard": "math's your answer. The three real numbers a, b, and c form both an arithmetic and a geometric sequence. If a equals 28, then what is the value of c?",
+   "a": "28",
+   "p": 0.97,
+   "lat": 0.67,
+   "ok": true
+  }
+ ],
+ "4|clean": [
+  {
+   "t": 0,
+   "heard": "Chemistry, short answer. Elemental boron at standard temperature and pressure forms an icosahedral structure. If each boron boron bond bond has an enthalpy of formation of 300 kilojoules per mole, what is the standard molar enthalpy of formation of icosahedral boron?",
+   "a": "0 kJ/mol",
+   "p": 0.88,
+   "lat": 1.43,
+   "ok": true
+  }
+ ],
+ "7|clean": [
+  {
+   "t": 0,
+   "heard": "Biology, multiple choice. Humans and dogs each contain a gene coding for the cytochrome c protein in their genome. However, the sequence of nucleotides in each gene differs. Which of the following best describes the relationship between the cytochrome c genes in humans and dogs? W, orthologous, x, paralogous, y, homoplasy, c, anaplasy.",
+   "a": "W",
+   "p": 0.99,
+   "lat": 0.59,
+   "ok": true
+  }
+ ],
+ "8|clean": [
+  {
+   "t": 0,
+   "heard": "math short answer. In radians, what is the value of the inverse cotangent of the square root of three?",
+   "a": "π/6",
+   "p": 0.99,
+   "lat": 0.69,
+   "ok": true
+  }
+ ],
+ "10|clean": [
+  {
+   "t": 0,
+   "heard": "Chemistry, short answer. When a semiconductor is doped with p type dopants, it results in the formation of what quasi particles?",
+   "a": "holes",
+   "p": 0.93,
+   "lat": 0.74,
+   "ok": true
+  }
+ ],
+ "11|clean": [
+  {
+   "t": 0,
+   "heard": "energy. Short answer. Researchers at Argonne National Lab are using the advanced photon source to study... I'm sorry. Advanced photon source to study mutation developments in SARS CoV-two to better learn how to target specific immune cells in vaccines that secrete antibodies. In mRNA based vaccines, what lymphocyte is induced that matures in the bone marrow?",
+   "a": "B cell",
+   "p": 0.97,
+   "lat": 0.86,
+   "ok": true
+  }
+ ],
+ "15|clean": [
+  {
+   "t": 0,
+   "heard": "Earth and space short answer. Identify all of the following three locations at which the salinity of shallow water increases with increasing depth. One, Tropics. Two, Poles. Three, Equator.",
+   "a": "2 and 3",
+   "p": 0.85,
+   "lat": 1.63,
+   "ok": false
+  }
+ ],
+ "16|clean": [
+  {
+   "t": 0,
+   "heard": "chemistry and multiple choice. Which of the following is false regarding the azeotrope formed by a 20% concentration of HCl and an 80% concentration of water. W, it is a negative azeotrope. X, it is it is a maximum boiling azeotrope. Y, it has a negative enthalpy of mixing. Z, it has a higher vapor pressure than predicted by Raul's law...",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 0.68,
+   "ok": true
+  }
+ ],
+ "17|clean": [
+  {
+   "t": 0,
+   "heard": "energy short answer. Researchers at Argonne National Lab have been tracking the production and usage of several fuel additives in order to find one more environmentally available. What biofuel additive is likely being studied that is synthesized from corn and cane?",
+   "a": "ethanol",
+   "p": 0.85,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "18|clean": [
+  {
+   "t": 0,
+   "heard": "biology short answer. Identify all the following three animals. They have an allometry canal. One, earthworm, two, cockroach, three, flatworm.",
+   "a": "1, 2",
+   "p": 0.92,
+   "lat": 0.74,
+   "ok": true
+  }
+ ],
+ "19|clean": [
+  {
+   "t": 0,
+   "heard": "math multiple choice. What is the maximum number of negative roots that the polynomial x to the 10 minus three x to the nine plus x to the six minus x cubed plus x can have according to Descartes' rule of signs, W 4, X 3, Y 2, Z 1.",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 1.41,
+   "ok": true
+  }
+ ],
+ "21|clean": [
+  {
+   "t": 0,
+   "heard": "Chemistry. Short answer. Order with the following three compounds by increasing boiling point. One, trimethylamine. Two, diethyl ether. Three, ethanol.",
+   "a": "1, 2, 3",
+   "p": 0.97,
+   "lat": 0.93,
+   "ok": true
+  }
+ ]
+}

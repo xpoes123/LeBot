@@ -1,0 +1,349 @@
+{
+ "title": "NSBA season 1 (2022) L54LJ48LI54",
+ "url": "https://www.youtube.com/watch?v=L54LJ48LI54",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 5.45,
+   "end": 16.41,
+   "gold": "12",
+   "buzzes": [
+    [
+     15.71,
+     "?",
+     false
+    ],
+    [
+     28.89,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 85.0,
+   "end": 90.46,
+   "gold": "hexokinase",
+   "buzzes": [
+    [
+     90.32,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 149.17,
+   "end": null,
+   "gold": "Z) 1.0 c",
+   "buzzes": [
+    [
+     160.49,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 197.38,
+   "end": 211.69,
+   "gold": "0",
+   "buzzes": [
+    [
+     219.61,
+     "?",
+     false
+    ],
+    [
+     225.93,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 243.34,
+   "end": 264.25,
+   "gold": "W) low velocity, low Reynolds number",
+   "buzzes": [
+    [
+     264.35,
+     "?",
+     false
+    ],
+    [
+     269.71,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 363.41,
+   "end": null,
+   "gold": "W) orthologous",
+   "buzzes": [
+    [
+     375.05,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 383.11,
+    "end": 402.42,
+    "buzz": [
+     401.96,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "cat": "MATH",
+   "mc": false,
+   "start": 461.2,
+   "end": 467.11,
+   "gold": "π/6",
+   "buzzes": [
+    [
+     467.77,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 525.2,
+   "end": 536.54,
+   "gold": "1, 2, 3",
+   "buzzes": [
+    [
+     536.17,
+     "?",
+     false
+    ],
+    [
+     542.16,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 593.25,
+   "end": 601.4,
+   "gold": "holes",
+   "buzzes": [
+    [
+     601.1,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 725.47,
+   "end": 741.81,
+   "gold": "B cells",
+   "buzzes": [
+    [
+     741.35,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 934.35,
+   "end": 943.62,
+   "gold": "125",
+   "buzzes": [
+    [
+     943.32,
+     "?",
+     false
+    ],
+    [
+     951.75,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 1009.59,
+   "end": null,
+   "gold": "Z) red",
+   "buzzes": [
+    [
+     1016.08,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1068.19,
+   "end": 1081.58,
+   "gold": "X) 211",
+   "buzzes": [
+    [
+     1087.27,
+     "?",
+     false
+    ],
+    [
+     1094.23,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1106.39,
+   "end": 1118.38,
+   "gold": "2 only",
+   "buzzes": [
+    [
+     1121.33,
+     "?",
+     false
+    ],
+    [
+     1127.41,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1142.14,
+   "end": null,
+   "gold": "Z) (choice not read)",
+   "buzzes": [
+    [
+     1159.33,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1214.93,
+   "end": 1228.7,
+   "gold": "ethanol",
+   "buzzes": [
+    [
+     1228.65,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1278.65,
+   "end": 1286.57,
+   "gold": "1 only",
+   "buzzes": [
+    [
+     1286.87,
+     "?",
+     false
+    ],
+    [
+     1296.95,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1316.47,
+   "end": 1326.14,
+   "gold": "1 and 2",
+   "buzzes": [
+    [
+     1326.0,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1476.95,
+   "end": null,
+   "gold": "1, 2, 3",
+   "buzzes": [
+    [
+     1485.47,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1495.43,
+    "end": 1503.91,
+    "buzz": [
+     1509.05,
+     "?",
+     false
+    ]
+   }
+  }
+ ]
+}

@@ -42,6 +42,11 @@ async def post(http, brain, prefix, cat, bonus=False):
     return d
 
 
+def started(t):
+    """the question itself has begun: a pause after "Earth and space, multiple choice." is not its end"""
+    return len(HEAD.sub("", t).split()) >= MIN_WORDS
+
+
 def results(vid, b):
     return C.HERE / f"vods/{vid}.odds-{b}{TAG}.results.json"
 
@@ -72,7 +77,7 @@ class Odds(B.Replay):
         t = self.text()
         if B.is_mc(t) and C.choice_at(t, 3) is not None:
             self.spawn(self.end_question("choice-z"))
-        elif n >= MIN_WORDS and quiet >= (1.0 if B.ends_question(t) else 1.8):
+        elif started(t) and quiet >= (1.0 if B.ends_question(t) else 1.8):
             self.spawn(self.end_question("end"))
 
     async def silence(self):                # the clock: a check every STEP while there are new words
@@ -88,7 +93,7 @@ class Odds(B.Replay):
                 self.spawn(self.check(t))
             if B.ends_question(t) and len(t.split()) >= 10 and now - changed >= QUIET_S:
                 await self.end_question("question-mark")
-            elif self.last_words and now - self.last_words >= 1.5 and self.endpoint >= self.last_words and len(t.split()) >= 5:
+            elif self.last_words and now - self.last_words >= 1.5 and self.endpoint >= self.last_words and started(t):
                 await self.end_question("end")
 
     async def check(self, text, final=False):

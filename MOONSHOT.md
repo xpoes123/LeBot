@@ -137,3 +137,16 @@ no bonuses, held-out questions. Points / chance to win:
 - Too rosy: no transcription errors, buzz times after the end are assumed, one student's timing is inferred from rooms of up to 8.
 - Memorised? Middle-school tossups written Dec 2026 (after the cutoff): 93% right with the whole question vs 95% on public sets to 2022; right
   when 92%+ sure 187/202 vs 177/190. No sign of it.
+
+## Flux on the test copy, live 2016 replay (real audio, API and delays; tossups only, one run)
+| | tossups | won |
+|---|---|---|
+| nova-3, 90% bar, 2.2 s window | 108-52 | |
+| Flux, 92% bar, 2.2 s window | 112-44 | 24 of 35 |
+Flux won #17 and #32, but lost points on #24's rebound. #11 was first a false end (reader paused after "multiple choice."), 0-8; fixed (`started()`) and that one
+question rerun, 0-4. As first run: 112-48. About $1.09 of API credit.
+
+## NSBA season 1 (2022, online, casual reading): `vod_label.py`, `vod_nsba.py`, 3 games, 62 tossups
+Real Flux transcripts, Sonnet by claude -p, LeBot's end rules including false ends. Points vs both teams together, bar 92%: 64-32, 52-28, 36-52 = 152-112, won 33 of 62.
+Buzz time = 0.7 s before the moderator says the name (assumed). Two of the games share questions. Public since 2022, so the questions may be in training data.
+Heard in full: right on 40 of 44 clean, 38 of 44 on Flux. Transcription costs little; speed is what loses.

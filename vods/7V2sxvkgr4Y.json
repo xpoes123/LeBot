@@ -1,0 +1,384 @@
+{
+ "title": "NSBA season 1 (2022) 7V2sxvkgr4Y",
+ "url": "https://www.youtube.com/watch?v=7V2sxvkgr4Y",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 16.3,
+   "end": 27.8,
+   "gold": "2 and 3 (Coriolis, centrifugal)",
+   "buzzes": [
+    [
+     27.77,
+     "?",
+     false
+    ],
+    [
+     40.5,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 60.84,
+   "end": 82.16,
+   "gold": "Z) they both have exonuclease activity",
+   "buzzes": [
+    [
+     85.61,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 126.91,
+   "end": null,
+   "gold": "Y) mudflow",
+   "buzzes": [
+    [
+     140.44,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 187.04,
+   "end": 194.64,
+   "gold": "magnesium-26",
+   "buzzes": [
+    [
+     195.28,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 225.11,
+   "end": null,
+   "gold": "lambda phage",
+   "buzzes": [
+    [
+     234.8,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 242.15,
+    "end": 252.47,
+    "buzz": [
+     253.26,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 281.23,
+   "end": 290.5,
+   "gold": "temperature",
+   "buzzes": [
+    [
+     290.44,
+     "?",
+     false
+    ],
+    [
+     297.32,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 327.96,
+   "end": null,
+   "gold": "adaptive radiation",
+   "buzzes": [
+    [
+     332.81,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 342.44,
+    "end": 350.04,
+    "buzz": [
+     351.74,
+     "?",
+     false
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "cat": "MATH",
+   "mc": false,
+   "start": 360.79,
+   "end": 368.78,
+   "gold": "3",
+   "buzzes": [
+    [
+     368.08,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 463.88,
+   "end": 477.03,
+   "gold": "Z) eclogite",
+   "buzzes": [
+    [
+     476.57,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 514.31,
+   "end": 526.18,
+   "gold": "1, 3, 2 (n-pentane, isopentane, neopentane)",
+   "buzzes": [
+    [
+     525.64,
+     "?",
+     false
+    ],
+    [
+     540.32,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 555.11,
+   "end": null,
+   "gold": "fluorine",
+   "buzzes": [
+    [
+     570.6,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 707.14,
+   "end": 719.44,
+   "gold": "0",
+   "buzzes": [
+    [
+     719.38,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 761.0,
+   "end": 773.0,
+   "gold": "3 (ribulose)",
+   "buzzes": [
+    [
+     772.87,
+     "?",
+     false
+    ],
+    [
+     780.23,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "MATH",
+   "mc": false,
+   "start": 822.77,
+   "end": 830.76,
+   "gold": "6√6",
+   "buzzes": [
+    [
+     832.83,
+     "?",
+     false
+    ],
+    [
+     839.71,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 877.87,
+   "end": 883.23,
+   "gold": "inverse seconds (1/s)",
+   "buzzes": [
+    [
+     883.08,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 968.36,
+   "end": null,
+   "gold": "phenolphthalein",
+   "buzzes": [
+    [
+     978.81,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1016.83,
+   "end": 1034.44,
+   "gold": "condensation",
+   "buzzes": [
+    [
+     1034.54,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1069.51,
+   "end": 1078.74,
+   "gold": "14",
+   "buzzes": [
+    [
+     1080.04,
+     "?",
+     false
+    ],
+    [
+     1094.46,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1156.79,
+   "end": 1163.9,
+   "gold": "scutellum",
+   "buzzes": [
+    [
+     1167.94,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1226.88,
+   "end": null,
+   "gold": "W) it is acute",
+   "buzzes": [
+    [
+     1239.32,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1299.8,
+   "end": 1313.03,
+   "gold": "Y) September",
+   "buzzes": [
+    [
+     1312.41,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1374.55,
+   "end": 1384.6,
+   "gold": "first order",
+   "buzzes": [
+    [
+     1386.21,
+     "?",
+     true
+    ]
+   ]
+  }
+ ]
+}

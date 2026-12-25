@@ -1,0 +1,2418 @@
+{
+ "7|first": [
+  {
+   "t": 4.13,
+   "heard": "epology. Short answer. After a mass extinction event or",
+   "a": "adaptive radiation",
+   "p": 0.85,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 4.85,
+   "heard": "epology. Short answer. After a mass extinction event, what large scale",
+   "a": "adaptive radiation",
+   "p": 0.85,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "8|first": [
+  {
+   "t": 2.93,
+   "heard": "a math short answer. What is a dot product on",
+   "a": "(3, 4) dot (1, 2) = 11",
+   "p": 0.03,
+   "lat": 0.76,
+   "ok": false
+  },
+  {
+   "t": 3.65,
+   "heard": "a math short answer. What is the dot product of the vectors",
+   "a": "0",
+   "p": 0.08,
+   "lat": 0.76,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "a math short answer. What is the dot product of the vectors fixed by",
+   "a": "0",
+   "p": 0.15,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "a math short answer. What is the dot product of the vectors x i plus three",
+   "a": "3x",
+   "p": 0.05,
+   "lat": 1.01,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "a math short answer. What is the dot product of the vectors six i plus three j and",
+   "a": "0",
+   "p": 0.08,
+   "lat": 1.17,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "a math short answer. What is the dot product of the vectors six i plus three j and four",
+   "a": "30",
+   "p": 0.06,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 7.25,
+   "heard": "a math short answer. What is the dot product of the vectors six i plus three j and four i minus ten",
+   "a": "-6",
+   "p": 0.93,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 7.97,
+   "heard": "a math short answer. What is the dot product of the vectors six i plus three j and four i minus seven",
+   "a": "3",
+   "p": 0.92,
+   "lat": 1.33,
+   "ok": true
+  }
+ ],
+ "4|first": [
+  {
+   "t": 3.89,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes a",
+   "a": "beta plus decay (to magnesium-26)",
+   "p": 0.4,
+   "lat": 0.73,
+   "ok": true
+  },
+  {
+   "t": 4.61,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture,",
+   "a": "Magnesium-26",
+   "p": 0.9,
+   "lat": 1.14,
+   "ok": true
+  },
+  {
+   "t": 5.33,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture and new",
+   "a": "Magnesium-26",
+   "p": 0.72,
+   "lat": 0.73,
+   "ok": true
+  },
+  {
+   "t": 6.05,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture, a neutrino is a mid",
+   "a": "Magnesium-26",
+   "p": 0.88,
+   "lat": 1.28,
+   "ok": true
+  },
+  {
+   "t": 6.77,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture, a neutrino is emitted along with",
+   "a": "Magnesium-26",
+   "p": 0.8,
+   "lat": 1.6,
+   "ok": true
+  },
+  {
+   "t": 7.49,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture, a neutrino is emitted along with what isotope",
+   "a": "Magnesium-26",
+   "p": 0.97,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 8.21,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture, a neutrino is emitted along with what isotope.",
+   "a": "magnesium-26",
+   "p": 0.98,
+   "lat": 0.7,
+   "ok": true
+  },
+  {
+   "t": 8.93,
+   "heard": "chemistry, short answer. When aluminum twenty six undergoes electron capture, a neutrino is emitted along with what isotope?",
+   "a": "magnesium-26",
+   "p": 0.98,
+   "lat": 0.77,
+   "ok": true
+  }
+ ],
+ "6|first": [
+  {
+   "t": 4.13,
+   "heard": "physics? Short answer. The change in home holds free",
+   "a": "Temperature",
+   "p": 0.35,
+   "lat": 1.74,
+   "ok": true
+  },
+  {
+   "t": 4.85,
+   "heard": "physics? Short answer. The change in home holds free energy is",
+   "a": "Maximum work (done by the system in an isothermal process)",
+   "p": 0.3,
+   "lat": 2.12,
+   "ok": false
+  },
+  {
+   "t": 5.57,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to",
+   "a": "maximum non-expansion work",
+   "p": 0.72,
+   "lat": 0.73,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work",
+   "a": "Isothermal (reversible, constant temperature)",
+   "p": 0.75,
+   "lat": 1.81,
+   "ok": false
+  },
+  {
+   "t": 7.02,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work done on the sixth",
+   "a": "Isothermal (constant temperature, reversible process)",
+   "p": 0.72,
+   "lat": 1.84,
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work done on the system when",
+   "a": "The process is isothermal (constant temperature) and reversible",
+   "p": 0.7,
+   "lat": 1.43,
+   "ok": false
+  },
+  {
+   "t": 8.45,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work done on the system when what very",
+   "a": "Temperature",
+   "p": 0.88,
+   "lat": 1.38,
+   "ok": true
+  },
+  {
+   "t": 9.17,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work done on the system when what variable is held constant",
+   "a": "Temperature",
+   "p": 0.96,
+   "lat": 1.22,
+   "ok": true
+  },
+  {
+   "t": 9.89,
+   "heard": "physics? Short answer. The change in home holds free energy is equivalent to the expansion work done on the system when what variable is held constant.",
+   "a": "Temperature",
+   "p": 0.92,
+   "lat": 1.25,
+   "ok": true
+  }
+ ],
+ "7|reread": [
+  {
+   "t": 1.97,
+   "heard": "After a mass extinction event while",
+   "a": "adaptive radiation",
+   "p": 0.55,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 2.69,
+   "heard": "After a mass extinction event, what large scale and",
+   "a": "adaptive radiation",
+   "p": 0.77,
+   "lat": 0.63,
+   "ok": true
+  },
+  {
+   "t": 3.41,
+   "heard": "After a mass extinction event, what large scale evolutionary",
+   "a": "Adaptive radiation",
+   "p": 0.93,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 4.13,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs",
+   "a": "Adaptive radiation",
+   "p": 0.93,
+   "lat": 0.65,
+   "ok": true
+  },
+  {
+   "t": 4.85,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new speech",
+   "a": "Adaptive radiation",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 5.57,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new species are created",
+   "a": "adaptive radiation",
+   "p": 0.92,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 6.29,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new species are created that fill different",
+   "a": "adaptive radiation",
+   "p": 0.96,
+   "lat": 0.58,
+   "ok": true
+  },
+  {
+   "t": 7.01,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new species are created that fill different ecological",
+   "a": "Adaptive radiation",
+   "p": 0.97,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 7.73,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new species are created that fill different ecological niches?",
+   "a": "Adaptive radiation",
+   "p": 0.97,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 8.45,
+   "heard": "After a mass extinction event, what large scale evolutionary process occurs in which new species are created that fill different ecological niches.",
+   "a": "adaptive radiation",
+   "p": 0.96,
+   "lat": 0.72,
+   "ok": true
+  }
+ ],
+ "5|first": [
+  {
+   "t": 4.13,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Laboratory",
+   "a": "dark energy",
+   "p": 0.08,
+   "lat": 0.73,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the",
+   "a": "perovskites",
+   "p": 0.08,
+   "lat": 1.1,
+   "ok": false
+  },
+  {
+   "t": 5.57,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacterial",
+   "a": "carbon sequestration",
+   "p": 0.08,
+   "lat": 1.21,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have",
+   "a": "carbon cycling (in soil)",
+   "p": 0.35,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. col",
+   "a": "Biofilm",
+   "p": 0.3,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. coli receptors",
+   "a": "Cryo-electron microscopy",
+   "p": 0.08,
+   "lat": 2.15,
+   "ok": false
+  },
+  {
+   "t": 8.45,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. coli receptors. What's the",
+   "a": "Lipopolysaccharide (LPS)",
+   "p": 0.15,
+   "lat": 2.08,
+   "ok": false
+  },
+  {
+   "t": 9.17,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. coli receptors. What specific phages",
+   "a": "T4 bacteriophage",
+   "p": 0.3,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 9.89,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. coli receptors. What specific phage is known for an",
+   "a": "T4 phage",
+   "p": 0.3,
+   "lat": 1.75,
+   "ok": false
+  },
+  {
+   "t": 10.61,
+   "heard": "up energy short answer. Researchers at Lawrence Berkeley National Lab are studying the effect of bacteriophages have on E. coli receptors. What specific phage is known for",
+   "a": "T4",
+   "p": 0.34,
+   "lat": 2.05,
+   "ok": false
+  }
+ ],
+ "14|first": [
+  {
+   "t": 5.57,
+   "heard": "math short answer, evaluate one hundred twenty five to the",
+   "a": "25",
+   "p": 0.45,
+   "lat": 1.46,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "math short answer, evaluate one hundred twenty five to the power of",
+   "a": "25",
+   "p": 0.4,
+   "lat": 1.09,
+   "ok": false
+  },
+  {
+   "t": 7.01,
+   "heard": "math short answer, evaluate one hundred twenty five to the power of log based",
+   "a": "8",
+   "p": 0.22,
+   "lat": 1.6,
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "math short answer, evaluate one hundred twenty five to the power of log base twenty five of",
+   "a": "8",
+   "p": 0.25,
+   "lat": 1.38,
+   "ok": false
+  },
+  {
+   "t": 8.45,
+   "heard": "math short answer, evaluate one hundred twenty five to the power of log base twenty five of six.",
+   "a": "6√6",
+   "p": 0.97,
+   "lat": 1.09,
+   "ok": true
+  }
+ ],
+ "5|reread": [
+  {
+   "t": 2.21,
+   "heard": "Researchers at Lawrence Berkeley National Laboratory",
+   "a": "dark energy",
+   "p": 0.08,
+   "lat": 0.77,
+   "ok": false
+  },
+  {
+   "t": 2.93,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect",
+   "a": "clouds",
+   "p": 0.07,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 3.65,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacterial fays",
+   "a": "Carbon cycle",
+   "p": 0.12,
+   "lat": 2.42,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on",
+   "a": "Carbon cycling in soil",
+   "p": 0.25,
+   "lat": 1.36,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptor",
+   "a": "Phage resistance",
+   "p": 0.12,
+   "lat": 0.81,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. Let's",
+   "a": "Lipopolysaccharide",
+   "p": 0.12,
+   "lat": 1.97,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific ph",
+   "a": "T4 bacteriophage",
+   "p": 0.25,
+   "lat": 2.2,
+   "ok": false
+  },
+  {
+   "t": 7.25,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for",
+   "a": "Lambda phage",
+   "p": 0.35,
+   "lat": 1.93,
+   "ok": true
+  },
+  {
+   "t": 7.97,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for infecting E. col",
+   "a": "T4",
+   "p": 0.63,
+   "lat": 0.72,
+   "ok": false
+  },
+  {
+   "t": 8.69,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for infecting E. coli and was",
+   "a": "T4 bacteriophage",
+   "p": 0.35,
+   "lat": 2.31,
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for infecting E. coli and was discovered by",
+   "a": "Lambda phage",
+   "p": 0.85,
+   "lat": 1.21,
+   "ok": true
+  },
+  {
+   "t": 10.13,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for infecting E. coli and was discovered by Esther later",
+   "a": "Lambda phage",
+   "p": 0.97,
+   "lat": 0.8,
+   "ok": true
+  },
+  {
+   "t": 10.85,
+   "heard": "Researchers at Lawrence Berkeley National Lab are studying the effect bacteriophages have on E. coli receptors. What specific phage is known for infecting E. coli and was discovered by Esther Lagerberg.",
+   "a": "Lambda phage",
+   "p": 0.97,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "10|first": [
+  {
+   "t": 3.65,
+   "heard": "chemistry short answer, order the following three isomers of ten",
+   "a": "1, 2, 3",
+   "p": 0.15,
+   "lat": 1.71,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "chemistry short answer, order the following three isomers of pentane by ink",
+   "a": "3, 2, 1",
+   "p": 0.3,
+   "lat": 1.48,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing ample",
+   "a": "3, 2, 1",
+   "p": 0.4,
+   "lat": 2.03,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion",
+   "a": "3, 2, 1",
+   "p": 0.4,
+   "lat": 2.4,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion. One",
+   "a": "3, 2, 1",
+   "p": 0.5,
+   "lat": 2.25,
+   "ok": false
+  },
+  {
+   "t": 7.25,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion. One. And",
+   "a": "1, 2, 3",
+   "p": 0.15,
+   "lat": 0.97,
+   "ok": false
+  },
+  {
+   "t": 7.97,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane",
+   "a": "3, 2, 1",
+   "p": 0.62,
+   "lat": 2.18,
+   "ok": false
+  },
+  {
+   "t": 8.69,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two,",
+   "a": "3, 2, 1",
+   "p": 0.82,
+   "lat": 2.08,
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two, neopent",
+   "a": "2, 3, 1",
+   "p": 0.85,
+   "lat": 1.62,
+   "ok": false
+  },
+  {
+   "t": 10.13,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two, neopentane,",
+   "a": "2, 3, 1",
+   "p": 0.88,
+   "lat": 1.87,
+   "ok": false
+  },
+  {
+   "t": 10.85,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two, neopentane, three,",
+   "a": "2, 3, 1",
+   "p": 0.92,
+   "lat": 1.57,
+   "ok": false
+  },
+  {
+   "t": 11.57,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two, neopentane, three, isopentane",
+   "a": "2, 3, 1",
+   "p": 0.82,
+   "lat": 1.64,
+   "ok": false
+  },
+  {
+   "t": 12.29,
+   "heard": "chemistry short answer, order the following three isomers of pentane by increasing enthalpy of combustion, one, n pentane, two, neopentane, three, isopentane.",
+   "a": "2, 3, 1",
+   "p": 0.93,
+   "lat": 1.58,
+   "ok": false
+  }
+ ],
+ "1|first": [
+  {
+   "t": 3.65,
+   "heard": "physics short answer, identify all of the following for",
+   "a": "1, 3",
+   "p": 0.08,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "physics short answer, identify all of the following three forces",
+   "a": "1, 3",
+   "p": 0.14,
+   "lat": 1.33,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "physics short answer, identify all of the following three forces that are inertial",
+   "a": "1, 2, 3",
+   "p": 0.2,
+   "lat": 1.58,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces.",
+   "a": "1, 2",
+   "p": 0.22,
+   "lat": 1.93,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One,",
+   "a": "1, 2",
+   "p": 0.35,
+   "lat": 1.69,
+   "ok": false
+  },
+  {
+   "t": 7.25,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, send",
+   "a": "1, 2",
+   "p": 0.3,
+   "lat": 3.66,
+   "ok": false
+  },
+  {
+   "t": 7.97,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal,",
+   "a": "2, 3",
+   "p": 0.88,
+   "lat": 1.7,
+   "ok": true
+  },
+  {
+   "t": 8.69,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two,",
+   "a": "2, 3",
+   "p": 0.6,
+   "lat": 1.53,
+   "ok": true
+  },
+  {
+   "t": 9.41,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two, choreo",
+   "a": "2, 3",
+   "p": 0.9,
+   "lat": 1.39,
+   "ok": true
+  },
+  {
+   "t": 10.13,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two, coriolis,",
+   "a": "2 and 3",
+   "p": 0.9,
+   "lat": 1.43,
+   "ok": true
+  },
+  {
+   "t": 10.85,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two, coriolis, three,",
+   "a": "2, 3",
+   "p": 0.85,
+   "lat": 1.46,
+   "ok": true
+  },
+  {
+   "t": 11.57,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two, coriolis, three, centrifugal,",
+   "a": "2, 3",
+   "p": 0.93,
+   "lat": 0.73,
+   "ok": true
+  },
+  {
+   "t": 12.29,
+   "heard": "physics short answer, identify all of the following three forces that are inertial forces. One, centripetal, two, coriolis, three, centrifugal.",
+   "a": "2, 3",
+   "p": 0.97,
+   "lat": 0.8,
+   "ok": true
+  }
+ ],
+ "13|first": [
+  {
+   "t": 3.89,
+   "heard": "biology, short answer. Identify all of the following three",
+   "a": "1, 2, 3",
+   "p": 0.14,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 4.61,
+   "heard": "biology, short answer. Identify all of the following three compound",
+   "a": "1, 2, 3",
+   "p": 0.14,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five",
+   "a": "1, 2, 3",
+   "p": 0.08,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 6.05,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugar",
+   "a": "1 and 3",
+   "p": 0.2,
+   "lat": 1.25,
+   "ok": false
+  },
+  {
+   "t": 6.77,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One",
+   "a": "1 and 3",
+   "p": 0.18,
+   "lat": 1.37,
+   "ok": false
+  },
+  {
+   "t": 7.49,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, five",
+   "a": "1, 3",
+   "p": 0.3,
+   "lat": 1.28,
+   "ok": false
+  },
+  {
+   "t": 8.21,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxy",
+   "a": "2 and 3",
+   "p": 0.63,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 8.93,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone,",
+   "a": "2 and 3",
+   "p": 0.68,
+   "lat": 1.43,
+   "ok": false
+  },
+  {
+   "t": 9.65,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone, two,",
+   "a": "2 and 3",
+   "p": 0.55,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 10.37,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone. Two, galactose",
+   "a": "none",
+   "p": 0.3,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 11.09,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone. Two, galactose, very",
+   "a": "3",
+   "p": 0.88,
+   "lat": 1.29,
+   "ok": true
+  },
+  {
+   "t": 11.81,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone. Two, galactose. Three, ribonal",
+   "a": "3",
+   "p": 0.92,
+   "lat": 1.37,
+   "ok": true
+  },
+  {
+   "t": 12.53,
+   "heard": "biology, short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone. Two, galactose. Three, ribulose.",
+   "a": "3",
+   "p": 0.93,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "12|first": [
+  {
+   "t": 3.89,
+   "heard": "physics, short answer. A five kilogram mass is moved",
+   "a": "49 newtons",
+   "p": 0.08,
+   "lat": 0.77,
+   "ok": false
+  },
+  {
+   "t": 4.61,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten million",
+   "a": "2.5 × 10^14 J",
+   "p": 0.3,
+   "lat": 1.54,
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second",
+   "a": "250 joules",
+   "p": 0.3,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 6.05,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right in",
+   "a": "0",
+   "p": 0.08,
+   "lat": 0.67,
+   "ok": true
+  },
+  {
+   "t": 6.77,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides in",
+   "a": "5 meters per second to the right",
+   "p": 0.3,
+   "lat": 1.3,
+   "ok": false
+  },
+  {
+   "t": 7.49,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stage",
+   "a": "5 m/s to the right",
+   "p": 0.25,
+   "lat": 1.74,
+   "ok": false
+  },
+  {
+   "t": 8.21,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three",
+   "a": "6.25 m/s",
+   "p": 0.71,
+   "lat": 1.69,
+   "ok": false
+  },
+  {
+   "t": 8.93,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass.",
+   "a": "6.25 m/s to the right",
+   "p": 0.72,
+   "lat": 1.34,
+   "ok": false
+  },
+  {
+   "t": 9.65,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass. When",
+   "a": "6.25",
+   "p": 0.5,
+   "lat": 0.95,
+   "ok": false
+  },
+  {
+   "t": 10.37,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass. What is the COET",
+   "a": "6.25 m/s",
+   "p": 0.5,
+   "lat": 2.86,
+   "ok": false
+  },
+  {
+   "t": 11.09,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass. What is the coefficient of rest of",
+   "a": "0",
+   "p": 0.97,
+   "lat": 0.87,
+   "ok": true
+  },
+  {
+   "t": 11.81,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass. What is the coefficient of restitution of the",
+   "a": "0",
+   "p": 0.97,
+   "lat": 1.06,
+   "ok": true
+  },
+  {
+   "t": 12.53,
+   "heard": "physics, short answer. A five kilogram mass is moving at ten meters per second to the right and collides and sticks to a stationary three kilogram mass. What is the coefficient of restitution of the collision?",
+   "a": "0",
+   "p": 0.97,
+   "lat": 0.71,
+   "ok": true
+  }
+ ],
+ "15|first": [
+  {
+   "t": 4.13,
+   "heard": "orphan space short answer. What are the SI units of",
+   "a": "watts per square meter",
+   "p": 0.25,
+   "lat": 1.33,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "orphan space short answer. What are the SI units of Hubble's conv",
+   "a": "inverse seconds (s^-1)",
+   "p": 0.9,
+   "lat": 0.91,
+   "ok": true
+  },
+  {
+   "t": 5.57,
+   "heard": "orphan space short answer. What are the SI units of Hubble's constant?",
+   "a": "inverse seconds (s^-1)",
+   "p": 0.96,
+   "lat": 0.9,
+   "ok": true
+  }
+ ],
+ "9|first": [
+  {
+   "t": 4.13,
+   "heard": "urban space multiple choice, which are the following metamorphic face",
+   "a": "Blueschist",
+   "p": 0.3,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 4.85,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the high",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 5.57,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade",
+   "a": "Y",
+   "p": 0.3,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 6.29,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade. The",
+   "a": "granulite",
+   "p": 0.72,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 7.02,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w.",
+   "a": "Z",
+   "p": 0.46,
+   "lat": 1.46,
+   "ok": true
+  },
+  {
+   "t": 7.73,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w. Lucius,",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 1.63,
+   "ok": true
+  },
+  {
+   "t": 8.45,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x",
+   "a": "Z",
+   "p": 0.35,
+   "lat": 1.5,
+   "ok": true
+  },
+  {
+   "t": 9.17,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, greenish,",
+   "a": "Z",
+   "p": 0.58,
+   "lat": 1.59,
+   "ok": true
+  },
+  {
+   "t": 9.89,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist,",
+   "a": "Z",
+   "p": 0.55,
+   "lat": 1.51,
+   "ok": true
+  },
+  {
+   "t": 10.61,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist, y, is",
+   "a": "Y",
+   "p": 0.4,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 11.33,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist, y, zeolite,",
+   "a": "Z",
+   "p": 0.95,
+   "lat": 1.53,
+   "ok": true
+  },
+  {
+   "t": 12.05,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist, y, zeolite, d,",
+   "a": "Z",
+   "p": 0.87,
+   "lat": 1.47,
+   "ok": true
+  },
+  {
+   "t": 12.77,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist, y, zeolite, b, eclog",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.03,
+   "ok": true
+  },
+  {
+   "t": 13.49,
+   "heard": "urban space multiple choice, which are the following metamorphic facies has the highest grade, w, bleucious, x, green schist, y, zeolite, d, eclogite.",
+   "a": "Z",
+   "p": 0.98,
+   "lat": 0.76,
+   "ok": true
+  }
+ ],
+ "3|first": [
+  {
+   "t": 1.97,
+   "heard": "earth and space, multiple at voice.",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 2.69,
+   "heard": "earth and space, multiple at voice, a high",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.17,
+   "ok": false
+  },
+  {
+   "t": 3.41,
+   "heard": "earth and space, multiple at voice. Lahars, which are",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 4.13,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcano",
+   "a": "Mudflow (volcanic mudflow of water and debris)",
+   "p": 0.5,
+   "lat": 1.58,
+   "ok": true
+  },
+  {
+   "t": 4.85,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are type",
+   "a": "mudflows",
+   "p": 0.55,
+   "lat": 0.76,
+   "ok": true
+  },
+  {
+   "t": 5.57,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass weight",
+   "a": "mudflow",
+   "p": 0.8,
+   "lat": 1.52,
+   "ok": true
+  },
+  {
+   "t": 6.29,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that",
+   "a": "Y",
+   "p": 0.25,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 7.02,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which",
+   "a": "debris flow",
+   "p": 0.55,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 7.73,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following",
+   "a": "flow",
+   "p": 0.55,
+   "lat": 0.73,
+   "ok": false
+  },
+  {
+   "t": 8.45,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of",
+   "a": "Flow",
+   "p": 0.93,
+   "lat": 1.34,
+   "ok": false
+  },
+  {
+   "t": 9.17,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting",
+   "a": "Flow",
+   "p": 0.93,
+   "lat": 1.48,
+   "ok": false
+  },
+  {
+   "t": 9.89,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting,",
+   "a": "Y",
+   "p": 0.37,
+   "lat": 1.6,
+   "ok": true
+  },
+  {
+   "t": 10.61,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slum,",
+   "a": "Y",
+   "p": 0.4,
+   "lat": 0.75,
+   "ok": true
+  },
+  {
+   "t": 11.33,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, x",
+   "a": "X",
+   "p": 0.4,
+   "lat": 0.81,
+   "ok": false
+  },
+  {
+   "t": 12.05,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, x, debris,",
+   "a": "X",
+   "p": 0.8,
+   "lat": 2.96,
+   "ok": false
+  },
+  {
+   "t": 12.77,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, acts debris flow,",
+   "a": "X",
+   "p": 0.85,
+   "lat": 0.62,
+   "ok": false
+  },
+  {
+   "t": 13.49,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, x, debris flow, y, much",
+   "a": "Y",
+   "p": 0.72,
+   "lat": 2.06,
+   "ok": true
+  },
+  {
+   "t": 14.21,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, x, debris flow, y, mud",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 3.34,
+   "ok": true
+  },
+  {
+   "t": 14.93,
+   "heard": "earth and space, multiple at voice. Lahars, which are caused by volcanoes, are a type of mass wasting event that belong to which of the following broader types of mass wasting, w, slump, x, debris flow, y, mud...",
+   "a": "X",
+   "p": 0.9,
+   "lat": 0.72,
+   "ok": false
+  }
+ ],
+ "11|first": [
+  {
+   "t": 4.61,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Laboratory",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 5.33,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted",
+   "a": "Z",
+   "p": 0.25,
+   "lat": 0.66,
+   "ok": false
+  },
+  {
+   "t": 6.05,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha partner",
+   "a": "Actinium-225",
+   "p": 0.35,
+   "lat": 1.77,
+   "ok": false
+  },
+  {
+   "t": 6.77,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy",
+   "a": "Actinium-225",
+   "p": 0.4,
+   "lat": 1.23,
+   "ok": false
+  },
+  {
+   "t": 7.49,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with anti",
+   "a": "Actinium-225",
+   "p": 0.45,
+   "lat": 1.5,
+   "ok": false
+  },
+  {
+   "t": 8.21,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to select",
+   "a": "cancer cells",
+   "p": 0.55,
+   "lat": 1.47,
+   "ok": false
+  },
+  {
+   "t": 8.93,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack can",
+   "a": "Actinium-225",
+   "p": 0.5,
+   "lat": 1.45,
+   "ok": false
+  },
+  {
+   "t": 9.65,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells",
+   "a": "Actinium-225",
+   "p": 0.52,
+   "lat": 1.58,
+   "ok": false
+  },
+  {
+   "t": 10.37,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and launch",
+   "a": "Actinium-225",
+   "p": 0.55,
+   "lat": 1.58,
+   "ok": false
+  },
+  {
+   "t": 11.09,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the result",
+   "a": "Actinium-225",
+   "p": 0.35,
+   "lat": 1.6,
+   "ok": false
+  },
+  {
+   "t": 11.81,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positive",
+   "a": "gamma rays",
+   "p": 0.2,
+   "lat": 2.98,
+   "ok": false
+  },
+  {
+   "t": 12.53,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission to",
+   "a": "Cerium-134",
+   "p": 0.3,
+   "lat": 1.78,
+   "ok": false
+  },
+  {
+   "t": 13.25,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission tomography.",
+   "a": "Cerium-134",
+   "p": 0.35,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 13.97,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission tomography. At",
+   "a": "Actinium",
+   "p": 0.3,
+   "lat": 0.72,
+   "ok": false
+  },
+  {
+   "t": 14.69,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission tomography. PET scans and",
+   "a": "gamma rays",
+   "p": 0.35,
+   "lat": 1.77,
+   "ok": false
+  },
+  {
+   "t": 15.41,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission tomography. PET scans employed a use of",
+   "a": "W",
+   "p": 0.25,
+   "lat": 1.68,
+   "ok": false
+  },
+  {
+   "t": 16.13,
+   "heard": "energy, multiple choice. Researchers at Lawrence Berkeley National Lab are using targeted alpha particle therapy with antibodies to selectively attack cancerous cells and monitoring the results using positron emission tomography. PET scans employed a use of what",
+   "a": "Positrons (antimatter emitted by a radioactive tracer)",
+   "p": 0.45,
+   "lat": 1.72,
+   "ok": false
+  }
+ ],
+ "16|first": [
+  {
+   "t": 5.33,
+   "heard": "chemistry multiple choice. Which of the following indicators would",
+   "a": "Phenolphthalein",
+   "p": 0.4,
+   "lat": 1.18,
+   "ok": true
+  },
+  {
+   "t": 6.05,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable",
+   "a": "Y",
+   "p": 0.25,
+   "lat": 0.65,
+   "ok": false
+  },
+  {
+   "t": 6.77,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a type",
+   "a": "phenolphthalein",
+   "p": 0.55,
+   "lat": 1.78,
+   "ok": true
+  },
+  {
+   "t": 7.49,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of four",
+   "a": "Z",
+   "p": 0.45,
+   "lat": 1.65,
+   "ok": false
+  },
+  {
+   "t": 8.21,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of formic acid with",
+   "a": "Phenolphthalein",
+   "p": 0.9,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 8.93,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of formic acid with potassium",
+   "a": "phenolphthalein",
+   "p": 0.93,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 9.65,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of formic acid with potassium hydroxide?",
+   "a": "Phenolphthalein",
+   "p": 0.9,
+   "lat": 0.68,
+   "ok": true
+  },
+  {
+   "t": 10.37,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of formic acid with potassium hydroxide? That'd",
+   "a": "Phenolphthalein",
+   "p": 0.92,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 11.09,
+   "heard": "chemistry multiple choice. Which of the following indicators would be most suitable for a titration of formic acid with potassium hydroxide? w.",
+   "a": "Z",
+   "p": 0.45,
+   "lat": 1.56,
+   "ok": false
+  }
+ ],
+ "18|first": [
+  {
+   "t": 3.21,
+   "heard": "physics short answer, a ball is dropped off the",
+   "a": "9.8",
+   "p": 0.04,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 3.93,
+   "heard": "physics short answer, a ball is dropped off the top of a",
+   "a": "4.9 meters",
+   "p": 0.04,
+   "lat": 0.63,
+   "ok": false
+  },
+  {
+   "t": 4.65,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter",
+   "a": "14 meters per second",
+   "p": 0.4,
+   "lat": 1.28,
+   "ok": true
+  },
+  {
+   "t": 5.37,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What does",
+   "a": "14 m/s",
+   "p": 0.35,
+   "lat": 0.71,
+   "ok": true
+  },
+  {
+   "t": 6.09,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What is the speed of",
+   "a": "14 m/s",
+   "p": 0.75,
+   "lat": 1.36,
+   "ok": true
+  },
+  {
+   "t": 6.81,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What is the speed of the ball right",
+   "a": "14 m/s",
+   "p": 0.8,
+   "lat": 0.94,
+   "ok": true
+  },
+  {
+   "t": 7.53,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What is the speed of the ball right before it hits",
+   "a": "14 m/s",
+   "p": 0.9,
+   "lat": 0.93,
+   "ok": true
+  },
+  {
+   "t": 8.25,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What is the speed of the ball right before it hits the ground in",
+   "a": "14 m/s",
+   "p": 0.93,
+   "lat": 1.25,
+   "ok": true
+  },
+  {
+   "t": 8.97,
+   "heard": "physics short answer, a ball is dropped off the top of a ten meter cliff. What is the speed of the ball right before it hits the ground in meters per second?",
+   "a": "14",
+   "p": 0.92,
+   "lat": 0.74,
+   "ok": true
+  }
+ ],
+ "19|first": [
+  {
+   "t": 3.69,
+   "heard": "biology, short answer. What name is given to the",
+   "a": "apoptosis",
+   "p": 0.04,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 4.41,
+   "heard": "biology, short answer. What name is given to the specialized",
+   "a": "Heterocyst",
+   "p": 0.07,
+   "lat": 0.77,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "biology, short answer. What name is given to the specialized OTS",
+   "a": "Haustoria",
+   "p": 0.2,
+   "lat": 2.35,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "biology, short answer. What name is given to the specialized oxylate ons in grass",
+   "a": "Tillers",
+   "p": 0.4,
+   "lat": 2.48,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "biology, short answer. What name is given to the specialized oxylate ons and grasses such as",
+   "a": "Tillers",
+   "p": 0.25,
+   "lat": 3.97,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "biology, short answer. What name is given to the specialized oxylate ons in grasses such as maize and wheat?",
+   "a": "Scutellum",
+   "p": 0.85,
+   "lat": 2.26,
+   "ok": true
+  }
+ ],
+ "20|first": [
+  {
+   "t": 4.17,
+   "heard": "math, multiple choice. A triangle is inscribed in a",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.69,
+   "ok": true
+  },
+  {
+   "t": 4.89,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such",
+   "a": "Right triangle",
+   "p": 0.3,
+   "lat": 1.29,
+   "ok": false
+  },
+  {
+   "t": 5.61,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains",
+   "a": "right",
+   "p": 0.55,
+   "lat": 1.52,
+   "ok": false
+  },
+  {
+   "t": 6.33,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of",
+   "a": "acute",
+   "p": 0.5,
+   "lat": 2.52,
+   "ok": true
+  },
+  {
+   "t": 7.05,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within",
+   "a": "acute",
+   "p": 0.88,
+   "lat": 1.38,
+   "ok": true
+  },
+  {
+   "t": 7.77,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area.",
+   "a": "acute",
+   "p": 0.45,
+   "lat": 1.09,
+   "ok": true
+  },
+  {
+   "t": 8.49,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which should avoid",
+   "a": "acute",
+   "p": 0.65,
+   "lat": 1.69,
+   "ok": true
+  },
+  {
+   "t": 9.21,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which are the following must be",
+   "a": "W",
+   "p": 0.38,
+   "lat": 0.99,
+   "ok": true
+  },
+  {
+   "t": 9.93,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which of the following must be true regarding",
+   "a": "The triangle is acute (all angles less than 90 degrees)",
+   "p": 0.88,
+   "lat": 1.54,
+   "ok": true
+  },
+  {
+   "t": 10.65,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which of the following must be true regarding the triangle.",
+   "a": "The triangle is acute (all angles less than 90 degrees)",
+   "p": 0.88,
+   "lat": 1.1,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which of the following must be true regarding the triangle, w",
+   "a": "It is an acute triangle",
+   "p": 0.8,
+   "lat": 1.26,
+   "ok": true
+  },
+  {
+   "t": 12.33,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which of the following must be true regarding the triangle. w, it is a key",
+   "a": "W",
+   "p": 0.93,
+   "lat": 0.93,
+   "ok": true
+  },
+  {
+   "t": 13.05,
+   "heard": "math, multiple choice. A triangle is inscribed in a circle such that it contains the center of the circle within its area, which of the following must be true regarding the triangle. w, it is a q.",
+   "a": "W",
+   "p": 0.93,
+   "lat": 1.32,
+   "ok": true
+  }
+ ],
+ "2|first": [
+  {
+   "t": 2.93,
+   "heard": "biology multiple choice. Which of the following is true",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 3.65,
+   "heard": "biology multiple choice. Which of the following is true regarding both",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.71,
+   "ok": false
+  },
+  {
+   "t": 4.37,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryote",
+   "a": "W",
+   "p": 0.27,
+   "lat": 0.76,
+   "ok": false
+  },
+  {
+   "t": 5.09,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.6,
+   "ok": false
+  },
+  {
+   "t": 5.81,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase",
+   "a": "W",
+   "p": 0.26,
+   "lat": 1.35,
+   "ok": false
+  },
+  {
+   "t": 6.53,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA",
+   "a": "Both have 3' to 5' exonuclease (proofreading) activity",
+   "p": 0.62,
+   "lat": 1.74,
+   "ok": true
+  },
+  {
+   "t": 7.25,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase",
+   "a": "Both have 3' to 5' exonuclease (proofreading) activity",
+   "p": 0.67,
+   "lat": 1.64,
+   "ok": true
+  },
+  {
+   "t": 7.97,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three?",
+   "a": "Both have 3' to 5' exonuclease (proofreading) activity",
+   "p": 0.6,
+   "lat": 1.19,
+   "ok": true
+  },
+  {
+   "t": 8.69,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w.",
+   "a": "X",
+   "p": 0.3,
+   "lat": 1.74,
+   "ok": false
+  },
+  {
+   "t": 9.41,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add",
+   "a": "W",
+   "p": 0.4,
+   "lat": 2.43,
+   "ok": false
+  },
+  {
+   "t": 10.13,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers for",
+   "a": "Y",
+   "p": 0.34,
+   "lat": 1.88,
+   "ok": false
+  },
+  {
+   "t": 10.85,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime",
+   "a": "X",
+   "p": 0.37,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 11.57,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime",
+   "a": "X",
+   "p": 0.8,
+   "lat": 1.31,
+   "ok": false
+  },
+  {
+   "t": 12.29,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction.",
+   "a": "Y",
+   "p": 0.32,
+   "lat": 1.79,
+   "ok": false
+  },
+  {
+   "t": 13.01,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x",
+   "a": "Y",
+   "p": 0.36,
+   "lat": 1.66,
+   "ok": false
+  },
+  {
+   "t": 13.73,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both",
+   "a": "X",
+   "p": 0.68,
+   "lat": 1.86,
+   "ok": false
+  },
+  {
+   "t": 14.45,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers",
+   "a": "Y",
+   "p": 0.72,
+   "lat": 1.39,
+   "ok": false
+  },
+  {
+   "t": 15.17,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA new",
+   "a": "Y",
+   "p": 0.6,
+   "lat": 1.34,
+   "ok": false
+  },
+  {
+   "t": 15.89,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides.",
+   "a": "Y",
+   "p": 0.55,
+   "lat": 1.49,
+   "ok": false
+  },
+  {
+   "t": 16.61,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y.",
+   "a": "Y",
+   "p": 0.88,
+   "lat": 1.37,
+   "ok": false
+  },
+  {
+   "t": 17.33,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both o",
+   "a": "Y",
+   "p": 0.88,
+   "lat": 1.53,
+   "ok": false
+  },
+  {
+   "t": 18.05,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double",
+   "a": "X",
+   "p": 0.55,
+   "lat": 0.67,
+   "ok": false
+  },
+  {
+   "t": 18.77,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double helix.",
+   "a": "Z",
+   "p": 0.87,
+   "lat": 1.42,
+   "ok": true
+  },
+  {
+   "t": 19.49,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double helix. b.",
+   "a": "Z",
+   "p": 0.96,
+   "lat": 1.28,
+   "ok": true
+  },
+  {
+   "t": 20.21,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double helix. b. They both have",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 1.38,
+   "ok": true
+  },
+  {
+   "t": 20.93,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double helix. b. They both have exonucleus",
+   "a": "Z",
+   "p": 0.88,
+   "lat": 1.72,
+   "ok": true
+  },
+  {
+   "t": 21.65,
+   "heard": "biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three? w. They both add primers from the five prime to the three prime direction. x. They both replace primers if DNA nucleotides. y. They both open up the double helix. b. They both have exonuclease activity.",
+   "a": "Z",
+   "p": 0.88,
+   "lat": 0.66,
+   "ok": true
+  }
+ ],
+ "21|first": [
+  {
+   "t": 3.69,
+   "heard": "suburban space multiple choice. The area of sea ice in",
+   "a": "W",
+   "p": 0.25,
+   "lat": 0.68,
+   "ok": false
+  },
+  {
+   "t": 4.41,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is",
+   "a": "W",
+   "p": 0.26,
+   "lat": 0.74,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum",
+   "a": "September",
+   "p": 0.8,
+   "lat": 1.39,
+   "ok": true
+  },
+  {
+   "t": 5.85,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the",
+   "a": "September",
+   "p": 0.55,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 6.57,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps.",
+   "a": "Y",
+   "p": 0.62,
+   "lat": 1.24,
+   "ok": true
+  },
+  {
+   "t": 7.29,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w",
+   "a": "Y",
+   "p": 0.48,
+   "lat": 1.64,
+   "ok": true
+  },
+  {
+   "t": 8.01,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w, January",
+   "a": "Z",
+   "p": 0.85,
+   "lat": 1.27,
+   "ok": false
+  },
+  {
+   "t": 8.73,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps. w, January?",
+   "a": "September",
+   "p": 0.3,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x eight",
+   "a": "Z",
+   "p": 0.75,
+   "lat": 1.61,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x April,",
+   "a": "Y",
+   "p": 0.72,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 10.89,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x April, y so",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.91,
+   "ok": true
+  },
+  {
+   "t": 11.61,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x April, y September,",
+   "a": "Y",
+   "p": 0.98,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 12.33,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x April, y September, e",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.64,
+   "ok": true
+  },
+  {
+   "t": 13.05,
+   "heard": "suburban space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following mumps, w January, x April, y September, b",
+   "a": "Y",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true
+  }
+ ],
+ "22|first": [
+  {
+   "t": 5.13,
+   "heard": "chemistry short answer. The pre exponential factor for a",
+   "a": "s^-1 (inverse seconds)",
+   "p": 0.25,
+   "lat": 1.66,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "chemistry short answer. The pre exponential factor for a particular react",
+   "a": "2 (second order)",
+   "p": 0.32,
+   "lat": 1.46,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has you",
+   "a": "First order",
+   "p": 0.42,
+   "lat": 1.55,
+   "ok": true
+  },
+  {
+   "t": 7.29,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has units of inverse",
+   "a": "first order",
+   "p": 0.55,
+   "lat": 1.53,
+   "ok": true
+  },
+  {
+   "t": 8.01,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has units of inverse seconds.",
+   "a": "first order",
+   "p": 0.93,
+   "lat": 0.84,
+   "ok": true
+  },
+  {
+   "t": 8.73,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has units of inverse seconds. What is the",
+   "a": "first order",
+   "p": 0.94,
+   "lat": 0.74,
+   "ok": true
+  },
+  {
+   "t": 9.45,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has units of inverse seconds. What is the order of the",
+   "a": "First order",
+   "p": 0.97,
+   "lat": 0.89,
+   "ok": true
+  },
+  {
+   "t": 10.17,
+   "heard": "chemistry short answer. The pre exponential factor for a particular reaction has units of inverse seconds. What is the order of the reaction?",
+   "a": "1",
+   "p": 0.97,
+   "lat": 0.64,
+   "ok": true
+  }
+ ],
+ "17|first": [
+  {
+   "t": 4.41,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab",
+   "a": "perovskite solar cells",
+   "p": 0.08,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 5.13,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the",
+   "a": "perovskite solar cells",
+   "p": 0.12,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 5.85,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of poly",
+   "a": "polymers",
+   "p": 0.08,
+   "lat": 0.69,
+   "ok": false
+  },
+  {
+   "t": 6.57,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydidequity",
+   "a": "polydiketoenamine",
+   "p": 0.4,
+   "lat": 0.7,
+   "ok": false
+  },
+  {
+   "t": 7.29,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamnion",
+   "a": "Recyclable plastic (plastics that can be fully recycled back into their monomers)",
+   "p": 0.62,
+   "lat": 2.16,
+   "ok": false
+  },
+  {
+   "t": 8.01,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic or",
+   "a": "plastics (recyclable polymers)",
+   "p": 0.68,
+   "lat": 1.73,
+   "ok": false
+  },
+  {
+   "t": 8.73,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of",
+   "a": "plastics",
+   "p": 0.85,
+   "lat": 1.02,
+   "ok": false
+  },
+  {
+   "t": 9.45,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... a plastic",
+   "a": "Acid (depolymerization by strong acid hydrolysis)",
+   "p": 0.25,
+   "lat": 2.3,
+   "ok": false
+  },
+  {
+   "t": 10.17,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... of plastics.",
+   "a": "Acid (strong acid, which breaks it back down into its monomers)",
+   "p": 0.57,
+   "lat": 1.69,
+   "ok": false
+  },
+  {
+   "t": 10.89,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. And their research",
+   "a": "Acid (acid hydrolysis in a strong acid)",
+   "p": 0.35,
+   "lat": 2.13,
+   "ok": false
+  },
+  {
+   "t": 11.61,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, our",
+   "a": "Acid (hydrolysis in strong acid)",
+   "p": 0.3,
+   "lat": 1.6,
+   "ok": false
+  },
+  {
+   "t": 12.33,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones in",
+   "a": "Amines",
+   "p": 0.62,
+   "lat": 1.7,
+   "ok": false
+  },
+  {
+   "t": 13.05,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react",
+   "a": "water",
+   "p": 0.66,
+   "lat": 1.91,
+   "ok": false
+  },
+  {
+   "t": 13.77,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react. Excel",
+   "a": "Water",
+   "p": 0.7,
+   "lat": 2.44,
+   "ok": false
+  },
+  {
+   "t": 14.49,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecules",
+   "a": "Condensation (dehydration synthesis)",
+   "p": 0.72,
+   "lat": 1.15,
+   "ok": true
+  },
+  {
+   "t": 15.21,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecule and forming",
+   "a": "Diketoenamine (an enamine bond)",
+   "p": 0.68,
+   "lat": 1.47,
+   "ok": false
+  },
+  {
+   "t": 15.94,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecule and forming a linkage in",
+   "a": "enamine (diketoenamine)",
+   "p": 0.63,
+   "lat": 1.75,
+   "ok": false
+  },
+  {
+   "t": 16.65,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecule and forming a linkage in what general",
+   "a": "enamine (diketoenamine)",
+   "p": 0.85,
+   "lat": 1.44,
+   "ok": false
+  },
+  {
+   "t": 17.37,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecule and forming a linkage in what general type of reaction",
+   "a": "condensation",
+   "p": 0.97,
+   "lat": 0.66,
+   "ok": true
+  },
+  {
+   "t": 18.09,
+   "heard": "up energy? Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydide ketoamine for cyclic recycling of plastic... plastics. In their research, tri ketones and amines react, expelling the water molecule and forming a linkage in what general type of reaction.",
+   "a": "condensation reaction",
+   "p": 0.97,
+   "lat": 0.73,
+   "ok": true
+  }
+ ],
+ "1|clean": [
+  {
+   "t": 0,
+   "heard": "physics short answer. Identify all of the following three forces that are inertial forces. One, centripetal. Two, Coriolis. Three, centrifugal.",
+   "a": "2, 3",
+   "p": 0.97,
+   "lat": 0.8,
+   "ok": true
+  }
+ ],
+ "2|clean": [
+  {
+   "t": 0,
+   "heard": "of biology multiple choice. Which of the following is true regarding both prokaryotic DNA polymerase one and DNA polymerase three W, they both add primers from the five prime to the three prime direction. X, they both replace primers of DNA nucleotides. Y, they both open up the double helix. D, they both have exonuclease activity.",
+   "a": "Z",
+   "p": 0.97,
+   "lat": 0.69,
+   "ok": true
+  }
+ ],
+ "4|clean": [
+  {
+   "t": 0,
+   "heard": "chemistry, short answer. When aluminum 26 undergoes electron capture, a neutrino is emitted along with what isotope?",
+   "a": "Magnesium-26",
+   "p": 0.99,
+   "lat": 0.69,
+   "ok": true
+  }
+ ],
+ "6|clean": [
+  {
+   "t": 0,
+   "heard": "physics. Good answer. The change in Helmholtz free energy is equivalent to the expansion work done on the system when what variable is held constant?",
+   "a": "Temperature",
+   "p": 0.97,
+   "lat": 1.17,
+   "ok": true
+  }
+ ],
+ "8|clean": [
+  {
+   "t": 0,
+   "heard": "math, short answer. What is the dot product of the vectors six I plus three j and four I minus seven j?",
+   "a": "3",
+   "p": 0.99,
+   "lat": 0.98,
+   "ok": true
+  }
+ ],
+ "9|clean": [
+  {
+   "t": 0,
+   "heard": "Earth and Space, multiple choice. Which of the following metamorphic facies has the highest grade? W, blue schist, x, green schist, y, zeolite, d, eclogite.",
+   "a": "Z",
+   "p": 0.99,
+   "lat": 1.08,
+   "ok": true
+  }
+ ],
+ "10|clean": [
+  {
+   "t": 0,
+   "heard": "chemistry. Short answer. Order the following three isomers of pentane by increasing enthalpy of combustion. One, n pentane. Two, neopentane. Three, isopentane.",
+   "a": "2, 3, 1",
+   "p": 0.91,
+   "lat": 1.54,
+   "ok": false
+  }
+ ],
+ "12|clean": [
+  {
+   "t": 0,
+   "heard": "physics. Short answer. A five kilogram mass is moving at 10 meters per second to the right and collides and sticks to a stationary three kilogram mass. What is the coefficient of restitution of the collision?",
+   "a": "0",
+   "p": 0.97,
+   "lat": 0.73,
+   "ok": true
+  }
+ ],
+ "13|clean": [
+  {
+   "t": 0,
+   "heard": "biology. Short answer. Identify all of the following three compounds that are five carbon sugars. One, dihydroxyacetone. Two, galactose. Three, ribulose.",
+   "a": "3",
+   "p": 0.97,
+   "lat": 1.0,
+   "ok": true
+  }
+ ],
+ "14|clean": [
+  {
+   "t": 0,
+   "heard": "math, short answer. Evaluate 125 to the power of log base 25 of six.",
+   "a": "6√6",
+   "p": 0.97,
+   "lat": 1.01,
+   "ok": true
+  }
+ ],
+ "15|clean": [
+  {
+   "t": 0,
+   "heard": "Earth, Space, short answer. What are the SI units of Hubble's constant",
+   "a": "inverse seconds (s^-1)",
+   "p": 0.97,
+   "lat": 0.76,
+   "ok": true
+  }
+ ],
+ "17|clean": [
+  {
+   "t": 0,
+   "heard": "energy. Short answer. Researchers at Lawrence Berkeley National Lab are studying the use of polydichetoenamine for cyclic recycling of plastic of plastics. In their research, triketones and amines react, expelling a water molecule when forming a linkage in what general type of reaction?",
+   "a": "Condensation reaction",
+   "p": 0.98,
+   "lat": 0.87,
+   "ok": true
+  }
+ ],
+ "18|clean": [
+  {
+   "t": 0,
+   "heard": "physics. Short answer. A ball is dropped off the top of a 10 meter cliff. What is the speed of the ball right before it hits the ground in meters per second?",
+   "a": "14",
+   "p": 0.97,
+   "lat": 0.84,
+   "ok": true
+  }
+ ],
+ "19|clean": [
+  {
+   "t": 0,
+   "heard": "biology, short answer. What name is given to the specialized Otzi Ladons in grasses such as maize and wheat?",
+   "a": "lodicules",
+   "p": 0.88,
+   "lat": 0.68,
+   "ok": false
+  }
+ ],
+ "21|clean": [
+  {
+   "t": 0,
+   "heard": "earthen space multiple choice. The area of sea ice in the Arctic is at a minimum in which of the following months? W, January, x, April, y, September, d, December.",
+   "a": "Y",
+   "p": 0.99,
+   "lat": 0.6,
+   "ok": true
+  }
+ ],
+ "22|clean": [
+  {
+   "t": 0,
+   "heard": "chemistry, short answer. The pre exponential factor for a particular reaction has units of inverse seconds. What is the order of the reaction?",
+   "a": "1",
+   "p": 0.98,
+   "lat": 0.68,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "title": "NSBA season 1 (2022) PG1B47M-ZJ0",
+ "url": "https://www.youtube.com/watch?v=PG1B47M-ZJ0",
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 7.93,
+   "end": 16.74,
+   "gold": "12",
+   "buzzes": [
+    [
+     16.28,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 62.92,
+   "end": 68.99,
+   "gold": "hexokinase",
+   "buzzes": [
+    [
+     69.01,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "MATH",
+   "mc": false,
+   "start": 115.86,
+   "end": 125.61,
+   "gold": "28",
+   "buzzes": [
+    [
+     130.45,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 183.73,
+   "end": 199.06,
+   "gold": "0",
+   "buzzes": [
+    [
+     199.32,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 256.98,
+   "end": null,
+   "gold": "W) low velocity, low Reynolds number",
+   "buzzes": [
+    [
+     270.42,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 345.85,
+   "end": null,
+   "gold": "Y) diagonal straight line followed by a horizontal straight line",
+   "buzzes": [
+    [
+     358.35,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 412.13,
+   "end": 432.7,
+   "gold": "W) orthologous",
+   "buzzes": [
+    [
+     433.11,
+     "?",
+     false
+    ],
+    [
+     441.04,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "MATH",
+   "mc": false,
+   "start": 489.87,
+   "end": 495.54,
+   "gold": "pi/6",
+   "buzzes": [
+    [
+     496.68,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 566.68,
+   "end": null,
+   "gold": "1, 2, 3",
+   "buzzes": [
+    [
+     575.38,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 640.09,
+   "end": 647.07,
+   "gold": "holes",
+   "buzzes": [
+    [
+     648.21,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 696.9,
+   "end": 717.92,
+   "gold": "B cell",
+   "buzzes": [
+    [
+     718.67,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 954.04,
+   "end": null,
+   "gold": "125%",
+   "buzzes": [
+    [
+     961.25,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 1020.6,
+   "end": null,
+   "gold": "Y) red",
+   "buzzes": [
+    [
+     1029.81,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1083.66,
+   "end": null,
+   "gold": "X) 211",
+   "buzzes": [
+    [
+     1092.02,
+     "?",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1105.98,
+    "end": 1118.33,
+    "buzz": [
+     1119.71,
+     "?",
+     true
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1172.76,
+   "end": 1184.44,
+   "gold": "2 only",
+   "buzzes": [
+    [
+     1184.22,
+     "?",
+     false
+    ],
+    [
+     1191.26,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 1232.72,
+   "end": 1254.83,
+   "gold": "Z) it has a higher vapor pressure than predicted by Raoult's law",
+   "buzzes": [
+    [
+     1254.13,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1311.75,
+   "end": 1325.29,
+   "gold": "ethanol",
+   "buzzes": [
+    [
+     1326.43,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1472.23,
+   "end": 1481.42,
+   "gold": "1 and 2",
+   "buzzes": [
+    [
+     1481.2,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "cat": "MATH",
+   "mc": true,
+   "start": 1593.47,
+   "end": 1612.36,
+   "gold": "Z) 1",
+   "buzzes": [
+    [
+     1618.34,
+     "?",
+     false
+    ],
+    [
+     1630.56,
+     "?",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1646.96,
+   "end": null,
+   "gold": "Y) carbon monoxide",
+   "buzzes": [
+    [
+     1657.32,
+     "?",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1711.21,
+   "end": 1720.55,
+   "gold": "1, 2, 3",
+   "buzzes": [
+    [
+     1720.57,
+     "?",
+     false
+    ],
+    [
+     1727.04,
+     "?",
+     true
+    ]
+   ]
+  }
+ ]
+}
