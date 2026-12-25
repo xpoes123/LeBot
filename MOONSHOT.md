@@ -51,3 +51,9 @@ Sure (>= 85%) and right: 202 of 205 checks. About 11 calls and $0.09 per questio
 
 Limits: simulated, 51 new tossups, answers after a human's wrong interrupt still come from Opus 4.8, and the matches are on
 YouTube so the model may have seen them (it is no better than 4.8 early in questions, which argues against memorising).
+
+## What earned the points (two untouched matches, live-style, `vod_ablate.py`)
+Today's bot -2 -> known end of question +2 -> buzz at 85% own odds, still Opus 4.8 +20 -> Opus 5.6 +46.
+Sonnet 5.6: +34 at the same 85% bar, +44 at a 90% bar (bar picked after seeing these matches, so confirm on new ones);
+median delay 1.6 s vs 2.1 s, half the token price. 85%+ checks right: Sonnet 197/210, Opus 5.6 202/205, Opus 4.8 146/163.
+Bonuses: Opus 5.6 116/122, Sonnet 5.6 118/122, humans 50 of the same 122.

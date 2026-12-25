@@ -35,11 +35,11 @@ def one(cat, c):
 
 if __name__ == "__main__":
     for v in sys.argv[2:]:
-        f = C.HERE / f"vods/{v}.plan.live.json"
+        f = C.HERE / f"vods/{v}.plan{os.environ.get('PLAN_TAG', '.live')}.json"
         qs, _ = C.data(v)
         src = json.load(open(f if f.exists() else C.HERE / f"vods/{v}.plan.json"))
         res = {n: [c if "lat" in c else {"t": c["t"], "heard": c["heard"]} for c in r] for n, r in src.items()}
-        with ThreadPoolExecutor(14) as ex:
+        with ThreadPoolExecutor(int(os.environ.get("JOBS", 14))) as ex:
             list(ex.map(lambda a: one(*a), [(q["cat"], c) for q in qs for c in res[str(q["n"])]]))
         f.write_text(json.dumps(res, indent=1, ensure_ascii=False))
         L = sorted(c["lat"] for r in res.values() for c in r if "lat" in c)
