@@ -164,7 +164,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
     """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
     ok = lambda c: WORDS or letter(c["a"]) or not B.is_mc(c["heard"])
-    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and (ok(c) or c["p"] >= ONEWORD and one_way(c["a"])) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
+    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and (ok(c) or c["p"] >= ONEWORD and one_way(c["a"])) and (not ASKED or really(c["heard"]))], default=1e9)
     if t < k:
         k, why = t, "sure"
     if MATCH <= 1:

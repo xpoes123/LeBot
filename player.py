@@ -297,14 +297,19 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and ASKS.search(HEAD.sub("", c["heard"])):
+        if c["p"] >= SURE[c["quick"]] and not blind(c) and (letter(c["a"]) or not B.is_mc(c["heard"]) or c["p"] >= ONEWORD and one_way(c["a"]) or c.get("form") and c["p"] >= FORM) and really(c["heard"]):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
 
+    def chatter(self):
+        """neither stream sees a question in the words: people are talking between questions"""
+        last = [next((c for c in reversed(self.plan) if bool(c["quick"]) == q), None) for q in (True, False)]
+        return all(c and c["p"] <= .02 for c in last)
+
     def tick(self, t):
         x = self.text
-        if self.buzz or not x:
+        if self.buzz or not x or self.chatter():
             return
         if over(x) and t - self.changed >= O.QUIET_S:
             self._buzz(t, "question mark")
@@ -399,6 +404,10 @@ if __name__ == "__main__":
     assert first_item(tri + "one, axial axial") and not first_item(tri + "one") and not first_item(tri + "one, axial axial two, axial") and not first_item("What is one half of six")
     for a, buzzes in (("axial-equatorial (90), then equatorial-equatorial, then axial-axial", True), ("2, 3, 1", False)):
         p = Player(lambda X: [0], 1.5); p.hear(5, tri + "one, axial axial"); p.result(6, {"t": 5, "lat": 1, "heard": p.text, "a": a, "p": .95, "quick": False, "form": True}); assert bool(p.buzz) == buzzes
+    p = Player(lambda X: [0], 1.5); p.hear(5, "It's like allowed one and a half seconds is what I told it because the rules say too. You know?")
+    p.plan = [{"t": 4, "lat": .5, "a": "pass", "p": 0.0, "quick": True}, {"t": 4, "lat": 1, "a": "no question yet", "p": .01, "quick": False}]
+    p.tick(9); assert not p.buzz; p.plan.append({"t": 8, "lat": 1, "a": "7", "p": .2, "quick": False}); p.tick(9); assert p.buzz
+    assert not really("Physics, short answer. A Wien filter is used in electron microscopes in order to only allow charged particles")
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
