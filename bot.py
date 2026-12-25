@@ -88,8 +88,8 @@ class Ears:
 
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False):
-        self.strong, self.think, self.gate = strong, think, gate
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False, bar=None):
+        self.strong, self.think, self.gate, self.bar = strong, think, gate, bar
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
         self.level, self.voice_at = 0.0, 0.0            # how loud the reader usually is, when they last spoke
@@ -129,7 +129,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}{'&gate=1' * self.gate}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}{'&gate=1' * self.gate}{f'&bar={self.bar}' if self.bar else ''}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -199,8 +199,9 @@ def insight(tr, live=False):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False):
-        self.strong = strong
+    def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None):
+        self.strong, self.confidence = strong, confidence
+        log.info("game: reader %s, bonuses %s, strong %s, insights %s, confidence %s", reader.display_name, bonuses, strong, insights, confidence or "default")
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
         self.vc, self.channel, self.reader = vc, channel, reader
@@ -257,7 +258,7 @@ class Game:
 
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread)      # a reread may start anywhere
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread, bar=self.confidence)      # a reread may start anywhere
         if mode != "human":
             self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "thoughts": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
@@ -531,7 +532,8 @@ def make_bot():
     @bot.slash_command(guild_ids=[GUILD], description="LeBot joins your voice channel and plays while you read tossups")
     async def duel(ctx, bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
                    strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
-                   insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False)):
+                   insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False),
+                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=60, max_value=95, required=False, default=None)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -541,7 +543,7 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong, insights)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong, insights, confidence)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")

@@ -309,9 +309,9 @@ def both_sure(plan, txt):
 
 class Player:
     """One question. hear() / result() / tick() with the time in seconds; .buzz is set once it buzzes. No I/O, so recordings replay exactly."""
-    def __init__(self, model, window=1.5, lists=True, strong=False):
+    def __init__(self, model, window=1.5, lists=True, strong=False, bar=None):
         self.strong, self.voice = strong, -9.0          # voice: when the reader was last heard talking (raw audio only); the transcript can lag a second behind
-        self.model, self.window, self.bar, self.lists = model, window, BARS[window], lists
+        self.model, self.window, self.bar, self.lists = model, window, bar or BARS[window], lists
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
 
@@ -478,6 +478,9 @@ if __name__ == "__main__":
     assert opening("so that toss was funny, good choice, what do you think?") is None and opening("Also seventeen, Math chart answered. What is") == 0 and opening("Toss-up chemistry model choice: the") == 0
     assert opening("that toss-up was so hard I thought, no way anyone gets it. Okay. Physics, short answer. What") == 65
     assert B.is_mc(tidy("physics model choice, a rowboat")) and tidy("Toss-up math should answer. What") == "Toss-up math short answer. What" and tidy("Also seventeen master dancers, while the") == "Also seventeen math short answer, while the" and opening("You're very confident. Also seventeen math short answer, while") == 23 and pause("energy short answer. The gold lab at UC Berkeley") == 3 and pause("energy short answer. What is the gold lab") == 1.5 and tidy("What should answer the model") == "What should answer the model"
+    q = "Physics, short answer. What is the unit of electrical resistance used in"
+    for bar, buzz in ((None, False), (.75, True)):
+        p = Player(lambda X: [.8], bar=bar); p.hear(1, q); p.result(2, {"t": 1, "lat": 1, "heard": q, "a": "ohm", "p": .8, "quick": False}); assert bool(p.buzz) == buzz
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

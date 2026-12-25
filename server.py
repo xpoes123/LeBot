@@ -229,7 +229,9 @@ async def play(ws: WebSocket):
         _early[window] = await asyncio.to_thread(player.load, window)
     _claude = _claude or anthropic.AsyncAnthropic(max_retries=0)
     warm = [asyncio.create_task(_claude.models.retrieve(odds.BRAINS["sonnet"][0], timeout=5)) for _ in range(6)]      # free; opens the connections before the first check
-    p, cat, turns, jobs, count = player.Player(_early[window], window, strong=bool(ws.query_params.get("strong"))), ws.query_params.get("cat", "")[:20], {}, set(), 0
+    bar = ws.query_params.get("bar", "")            # ?bar=75: buzz once it is 75% likely to be right (default 88)
+    bar = min(95, max(60, int(bar))) / 100 if bar.isdigit() else None
+    p, cat, turns, jobs, count = player.Player(_early[window], window, strong=bool(ws.query_params.get("strong")), bar=bar), ws.query_params.get("cat", "")[:20], {}, set(), 0
     model, _, usd_in, usd_out = odds.BRAINS["sonnet"]
     t0 = time.perf_counter()
     now = lambda: time.perf_counter() - t0
