@@ -161,9 +161,9 @@ def free(which):
     print(which, "free:", len(P), "questions, checks", len(todo), "failed", sum("lat" not in c for *_, c in todo))
 
 
-def buzz(plan, heard, model, j):
+def buzz(plan, heard, model, j, gold=None):
     """today's rule, or the last item + j words, whichever is first. j None = today"""
-    t, ok, why = NF.lebot(plan, heard, model)
+    t, ok, why = NF.lebot(plan, heard, model, gold)
     if j is None:
         return t, ok, why
     r = next((h[0] for h in heard if (x := last_item(h[1])) is not None and x >= j), None)
@@ -267,7 +267,7 @@ def rooms_free(cfg):
                     z = buzz_free(plan, heard, *cfg)
                     if z is None:                                   # cut off before the last item: whatever the silence rule gives
                         t, why = N.end_time(heard); z = (t, E.answer(plan, t), why) if t < 1e8 else (None, False, why)
-                t, ok, _ = z or (NF.lebot(plan, heard, M) if heard else (None, False, ""))
+                t, ok, _ = z or (NF.lebot(plan, heard, M, q["gold"]) if heard else (None, False, ""))
                 r[name] = {"buzz": {"t": t} if t is not None else None, "ok": ok}
             a, b, lab = B.outcome(q, r); s[0] += a; s[1] += b
             if hit:
@@ -282,9 +282,9 @@ def games(model, j=1):
     key = {I.clean(" ".join(q["words"])): E.merge(X[i]["think"], X[i]["quick"]) for i, q in Q.items() if i in X}
     used = set()
 
-    def lebot(plan, heard, m):
+    def lebot(plan, heard, m, gold=None):
         x = next((k for k in key if heard[-1][1].endswith(k)), None)
-        t, ok, why = base(plan, heard, m)
+        t, ok, why = base(plan, heard, m, gold)
         r = next((h[0] for h in heard if (n := last_item(h[1])) is not None and n >= j), None) if x else None
         used.add(x)
         return (t, ok, why) if r is None or t is not None and t <= r else (r, E.answer(E.good(plan + key[x]), r), "last item")
@@ -309,7 +309,7 @@ def rooms(model):
                     if x and j is not None:
                         plan = E.good(plan + E.merge(x["think"], x["quick"]))
                     hit |= bool(x)
-                    t, ok, _ = buzz(plan, heard, model, j) if heard else (None, False, "")
+                    t, ok, _ = buzz(plan, heard, model, j, q["gold"]) if heard else (None, False, "")
                     r[name] = {"buzz": {"t": t} if t is not None else None, "ok": ok}
                 a, b, _ = B.outcome(q, r); s[0] += a; s[1] += b
                 if hit:

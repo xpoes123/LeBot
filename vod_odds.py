@@ -235,8 +235,9 @@ async def run(a):
 
 def grade(vid):
     qs = {str(q["n"]): q for q in json.load(open(C.HERE / f"vods/{vid}.json"))["tossups"]}
-    full = {n: c[-1]["heard"] for n, c in json.load(open(C.HERE / f"vods/{vid}.plan.live.json")).items() if c}
     R = {b: json.load(open(results(vid, b))) for b in BRAINS}
+    pf = C.HERE / f"vods/{vid}.plan.live.json"
+    full = {n: c[-1]["heard"] for n, c in json.load(open(pf)).items() if c} if pf.exists() else {n: max((x["heard"][-1][1] for x in r.values() if x["heard"]), key=len, default="") for n, r in R[BRAINS[0]].items()}
     bf = C.HERE / f"vods/{vid}.odds-bonus.json"
     bon, todo = json.load(open(bf)) if BONUS else {}, {}
     for b in BRAINS:

@@ -47,9 +47,9 @@ def make_map():
     MAP.write_text(json.dumps(out))
 
 
-def lebot(plan, heard, model):
+def lebot(plan, heard, model, gold=None):
     E.QSURE = .95
-    return E.play(plan, heard, model, .9 if E.WIN < 1.9 else .86)
+    return E.play(plan, heard, model, .9 if E.WIN < 1.9 else .86, gold=gold and gold[0])
 
 
 def tally(name, rows):
@@ -78,7 +78,7 @@ def season_one(model):
             r = {}
             for name, *_ in B.passes(q):
                 k = f"{q['n']}|{name}"
-                t, ok, why = lebot(*D[k], model) if k in D else (None, False, "none")
+                t, ok, why = lebot(*D[k], model, q["gold"]) if k in D else (None, False, "none")
                 r[name] = {"buzz": {"t": t} if t is not None else None, "ok": ok}
             res[v, q["n"]] = (q, r["first"]); rows.append(B.outcome(q, r))
         yield tally(v, rows)
@@ -114,7 +114,7 @@ def four(model, react=.5):
     for i, q in Q.items():
         n, head = len(q["words"]), P[i][0]["heard"].split(". ", 1)[0] + ". "
         heard = [[k / WPS + .06, head + nsba4.I.clean(" ".join(q["words"][:k]))] for k in range(1, n + 1)]
-        t, ok, why = lebot(E.merge(P[i], T[i]), heard, model)
+        t, ok, why = lebot(E.merge(P[i], T[i]), heard, model, q["gold"])
         t = 1e9 if t is None else t
         place, hs = lambda k: k / WPS if k < n else n / WPS + react, []
         for m, bz in BZ[i].items():

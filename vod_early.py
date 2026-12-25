@@ -10,10 +10,11 @@ import vod_bench as B
 import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
-from player import Early, feats
+from player import Early, feats, named_choice
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
+EXACT = "quick"      # which streams get the exact-wording prompt before a choice is read
 FOUR = ("8tAr9lY8zuk", "6PeJtR8a22I", "pzFvU09-qNQ", "xBDoz923OHg")
 NSBA = ("7V2sxvkgr4Y", "L54LJ48LI54", "PG1B47M-ZJ0")
 LV = Path.home() / "data/lebot/levels"
@@ -36,6 +37,8 @@ def merge(think, quick):
 
 
 def good(plan):
+    if EXACT:                    # vod_exact.py: asked again with the exact-wording prompt; "quick" or "both" streams
+        plan = [{**c, **c["x"]} if "lat" in c.get("x", {}) and (EXACT == "both" or c.get("quick")) else c for c in plan]
     return sorted((c for c in plan if "ok" in c and "lat" in c), key=lambda c: c["t"])
 
 
@@ -97,12 +100,36 @@ def Model(items):
 QSURE = .92        # how sure the quick stream must be to buzz on its own word (2 = never)
 
 
-def play(plan, heard, model, bar, sure=.92):
-    """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure)"""
+MATCH, WORDS = .6, False       # knowledge needed to buzz on hearing the known choice (2 = never); may an answer in words buzz a multiple choice question on its own?
+letter = lambda c: bool(re.match(r"\(?[WXYZ]\)?(?:$|[\s,.:)-])", str(c["a"]).strip()))
+
+
+def heard_choice(plan, heard, mark):
+    """-> (time, letter) of the first moment the words of a choice match the newest answer given in words"""
+    i, txt = -1, ""
+    for t in sorted({h[0] for h in heard} | {c["t"] + c["lat"] for c in plan}):
+        while i + 1 < len(heard) and heard[i + 1][0] <= t:
+            i += 1; txt = heard[i][1]
+        if C.choice_at(txt, 0) is None or not B.is_mc(txt):
+            continue
+        a = next((c for c in reversed(plan) if c["t"] + c["lat"] <= t and not letter(c) and c["p"] >= mark), None)
+        x = a and named_choice(a["a"], txt)
+        if x:
+            return t, x
+    return 1e9, None
+
+
+def play(plan, heard, model, bar, sure=.92, gold=None):
+    """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
-    t = min([c["t"] + c["lat"] for c in plan if c["p"] >= (QSURE if c.get("quick") else sure)], default=1e9)
+    ok = lambda c: WORDS or letter(c) or not B.is_mc(c["heard"])
+    t = min([c["t"] + c["lat"] for c in plan if c["p"] >= (QSURE if c.get("quick") else sure) and ok(c)], default=1e9)
     if t < k:
         k, why = t, "sure"
+    if MATCH <= 1:
+        t, x = heard_choice(plan, heard, MATCH)
+        if t < k:
+            k, why = t, "heard choice"
     if bar is not None:
         ms = [(t, x) for t, x in moments(plan, heard) if t < k]
         if ms:
@@ -112,6 +139,8 @@ def play(plan, heard, model, bar, sure=.92):
                 k, why = ms[hit[0]][0], "early"
     if k > 1e8:
         return None, False, why
+    if why == "heard choice":
+        return k, x == gold, why
     if why == "sure":
         return k, bool(next(c for c in plan if c["t"] + c["lat"] == k)["ok"]), why
     return k, answer(plan, k), why
@@ -133,7 +162,7 @@ def score(vs, models, bar, shift=0.0):
                     c = cuts[str(q["n"])][5]
                     res[name] = {"buzz": {"t": c["t"]} if c and c["t"] else None, "ok": bool(c and c["ok"])}
                     continue
-                t, ok, why = play(*M[key], models[v], bar) if key in M else (None, False, "none")
+                t, ok, why = play(*M[key], models[v], bar, gold=q["gold"][0]) if key in M else (None, False, "none")
                 res[name] = {"buzz": {"t": t} if t is not None else None, "ok": ok}
                 if name == "first":
                     first = (t, ok, why)

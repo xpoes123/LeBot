@@ -49,6 +49,33 @@ def last_item(txt):
     return len(re.findall(r"\w+", txt[at:]))
 
 
+SMALL = set("a an the of in to by for with and or is are it its at on from as that be".split())
+NUM = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), "0 1 2 3 4 5 6 7 8 9 10 11 12".split()))
+
+
+def _stems(s):
+    s = re.sub(r"\(.*?\)", " ", s.lower())
+    return {NUM.get(w, w if re.search(r"\d", w) else w[:6]) for w in re.findall(r"\d+(?:\.\d+)?|[a-z]+", s) if w not in SMALL}
+
+
+def named_choice(answer, txt):
+    """the answer is known in words and the choices are being read: the letter of a choice that says it, as soon as it is heard; else None. No model call."""
+    want = _stems(re.split(r"[;:,] |, i\.e", answer)[0])
+    if not want or not B.is_mc(txt):
+        return None
+    at = [C.choice_at(txt, k) for k in range(4)]
+    for k, a in enumerate(at):
+        if a is None:
+            return None
+        seg = txt[a:at[k + 1]] if k < 3 and at[k + 1] else txt[a:]
+        cut = re.sub(r"(?i)[\s.,;:](x|y|why|z|c)[,.:)]?\s*\S?$", "", seg)            # the next choice's letter
+        said, whole = _stems(cut), cut != seg or seg.rstrip().endswith(".")         # whole: this choice has been read to its end
+        both = len(want & said)
+        if both and (whole and both == len(said) and both >= .3 * len(want)) or both and both >= .6 * len(want) and both >= .6 * len(said):
+            return "WXYZ"[k]
+    return None
+
+
 def feats(plan, txt, t):
     """what the early-buzz model sees at time t; plan = checks {t sent, lat, heard, a, p, quick} in sending order"""
     back = [c for c in plan if c["t"] + c["lat"] <= t]
@@ -184,6 +211,10 @@ def check():
     assert last_item(T) is None and last_item(T + " Three") == 0 and last_item(T + " Three, Compton.") == 1
     assert last_item("Biology, short answer. Order the following three compounds by point: 1) A one; 2) B; 3) C d") == 2
     assert last_item("Math, short answer. What are three of the one, two, three") is None
+    M = "Biology, multiple choice. What kind of selection is this? W, stabilizing. X, directional"
+    assert named_choice("Directional selection", M) is None and named_choice("Directional selection", M + ". Y") == "X"
+    assert named_choice("directional", M) == "X" and named_choice("directional", M[:-12]) is None and named_choice("disruptive", M) is None
+    assert named_choice("11 m/s", "Physics, multiple choice. Speed? W, 1. X, 11. Y") == "X" and named_choice("11", "Physics, multiple choice. Speed? W, 1. X, 11. Y") == "X"
     p = Player(lambda X: [0.0])
     p.hear(1, T); assert p.want(1) == T and p.want(1.1) is None and not p.buzz
     p.out = {1: 1, 2: 1}

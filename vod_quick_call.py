@@ -9,6 +9,11 @@ FREE = ('"Identify all" and ordering questions: do not wait for the items. Once 
         'are read: name the specific exception or members from what you know the writer is likely to list ("all but hydroboration", "only the Coriolis and centrifugal forces"), or mix numbers, names and "the other one" '
         '("1, blueschist, the other one"). It must be definite: restating the question ("the ones that are elastic") is wrong. p is the chance that this picks out exactly the right set or order once all the items are read.')
 WAYS |= {"think free": ("claude-sonnet-5-6", odds.ASK.replace(NUMBERS, FREE)), "quick free": ("claude-sonnet-5-6", TERSE.replace(NUMBERS, FREE))}
+CONTENT = "if no choice has been read, answer with the content."
+WORDS = ("if no choice has been read, a spoken answer counts only if it is the right choice WORD FOR WORD, and you have not heard the wording: answer with the likeliest exact wording of the right choice (the shortest form that fits the "
+         "question's grammar, no explanation, no parentheses), and let p be the chance that the wording matches exactly.")
+WAYS |= {"think exact": ("claude-sonnet-5-6", odds.ASK.replace(CONTENT, WORDS)), "quick exact": ("claude-sonnet-5-6", TERSE.replace(CONTENT, WORDS))}
+assert all(WORDS in WAYS[w][1] for w in ("think exact", "quick exact"))
 assert all(FREE in WAYS[w][1] for w in ("think free", "quick free"))
 assert TERSE.count("work") == 1, TERSE       # only "work out the right content" remains
 
