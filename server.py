@@ -236,7 +236,7 @@ async def play(ws: WebSocket):
     lock = asyncio.Lock()
     named = None if ws.query_params.get("recognize") else 0.0        # when the reader called on LeBot; it may not answer before that
     human, bonus = asyncio.Event(), bool(ws.query_params.get("bonus"))
-    extra = [] if named == 0.0 else ["LeBot"]
+    extra = [] if named == 0.0 else ["LeBot", "incorrect"]
 
     async def say(**d):
         async with lock:

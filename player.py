@@ -126,8 +126,13 @@ def recognized(heard, txt):
 
 def verdict(words):
     """the reader's ruling in the first words after a silence: True, False, or None"""
-    x = " ".join(words[:6]).lower()
-    return False if re.search(r"\b(incorrect|wrong|(?:in|not) correct|not right)\b", x) else True if re.search(r"\b(correct|that's right|that is right)\b", x) else None
+    x = re.sub(r"[^a-z' ]", "", " ".join(words[:6]).lower())
+    if re.search(r"\b(incorrect|wrong|(?:in|an|and|im|him|dim+|en|un|not) correct|not right)\b", x):         # "Dim correct" is how "incorrect" gets written now and then
+        return False
+    m = re.search(r"\b(?:(\S+) )?correct\b", x)
+    if m:                                          # after any other word it could be a misheard "incorrect": leave it to the buttons
+        return True if m[1] in (None, "is", "that's", "thats", "yes", "yep", "yeah", "are", "absolutely", "answer", "bot", "lebot", "correct") else None
+    return True if re.search(r"\b(that's right|that is right)\b", x) else None
 
 
 def finished(b):
@@ -398,7 +403,7 @@ if __name__ == "__main__":
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
     p.result(6, dict(c)); assert not p.buzz; p.result(6.1, {**c, "form": True}); assert p.buzz["why"] == "sure"
-    assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("What is the".split()) is None
+    assert verdict("That is correct next one".split()) and verdict("sorry in correct".split()) is False and verdict("That's incorrect".split()) is False and verdict("Dim Correct.".split()) is False and verdict("DIMM correct".split()) is False and verdict("Correct!".split()) and verdict("Yes, correct.".split()) and verdict("Tim correct".split()) is None and verdict("What is the".split()) is None
     assert not REALLY.search("Lucas is studying transcription, the process where DNA is converted into mRNA, which can later be used") and REALLY.search("In which organelle") and REALLY.search("Water does what") and REALLY.search("At night, how")
     assert not finished({"why": "pause", "heard": signs}) and finished({"why": "sure", "heard": signs + " X: a b. Y: c d. Z: e f."})
     assert finished({"why": "sure", "heard": "What gas is this?"}) and not finished({"why": "sure", "heard": "What gas is"}) and not finished({"why": "choice Z", "heard": "Multiple choice. Which gas? W, neon. X, argon. Y, xenon. Z,"})
