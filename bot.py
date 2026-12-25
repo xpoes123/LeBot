@@ -198,7 +198,7 @@ def insight(tr, live=False):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, bonuses=False, strong=False):
+    def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False):
         self.strong = strong
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
@@ -209,6 +209,8 @@ class Game:
         c = vc._connection
         self.ears = Ears(lambda: bytes(vc.secret_key), lambda: c.ssrc_user_map, lambda: c.dave_session, lambda u, x: self.loop.call_soon_threadsafe(self.audio, u, x))
         c.add_socket_listener(self.ears.packet)
+        self.panels = []                                # insights for everyone: [message, trace, what it shows now]
+        self.public = asyncio.create_task(self.panel()) if insights else None
 
     def audio(self, user, pcm):
         if user == self.reader.id and self.q:
@@ -247,6 +249,8 @@ class Game:
         text = f"{self.head()}\n{body}"[:1950]
         if new or not self.msg:
             self.msg = await self.channel.send(text, view=view, allowed_mentions=discord.AllowedMentions.none())
+            if self.public and self.traces and not any(x[1] is self.traces[-1] for x in self.panels):
+                self.panels.append([self.msg, self.traces[-1], None])
         else:
             await self.msg.edit(content=text, view=view)
 
@@ -307,6 +311,21 @@ class Game:
         open_ = lambda tr: tr["n"] == self.n and self.phase not in ("idle", "closed")
         seen = [tr for tr in self.traces if user == self.reader.id or not open_(tr)][-2:]
         return [insight(tr, open_(tr)) for tr in seen] or [discord.Embed(title="Insights", description="Nothing to show yet. " + ("Start a question." if user == self.reader.id else "Each question shows up here once it's over."))]
+
+    async def panel(self):
+        """insights on each question's own message, for everyone. Every 2.5 s: Discord allows about five edits in five seconds, and buzzes and rulings need some"""
+        while True:
+            for x in self.panels[-2:]:                  # the one before too: its ruling comes last
+                msg, tr, old = x
+                e = insight(tr, tr["n"] == self.n and self.phase not in ("idle", "closed"))
+                if e.to_dict() != old:
+                    try:
+                        await msg.edit(embed=e); x[2] = e.to_dict()
+                    except Exception as err:
+                        log.warning("insights panel: %r", err)
+            if self.phase == "closed":
+                return
+            await asyncio.sleep(2.5)
 
     async def watch(self, i):
         """keep one person's private insights message up to date"""
@@ -495,7 +514,8 @@ def make_bot():
 
     @bot.slash_command(guild_ids=[GUILD], description="LeBot joins your voice channel and plays while you read tossups")
     async def duel(ctx, bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
-                   strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False)):
+                   strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
+                   insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -505,13 +525,13 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong, insights)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
             return await ctx.respond(f"I couldn't join the voice channel ({type(e).__name__}).")
         await ctx.respond(f"I'm in. {ctx.author.display_name} reads. Everyone else buzzes with the BUZZ button."
-                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). Insights shows you, privately, what LeBot hears and thinks: live for the reader, after each question for everyone else. I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
+                          + "\nPress Next question, then read. When you hear my beep, finish the word you're on and say \"LeBot\"; it answers after that. Then say \"correct\" or \"incorrect\" and it keeps score and moves on by itself (or use the buttons). Insights shows you, privately, what LeBot hears and thinks: live for the reader, after each question for everyone else." + " This game shows it to everyone, live." * insights + " I only listen to the reader, and the reader's voice goes to Deepgram to be transcribed.")
         await g.show("Ready.", Idle(g), new=True)
 
     @bot.slash_command(guild_ids=[GUILD], description="Stop the game and leave")
