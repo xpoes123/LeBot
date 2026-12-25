@@ -19,6 +19,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+import os
+import ears
 import vod_bench as B
 import vod_cuts as C
 import vod_odds as O
@@ -94,6 +96,22 @@ def pause(txt, short=1.5):
     return 3.0 if B.is_mc(txt) and C.choice_at(txt, 0) is not None and C.choice_at(txt, 3) is None else short
 
 
+MEM = ears.Hints() if os.environ.get("MEM", "0") == "1" else None
+
+
+def memory(a, txt, ix=None):
+    """how much the most similar old questions back this answer: (share, closest one with it, closest one at all)"""
+    if not a:
+        return [0, 0, 0]
+    ix = ix or MEM
+    cat, x, ans = next((c for p, c in B.CATS if re.search(p, " ".join(txt.split()[:6]), re.I)), None), HEAD.sub("", txt), str(a["a"])
+    if (l := letter(ans)) and (i := C.choice_at(txt, "WXYZ".index(l))) is not None:      # the letter's words
+        j = C.choice_at(txt, "WXYZ".index(l) + 1) if l != "Z" else None
+        ans = txt[i:j if j and j > i else None][:80]
+    n = ix.near(x, cat)
+    return [*ix.agree(ans, x, cat), float(n[1][0]) if n else 0]
+
+
 def feats(plan, txt, t):
     """what the early-buzz model sees at time t; plan = checks {t sent, lat, heard, a, p, quick} in sending order"""
     back = [c for c in plan if c["t"] + c["lat"] <= t]
@@ -112,7 +130,7 @@ def feats(plan, txt, t):
             t - a["t"] if a else 5, len(w), len(q[m[-1].start():].split()) if m else 0, len(m), txt.rstrip().endswith("?"), bool(mc), choices,
             bool(re.search(r"(?i)identify all|order the|rank", q)), len(re.findall(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b", q)),
             len(w) - len(HEAD.sub("", a["heard"]).split()) if a else len(w), bool(a and re.fullmatch(r"[WXYZ]", str(a["a"]).strip())),
-            k["p"] if k else 0, f["p"] if f else 0, bool(k and f and norm(k["a"])[:12] == norm(f["a"])[:12])]
+            k["p"] if k else 0, f["p"] if f else 0, bool(k and f and norm(k["a"])[:12] == norm(f["a"])[:12])] + (memory(a, txt) if MEM else [])
 
 
 class Early:

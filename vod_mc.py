@@ -1,6 +1,6 @@
 """Multiple choice before the choice is read: which answers in words may buzz, and buzzing locally when a choice matches what is already known.
 Tuned on the four matches (each left out of training) and the October ISOBowl rooms (3 folds).   python3 vod_mc.py [window]"""
-import collections, json, random, sys
+import collections, json, os, random, sys
 import numpy as np
 import vod_early as E
 import vod_terse as T
@@ -66,14 +66,16 @@ if __name__ == "__main__":
             grid = [g + (E.QBAR,) for g in grid]
         for E.QSURE, bar, E.WORDS, E.MATCH, E.O.QUIET_S, E.N.PAUSE_S, E.QBAR in grid:
             why_n = collections.Counter()
-            s, sm = [0, 0], [0, 0]
+            s, sm, each = [0, 0], [0, 0], collections.Counter()
             for k in ks:
                 t, ok, why = E.play(sets["iso"][k], heard[k], MF[fold[k]], bar, gold=Q[k]["gold"][0])
                 t = 1e9 if t is None else t; why_n[why, ok] += 1
                 for bz in BZ[k]:
-                    a = versus(t, ok, len(Q[k]["words"]) / WPS, bz); s[0] += a[0]; s[1] += a[1]
+                    a = versus(t, ok, len(Q[k]["words"]) / WPS, bz); s[0] += a[0]; s[1] += a[1]; each[k] += a[0] - a[1]
                     if Q[k]["mc"]:
                         sm[0] += a[0]; sm[1] += a[1]
             p, l, _ = E.score(E.FOUR, MV, bar)
+            if os.environ.get("DUMP"):
+                json.dump([each, [[z[0], z[1], z[6]] for z in _]], open(os.environ["DUMP"], "w"))
             rows.append((sum(a - b for a, b in p), s[0] - s[1], sm[0] - sm[1], E.QSURE, bar, E.WORDS, E.MATCH, sum(a for a, _ in p), sum(b for _, b in p)))
             print(f"  quick alone {E.QSURE:4} early {bar} at ? {E.QBAR} words {E.WORDS!s:5} match {E.MATCH:3} | matches {rows[-1][7]}-{rows[-1][8]} net {rows[-1][0]:+4} | ISOBowl net {rows[-1][1]:+5}, mc {rows[-1][2]:+5}" + (f" | ? {E.O.QUIET_S} pause {E.N.PAUSE_S} wrong int. {l.count('bot wrong interrupt')} {dict(why_n)}" if ENDS else ""), flush=True)

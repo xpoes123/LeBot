@@ -2,6 +2,7 @@
 import asyncio, json, os, re, sys, time
 import answerer  # noqa: F401  (.env)
 import websockets
+from urllib.parse import quote
 import vod_bench as B
 import vod_cuts as C
 
@@ -10,9 +11,10 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 URL = "wss://api.deepgram.com/v2/listen?model=flux-general-en&encoding=linear16&sample_rate=16000&eot_threshold=0.9&eot_timeout_ms=10000"
 
 
-async def flux(pcm):
-    out, done = [], {}
-    async with websockets.connect(URL, additional_headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY']}"}) as ws:
+async def flux(pcm, hint=None, start=()):
+    """hint(text) -> hint words for the rest, or None; start: hint words from the first sound"""
+    out, done, sent, last, busy = [], {}, None, -9, False
+    async with websockets.connect(URL + "".join("&keyterm=" + quote(w) for w in start), additional_headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY']}"}) as ws:
         t0 = time.perf_counter()
 
         async def up():
@@ -27,8 +29,13 @@ async def flux(pcm):
             if d.get("type") == "TurnInfo":
                 done[d["turn_index"]] = d.get("transcript", "")
                 out.append([round(time.perf_counter() - t0, 2), " ".join(done[k] for k in sorted(done) if done[k])])
-            elif d.get("type") == "Error":
-                print(d)
+                if hint and not busy and out[-1][1] and time.perf_counter() - last > .5 and (w := hint(out[-1][1])) and w != sent:
+                    sent, last, busy = w, time.perf_counter(), True
+                    await ws.send(json.dumps({"type": "Configure", "keyterms": w}))
+            elif d.get("type") in ("Error", "ConfigureFailure", "ConfigureSuccess"):
+                busy = False
+                if d["type"] != "ConfigureSuccess":
+                    print(d)
         await task
     return out
 

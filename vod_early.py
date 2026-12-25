@@ -117,7 +117,8 @@ REC = recorded()
 
 
 def Model(items):
-    return Early(*rows(items))
+    import vod_brain
+    return vod_brain.make(items)
 
 
 QSURE = .92        # how sure the quick stream must be to buzz on its own word (2 = never)
@@ -142,11 +143,25 @@ def heard_choice(plan, heard, mark):
     return 1e9, None
 
 
+SECOND = float(os.environ.get("SECOND", 2))       # buzz at this lower confidence when the most similar old questions have the same answer (2 = never)
+SHARE = float(os.environ.get("SHARE", .05))      # ... and they carry at least this share of the likeness
+
+
+def second_opinion(c, _seen={}, _ix=[]):
+    import player
+    if not _ix:
+        _ix.append(player.ears.Hints())
+    k = (c["heard"], c["a"])
+    if k not in _seen:
+        _seen[k] = player.memory(c, c["heard"], _ix[0])[0]
+    return _seen[k] >= SHARE
+
+
 def play(plan, heard, model, bar, sure=.92, gold=None):
     """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
     ok = lambda c: WORDS or letter(c["a"]) or not B.is_mc(c["heard"])
-    t = min([c["t"] + c["lat"] for c in plan if c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) and ok(c) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
+    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and ok(c) and (not ASKED or ASKS.search(HEAD.sub("", c["heard"])))], default=1e9)
     if t < k:
         k, why = t, "sure"
     if MATCH <= 1:
