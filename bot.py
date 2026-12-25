@@ -90,7 +90,7 @@ class Ears:
 class Question:
     """One tossup: reader audio in, on_event(message) out for every message of /play."""
     def __init__(self, on_event):
-        self.buf, self.heard_at, self.on_event, self.text, self.done = collections.deque(), None, on_event, "", False
+        self.buf, self.heard_at, self.on_event, self.text, self.done, self.logged = collections.deque(), None, on_event, "", False, False
 
     def feed(self, pcm):
         self.buf.append(pcm); self.heard_at = time.monotonic()
@@ -199,12 +199,16 @@ class Game:
 
     async def deaf(self, q):
         if self.q is q and self.phase == "reading" and not q.heard_at:
-            log.warning("no reader audio: %s", dict(self.ears.n))
+            s = self.vc._connection.dave_session
+            log.warning("no reader audio: %s | encryption %s | speakers known %s, reader %s", dict(self.ears.n), s, self.ears.users(), self.reader.id)
             await self.show(f"I can't hear {self.reader.display_name}. Check that you're unmuted in my voice channel, then talk again.", Reading(self))
 
     async def event(self, q, d):
         if q is not self.q:
             return
+        if d["type"] in ("buzz", "answer", "Error") or d["type"] == "heard" and not q.logged:
+            q.logged = True
+            log.info("Q%d %s | packets %s", self.n, {k: v for k, v in d.items() if k != "heard"}, dict(self.ears.n))
         if d["type"] == "Error":
             self.phase, self.q = "idle", None
             await self.show(f"Something broke ({d['error'][:120]}). Press Next question and reread it.", Idle(self))
