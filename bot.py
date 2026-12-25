@@ -202,6 +202,7 @@ class Game:
     def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None):
         self.strong, self.confidence = strong, confidence
         log.info("game: reader %s, bonuses %s, strong %s, insights %s, confidence %s", reader.display_name, bonuses, strong, insights, confidence or "default")
+        self.buzzed_at = 0.0
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
         self.vc, self.channel, self.reader = vc, channel, reader
@@ -372,6 +373,7 @@ class Game:
             await self.show(f"Something broke ({d['error'][:120]}). Press Next question and reread it.", Idle(self))
         elif k == "buzz" and self.phase == "reading":
             self.phase, self.who, self.interrupt, q.why, q.at = "bot", "LeBot", not d.get("finished"), WHY.get(d["why"], d["why"]), len(d["heard"])
+            self.buzzed_at = time.time()
             self.play(beep(880))
             await self.show(f"🔔 **LeBot buzzed** ({q.why}). Say \"LeBot\" to call on it.\n> {d['heard']} **[buzz]**", Called(self))
         elif k == "draft" and self.phase == "bot" and d["guess"] != "UNKNOWN":
@@ -388,6 +390,27 @@ class Game:
         async with self.lock:
             if q is self.q:
                 await self.judge("right" if right else "neg" if self.interrupt else "wrong")
+
+    async def buzz(self, i):
+        """a press of BUZZ. Discord stamps the click when it gets it; LeBot's own buzz has no such trip, so a click stamped before LeBot's buzz wins even if it arrives after"""
+        at, lost = discord.utils.snowflake_time(i.id).timestamp(), time.time() - self.buzzed_at
+        early = self.phase == "bot" and not self.bonus and self.q and not self.q.done and at < self.buzzed_at
+        log.info("Q%d BUZZ pressed by %s: %.0f ms to get here, phase %s%s", self.n, i.user.display_name, (time.time() - at) * 1000, self.phase, f", {(at - self.buzzed_at) * 1000:+.0f} ms from LeBot's" if self.phase == "bot" else "")
+        if early:
+            self.phase = "reading"
+        if not await self.human(i.user):
+            text = (f"LeBot was first, by {at - self.buzzed_at:.2f} s." if self.phase == "bot" and lost < 30 else f"{self.who.display_name} was first." if self.phase == "human" and self.who and not isinstance(self.who, str) else "Nothing to buzz on right now.")
+            self.tell_later(i, text)
+
+    def tell_later(self, i, text):
+        async def send():
+            try:
+                while not i.response.is_done():
+                    await asyncio.sleep(.02)
+                await i.followup.send(text, ephemeral=True)
+            except discord.HTTPException as e:
+                log.warning("could not tell them: %r", e)
+        asyncio.create_task(send())
 
     async def human(self, user):
         if self.phase not in ("reading", "rebound"):
@@ -488,7 +511,7 @@ def view(*buttons):
 
 S = discord.ButtonStyle
 NEXT = ("Next question", S.primary, lambda g, i: g.start())
-BUZZ = ("BUZZ", S.success, lambda g, i: g.human(i.user), False)
+BUZZ = ("BUZZ", S.success, lambda g, i: g.buzz(i), False)
 
 
 async def cancel(g, i):
