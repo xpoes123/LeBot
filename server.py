@@ -281,7 +281,7 @@ async def play(ws: WebSocket):
     _hints = _hints or await asyncio.to_thread(ears.Hints)
     async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT + extra), additional_headers={"Authorization": f"Token {key}"}) as dg:
         async def up():
-            nonlocal named, closed
+            nonlocal named, closed, base
             level, raw = 0.0, ws.query_params.get("pcm")
             while (m := await ws.receive())["type"] != "websocket.disconnect":
                 if m.get("text") == "go" and p.buzz and named is None:
