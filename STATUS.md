@@ -13,10 +13,9 @@
 - Unit cue and end-of-question fix: PR #66, not deployed. Test copy `lebot-staging` still on the VPS (localhost:7899).
 
 ## Next
-1. Build the moonshot rule live (MOONSHOT.md, branch `moonshot`): Opus 5.6 at low effort returns answer + own odds every
-   ~0.7 s, buzz at >= 85% or at the known end. Simulated +44 vs -2 a match on two untouched matches, real delays included.
-   Leave presets out at first: no measurable gain (+46 without).
-2. One paid live-API match to confirm delay and cost (about $2) before switching it on.
+1. Build the moonshot rule in the test copy (MOONSHOT.md, branch `moonshot`): Sonnet 5.6 at low effort returns answer + own
+   odds every ~0.7 s, buzz at >= 90% or at the known end. No presets. Four untouched matches: Sonnet +38, Opus 5.6 +33, today -3.
+2. One paid live-API match (with timed bonuses) to confirm delay and cost before switching it on.
 3. Nationals benchmark (`rNc2Kflrm9k` audio is downloaded).
 
 ## Parked

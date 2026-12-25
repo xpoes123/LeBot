@@ -61,3 +61,10 @@ Bonuses: Opus 5.6 116/122, Sonnet 5.6 118/122, humans 50 of the same 122.
 **FROZEN before scoring 2015 and 2018 LADWP:** one call per check at low effort, measured delays, known end, no presets.
 Opus 5.6 at 85%, Sonnet 5.6 at 90%. Whichever wins on these goes into the test copy; a gap under 10 points is a tie and Sonnet
 (faster, half the price) wins ties.
+
+**Result, 2015 + 2018 LADWP (81 fresh tossups, frozen):** today's bot -4.0, Opus 5.6 +20.0 (112-64, 96-104), Sonnet 5.6 +32.0
+(120-60, 100-96). Sonnet wins by the rule set beforehand (12 > 10). All four untouched matches: today -3, Opus +33, Sonnet +38.
+The first +44 was on the kinder pair. Honest expectation: +30 to +40.
+
+**Bonus misses:** of the 7 bonuses either model ever missed, 3 were the grader or the moderator (limit = 36 marked wrong once; "imide"
+question answered 3, 2, 1 as asked; pH of an equal buffer is 4.2, moderator said 3.2). -1.5 V vs "1.5" is a sign the reader dropped.

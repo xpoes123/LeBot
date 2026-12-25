@@ -7,7 +7,17 @@
   "correct": "fertile",
   "team_right": false,
   "bot": "Fertile",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Fertile material",
+   "work": "Non-fissile material that becomes fissile fuel by neutron capture.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Fertile",
+   "work": "Non-fissile material convertible to fissile fuel by neutron absorption",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -17,7 +27,17 @@
   "correct": "Z, lithium nucleus",
   "team_right": true,
   "bot": "Z, lithium nucleus",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z, lithium nucleus",
+   "work": "The basic types are alpha (helium nucleus), beta (electron), gamma (photon) and neutron. Lithium nucleus is not one of them.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, lithium nucleus",
+   "work": "The four basic types are alpha (helium nucleus), beta (electron), gamma (photon) and neutron. A lithium nucleus is not one of them.",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -27,7 +47,17 @@
   "correct": "Fructose one six bisphosphate",
   "team_right": true,
   "bot": "Fructose 1,6-bisphosphate",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Fructose 1,6-bisphosphate",
+   "work": "PFK phosphorylates fructose 6-phosphate at carbon 1, using ATP.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Fructose 1,6-bisphosphate",
+   "work": "PFK phosphorylates F6P at C1 using ATP",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -37,7 +67,17 @@
   "correct": "25 pi",
   "team_right": true,
   "bot": "25π",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "25π",
+   "work": "Circumscribed radius is 5√2, so area is 50π. Inscribed radius is 5, so area is 25π.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "25π",
+   "work": "Circumscribed r^2 = 50, inscribed r^2 = 25; 50π - 25π",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -47,7 +87,17 @@
   "correct": "six",
   "team_right": false,
   "bot": "6 hours",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "6 hours",
+   "work": "At the June solstice the Sun is a quarter of the way around the ecliptic from the vernal equinox.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "6 hours",
+   "work": "The sun's RA is 0h at the vernal equinox and advances 6h by the summer solstice.",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -57,7 +107,17 @@
   "correct": "4.5",
   "team_right": true,
   "bot": "+4.5",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "4.5 N·s",
+   "work": "J = mΔv = 0.100 × (5 − (−40)) = 4.5",
+   "ok": true
+  },
+  "opus2": {
+   "a": "4.5",
+   "work": "J = mΔv = 0.1 × (5 − (−40)) = 4.5",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -67,7 +127,17 @@
   "correct": "W, follicle stimulating hormone",
   "team_right": true,
   "bot": "W, follicle stimulating hormone",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W, follicle stimulating hormone",
+   "work": "Loss of ovarian feedback makes FSH rise sharply, while estrogen and progesterone fall.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, follicle stimulating hormone",
+   "work": "Loss of ovarian estrogen/inhibin feedback raises FSH markedly",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -77,7 +147,17 @@
   "correct": "87",
   "team_right": true,
   "bot": "87",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "87",
+   "work": "100 + (-1.3)(10) = 87",
+   "ok": true
+  },
+  "opus2": {
+   "a": "87",
+   "work": "100 + (-1.3)(10) = 87",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -87,7 +167,17 @@
   "correct": "phase transfer catalyst",
   "team_right": false,
   "bot": "Phase-transfer catalyst",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Phase-transfer catalyst",
+   "work": "A catalyst that moves a reactant between immiscible phases.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Phase-transfer catalyst",
+   "work": "Moves a reactant between immiscible phases",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -97,7 +187,17 @@
   "correct": "13 over four",
   "team_right": false,
   "bot": "13/4 (3.25)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "13/4",
+   "work": "∫0^1 (x+3−x³)dx = 1/2 + 3 − 1/4 = 13/4",
+   "ok": true
+  },
+  "opus2": {
+   "a": "13/4 (3.25)",
+   "work": "Integral from 0 to 1 of (x + 3 - x^3) dx = 1/2 + 3 - 1/4 = 13/4",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -107,7 +207,17 @@
   "correct": "W, one sixteenth",
   "team_right": false,
   "bot": "W, one sixteenth",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W, one sixteenth",
+   "work": "I ∝ ω²A², so (1/2)²(1/2)² = 1/16.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, one sixteenth",
+   "work": "I ∝ ω²A², so (1/4)(1/4) = 1/16",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -117,7 +227,17 @@
   "correct": "nine",
   "team_right": false,
   "bot": "9",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "9 days",
+   "work": "25/1000 × 365 = 9.1 days",
+   "ok": true
+  },
+  "opus2": {
+   "a": "9",
+   "work": "25/1000 yr = 0.025 × 365 = 9.1 days",
+   "ok": true
+  }
  },
  {
   "v": "3Dqz8VtjBhY",
@@ -127,7 +247,17 @@
   "correct": "magnesium",
   "team_right": false,
   "bot": "Magnesium",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Magnesium",
+   "work": "Grignard reagents are R-MgX.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Magnesium",
+   "work": "Grignard reagents are RMgX, formed from alkyl halides and Mg metal.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -137,7 +267,17 @@
   "correct": "Glycerin or glycerol",
   "team_right": false,
   "bot": "Glycerol (crude glycerin)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Glycerol (crude glycerin)",
+   "work": "Transesterification of triglycerides leaves crude glycerol as a byproduct.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Glycerol (crude glycerin)",
+   "work": "Transesterification of triglycerides yields crude glycerol as the byproduct",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -147,7 +287,17 @@
   "correct": "One and three",
   "team_right": false,
   "bot": "1 and 3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 and 3",
+   "work": "E. coli is a gram-negative rod and does not form spores.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 and 3",
+   "work": "E. coli is a gram-negative rod and does not form spores",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -157,7 +307,17 @@
   "correct": "Four root 21",
   "team_right": true,
   "bot": "4√21",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "4√21",
+   "work": "Heron: s = 12, area = √(12·1·4·7) = √336",
+   "ok": true
+  },
+  "opus2": {
+   "a": "4√21 (≈18.3)",
+   "work": "Heron: s = 12; sqrt(12*1*4*7) = sqrt(336) = 4 sqrt(21)",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -167,7 +327,17 @@
   "correct": "Minus five over 17 minus 14 over 17 I",
   "team_right": false,
   "bot": "-5/17 - (14/17)i",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "−5/17 − (14/17)i",
+   "work": "(3−2i)(1−4i)/17 = (−5−14i)/17",
+   "ok": true
+  },
+  "opus2": {
+   "a": "-5/17 - (14/17)i",
+   "work": "(3-2i)(1-4i)/17 = (3-12i-2i-8)/17 = (-5-14i)/17",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -177,7 +347,17 @@
   "correct": "Y, methionine",
   "team_right": false,
   "bot": "Y, methionine",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, methionine",
+   "work": "Methionine has only the codon AUG.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, methionine",
+   "work": "Methionine is encoded only by AUG. Leucine has 6 codons, glycine 4 and phenylalanine 2.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -187,7 +367,17 @@
   "correct": "X, 59.3",
   "team_right": true,
   "bot": "X, 59.3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, 59.3",
+   "work": "The Betz limit is 16/27, about 59.3%.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, 59.3",
+   "work": "Betz limit = 16/27 ≈ 59.3%",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -197,7 +387,17 @@
   "correct": "Two and three",
   "team_right": false,
   "bot": "2 and 3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "2 and 3",
+   "work": "1 is false because gyre centers are nutrient-poor and blue. 2 is true because coccolith plates scatter light. 3 is true because cyanobacteria chlorophyll a absorbs near 430–450 nm.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "2 and 3",
+   "work": "Gyre centers are nutrient-poor and blue, so 1 is false; coccoliths are reflective, so 2 is true; chlorophyll a absorbs near 430-450 nm, so 3 is true",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -207,7 +407,17 @@
   "correct": "Pi backbonding or back donation",
   "team_right": false,
   "bot": "Pi backbonding (backdonation)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Pi back-bonding (back-donation)",
+   "work": "Donation from a filled atomic orbital into a neighboring pi* orbital is back-bonding.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Pi backbonding (back-donation)",
+   "work": "Electrons move from a metal atomic (d) orbital to a ligand pi* antibonding orbital.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -217,7 +427,17 @@
   "correct": "W, they formed at different pressures and temperatures",
   "team_right": false,
   "bot": "W, they formed at different pressures and temperatures",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W: they formed at different pressures and temperatures",
+   "work": "Both have mafic protoliths but belong to different metamorphic facies: greenschist and blueschist.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, they formed at different pressures and temperatures",
+   "work": "Blueschist forms at high pressure and low temperature; greenschist at lower pressure and low to moderate temperature",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -227,7 +447,17 @@
   "correct": "Trigonal pyramidal",
   "team_right": false,
   "bot": "Trigonal pyramidal",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Trigonal pyramidal",
+   "work": "In N2H4, each N has three bonds and one lone pair.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Trigonal pyramidal",
+   "work": "Each N in N2H4 has 3 bonds and 1 lone pair",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -237,7 +467,17 @@
   "correct": "Renewable Fuel Standard Program",
   "team_right": false,
   "bot": "Renewable Fuel Standard (RFS)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Renewable Fuel Standard (RFS)",
+   "work": "EPA program requiring renewable fuel blending in gasoline",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Renewable Fuel Standard (RFS)",
+   "work": "EPA program requiring a minimum volume of biofuel in transportation fuel",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -247,7 +487,17 @@
   "correct": "Root 33",
   "team_right": false,
   "bot": "sqrt(33)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "√33",
+   "work": "Mean 8; squared deviations 25, 25, 1, 81 sum to 132; 132/4 = 33 (population).",
+   "ok": true
+  },
+  "opus2": {
+   "a": "√33",
+   "work": "Mean 8; squared deviations 25+25+1+81 = 132; 132/4 = 33 (population)",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -257,7 +507,17 @@
   "correct": "X, Chesapeake Bay, Virginia",
   "team_right": false,
   "bot": "X, Chesapeake Bay, Virginia",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, Chesapeake Bay, Virginia",
+   "work": "These are impact features, and Chesapeake Bay is an impact crater site.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, Chesapeake Bay, Virginia",
+   "work": "Breccia lens, shatter cones, tektites and spherules indicate an impact crater, which matches the Chesapeake Bay impact structure.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -267,7 +527,17 @@
   "correct": "Y, 16 sine of 18 degrees",
   "team_right": false,
   "bot": "Y, 16 sine of 18 degrees",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, 16 sine of 18 degrees",
+   "work": "Side = 2R sin(180°/10) = 16 sin 18°.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, 16 sine of 18 degrees",
+   "work": "side = 2R sin(180/10) = 16 sin 18°",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -277,7 +547,17 @@
   "correct": "Meissner effect",
   "team_right": true,
   "bot": "Meissner effect",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Meissner effect",
+   "work": "Expulsion of magnetic fields by a superconductor",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Meissner effect",
+   "work": "Expulsion of magnetic field on entering the superconducting state",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -287,7 +567,17 @@
   "correct": "Z, the atmosphere is a much smaller water reservoir than the ocean",
   "team_right": false,
   "bot": "Z, the atmosphere is a much smaller water reservoir than the ocean",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: the atmosphere is a much smaller water reservoir than the ocean",
+   "work": "The atmosphere can hold only a tiny amount of water compared with the ocean.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, the atmosphere is a much smaller water reservoir than the ocean",
+   "work": "The atmosphere holds very little water compared with the oceans, so extra evaporation cannot offset ice melt.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -297,7 +587,17 @@
   "correct": "X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species",
   "team_right": false,
   "bot": "X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X: New World monkeys are all arboreal, while Old World monkeys include some ground-dwelling species",
+   "work": "New World monkeys are essentially all arboreal. Some Old World monkeys, such as baboons, live largely on the ground.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, New World monkeys are all arboreal, while Old World monkeys include some ground dwelling species",
+   "work": "New World monkeys are all arboreal; some Old World monkeys, such as baboons, are ground dwelling. Y and Z are reversed",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -307,7 +607,17 @@
   "correct": "Minus 126 minus 68 I",
   "team_right": false,
   "bot": "-126 - 68i",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "-126 - 68i",
+   "work": "2i(-11+2i) = -4-22i. Then (-4-22i)(4-5i) = -126-68i.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "-126 - 68i",
+   "work": "2i(-11+2i) = -4-22i; times (4-5i) = -16+20i-88i-110 = -126-68i",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -317,7 +627,17 @@
   "correct": "RNA",
   "team_right": false,
   "bot": "Ribosomal RNA (rRNA; 23S in prokaryotes, 28S in eukaryotes)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Ribosomal RNA (rRNA), a ribozyme",
+   "work": "Peptidyl transferase activity belongs to the large-subunit rRNA",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Ribosomal RNA (rRNA; 23S in prokaryotes, 28S in eukaryotes)",
+   "work": "The peptidyl transferase center is a ribozyme: 23S rRNA in prokaryotes, 28S in eukaryotes",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -327,7 +647,17 @@
   "correct": "Helium",
   "team_right": false,
   "bot": "Helium",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Helium",
+   "work": "Very high temperature gas-cooled reactors use an inert gas coolant.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Helium",
+   "work": "Very high temperature gas-cooled reactors use helium coolant",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -337,7 +667,17 @@
   "correct": "Two, triiodide ion",
   "team_right": false,
   "bot": "Two only (triiodide ion)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "2 only",
+   "work": "In triiodide the central I has an expanded octet. Azide and CO2 satisfy the octet rule.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Two only (triiodide ion)",
+   "work": "The central iodine in I3- has 10 electrons. Azide and CO2 both satisfy the octet rule.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -347,7 +687,17 @@
   "correct": "Y, 10,000",
   "team_right": true,
   "bot": "Y, 10,000",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, 10,000",
+   "work": "Balmer lines are strongest in A-type stars, at about 10,000 K.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, 10,000",
+   "work": "Balmer lines peak in A-type stars, about 10,000 K",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -357,7 +707,17 @@
   "correct": "Raman spectroscopy",
   "team_right": false,
   "bot": "Raman spectroscopy",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Raman spectroscopy",
+   "work": "Inelastic scattering of monochromatic light probes vibrational modes.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Raman spectroscopy",
+   "work": "Inelastic scattering of monochromatic light probing vibrational modes",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -367,7 +727,17 @@
   "correct": "224 x to the sixth minus 384 x to the third plus 84 x squared",
   "team_right": false,
   "bot": "224x^6 - 384x^3 + 84x^2",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "224x^6 - 384x^3 + 84x^2",
+   "work": "(4x^3-12)(8x^4+7) = 32x^7 - 96x^4 + 28x^3 - 84, then differentiate.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "224x^6 - 384x^3 + 84x^2",
+   "work": "(4x^3-12)(8x^4+7) = 32x^7 - 96x^4 + 28x^3 - 84; differentiate term by term.",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -377,7 +747,17 @@
   "correct": "X, stratum corneum",
   "team_right": true,
   "bot": "X, stratum corneum",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X: stratum corneum",
+   "work": "The stratum corneum is the outermost layer.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, stratum corneum",
+   "work": "The stratum corneum is the outermost layer",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -387,7 +767,17 @@
   "correct": "One only",
   "team_right": true,
   "bot": "1 only",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 only",
+   "work": "B20 is generally usable in diesel equipment without modification. Water promotes corrosion. Biodiesel is made by transesterification, not Fischer-Tropsch.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 only",
+   "work": "B20 works in unmodified diesel engines; water promotes corrosion; biodiesel is made by transesterification, not Fischer-Tropsch",
+   "ok": true
+  }
  },
  {
   "v": "6PeJtR8a22I",
@@ -397,7 +787,17 @@
   "correct": "Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases",
   "team_right": true,
   "bot": "Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y: the microphone detects sound with amplitude fluctuations that increase as its speed increases",
+   "work": "λ ≈ 343/171 = 2 m, so a standing wave forms with nodes and antinodes. A faster microphone passes them more often. The intended meaning of 'increase' is the fluctuation rate.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, the microphone detects sound with amplitude fluctuations that increase as its speed increases",
+   "work": "Wavelength is about 2 m, so a standing wave forms between the speakers; moving faster through nodes and antinodes gives more rapid amplitude fluctuations",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -407,7 +807,17 @@
   "correct": "Bateman's (principle)",
   "team_right": false,
   "bot": "Bateman's principle",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Bateman's principle",
+   "work": "Unequal reproductive variance and investment between the sexes.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Bateman's principle",
+   "work": "Differing variance in reproductive success between the sexes",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -417,7 +827,17 @@
   "correct": "X, gravitational radiation",
   "team_right": true,
   "bot": "X, gravitational radiation",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, gravitational radiation",
+   "work": "Orbital energy is lost to gravitational waves.",
+   "ok": false
+  },
+  "opus2": {
+   "a": "X, gravitational radiation",
+   "work": "At a few Schwarzschild radii, orbital energy is lost through gravitational waves.",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -427,7 +847,17 @@
   "correct": "Z, thermocouple",
   "team_right": true,
   "bot": "Z, thermocouple",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z, thermocouple",
+   "work": "A thermocouple uses the Seebeck voltage between two dissimilar metals.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, thermocouple",
+   "work": "The Seebeck effect in two metals is the basis of the thermocouple",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -437,7 +867,17 @@
   "correct": "2",
   "team_right": false,
   "bot": "2",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "x = 2",
+   "work": "√(x+14) = x+2 gives x² + 3x − 10 = 0, so x = 2 or −5. −5 is extraneous.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "2",
+   "work": "sqrt(x+14) = x+2; x^2+3x-10 = 0; x = 2 or -5; -5 is extraneous",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -447,7 +887,17 @@
   "correct": "+3/4",
   "team_right": false,
   "bot": "3/4 (0.75) Rydberg",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "3/4 Rydberg",
+   "work": "E_n = -1/n^2 Ry, so ΔE = -1/4 - (-1) = 3/4.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "3/4 Rydberg (0.75)",
+   "work": "E = -1/n^2 Ry; -1/4 - (-1) = 3/4.",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -457,7 +907,17 @@
   "correct": "Z, phosphoenolpyruvate",
   "team_right": false,
   "bot": "Z, phosphoenolpyruvate",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: phosphoenolpyruvate",
+   "work": "Approximate ΔG°' in kJ/mol: PEP −62, phosphocreatine −43, pyrophosphate −19 to −33, glucose 1-phosphate −21.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, phosphoenolpyruvate",
+   "work": "PEP is about −62 kJ/mol, phosphocreatine −43, pyrophosphate about −19 to −33, glucose-1-phosphate −21",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -467,7 +927,17 @@
   "correct": "Y, neutrinos",
   "team_right": true,
   "bot": "Y, neutrinos",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, neutrinos",
+   "work": "Neutrinos carry away about 99% of the collapse energy.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, neutrinos",
+   "work": "About 99% of the energy is carried away by neutrinos",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -477,7 +947,17 @@
   "correct": "x is less than negative two, or the open interval from negative infinity to negative two",
   "team_right": false,
   "bot": "(-∞, -2), all real numbers less than -2",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "(-∞, -2)",
+   "work": "f'(x) = -2 - e^x, and e^x > 0",
+   "ok": true
+  },
+  "opus2": {
+   "a": "(-∞, -2), all real numbers less than -2",
+   "work": "f' = -2 - e^x; e^x > 0, so f' < -2",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -487,7 +967,17 @@
   "correct": "X, krypton sp3d, each fluorine sp3",
   "team_right": false,
   "bot": "X, krypton sp3d, each fluorine sp3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X: krypton sp3d, each fluorine sp3",
+   "work": "Kr has 2 bonds and 3 lone pairs (sp3d). Each F has 1 bond and 3 lone pairs (sp3).",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X) krypton sp3d, each fluorine sp3",
+   "work": "Kr has 2 bonds + 3 lone pairs = 5 domains, sp3d; F has 1 bond + 3 lone pairs = 4 domains, sp3",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -497,7 +987,17 @@
   "correct": "W, a failure of control systems shuts down the fusion reactor",
   "team_right": true,
   "bot": "W, a failure of control systems shuts down the fusion reactor",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W, a failure of control systems shuts down the fusion reactor",
+   "work": "Loss of control or confinement stops the fusion reaction.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, a failure of control systems shuts down the fusion reactor",
+   "work": "Fusion needs actively maintained confinement, so a control failure stops the reaction and there is no runaway.",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -507,7 +1007,17 @@
   "correct": "X, Venus at opposition",
   "team_right": true,
   "bot": "X, Venus at opposition",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, Venus at opposition",
+   "work": "Venus is an inferior planet, so it can never be at opposition.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, Venus at opposition",
+   "work": "Inferior planets can never be at opposition",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -517,7 +1027,17 @@
   "correct": "200 pounds",
   "team_right": true,
   "bot": "200 pounds",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "200 pounds",
+   "work": "v²/r = 90000/9184 ≈ 9.8 m/s², the same as Earth's gravity.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "200 pounds",
+   "work": "v^2/r = 90000/9184 = 9.8 m/s^2, same as Earth",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -527,7 +1047,17 @@
   "correct": "4000/3 pi",
   "team_right": true,
   "bot": "4000π/3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "4000π/3 cubic inches",
+   "work": "r = 10 in, V = (4/3)π(1000).",
+   "ok": true
+  },
+  "opus2": {
+   "a": "4000π/3 cubic inches",
+   "work": "r = 5*2 = 10; V = (4/3)pi(1000).",
+   "ok": true
+  }
  },
  {
   "v": "8tAr9lY8zuk",
@@ -537,7 +1067,17 @@
   "correct": "3.2",
   "team_right": false,
   "bot": "4.2",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "4.2",
+   "work": "pH = pKa + log(0.10/0.10) = 4.2",
+   "ok": false
+  },
+  "opus2": {
+   "a": "4.2",
+   "work": "pH = pKa + log(0.10/0.10) = 4.2",
+   "ok": false
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -547,7 +1087,17 @@
   "correct": "9.26",
   "team_right": true,
   "bot": "9.26",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "9.26",
+   "work": "14.00 - 4.74 = 9.26",
+   "ok": true
+  },
+  "opus2": {
+   "a": "9.26",
+   "work": "14 - 4.74 = 9.26",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -557,7 +1107,17 @@
   "correct": "Z, convergent and bounded",
   "team_right": false,
   "bot": "Z, convergent and bounded",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: convergent and bounded",
+   "work": "The alternating harmonic series converges to -ln 2 and its partial sums are bounded",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, convergent and bounded",
+   "work": "Alternating harmonic series converges to -ln 2, so its partial sums are bounded",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -567,7 +1127,17 @@
   "correct": "biomass, ethanol, natural gas, coal",
   "team_right": false,
   "bot": "2, 3, 1, 4 (natural gas, ethanol, coal, biomass)",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "4, 3, 2, 1 (biomass, ethanol, natural gas, coal)",
+   "work": "Using lifecycle net CO2: biomass < ethanol < natural gas < coal.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "2, 3, 4, 1 (natural gas, ethanol, biomass, coal)",
+   "work": "Direct CO2 per unit energy: natural gas ~53, ethanol ~68, biomass and coal both ~90-95 kg/MMBtu; the last two are close, coal taken as highest",
+   "ok": false
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -577,7 +1147,17 @@
   "correct": "W, East Pacific Ocean hurricane season",
   "team_right": false,
   "bot": "W, East Pacific Ocean hurricane season",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W, East Pacific Ocean hurricane season",
+   "work": "The East Pacific hurricane season runs May 15 to November 30.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, East Pacific Ocean hurricane season",
+   "work": "The East Pacific hurricane season officially runs from May 15 to November 30.",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -587,7 +1167,17 @@
   "correct": "ammonium chloride (accept: ammonium fluoride, bromide, or iodide)",
   "team_right": false,
   "bot": "Ammonium chloride (NH4Cl)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Ammonium chloride (NH4Cl)",
+   "work": "A white precipitate with AgNO3 indicates chloride. NaOH releases NH3, which turns Ni(OH)2 into the blue hexaamminenickel(II) complex.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Ammonium chloride (NH4Cl)",
+   "work": "White precipitate with Ag+ is AgCl, so chloride; NaOH releases NH3, so ammonium; NH3 with Ni(OH)2 gives the blue hexaammine nickel complex",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -597,7 +1187,17 @@
   "correct": "X, negative one half",
   "team_right": true,
   "bot": "X, negative one half",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, -1/2",
+   "work": "3x² + 6yy' = 0, so y' = −x²/(2y) = −1/2 at (1,1).",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, negative one half",
+   "work": "3x^2 + 6y y' = 0; y' = -x^2/(2y) = -1/2 at (1,1)",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -607,7 +1207,17 @@
   "correct": "Stefan Boltzmann law (accept: Stefan's Law)",
   "team_right": false,
   "bot": "Stefan-Boltzmann law",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Stefan-Boltzmann law",
+   "work": "Total power radiated at temperature T is proportional to T^4.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Stefan-Boltzmann law",
+   "work": "Total radiation emitted by a blackbody at temperature T is σT^4 per unit area; Planck's law would give the spectral distribution.",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -617,7 +1227,17 @@
   "correct": "3",
   "team_right": true,
   "bot": "3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "3",
+   "work": "Strong acid: pH = −log(0.001) = 3",
+   "ok": true
+  },
+  "opus2": {
+   "a": "3",
+   "work": "Strong acid: −log(0.001) = 3",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -627,7 +1247,17 @@
   "correct": "6",
   "team_right": false,
   "bot": "6",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "6",
+   "work": "Two parietals, two temporals, the sphenoid and the atlas.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "6",
+   "work": "2 parietals + 2 temporals + sphenoid + atlas = 6",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -637,7 +1267,17 @@
   "correct": "Z, 6.7",
   "team_right": true,
   "bot": "Z, 6.7",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: 6.7",
+   "work": "Real depth = 5.0 × 1.3 = 6.5 m; with n = 1.33 this is about 6.7 m",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, 6.7",
+   "work": "Real depth = 5.0 * 1.33 ≈ 6.7 (6.5 with n = 1.3); closest choice is Z",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -647,7 +1287,17 @@
   "correct": "Z, latitude",
   "team_right": false,
   "bot": "Z, latitude",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: latitude",
+   "work": "Corona loss depends on voltage, air density (elevation) and weather, but not latitude.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z) latitude",
+   "work": "Corona losses rise with voltage, with elevation (thinner air) and with precipitation; latitude has no direct effect",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -657,7 +1307,17 @@
   "correct": "Earth",
   "team_right": true,
   "bot": "Earth",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Earth",
+   "work": "Among Mercury, Venus, Earth and Mars, Earth's field is the strongest.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Earth",
+   "work": "Earth's field is far stronger than Mercury's, and Venus and Mars have no global dynamo field.",
+   "ok": true
+  }
  },
  {
   "v": "czdBS5bwIQ0",
@@ -667,7 +1327,17 @@
   "correct": "Z, three",
   "team_right": false,
   "bot": "Z, three",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z, three",
+   "work": "For d orbitals l = 2, so m_l runs from -2 to 2.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, three",
+   "work": "l = 2, so m_l ranges from -2 to 2",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -677,7 +1347,17 @@
   "correct": "molybdenum and iron",
   "team_right": false,
   "bot": "Iron and molybdenum",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Iron and molybdenum",
+   "work": "The most common nitrogenase uses the FeMo cofactor.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Iron and molybdenum",
+   "work": "The most common nitrogenase uses the FeMo cofactor",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -687,7 +1367,17 @@
   "correct": "75",
   "team_right": true,
   "bot": "75",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "75 N",
+   "work": "F_apparent = F_true - m·a_ship, so F_true = 30 + 15·3 = 75.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "75 newtons",
+   "work": "Apparent acceleration = 30/15 = 2 m/s^2 forward relative to the ship; the ship accelerates at 3 forward; true a = 5; F = 15*5.",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -697,7 +1387,17 @@
   "correct": "54",
   "team_right": false,
   "bot": "54",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "54",
+   "work": "4(a − b) = 16, so a − b = 4. a² − b² = 92, so a + b = 23. Then a = 13.5 and 4a = 54.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "54",
+   "work": "a − b = 4; a² − b² = 92, so a + b = 23; a = 13.5; perimeter = 54",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -707,7 +1407,17 @@
   "correct": "all (1, 2, and 3)",
   "team_right": false,
   "bot": "All three (1, 2, and 3)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1, 2 and 3 (all)",
+   "work": "Temperate phages can follow either the lytic or lysogenic cycle, and integrate or persist as a prophage.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1, 2, and 3 (all)",
+   "work": "Temperate phages can use both the lytic and lysogenic cycles, and form a prophage in lysogeny",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -717,7 +1427,17 @@
   "correct": "-36",
   "team_right": true,
   "bot": "-36",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "-36",
+   "work": "3(2a)²(-3b) = -36a²b",
+   "ok": true
+  },
+  "opus2": {
+   "a": "-36",
+   "work": "3(2a)^2(-3b) = -36 a^2 b",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -727,7 +1447,17 @@
   "correct": "Y, transmission electron",
   "team_right": true,
   "bot": "Y, transmission electron",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y: transmission electron microscope",
+   "work": "A resolution of 0.2 nm requires an electron microscope.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y) transmission electron",
+   "work": "0.2 nm is atomic scale, which requires electron microscopy",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -737,7 +1467,17 @@
   "correct": "1 and 3",
   "team_right": true,
   "bot": "1 and 3",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 and 3",
+   "work": "Conservative work is path independent and zero over a closed loop. It is reversible.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "One and three",
+   "work": "Conservative work is path independent, always reversible, and zero over a closed path.",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -747,7 +1487,17 @@
   "correct": "all (1, 2, and 3)",
   "team_right": true,
   "bot": "2 and 3",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "2 and 3",
+   "work": "Ideal gas heat capacity can depend on temperature, so 1 is false. A diatomic gas has more degrees of freedom than a monatomic one, and Cp = Cv + R.",
+   "ok": false
+  },
+  "opus2": {
+   "a": "2 and 3",
+   "work": "1 is false in general, since vibrational and rotational modes make heat capacity depend on temperature; 2 is true from extra degrees of freedom; 3 is true since Cp = Cv + R",
+   "ok": false
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -757,7 +1507,17 @@
   "correct": "spectrum binary",
   "team_right": false,
   "bot": "Spectrum binary",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Spectrum binary",
+   "work": "An unresolved binary identified by two superimposed, distinct spectra",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Spectrum binary",
+   "work": "Unresolved pair identified by two different superimposed spectra, rather than by Doppler shifts (spectroscopic binary)",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -767,7 +1527,17 @@
   "correct": "5",
   "team_right": false,
   "bot": "5",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "5",
+   "work": "A closed pipe has only odd harmonics (1, 3, 5), so the second overtone is the fifth harmonic.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "5",
+   "work": "A closed-open pipe has only odd harmonics: 1, 3 (first overtone), 5 (second overtone).",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -777,7 +1547,17 @@
   "correct": "1 and 2",
   "team_right": true,
   "bot": "1 and 2",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 and 2 (C2H6 and C3H8)",
+   "work": "The range is 70–90% carbon. C2H6 is 80%, C3H8 is 81.8%, and C6H6 is 92.3%.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 and 2 (C2H6 and C3H8)",
+   "work": "C2H6 = 24/30 = 80%; C3H8 = 36/44 = 81.8%; C6H6 = 72/78 = 92.3%; allowed range is 70 to 90%",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -787,7 +1567,17 @@
   "correct": "x squared plus 14 x plus 130",
   "team_right": false,
   "bot": "x^2 + 14x + 130",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "x^2 + 14x + 130",
+   "work": "Reading the zero as -7 - 9i, its conjugate is -7 + 9i, giving (x+7)^2 + 81.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "x^2 + 14x + 130",
+   "work": "Read as the single zero -7-9i; its conjugate is -7+9i; (x+7)^2+81 = x^2+14x+130",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -797,7 +1587,17 @@
   "correct": "cysteine and methionine",
   "team_right": false,
   "bot": "Methionine and cysteine",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Methionine and cysteine",
+   "work": "The sulfur-containing amino acids",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Cysteine and methionine",
+   "work": "The sulfur-containing proteinogenic amino acids",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -807,7 +1607,17 @@
   "correct": "Y, mineral phase",
   "team_right": false,
   "bot": "Y, mineral phase",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y: mineral phase",
+   "work": "The major discontinuities mostly reflect mineral phase transitions.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y) mineral phase",
+   "work": "Discontinuities such as those at 410 and 660 km come from mineral phase transitions",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -817,7 +1627,17 @@
   "correct": "62/125",
   "team_right": true,
   "bot": "62/125 (0.496)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "62/125 (0.496)",
+   "work": "1 − (10·9·8·7)/10^4 = 1 − 0.504 = 0.496",
+   "ok": true
+  },
+  "opus2": {
+   "a": "62/125 (0.496)",
+   "work": "1 - (10*9*8*7)/10^4 = 1 - 0.504 = 0.496",
+   "ok": true
+  }
  },
  {
   "v": "tqBICqbCLVA",
@@ -827,7 +1647,17 @@
   "correct": "air, liquid benzene, glass (1, 2, 3)",
   "team_right": false,
   "bot": "1, 2, 3 (air, liquid benzene, glass)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1, 2, 3 (air, liquid benzene, glass)",
+   "work": "Dielectric constants: air about 1.0006, benzene about 2.3, glass about 5 to 10.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1, 2, 3 (air, liquid benzene, glass)",
+   "work": "air ≈ 1.0, benzene ≈ 2.3, glass ≈ 4-7",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -837,7 +1667,17 @@
   "correct": "Gluconeogenesis",
   "team_right": true,
   "bot": "Gluconeogenesis",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Gluconeogenesis",
+   "work": "Synthesis of glucose from non-carbohydrate precursors",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Gluconeogenesis",
+   "work": "Glucose synthesis from non-carbohydrate precursors",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -847,7 +1687,17 @@
   "correct": "X, south facing at thirty degrees",
   "team_right": true,
   "bot": "X, south facing at thirty degrees",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X: south facing at 30 degrees",
+   "work": "Phoenix is in the Northern Hemisphere at about 33° N, so a south-facing tilt near the latitude is best.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, south facing at thirty degrees",
+   "work": "Phoenix is at about 33°N, so panels should face south, tilted at about the latitude.",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -857,7 +1707,17 @@
   "correct": "Root two to one",
   "team_right": true,
   "bot": "√2 (about 1.41)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "√2 : 1 (about 1.41)",
+   "work": "ν ∝ 1/√μ. μ(H2) = 0.5 and μ(D2) = 1, so the ratio is √2.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "√2 (about 1.41)",
+   "work": "Frequency ∝ 1/√μ; μ(D2)/μ(H2) = 2, so the ratio is √2",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -867,7 +1727,17 @@
   "correct": "X, primary stratification",
   "team_right": true,
   "bot": "X, primary stratification",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, primary stratification",
+   "work": "Annual layers of snowfall and melt form primary stratification.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, primary stratification",
+   "work": "Annual snow and ice layers form primary stratification",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -877,7 +1747,17 @@
   "correct": "Z, fabricating structures smaller than 100 nanometers",
   "team_right": false,
   "bot": "Z, fabricating structures smaller than 100 nanometers",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: fabricating structures smaller than 100 nanometers",
+   "work": "Nanolithography is patterning or fabrication at the nanoscale",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, fabricating structures smaller than 100 nanometers",
+   "work": "Lithography is patterning or fabricating structures; nano means under 100 nm",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -887,7 +1767,17 @@
   "correct": "Three",
   "team_right": false,
   "bot": "3 only",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "3 only",
+   "work": "The azeotrope is about 95.6% ethanol and boils below both pure components, so 1 is false. Simple fractional distillation cannot separate it, so 2 is false. It deviates from Raoult's law, so 3 is true.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Only 3",
+   "work": "Minimum-boiling azeotrope (~78.1 °C): boils below both pure components, cannot be separated by fractional distillation, deviates positively from Raoult's law",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -897,7 +1787,17 @@
   "correct": "X, cubic",
   "team_right": false,
   "bot": "X, cubic",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "X, cubic",
+   "work": "Magnetite, pyrite and galena are all isometric.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "X, cubic",
+   "work": "Magnetite, pyrite and galena are all isometric (cubic).",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -907,7 +1807,17 @@
   "correct": "5,250",
   "team_right": true,
   "bot": "5250",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "5250",
+   "work": "d = (19 - 7)/3 = 4. S = 25 × (14 + 49 × 4) = 5250.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "5250",
+   "work": "d = (19-7)/3 = 4; a50 = 7 + 196 = 203; sum = 25(7+203) = 5250",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -917,7 +1827,17 @@
   "correct": "36",
   "team_right": true,
   "bot": "36",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "36",
+   "work": "At x = 3 the denominator is 18, not zero, so substitute directly: (729 − 81)/18 = 36.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "36",
+   "work": "(x^6-81)/(x^3-9) = x^3+9 = 27+9",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -927,7 +1847,17 @@
   "correct": "The photoelectric effect",
   "team_right": true,
   "bot": "Photoelectric effect",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Photoelectric effect",
+   "work": "The 1921 Nobel Prize cited the law of the photoelectric effect.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Photoelectric effect",
+   "work": "1921 Nobel Prize, for the law of the photoelectric effect.",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -937,7 +1867,17 @@
   "correct": "One, four, two, three",
   "team_right": true,
   "bot": "1, 4, 2, 3 (carbon dioxide, carbon monoxide, hydrogen chloride, hydrogen fluoride)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1, 4, 2, 3 (CO2 < CO < HCl < HF)",
+   "work": "Dipole moments in D: CO2 0, CO 0.11, HCl 1.08, HF 1.82.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1, 4, 2, 3 (carbon dioxide, carbon monoxide, hydrogen chloride, hydrogen fluoride)",
+   "work": "CO2 0 D, CO 0.11 D, HCl 1.08 D, HF 1.83 D",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -947,7 +1887,17 @@
   "correct": "Phosphatase",
   "team_right": false,
   "bot": "Phosphatase",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Phosphatase",
+   "work": "Removing a phosphate group is dephosphorylation.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Phosphatase",
+   "work": "Phosphatases remove phosphate groups",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -957,7 +1907,17 @@
   "correct": "W, determining the melting point of silica at gigapascal pressures",
   "team_right": true,
   "bot": "W, determining the melting point of silica at gigapascal pressures",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W: determining the melting point of silica at gigapascal pressures",
+   "work": "LLNL shock experiments measure silica melting at high pressure, relevant to planet formation",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, determining the melting point of silica at gigapascal pressures",
+   "work": "Planet formation and interiors involve molten silicates at high pressure, so silica melting at gigapascal pressures is relevant",
+   "ok": true
+  }
  },
  {
   "v": "uEaaddSigZY",
@@ -967,7 +1927,17 @@
   "correct": "Four",
   "team_right": false,
   "bot": "4",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "4",
+   "work": "Co3+ is d6; high spin gives t2g4 eg2.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "4",
+   "work": "Co3+ is d6; high-spin octahedral t2g4 eg2 gives 4 unpaired",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -977,7 +1947,17 @@
   "correct": "All of them (one, two, and three)",
   "team_right": true,
   "bot": "All three (1, 2, 3)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1, 2, and 3",
+   "work": "Impulse, force and momentum all have direction.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "One, two, and three (all)",
+   "work": "Impulse, force and momentum all have direction.",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -987,7 +1967,17 @@
   "correct": "22",
   "team_right": true,
   "bot": "22",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "22",
+   "work": "Assuming 'internal' is a mis-hearing of 'integer': C = 180 - 8B > 0, so B runs from 1 to 22.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "22",
+   "work": "Taking 'internal' as 'integral': A = 7B, C = 180 - 8B > 0, so B = 1 to 22",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -997,7 +1987,17 @@
   "correct": "Z, photon",
   "team_right": true,
   "bot": "Z, photon",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z, photon",
+   "work": "Arriving at the same time as light implies the graviton is massless, like the photon.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, photon",
+   "work": "Gravitational waves travel at light speed, so the graviton is massless or nearly so, like the photon",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1007,7 +2007,17 @@
   "correct": "One and two",
   "team_right": false,
   "bot": "1 and 2 (H2+ and H2-)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 and 2 (H2+ and H2-)",
+   "work": "Bond orders: H2+ is 0.5, H2- is 0.5, H2 2- is 0.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 and 2 (H2+ and H2-)",
+   "work": "H2+: (1-0)/2 = 0.5; H2-: (2-1)/2 = 0.5; H2 2-: (2-2)/2 = 0.",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1017,7 +2027,17 @@
   "correct": "One and two",
   "team_right": false,
   "bot": "1 and 2",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 and 2 (Compton scattering and photoelectric effect)",
+   "work": "Compton scattering and the photoelectric effect need photons. Diffraction is wave behavior.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 and 2 (Compton scattering and photoelectric effect)",
+   "work": "Compton scattering and the photoelectric effect need photons; diffraction is a wave effect",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1027,7 +2047,17 @@
   "correct": "Thursday",
   "team_right": false,
   "bot": "Thursday",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Thursday",
+   "work": "June 6 to December 7 is 184 days, and 184 mod 7 = 2. Tuesday + 2 is Thursday.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Thursday",
+   "work": "Days: 24+31+31+30+31+30+7 = 184; 184 mod 7 = 2; Tuesday + 2",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1037,7 +2067,17 @@
   "correct": "Two and three",
   "team_right": false,
   "bot": "2 and 3 (pharyngeal slits, post-anal tail)",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "2 and 3",
+   "work": "Not all chordates develop a vertebral column. All have pharyngeal slits and a post-anal tail at some stage.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "2 and 3 (pharyngeal slits, post-anal tail)",
+   "work": "Not all chordates have a vertebral column (e.g. tunicates, lancelets); pharyngeal slits and post-anal tail are shared by all",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1047,7 +2087,17 @@
   "correct": "Y, the fastest route for p waves is shifting eastward over time",
   "team_right": true,
   "bot": "Y, the fastest route for P waves is shifting eastward over time",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y: the fastest route for P waves is shifting eastward over time",
+   "work": "The fast P-wave path through the anisotropic inner core shifts eastward over time.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y) the fastest route for P waves is shifting eastward over time",
+   "work": "P waves traverse the inner core along a fast axis; faster (eastward) rotation shifts that path eastward",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1057,7 +2107,17 @@
   "correct": "300",
   "team_right": false,
   "bot": "300",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "300 mOsm/L",
+   "work": "50 g/L ÷ 180 g/mol = 0.278 mol/L = 278 mOsm/L, which rounds to 300.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "300",
+   "work": "5% is about 50 g/L; 50/180 = 0.278 mol/L = 278 mOsm/L, since glucose does not dissociate. This rounds to 300.",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1067,7 +2127,17 @@
   "correct": "Z, carbon dioxide",
   "team_right": true,
   "bot": "Z, carbon dioxide",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z, carbon dioxide",
+   "work": "The deviation from R is largest for the least ideal gas, which here is CO2.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, carbon dioxide",
+   "work": "CO2 has the strongest intermolecular attractions (largest van der Waals a), so it is the least ideal",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1077,7 +2147,17 @@
   "correct": "Three only",
   "team_right": false,
   "bot": "3 only",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "3 only",
+   "work": "Dimerization is second order and entropically disfavored. For second order, half-life is 1/(k[A]), which increases as [A] falls.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "3 only",
+   "work": "Second order, so 1 is false; two molecules become one, so entropy decreases and 2 is false; half-life = 1/(k[A]) grows as [A] falls, so 3 is true",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1087,7 +2167,17 @@
   "correct": "Sodium",
   "team_right": false,
   "bot": "Sodium",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Sodium",
+   "work": "The Fraunhofer D lines are a sodium doublet.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Sodium",
+   "work": "The Fraunhofer D lines at 589.0 and 589.6 nm are from sodium.",
+   "ok": true
+  }
  },
  {
   "v": "v0H_vISF2mA",
@@ -1097,7 +2187,17 @@
   "correct": "45 pi",
   "team_right": true,
   "bot": "45π",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "45π",
+   "work": "The full slant height is 10, so the lateral area is 60π. The removed cone has r = 3 and slant 5, so its area is 15π. The difference is 45π.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "45π",
+   "work": "Slant height = 10; full lateral area = 60π; the removed top cone has 1/4 of that = 15π; 60π − 15π = 45π",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1107,7 +2207,17 @@
   "correct": "Y, it was thick shortly after formation but has since thinned due to solar wind",
   "team_right": true,
   "bot": "Y, it was thick shortly after formation but has since thinned due to solar wind",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Y, it was thick shortly after formation but has since thinned due to solar wind",
+   "work": "Mars once had a thicker atmosphere that was largely stripped by the solar wind.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Y, it was thick shortly after formation but has since thinned due to solar wind",
+   "work": "Early Mars had a thick atmosphere, later stripped by the solar wind after its magnetic field was lost",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1117,7 +2227,17 @@
   "correct": "One",
   "team_right": false,
   "bot": "1 only",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1 only",
+   "work": "Ligand fields raise some d orbitals above the free-ion level. The splitting is unequal, so they are no longer degenerate.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1 only",
+   "work": "1 is true; the ligand field splits the d orbitals, so they are not raised equally and are not degenerate, making 2 and 3 false",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1127,7 +2247,17 @@
   "correct": "Semimetal",
   "team_right": false,
   "bot": "Semimetals",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Semimetals (Weyl semimetals)",
+   "work": "Weyl points joined by Fermi arcs define Weyl semimetals.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Semimetals",
+   "work": "Weyl semimetals are a type of semimetal",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1137,7 +2267,17 @@
   "correct": "8I",
   "team_right": false,
   "bot": "8I",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "8I",
+   "work": "Taking the intended axis as the same propeller-style perpendicular axis through the center, I ∝ ML². Doubling the length doubles M, giving a factor of 2·4 = 8. The transcript says 'symmetry axis', but the longitudinal axis would depend on the radius and could not be written in terms of I alone.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "8I",
+   "work": "I = ML^2/12. Same density and twice the length gives 2M and 2L, so the factor is 2*4 = 8, taking the rotation to be about the same central propeller axis.",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1147,7 +2287,17 @@
   "correct": "1.5",
   "team_right": false,
   "bot": "-1.5",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "-1.5 V",
+   "work": "V = kq/r gives about 3.0 V at 3 m and 1.5 V at 6 m, so ΔV = -1.5 V.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "-1.5",
+   "work": "ΔV = kq(1/6 - 1/3) = 8.99(-1/6) ≈ -1.5",
+   "ok": false
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1157,7 +2307,17 @@
   "correct": "W, simple cuboidal",
   "team_right": false,
   "bot": "W, simple cuboidal",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "W, simple cuboidal",
+   "work": "Kidney tubules are mostly lined by simple cuboidal epithelium.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "W, simple cuboidal",
+   "work": "Kidney tubules are lined mainly by simple cuboidal epithelium",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1167,7 +2327,17 @@
   "correct": "root 17",
   "team_right": false,
   "bot": "√17",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "√17",
+   "work": "Mean is 10. Squared deviations are 9, 9, 1, 49, totaling 68. Population variance is 68/4 = 17.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "√17 (about 4.12)",
+   "work": "Mean = 40/4 = 10; squared deviations 9+9+1+49 = 68; 68/4 = 17; population SD = sqrt(17).",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1177,7 +2347,17 @@
   "correct": "Z, plus 40",
   "team_right": false,
   "bot": "Z, plus 40",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "Z: +40 mV",
+   "work": "The usual textbook account has the delayed K+ channels opening near the peak of the action potential, about +40 mV. Physiologically they begin activating near −30 mV, so the question is somewhat ambiguous.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "Z, plus 40",
+   "work": "In the textbook model, voltage-gated K+ channels open near the peak of the action potential, about +30 to +40 mV",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1187,7 +2367,17 @@
   "correct": "x = -5t + 4, y = -6t - 2, z = 2t + 8",
   "team_right": true,
   "bot": "x = 4 - 5t, y = -2 - 6t, z = 8 + 2t",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "x = 4 - 5t, y = -2 - 6t, z = 8 + 2t",
+   "work": "Use the point (4, -2, 8) and direction <-5, -6, 2>.",
+   "ok": true
+  },
+  "opus2": {
+   "a": "x = 4 - 5t, y = -2 - 6t, z = 8 + 2t",
+   "work": "Point (4,-2,8) plus t times direction (-5,-6,2)",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1197,7 +2387,17 @@
   "correct": "1",
   "team_right": false,
   "bot": "1.0",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "1.0 N·m²/C",
+   "work": "Φ = |q|/ε₀ = 9.0e-12 / 8.85e-12 ≈ 1.0",
+   "ok": true
+  },
+  "opus2": {
+   "a": "1.0",
+   "work": "Gauss's law: 9.0e-12 / 8.85e-12 = 1.017",
+   "ok": true
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1207,7 +2407,17 @@
   "correct": "3, 2, 1",
   "team_right": false,
   "bot": "3, 2, 1 (amide, ester, ketone)",
-  "bot_right": false
+  "bot_right": false,
+  "sonnet": {
+   "a": "2, 3, 1 (ester < imide < ketone)",
+   "work": "Ester oxygen donation lowers electrophilicity most. The imide nitrogen lone pair is split between two carbonyls. Ketones are the most electrophilic.",
+   "ok": false
+  },
+  "opus2": {
+   "a": "3, 2, 1 (amide, ester, ketone)",
+   "work": "'Imide' is probably a mis-heard 'amide'. N donates more strongly than O, so amide < ester < ketone",
+   "ok": false
+  }
  },
  {
   "v": "xocF4fyY55k",
@@ -1217,6 +2427,16 @@
   "correct": "66",
   "team_right": true,
   "bot": "66",
-  "bot_right": true
+  "bot_right": true,
+  "sonnet": {
+   "a": "66",
+   "work": "C(11,2) + 11 = 55 + 11 = 66",
+   "ok": true
+  },
+  "opus2": {
+   "a": "66",
+   "work": "C(11,2) + 11 = 55 + 11 = 66",
+   "ok": true
+  }
  }
 ]
