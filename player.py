@@ -239,14 +239,37 @@ def agree(a, b):
     return bool(x and y) and (x <= y or y <= x)
 
 
+HOLD = .84                                                       # learn_hold.py: right 88% of the time on held-out questions
+HOLD_W = [[0.2094, 0.0729, 0.1518, 0.0306, -0.4094, 3.3395, 2.6799, -0.1239, 0.0034, -0.0213, 0.1515], -1.7814]
+
+
+def hold_feats(slow, fast, words):
+    """what the checks so far (oldest first) say about whether the answer will hold"""
+    s, lo = slow[-1], lambda p: np.log(max(p, .01) / (1.01 - min(p, 1)))
+    run = next((i for i, c in enumerate(reversed(slow)) if not agree(c["a"], s["a"])), len(slow))
+    f = fast[-1] if fast else {"a": "", "p": 0}
+    ag = bool(f["a"]) and agree(f["a"], s["a"])
+    fr = next((i for i, c in enumerate(reversed(fast)) if not agree(c["a"], s["a"])), len(fast))
+    return [lo(s["p"]), lo(min(c["p"] for c in slow[-run:][-4:])), min(run, 5), run >= 2, run >= 3, ag * f["p"], (not ag) * f["p"], ag, min(fr, 5),
+            min(words, 60) / 20, len({c["a"].lower()[:8] for c in slow}) / 5]
+
+
 def steady(plan, txt):
-    """before anything is asked: the thinking stream's last three checks say the same, each 80% sure, and the quick one agrees at 70%. Right 37 of 39 times on recorded questions,
-    where one confident check is right 80%. Quizbowl asks only in its last words. Not for choices or lists"""
+    """before anything is asked: will the answer hold? Any of: the thinking stream says the same three checks running at 85%, or at 80% with the quick one agreeing at 70%,
+    or the learned number clears HOLD. Written questions: 59 buzzes, 88% right (29, 90% without the learned number). Not for choices or lists"""
     if B.is_mc(txt) or LIST.search(txt):
         return False
-    k = [c for c in plan if not c.get("quick")][-3:]
-    f = next((c for c in reversed(plan) if c.get("quick")), None)
-    return len(k) == 3 and bool(f) and f["p"] >= .7 and min(c["p"] for c in k) >= .8 and all(agree(c["a"], k[-1]["a"]) for c in [*k, f])
+    slow, fast = ([c for c in plan if bool(c.get("quick")) == q] for q in (False, True))
+    n = len(HEAD.sub("", txt).split())
+    if not slow or n < MIN_WORDS:
+        return False
+    k = slow[-3:]
+    if len(k) == 3 and all(agree(c["a"], k[-1]["a"]) for c in k):
+        low = min(c["p"] for c in k)
+        if low >= .85 or low >= .8 and fast and fast[-1]["p"] >= .7 and agree(fast[-1]["a"], k[-1]["a"]):
+            return True
+    w, b = HOLD_W
+    return 1 / (1 + np.exp(-(np.dot(w, np.array(hold_feats(slow, fast, n), float)) + b))) >= HOLD
 
 
 def both_sure(plan, txt):
@@ -422,8 +445,10 @@ if __name__ == "__main__":
     p.tick(9); assert not p.buzz; p.plan.append({"t": 8, "lat": 1, "a": "7", "p": .2, "quick": False}); p.tick(9); assert p.buzz
     assert not really("Physics, short answer. A Wien filter is used in electron microscopes in order to only allow charged particles")
     assert not really("Solid oxide electrolysis cells show promise for the production of H2, which") and really("In plants, which hormone") and really("In plants, which of the") and not really("mRNA, which leaves the nucleus")
-    lac = [{"a": a, "p": p, "quick": q} for a, p, q in (("Lactate", .96, False), ("lactate", .72, True), ("Lactate", .95, False), ("Lactate (sodium lactate)", .9, False))]
-    assert steady(lac, "Chemistry, short answer. This substance is") and not steady(lac[1:], "This substance is") and not steady([*lac, {"a": "water", "p": .7, "quick": True}], "This substance is") and not steady(lac, "Chemistry, multiple choice. This")
+    long = "Chemistry, short answer. This substance is the third most concentrated ingredient behind sodium and chloride in"
+    lac = [{"a": a, "p": p, "quick": q} for a, p, q in (("Lactate", .96, False), ("lactate", .3, True), ("Lactate", .95, False), ("Lactate (sodium lactate)", .9, False))]
+    assert steady(lac, long) and not steady(lac, "Chemistry, short answer. This") and not steady(lac, long.replace("short answer", "multiple choice"))
+    assert not steady([*lac[:3], {"a": "Sulfate", "p": .5, "quick": False}], long) and not steady(lac[:2], long)
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

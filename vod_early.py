@@ -180,7 +180,7 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
             if len(hit):
                 k, why = ms[hit[0]][0], "early"
     if bar is not None and STEADY:
-        t = next((t for t, x in moments(plan, heard) if t < k and steady([c for c in plan if c["t"] + c["lat"] <= t], x)), None)
+        t = next((t for t, x in moments(plan, heard) if t < k and steady(sorted((c for c in plan if c["t"] + c["lat"] <= t), key=lambda c: c["t"] + c["lat"]), x)), None)
         if t is not None:
             k, why = t, "steady"
     if k > 1e8:
