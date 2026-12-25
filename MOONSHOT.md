@@ -100,3 +100,7 @@ All four matches, Sonnet 5.6, tossups, margin a match, bar chosen on the other t
 - Worse audio (2016, nova-3, bar 90%): clean +76, far mic +64, 1.35x reading +64, awful room +8 (28% of words changed, 6 wrong interrupts).
 - Memorised? (`vod_memory.py`) Asked for the four choices from the stem, both models got all four in 1 of 122; no sign of recitation.
   Not proof: the matches are old and public, and NSBA-4 has been public since July 2026, before the October 2026 cutoff.
+
+**Preemptive buzz** (`vod_preempt.py`, Flux, Jev reads the words alone, Sonnet answers in the 2.2 s window): no gain. Best setting +65 vs +66
+without. 39 of 45 preemptive buzzes were right, but net it wins 3 new tossups and throws away 2, plus 1 extra wrong interrupt. None of the
+seven 2016 tossups still lost on speed changed except #33.
