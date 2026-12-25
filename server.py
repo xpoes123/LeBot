@@ -196,7 +196,7 @@ async def play(ws: WebSocket):
     import websockets
     import player
     import vod_bench
-    from vod_quick_call import TERSE
+    from vod_quick_call import WAYS
     global _claude
     if not _key_ok(ws.query_params.get("key", "")):
         return await ws.close(code=1008)
@@ -224,7 +224,9 @@ async def play(ws: WebSocket):
         c, r = None, {}
         try:
             s = time.perf_counter()
-            r = odds.read(await _claude.messages.create(**odds.args(model, TERSE if quick else odds.ASK, heard, cat, 8)), heard, usd_in, usd_out, s)
+            a = odds.args(*(WAYS["opus5"] if quick else (model, odds.ASK)), heard, cat, 8)
+            a["extra_body"] |= {"thinking": {"type": "disabled"}} if quick else {}
+            r = odds.read(await _claude.messages.create(**a), heard, *((5, 25) if quick else (usd_in, usd_out)), s)
             c = {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": r["p"], "quick": quick}
         except Exception as e:
             r = {"error": repr(e)[:200]}
@@ -275,7 +277,7 @@ async def play(ws: WebSocket):
                         jobs.add(j)
                         j.add_done_callback(jobs.discard)
                 if p.buzz and (c := p.answer(t)):
-                    return await say(type="answer", t=round(t, 2), guess=c["a"], p=c["p"], quick=c["quick"])
+                    return await say(type="answer", t=round(t, 2), guess=player.letter(c["a"]) or c["a"], p=c["p"], quick=c["quick"])
                 if p.buzz and t > p.buzz["t"] + 6:
                     return await say(type="answer", t=round(t, 2), guess="UNKNOWN", p=0, quick=False)
                 await asyncio.sleep(.02)

@@ -47,6 +47,9 @@ def ask(vs):
     print("checks", len(todo), "failed", sum("lat" not in c for _, c in todo))
 
 
+PAUSE_S = 1.5
+
+
 def end_time(h):
     """when the live runner would call the question over, right or wrong"""
     for i, (t, txt) in enumerate(h):
@@ -57,8 +60,8 @@ def end_time(h):
             return t, "choice Z"
         if B.ends_question(txt) and len(txt.split()) >= 10 and nxt - t >= O.QUIET_S:
             return t + O.QUIET_S, "question mark"
-        if O.started(txt) and nxt - t >= 1.5:
-            return t + 1.5, "pause"
+        if O.started(txt) and nxt - t >= PAUSE_S:
+            return t + PAUSE_S, "pause"
     return 1e9, "never"
 
 

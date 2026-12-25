@@ -3,7 +3,7 @@
   one     NSBA season 1: LeBot in every room (real audio), then against all ~40 students at once
   four    NSBA 4: LeBot reading the text vs every room's exact buzz words, then against the whole field at once
   python3 nsba_field.py one|four [window] [seconds the reader runs on]"""
-import collections, difflib, json, re, sys
+import collections, difflib, json, os, re, sys
 import numpy as np
 
 CMD, ARGS = sys.argv[1], sys.argv[2:]
@@ -48,8 +48,8 @@ def make_map():
 
 
 def lebot(plan, heard, model, gold=None):
-    E.QSURE = .95
-    return E.play(plan, heard, model, .9 if E.WIN < 1.9 else .86, gold=gold and gold[0])
+    E.QSURE = .92 if "o" in E.FAST else .95
+    return E.play(plan, heard, model, float(os.environ.get("EARLY", .88)), gold=gold and gold[0])
 
 
 def tally(name, rows):

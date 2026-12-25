@@ -1,9 +1,11 @@
 """The live tossup player: buzz first, answer after. Same rules as the simulations in vod_early.py and vod_lists.py, which import their features and rules from here.
-Two Sonnet streams (thinking, and quick = answer only) check the transcript every STEP seconds. Whichever comes first buzzes:
-  sure       a check comes back sure enough (thinking 92%, quick 95%): answer with it
+Two streams (Sonnet 5.6 thinking; quick = Opus 5 with thinking off, 0.46 s) check the transcript every STEP seconds. Whichever comes first buzzes:
+  sure       a check comes back sure enough (92%): answer with it
   early      the local model says a buzz now will have the right answer inside the window
   last item  one word into the last item of an "identify all" or ordering question
+  heard choice   the answer is known in words and a choice that says it has just been read: buzz with its letter, no model call
   end        choice Z started, a "?" and 0.4 s of quiet, or 1.5 s of silence
+Multiple choice: an answer in words must be the choice word for word (rule 3-3), so it never buzzes by its own certainty.
 After a buzz the newest check inside the window is the answer.
   python3 player.py export     player_train.npz from the recorded tossups (needs ~/data/lebot)
   python3 player.py [window]   self-check: same decisions as vod_early.play on recorded games"""
@@ -23,8 +25,9 @@ import vod_odds as O
 from vod_dense import HEAD, MIN_WORDS, STEP
 
 TRAIN = Path(__file__).parent / "player_train.npz"
-BARS = {1.5: .90, 2.2: .86}      # answer window: early-buzz bar, picked in vod_early.py
-SURE = {False: .92, True: .95}   # quick stream?: how sure one check must be to buzz on its own
+BARS = {1.5: .88, 2.2: .88}      # answer window: early-buzz bar, picked in vod_mc.py
+SURE = {False: .92, True: .92}   # quick stream?: how sure one check must be to buzz on its own
+MATCH = .6                       # how sure an answer in words must be for the heard-choice rule
 RUN = .5                         # the reader finishes the word after a buzz
 
 norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
@@ -49,6 +52,7 @@ def last_item(txt):
     return len(re.findall(r"\w+", txt[at:]))
 
 
+letter = lambda a: (m := re.match(r"\(?([WXYZ])\)?(?:$|[\s,.:)-])", str(a).strip())) and m[1]      # "Z, 4.0" -> "Z"
 SMALL = set("a an the of in to by for with and or is are it its at on from as that be".split())
 NUM = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), "0 1 2 3 4 5 6 7 8 9 10 11 12".split()))
 
@@ -130,10 +134,13 @@ class Player:
 
     def _decide(self, t):
         x = self.text
+        known = next((c for c in reversed(self.plan) if not letter(c["a"]) and c["p"] >= MATCH), None)
         if B.is_mc(x) and C.choice_at(x, 3) is not None:
             self._buzz(t, "choice Z")
         elif self.lists and (last_item(x) or 0) >= 1:
             self._buzz(t, "last item")
+        elif known and (k := named_choice(known["a"], x)):
+            self._buzz(t, "heard choice", {**known, "a": k})
         elif O.started(x) and self.model([feats(self.plan, x, t)])[0] >= self.bar:
             self._buzz(t, "early")
 
@@ -156,7 +163,7 @@ class Player:
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
             return
-        if c["p"] >= SURE[c["quick"]]:
+        if c["p"] >= SURE[c["quick"]] and (letter(c["a"]) or not B.is_mc(c["heard"])):
             self._buzz(t, "sure", c)
         else:
             self._decide(t)
@@ -183,6 +190,7 @@ class Player:
 def export():
     sys.argv = ["x", "1.5", ".5"]
     import vod_early as E
+    assert E.FAST == "ot", "train on the streams the server runs"
     items, out = E.text_sets() + [x for v in E.FOUR for x in E.match(v).values()], {}
     for w in BARS:
         E.WIN = w
@@ -239,7 +247,7 @@ if __name__ == "__main__":
         E.WIN, m, n, bad = w, load(w), 0, []
         for v in E.NSBA:
             for k, (plan, heard) in E.match(v).items():
-                a, b = E.play(plan, heard, m, BARS[w]), replay(plan, heard, m, w)
+                a, b = E.play(plan, heard, m, BARS[w], gold="W"), replay(plan, heard, m, w)
                 n += 1
                 if (a[0] is None) != (b[0] is None) or a[0] is not None and (abs(a[0] - b[0]) > .03 or a[2] != b[1]):
                     bad.append((v, k, a, b))

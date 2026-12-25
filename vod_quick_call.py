@@ -1,5 +1,5 @@
 """One Sonnet or Haiku check through claude -p, in the thinking (now) or answer-only (terse) form."""
-import json, re, subprocess
+import json, os, re, subprocess
 import odds
 
 TERSE = odds.ASK.replace('For calculations put the brief arithmetic in "work", otherwise leave "work" out. ', '').replace('{"work": "...", "a": "answer", "p": 0-100}', '{"a": "answer", "p": 0-100}') + " Answer instantly from recall, in as few words as possible."
@@ -13,6 +13,7 @@ CONTENT = "if no choice has been read, answer with the content."
 WORDS = ("if no choice has been read, a spoken answer counts only if it is the right choice WORD FOR WORD, and you have not heard the wording: answer with the likeliest exact wording of the right choice (the shortest form that fits the "
          "question's grammar, no explanation, no parentheses), and let p be the chance that the wording matches exactly.")
 WAYS |= {"think exact": ("claude-sonnet-5-6", odds.ASK.replace(CONTENT, WORDS)), "quick exact": ("claude-sonnet-5-6", TERSE.replace(CONTENT, WORDS))}
+WAYS["opus5"] = ("claude-opus-5", WAYS["quick exact"][1])         # thinking off: the real API answers in 0.46 s median
 assert all(WORDS in WAYS[w][1] for w in ("think exact", "quick exact"))
 assert all(FREE in WAYS[w][1] for w in ("think free", "quick free"))
 assert TERSE.count("work") == 1, TERSE       # only "work out the right content" remains
@@ -24,7 +25,8 @@ def one(job):
     for _ in range(2):
         try:
             r = subprocess.run(["claude", "-p", "--model", model, "--effort", "low", "--tools", "", "--strict-mcp-config", "--setting-sources", "", "--output-format", "json"],
-                               input=prompt + "\n\n" + json.dumps({"category": q["cat"], "heard": heard}), capture_output=True, text=True, timeout=60)
+                               input=prompt + "\n\n" + json.dumps({"category": q["cat"], "heard": heard}), capture_output=True, text=True, timeout=60,
+                               env={**os.environ, "MAX_THINKING_TOKENS": "0"} if way == "opus5" else None)
             d = json.loads(r.stdout); g = json.loads(re.search(r"\{.*\}", d["result"], re.S).group())
             c.update(a=odds.fix_letter(str(g["a"]), heard), p=float(g["p"]) / 100, lat=d["duration_api_ms"] / 1000, out=d["usage"]["output_tokens"], model=list(d.get("modelUsage", {})))
             return
