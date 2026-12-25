@@ -117,6 +117,17 @@ _NAMED = re.compile(r"(?i)\b(?:(?:le|lee|la|the|li|ro)[ -]?bots?|bots?|liba|lebe
 _OPEN = re.compile(r"(?i)\btoss[ -]?(?:up|of)\b|\b(?:multiple|model|muscle) choice\b|\b(?:short|chart) answer|\b(?:biology|chemistry|physics|math|maths|energy|space|science|files|toss-up)\W+(?:[\w']+\W+){0,3}?(?:answer|answered|choice)\b")
 
 
+_MISHEARD = ((re.compile(r"(?i)\b(?:model|muscle) choice\b"), "multiple choice"),
+             (re.compile(r"(?i)\b((?:biology|chemistry|physics|maths?|energy|space|science)\W+)(?:chart|should|food|showed|for) answer(?:ed)?\b"), r"\1short answer"))
+
+
+def tidy(txt):
+    """the format words as the transcriber mangles them: "physics model choice" was taken for a short answer, so LeBot buzzed before the choices"""
+    for rx, to in _MISHEARD:
+        txt = rx.sub(to, txt, count=1)
+    return txt
+
+
 def opening(txt):
     """where the question being read starts, or None while people are only talking: "toss-up", "physics, short answer" and what the transcriber makes of them. The last one counts"""
     at = None
@@ -464,6 +475,7 @@ if __name__ == "__main__":
     assert not steady([*lac[:3], {"a": "Sulfate", "p": .5, "quick": False}], long) and not steady(lac[:2], long)
     assert opening("so that toss was funny, good choice, what do you think?") is None and opening("Also seventeen, Math chart answered. What is") == 16 and opening("Toss-up chemistry model choice: the") == 0
     assert opening("that toss-up was so hard I thought, no way anyone gets it. Okay. Physics, short answer. What") == 65
+    assert B.is_mc(tidy("physics model choice, a rowboat")) and tidy("Toss-up math should answer. What") == "Toss-up math short answer. What" and tidy("What should answer the model") == "What should answer the model"
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

@@ -316,7 +316,7 @@ async def play(ws: WebSocket):
                 text = " ".join(x for _, x in sorted(turns.items()) if x)
                 if not text:
                     continue
-                latest = text
+                latest = text = player.tidy(text)
                 if ws.query_params.get("gate") and not p.buzz and not human.is_set():
                     at = player.opening(text)
                     if at is not None and (closed or base is None or at > base + 25):       # a new opening: what came before was talk
