@@ -200,9 +200,25 @@ def load(window):
     return Early(d["X"].astype(float), d[f"y{window}"], d["w"])
 
 
+def agree(a, b):
+    """two answers in words that say the same"""
+    x, y = _stems(a), _stems(b)
+    return bool(x and y) and (x <= y or y <= x)
+
+
+def both_sure(plan, txt):
+    """strong opponent only: both streams give the same answer. Before the words ask anything one must be 95% sure, after that 70% and 80% are enough. Not for choices or lists"""
+    k, f = (next((c for c in reversed(plan) if bool(c.get("quick")) == q), None) for q in (False, True))
+    if not k or not f or B.is_mc(txt) or LIST.search(txt) or "UNKNOWN" in (k["a"].upper(), f["a"].upper()) or not agree(k["a"], f["a"]):
+        return False
+    lo, hi = sorted((k["p"], f["p"]))
+    return hi >= .95 and lo >= .8 or bool(REALLY.search(HEAD.sub("", txt))) and hi >= .8 and lo >= .7
+
+
 class Player:
     """One question. hear() / result() / tick() with the time in seconds; .buzz is set once it buzzes. No I/O, so recordings replay exactly."""
-    def __init__(self, model, window=1.5, lists=True):
+    def __init__(self, model, window=1.5, lists=True, strong=False):
+        self.strong = strong
         self.model, self.window, self.bar, self.lists = model, window, BARS[window], lists
         self.text, self.changed, self.plan, self.buzz = "", 0.0, [], None
         self.sent, self.seen, self.out = -9.0, "", {}          # out: checks in flight {id: time sent}
@@ -227,6 +243,8 @@ class Player:
             self._buzz(t, "heard choice", {**known, "a": k})
         elif O.started(x) and REALLY.search(HEAD.sub("", x)) and self.model([feats(self.plan, x, t)])[0] >= (OVER if over(x) else self.bar):
             self._buzz(t, "early")
+        elif self.strong and O.started(x) and both_sure(self.plan, x):
+            self._buzz(t, "both agree")
 
     def want(self, t):
         """the text to send to both streams now, or None"""
@@ -331,6 +349,10 @@ if __name__ == "__main__":
     check()
     assert from_head("Correct. Next one, Earth and space, multiple choice. Which") == "Earth and space, multiple choice. Which" and from_head("What is chemistry") == "What is chemistry"
     assert recognized("which robot is", "which robot is the best LeBot") and not recognized("which robot is", "Which robot is the")
+    two = [{"a": "action", "p": .85, "quick": True}, {"a": "Action (S)", "p": .96, "quick": False}]
+    early = "Physics, short answer. The integral of the Lagrangian with respect to"
+    assert both_sure(two, early) and not both_sure([two[0], {**two[1], "p": .9}], early) and both_sure([two[0], {**two[1], "p": .75}], early + " time is what")
+    assert not both_sure([two[0], {**two[1], "a": "work"}], early) and not both_sure(two, "Physics, multiple choice. " + early[23:])
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}

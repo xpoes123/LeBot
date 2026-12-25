@@ -33,7 +33,7 @@ GUILD = 1477512815580545197        # the only server it answers in: the bot is p
 WINDOW = 1.5
 QUIET_LEAVE_S = 1200
 SILENCE = b"\xf8\xff\xfe"
-WHY = {"sure": "sure of the answer", "early": "expects to have it in time", "last item": "last item started", "heard choice": "heard its choice", "choice Z": "choice Z started",
+WHY = {"sure": "sure of the answer", "early": "expects to have it in time", "last item": "last item started", "heard choice": "heard its choice", "both agree": "both models agree", "choice Z": "choice Z started",
        "question mark": "question over", "pause": "reader stopped"}
 log = logging.getLogger("lebot")
 
@@ -88,7 +88,8 @@ class Ears:
 
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True):
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False):
+        self.strong = strong
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
         self.level, self.voice_at = 0.0, 0.0            # how loud the reader usually is, when they last spoke
@@ -128,7 +129,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -174,7 +175,8 @@ def spoken(answer):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, player, bonuses=False):
+    def __init__(self, vc, channel, reader, player, bonuses=False, strong=False):
+        self.strong = strong
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts = {}
         self.vc, self.channel, self.reader, self.player = vc, channel, reader, player
@@ -232,7 +234,7 @@ class Game:
 
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode)
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong)
         self.task = asyncio.create_task(self.guard(q))
 
     def quiet(self):
@@ -417,7 +419,8 @@ def make_bot():
 
     @bot.slash_command(guild_ids=[GUILD], description="LeBot joins your voice channel and plays while you read tossups")
     async def duel(ctx, player: discord.Option(discord.Member, "who plays LeBot: they can buzz by just talking", required=False),
-                   bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False)):
+                   bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
+                   strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -427,7 +430,7 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player, bonuses)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, player, bonuses, strong)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
