@@ -284,14 +284,14 @@ async def play(ws: WebSocket):
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
 
     async def turbo(heard, sent):
-        """?fast=1: Opus 5.5 in fast mode, a third opinion that comes back .45 s before the thinking one. Heard only when it is 80% sure: right on 98 of 99 such recorded checks (vod_fast.py, vod_latency.py fast)"""
+        """?fast=1: Opus 5.5 in fast mode, a third opinion that comes back .45 s before the thinking one. Heard only when it is 70% sure: right on 123 of 127 such recorded checks (vod_fast.py, vod_latency.py fast)"""
         try:
             s = time.perf_counter()
             r = odds.read(await _claude.messages.create(**vod_fast.ARGS(heard, cat)), heard, 8, 40, s)
         except Exception as e:
             r = {"error": repr(e)[:200]}
-        if r.get("p", 0) >= .8:
-            p.result(now(), {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": float(np.interp(r["p"], [.8, .9, 1], [.92, .96, 1])), "quick": False, "form": False})
+        if r.get("p", 0) >= .7:
+            p.result(now(), {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": float(np.interp(r["p"], [.7, .9, 1], [.92, .96, 1])), "quick": False, "form": False})
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=False, fast=True, **r)
 
     _hints = _hints or await asyncio.to_thread(ears.Hints)
