@@ -11,7 +11,7 @@ import vod_cuts as C
 import vod_nsba as N
 import vod_odds as O
 from vod_dense import HEAD
-from player import ASKS, newest, really, steady, ONEWORD, one_way, Early, feats, letter, named_choice, over
+from player import ASKS, newest, really, steady, ONEWORD, one_way, as_choice, fits, Early, feats, letter, named_choice, over
 
 WIN, RUN = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5, float(sys.argv[2]) if len(sys.argv) > 2 else .5
 STREAM = sys.argv[3] if len(sys.argv) > 3 else "both"
@@ -151,6 +151,9 @@ SHARE = float(os.environ.get("SHARE", .05))      # ... and they carry at least t
 ONEWORD = float(os.environ.get("ONEWORD", ONEWORD))
 
 
+FITS = os.environ.get("FITS", "1") == "1"         # buzz on an answer worded like the first choice
+
+
 def second_opinion(c, _seen={}, _ix=[]):
     import player
     if not _ix:
@@ -165,13 +168,20 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
     """-> (time, right?, why). bar None: today's rule (Sonnet itself says it is sure). gold: the right letter, needed for the heard-choice rule"""
     k, why = N.end_time(heard)
     ok = lambda c: WORDS or letter(c["a"]) or not B.is_mc(c["heard"])
-    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and (ok(c) or c["p"] >= ONEWORD and one_way(c["a"])) and (not ASKED or really(c["heard"]))], default=1e9)
+    t = min([c["t"] + c["lat"] for c in plan if (c["p"] >= (QSURE if c.get("quick") else SQSURE if c.get("sq") else sure) or c["p"] >= SECOND and second_opinion(c)) and (ok(c) or c["p"] >= ONEWORD and one_way(as_choice(c["a"], c["heard"]))) and (not ASKED or really(c["heard"]))], default=1e9)
     if t < k:
         k, why = t, "sure"
     if MATCH <= 1:
         t, x = heard_choice(plan, heard, MATCH)
         if t < k:
             k, why = t, "heard choice"
+    if FITS:
+        def fit(t, x):
+            c = next((c for c in sorted((c for c in plan if c["t"] + c["lat"] <= t and not c.get("quick")), key=lambda c: -c["t"])), None)
+            return c if c and B.is_mc(x) and fits(c, x) else None
+        t, c = next(((t, c) for t, x in moments(plan, heard) if t < k and (c := fit(t, x))), (1e9, None))
+        if t < k:
+            k, why, fitted = t, "worded like W", c
     if bar is not None:
         ms = [(t, x) for t, x in moments(plan, heard) if t < k and really(x)]
         if ms:
@@ -185,6 +195,8 @@ def play(plan, heard, model, bar, sure=.92, gold=None):
             k, why = t, "steady"
     if k > 1e8:
         return None, False, why
+    if why == "worded like W":
+        return k, bool(fitted["ok"]), why
     if why == "heard choice":
         return k, x == gold, why
     if why == "sure":

@@ -415,7 +415,7 @@ async def play(ws: WebSocket):
                     return await ruling() if extra else None
                 await asyncio.sleep(.02)
         tasks = [asyncio.create_task(x()) for x in (up, down, clock)]
-        done, _ = await asyncio.wait(tasks, timeout=LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)
+        done, _ = await asyncio.wait(tasks, timeout=900 if ws.query_params.get("recognize") else LISTEN_MAX_S, return_when=asyncio.FIRST_COMPLETED)      # Discord: people talk for minutes between questions
         failed = next((t.exception() for t in done if t.exception()), None)
         for t in [*tasks, *jobs, *warm, *explaining]:
             t.cancel()

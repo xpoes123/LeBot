@@ -201,6 +201,41 @@ def one_way(a):
     return not letter(a) and bool(re.fullmatch(r"[A-Za-z-]{3,}|[-+]?[\d.,/]+%?", a))
 
 
+_root = lambda w: re.sub(r"(ies|es|s)$", "", w)
+
+
+def as_choice(a, txt):
+    """multiple choice, before the choices: the answer without the words the question has said already, when one word is left. "What type of galaxy" -> "elliptical", not "elliptical galaxy";
+    that is how the choices are written (bank questions: 38 of 41 word for word at 90%, 35 without this)"""
+    if letter(a) or not B.is_mc(txt) or C.choice_at(txt, 0) is not None:
+        return a
+    said = {_root(w) for w in re.findall(r"[a-z]+", re.split(r"(?i)\b(?:which|what)\b", txt)[-1].lower())} - {""}
+    w = re.sub(r"(?i)^(?:the|an?)\s+", "", re.sub(r"\s*\(.*?\)", "", str(a)).strip(" .")).split()
+    n = len(w)
+    while n > 1 and _root(w[n - 1].lower()) in said:
+        n -= 1
+    n -= n > 1 and w[n - 1].lower() in ("of", "the")            # "first law of thermodynamics"
+    return w[0] if n == 1 and one_way(w[0]) else a
+
+
+def fits(c, txt):
+    """multiple choice, only W read so far, the answer known in words from before: is it worded like W, so that it will be read just like that? "paralogous" after "W, orthologous" yes, a sentence no.
+    Written questions: one word with W's ending 19 of 19 right word for word from 60% up, any one word or number 26 of 29 at 92%, another shape 4 of 54"""
+    if letter(c["a"]) or C.choice_at(c["heard"], 0) is not None or not patterned(txt):
+        return False
+    w = re.sub(r"[\s.,;:?]*(?:\bx\b.*)?$", "", txt[C.choice_at(txt, 0) or len(txt):], flags=re.I | re.S).lower().split()
+    a = re.sub(r"^(?:the|an?)\s+", "", re.sub(r"\s*\(.*?\)", "", str(c["a"])).strip(" .").lower()).split()
+    if not w or not a or len(w) != len(a):
+        return False
+    marks = [set(re.findall(r"[/^*√]|(?<=\w)-", " ".join(z))) for z in (a, w)]          # 3/64 is no choice next to "2", "B-type" none next to "O"
+    if marks[0] != marks[1] or not re.search(r"\w", a[0]) or a[-1].endswith("s") and a[-1][-4:-1] == w[-1][-3:]:          # nor "phyllosilicates" next to "sorosilicate"
+        return False
+    digit = [bool(re.search(r"\d", " ".join(z))) or z[0] in NUM for z in (a, w)]
+    if len(a) == 1:
+        return digit[0] == digit[1] and c["p"] >= (.75 if not digit[0] and len(a[0]) > 4 and a[0][-3:] == w[0][-3:] else SURE[False])
+    return len(a) <= 3 and a[-1] == w[-1] and c["p"] >= .85                                        # "residual volume" after "W, tidal volume"
+
+
 def memory(a, txt, ix=None):
     """how much the most similar old questions back this answer: (share, closest one with it, closest one at all)"""
     if not a:
@@ -341,6 +376,8 @@ class Player:
             self._buzz(t, "last item")
         elif known and (k := named_choice(known["a"], x)):
             self._buzz(t, "heard choice", {**known, "a": k})
+        elif known and (c := next((c for c in reversed(self.plan) if not c["quick"]), known)) and fits(c, x):
+            self._buzz(t, "worded like W", c)
         elif O.started(x) and really(x) and self.model([feats(self.plan, x, t)])[0] >= ((self.over if over(x) else self.bar) if self.low(x) else max(self.bar, BARS[self.window])):
             self._buzz(t, "early")
         elif O.started(x) and steady(self.plan, x):
@@ -363,6 +400,7 @@ class Player:
 
     def result(self, t, c):
         """a check came back: c = {t sent, lat, heard, a, p, quick}"""
+        c["a"] = as_choice(c["a"], c["heard"])
         self.plan.append(c)
         self.plan.sort(key=lambda c: (c["t"], not c["quick"]))      # sent together: the thinking answer counts as the later one
         if self.buzz:
@@ -508,6 +546,14 @@ if __name__ == "__main__":
     q += " cosine of fifteen"; p.hear(2.1, q); assert p.want(2.1); p.result(2.6, {**say("1/4", .95, q, True), "t": 2.1}); assert p.answer(3.75)["a"] == "1/4"
     q = "earth and space multiple choice. Which of the following statements about tropical cyclones is true? W, they typically"
     assert pause(q) == 8 and pause(q + " form there. X, they do. Y, they") == 3 and pause(q[:-19]) == 3
+    q = "Biology, multiple choice. Genes separated by speciation are described by which of the following terms?"
+    for a, p, w, yes in (("Orthologous", .8, "paralogous", 1), ("Residual volume", .87, "tidal volume", 1), ("3", .93, "2", 1), ("Red (and far-red)", .93, "blue", 1), ("They are orthologous genes", .97, "paralogous", 0),
+                         ("sand", .8, "clay", 0), ("3/64", .97, "2", 0), ("B-type", .97, "O", 0), ("Phyllosilicates", .97, "Sorosilicate", 0), ("W", .97, "clay", 0)):
+        c = {"t": 1, "lat": 1, "heard": q, "a": a, "p": p, "quick": False}
+        assert fits(c, f"{q} W, {w}. X") == bool(yes) and not fits(c, q) and not fits(c, f"{q} W, {w}. X, this. Y, that"), a
+    p = Player(lambda X: [0], 1.5); p.hear(1, q); p.result(2, {"t": 1, "lat": 1, "heard": q, "a": "Orthologous", "p": .8, "quick": False}); assert not p.buzz
+    p.hear(3, q + " W, paralogous. X"); assert p.buzz["why"] == "worded like W" and p.answer(4.4)["a"] == "Orthologous"
+    assert [as_choice(a, "Space, multiple choice. " + x) for a, x in (("Elliptical galaxy", "This is what type of galaxy?"), ("First law of thermodynamics", "This is which law of thermodynamics?"), ("Tidal volume", "Which of these is it?"))] == ["Elliptical", "First", "Tidal volume"]
     signs = "Chemistry, multiple choice. Which of the following gives the signs of delta H and delta S?W: negative negative."
     assert patterned(signs) and patterned(signs + " X:") and patterned(signs + " X: negative positive. Y:") and patterned(signs.replace("W:", " w")) and not patterned(signs[:-10]) and not patterned(signs + " X: negative positive. Y: positive")
     p = Player(lambda X: [0], 1.5); p.hear(5, signs); c = {"t": 5, "lat": 1, "heard": signs, "a": "positive, positive", "p": .97, "quick": False}
