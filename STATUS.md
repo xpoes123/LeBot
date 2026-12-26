@@ -32,6 +32,8 @@
   It does sort LeBot's 70-90% guesses (right 49% where few people buzz yet, ~80% where many do), but adds nothing over the inputs the model has: gain -.02 points per tossup, 8 splits. Only 621 of the bank's 4,608 "buzz" questions have a position.
   **Anurag/dan's 34 first buzzes:** given the same words LeBot is right within 1.5 s on 23 of the 25 gradable by hand (25 with fast mode), 15 (18) a second earlier. So answers are fine, the moment is the problem.
   Learned bar .80 beats them to 6 (6 right), .71 to 12 (10 right), .62 to 21 (14 right); but on unseen replays points per tossup fall .94 (.89) -> .76 -> .39 -> -.17.
+  **Fast mode on two more NSBA matches (2026-12-25, $4.86): it holds.** The 70% bar was picked on L54LJ48LI54 only; on the two new ones it is right 159 of 170 at 70%+. Three matches together, LeBot minus humans, bar .84: +52 -> +88; humans .7 s faster +20 -> +48; 1.5 s faster -4 -> +8. Bar .76: +52 -> +88, +32 -> +64, -8 -> +20. Wrong interrupts 2 -> 2 (new two, .88), 5 -> 4 (.76).
+  Checking every .4-.5 s instead of .7 s (proxy: answers .2 s sooner, 306 unseen questions): +.05 +- .05 points per tossup. Not built.
   **Adapts during the game (2026-12-25, Discord default; off with crazy or confidence).** Opponents: who gets each first buzz, and whether they are right -> likely speed and accuracy -> the bar worth most (`bot.best_bar`, table `rival.json`): 84% to start, 76% after a run of fast right buzzes, 92% against slow players.
   Reader: median of the last 8 LeBot interrupts, from the third on: seconds read on after the beep, seconds until called on -> a timing model trained for that (`player.READERS`, `?read=&win=`). David on 2026-12-25: reads on 1.0 s, answer starts 2.6 s after the buzz; the old model assumed .5 and 1.5.
   Simulated games (20 tossups, unseen questions, full rules), points per tossup against now: fast and 90% accurate rivals +.08 to +.14, average ones even (-.05 to +.01), about crazy's level against the fast ones. The model fitted to the reader alone gives +.02 to +.04 against fast rivals. Scripts: `~/data/lebot/buzzpoint/{win,adapt,reader}.py`.
@@ -52,7 +54,7 @@
 2. An unseen test: nationals (`rNc2Kflrm9k`, audio downloaded, needs labels) or new packets.
 3. Weak spots: lists (ordering pentane isomers was wrong in nearly every room), multiple choice won by humans before the choice is read.
 4. "W 500, x 5,000" (no comma after W) isn't recognised as choices.
-5. Fast mode over more matches (about $2.40 each): one match is thin evidence.
+5. A real game against Anurag with `/duel fast:True`, then read the `bar` lines in the log: does it go down, and does it pay?
 
 ## Parked
 - The Anthropic key in the local `.env` is dead (401); benchmarks use the VPS test copy. Credit is shared with Sage: a live game costs $1.00-1.85.
