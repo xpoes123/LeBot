@@ -23,6 +23,8 @@
   **Choice wording (2026-12-25, from Anurag's buzzes):** once W is read, an answer already known in words buzzes at once if it is worded like W (`player.fits`; word for word right on 46 of 46 written questions, but tuned on those), without a new 1.3 s check. Words the question already said are dropped ("elliptical", not "elliptical galaxy": `player.as_choice`).
   Replays about even (written 478/539 vs 477; nsba1 with 1.5 s faster rivals -12 vs -8). Bank of 18,390 multiple choice questions: pairs come as AB, Ab, aB, ab 81%, numbers ascend 84%. Tried, not used: one word at 92% before the choices (even), phrases the bank has as a choice (too few).
   A question used to be cut off after 3 minutes of talking (server limit); 15 now in Discord games.
+  **Fast mode (2026-12-25), `/duel fast:True`:** Opus 5.5 `speed: fast`, short prompt, as a third stream that counts only at 80%+ (then as 92%+). Median .79 s vs 1.47 for Sonnet thinking; at 80%+ right on 98 of 99 recorded checks, .45 s sooner when both are sure.
+  One NSBA match replayed (19 tossups): 60-20 vs 56-24, with 1.5 s faster rivals 44-36 both. About 10 cents more a question. Opus 5 (the quick stream) fast mode: no access (limit 0). Benchmark cost $4.74.
   **`/duel confidence:75`** (server `?bar=75`) lowers only the trained early-buzz bar (normally 88). Replays at 75: .5 s sooner, written 455/539 (476), wrong interrupts 17 (9); net four matches +188 (+232), 1.5 s faster rivals +64 (+64), nsba1 1.5 s faster -4 (-8). Lowering the models' own 92% too was worse everywhere; below 75 (down to 30, for fun) it drops to the bar + 10.
   **Rematch against Anurag and dan (2026-12-25, 24 tossups): LeBot 64, humans 36.** LeBot 13 right, 1 wrong; no penalties. Humans 9 right, 3 wrong interrupts. Insights were on for everyone. Fixed after: an opening heard as "Also seventeen master dancers" was missed (Q17); a pause before anything was asked counted as the end (Q20). Tried, not used: one-word answers before the choices below 95% (slightly worse).
   **1v1 against Anurag (2026-12-25, 22 tossups): 52-52.** 11 right each, 2 wrong interrupts each. LeBot lost 8 straight races; in 5 it had the right idea already but not the confidence. Q2 was read twice (as Q3), which gave the human 4. Q21 lost to "model choice" (fixed: `player.tidy`).
@@ -40,7 +42,7 @@
 2. An unseen test: nationals (`rNc2Kflrm9k`, audio downloaded, needs labels) or new packets.
 3. Weak spots: lists (ordering pentane isomers was wrong in nearly every room), multiple choice won by humans before the choice is read.
 4. "W 500, x 5,000" (no comma after W) isn't recognised as choices.
-5. LAST: Opus 5.5 fast mode ($8/$40), benchmark once, then only against a strong player.
+5. Fast mode over more matches (about $2.40 each): one match is thin evidence.
 
 ## Parked
 - The Anthropic key in the local `.env` is dead (401); benchmarks use the VPS test copy. Credit is shared with Sage: a live game costs $1.00-1.85.

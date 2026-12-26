@@ -86,6 +86,9 @@ async def main():
     # the "can't hear you" note is not for a reader who was heard a moment ago
     g = bot.Game(VC(), CH(), who(1, "Reader")); await g.start(); CH.said.clear(); g.audio(1, loud); g.q.heard_at = None; await g.deaf(g.q); assert not CH.said
     g.reader_at = -1e9; await g.deaf(g.q); assert "can't hear" in CH.said[-1]; await g.close()
+    # fast:True asks the server for the fast mode stream; the panel names it
+    g = bot.Game(VC(), CH(), who(1, "Reader"), fast=True); await g.start(); assert g.q.fast; await g.close()
+    assert "turbo " in bot.insight({**g.traces[-1], "rows": [("check", 1.0, "turbo", "Iron", .9, 3)]}).description
     # insights:True puts the panel on the question's own message, for everyone, and the ruling still reaches it after the next question opened
     g = bot.Game(VC(), CH(), who(1, "Reader"), insights=True); await g.start(); assert g.q.think; await ev(type="check", t=2.5, quick=False, a="Light", p=.9, n=1); await ev(type="thought", t=2.9, text="Nothing is *faster*.", a="Light", p=.9)
     await ev(type="buzz", why="steady", heard="x", finished=False, t=3); await ev(type="answer", guess="Light", p=.9, t=5); await ev(type="verdict", right=True); assert g.n == 2 and len(g.panels) == 2

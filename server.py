@@ -215,6 +215,7 @@ async def play(ws: WebSocket):
     import ears
     import player
     import vod_bench
+    import vod_fast
     from vod_quick_call import WAYS
     global _claude, _hints
     if not _key_ok(ws.headers.get("x-lebot-key") or ws.query_params.get("key", "")):
@@ -281,6 +282,17 @@ async def play(ws: WebSocket):
         if c:
             p.result(now(), c)
         await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=quick, **r)
+
+    async def turbo(heard, sent):
+        """?fast=1: Opus 5.5 in fast mode, a third opinion that comes back .45 s before the thinking one. Heard only when it is 80% sure: right on 98 of 99 such recorded checks (vod_fast.py, vod_latency.py fast)"""
+        try:
+            s = time.perf_counter()
+            r = odds.read(await _claude.messages.create(**vod_fast.ARGS(heard, cat)), heard, 8, 40, s)
+        except Exception as e:
+            r = {"error": repr(e)[:200]}
+        if r.get("p", 0) >= .8:
+            p.result(now(), {"t": sent, "lat": now() - sent, "heard": heard, "a": r["a"], "p": float(np.interp(r["p"], [.8, .9, 1], [.92, .96, 1])), "quick": False, "form": False})
+        await say(type="check", sent=round(sent, 2), t=round(now(), 2), n=len(heard.split()), quick=False, fast=True, **r)
 
     _hints = _hints or await asyncio.to_thread(ears.Hints)
     async with websockets.connect(_FLUX + ("&encoding=linear16&sample_rate=16000" if ws.query_params.get("pcm") else "") + "".join("&keyterm=" + quote(w) for w in ears.FORMAT + extra), additional_headers={"Authorization": f"Token {key}"}) as dg:
@@ -390,6 +402,8 @@ async def play(ws: WebSocket):
                     told = True
                     await say(type="buzz", t=round(p.buzz["t"], 2), why=p.buzz["why"], heard=p.buzz["heard"], finished=player.finished(p.buzz))
                 if (heard := p.want(t)) and count < CHECKS_MAX:
+                    if ws.query_params.get("fast"):
+                        j = asyncio.create_task(turbo(heard, t)); jobs.add(j); j.add_done_callback(jobs.discard)
                     for quick in (True, False):
                         count += 1
                         p.out[count] = t

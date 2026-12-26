@@ -89,7 +89,8 @@ class Ears:
 
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False, bar=None):
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False, bar=None, fast=False):
+        self.fast = fast
         self.strong, self.think, self.gate, self.bar = strong, think, gate, bar
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
@@ -130,7 +131,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&think=1' * self.think}{'&gate=1' * self.gate}{f'&bar={self.bar}' if self.bar else ''}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&fast=1' * self.fast}{'&think=1' * self.think}{'&gate=1' * self.gate}{f'&bar={self.bar}' if self.bar else ''}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -188,7 +189,7 @@ def insight(tr, live=False):
         if quick in prev and prev[quick][0] == a.lower() and abs(prev[quick][1] - p) < .08:
             continue                                    # nothing new from this model
         prev[quick] = a.lower(), p
-        rows.append(f"{t:5.1f}s {'fast  ' if quick else 'strong'} {round(p * 100):3}%  {a[:20]:20} | {' '.join(words[max(0, n - 2):n])[-16:]}")
+        rows.append(f"{t:5.1f}s {'turbo ' if quick == 'turbo' else 'fast  ' if quick else 'strong'} {round(p * 100):3}%  {a[:20]:20} | {' '.join(words[max(0, n - 2):n])[-16:]}")
     cut = len(rows) > 18
     table = "\n".join((["   ..."] if cut else []) + rows[-18:]).replace("`", "'")
     e = discord.Embed(title=f"{tr['title']}{' (live)' if live else ''}", color=0x7aa2f7 if live else 0x565f89)
@@ -200,9 +201,10 @@ def insight(tr, live=False):
 
 class Game:
     """Everything about one duel; at most one per server."""
-    def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None):
+    def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None, fast=False):
+        self.fast = fast
         self.strong, self.confidence = strong, confidence
-        log.info("game: reader %s, bonuses %s, strong %s, insights %s, confidence %s", reader.display_name, bonuses, strong, insights, confidence or "default")
+        log.info("game: reader %s, bonuses %s, strong %s, fast %s, insights %s, confidence %s", reader.display_name, bonuses, strong, fast, insights, confidence or "default")
         self.buzzed_at, self.reader_at = 0.0, -1e9
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
@@ -262,7 +264,7 @@ class Game:
 
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread, bar=self.confidence)      # a reread may start anywhere
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread, bar=self.confidence, fast=self.fast)      # a reread may start anywhere
         if mode != "human":
             self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "thoughts": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
@@ -308,7 +310,7 @@ class Game:
         elif k == "thought":
             tr["thoughts"].append((tr["t"], d["text"], d["a"]))
         elif k == "check" and d.get("a"):
-            tr["rows"].append(("check", tr["t"], bool(d["quick"]), d["a"], d.get("p") or 0, d.get("n", 0)))
+            tr["rows"].append(("check", tr["t"], "turbo" if d.get("fast") else bool(d["quick"]), d["a"], d.get("p") or 0, d.get("n", 0)))
         elif k == "buzz" and self.phase == "reading":
             tr["rows"].append(("buzz", tr["t"], f"LEBOT BUZZED: {WHY.get(d['why'], d['why'])}"))
         elif k == "answer":
@@ -362,7 +364,7 @@ class Game:
         k = d["type"]
         self.trace(q, d)
         if k == "check":
-            log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
+            log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "turbo" if d.get("fast") else "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
         elif k == "heard" and self.phase == "bot" and not self.bonus and not q.done:
             log.info("Q%d   after the buzz: %s", self.n, d["text"][q.at:])
         elif k != "heard" or not q.logged:
@@ -570,7 +572,8 @@ def make_bot():
                    strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
                    insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False),
                    confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=30, max_value=95, required=False, default=None),
-                   crazy: discord.Option(bool, "for fun: buzzes on a hunch (strong, confidence 75)", required=False, default=False)):
+                   crazy: discord.Option(bool, "for fun: buzzes on a hunch (strong, confidence 75)", required=False, default=False),
+                   fast: discord.Option(bool, "Opus fast mode as a third opinion: buzzes a bit sooner, costs about 10 cents more a question", required=False, default=False)):
         v = ctx.author.voice
         if not v or not v.channel:
             return await ctx.respond("Join a voice channel first, then run /duel.", ephemeral=True)
@@ -580,7 +583,7 @@ def make_bot():
         await ctx.defer()
         try:
             vc = await v.channel.connect(timeout=20)
-            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong or crazy, insights, 75 if crazy else confidence)
+            g = games[ctx.guild.id] = Game(vc, ctx.channel, ctx.author, bonuses, strong or crazy, insights, 75 if crazy else confidence, fast)
         except Exception as e:
             games.pop(ctx.guild.id, None)
             log.exception("could not join")
