@@ -87,10 +87,27 @@ class Ears:
             self.n[f"failed: {type(e).__name__} {e}"[:90]] += 1
 
 
+RIVAL = json.loads((Path(__file__).parent / "rival.json").read_text())       # points per tossup and how often the humans are first, by LeBot's bar and their speed; from replays (STATUS.md)
+
+
+def best_bar(seen):
+    """seen: [(LeBot's bar, "LeBot" | "right" | "wrong")], who had the first buzz of each tossup so far -> the bar worth most against opponents who are probably this fast and this accurate"""
+    post = np.outer([.15, .35, .25, .15, .1], [.3, .4, .3])
+    first, right = np.array(RIVAL["human_first"]), np.array(RIVAL["right"])
+    for bar, who in seen[-20:]:
+        f = first[int(np.argmin(np.abs(np.array(RIVAL["bars"]) - bar)))]
+        post = post * (f if who != "LeBot" else 1 - f)[:, None] * (right if who == "right" else 1 - right if who == "wrong" else 1)
+        post /= post.sum()
+    return RIVAL["bars"][int(np.argmax((np.array(RIVAL["points"]) * post).sum((1, 2))))]
+
+
+NOT_QUESTION = re.compile(r"(?i)\s*\b(?:interrupt\w*|le ?b\w*|lab\w*|lob\w*).*$", re.S)            # what a reader says on hearing the beep
+
+
 class Question:
     """One reading: reader audio in, on_event(message) out for every message of /play. mode: tossup | bonus | human (only listens for the reader's ruling)"""
-    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False, bar=None, fast=False):
-        self.fast = fast
+    def __init__(self, on_event, mode="tossup", wait=True, strong=False, think=False, gate=False, bar=None, fast=False, reads=None):
+        self.fast, self.reads = fast, reads             # reads: (s read on after a buzz, s to the answer) of this reader so far
         self.strong, self.think, self.gate, self.bar = strong, think, gate, bar
         self.buf, self.heard_at, self.on_event, self.mode, self.wait = collections.deque(), None, on_event, mode, wait       # wait: answer only when called on, then listen for the ruling
         self.text, self.logged, self.ws, self.done = "", False, None, mode == "human"
@@ -117,6 +134,7 @@ class Question:
             elif began:
                 if self.voice_at - began >= .12:        # shorter is a click
                     log.info("called on (voice)")
+                    self.go_at = began
                     return await self.tell("go")
                 began = None
             await asyncio.sleep(.02)
@@ -131,7 +149,7 @@ class Question:
                 pass
 
     async def run(self):
-        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&fast=1' * self.fast}{'&think=1' * self.think}{'&gate=1' * self.gate}{f'&bar={self.bar}' if self.bar else ''}",
+        async with websockets.connect(f"ws{URL[4:]}/play?pcm=1&window={WINDOW}{'&recognize=1' * self.wait}{'&bonus=1' * (self.mode == 'bonus')}{'&strong=1' * self.strong}{'&fast=1' * self.fast}{'&think=1' * self.think}{'&gate=1' * self.gate}{f'&bar={self.bar}' if self.bar else ''}{'&read=%.2f&win=%.2f' % self.reads if self.reads else ''}",
                                       additional_headers={"x-lebot-key": os.environ.get("LEBOT_KEY", "")}, max_size=None) as ws:
             self.ws = ws
             if self.mode == "human":
@@ -203,6 +221,7 @@ class Game:
     """Everything about one duel; at most one per server."""
     def __init__(self, vc, channel, reader, bonuses=False, strong=False, insights=False, confidence=None, fast=False):
         self.fast = fast
+        self.seen, self.reads = [], []                  # first buzz of each tossup; how the reader behaved after LeBot's interrupts
         self.strong, self.confidence = strong, confidence
         log.info("game: reader %s, bonuses %s, strong %s, fast %s, insights %s, confidence %s", reader.display_name, bonuses, strong, fast, insights, confidence or "default")
         self.buzzed_at, self.reader_at = 0.0, -1e9
@@ -262,9 +281,19 @@ class Game:
         else:
             await self.msg.edit(content=text, view=view)
 
+    def bar(self):
+        """in percent: fixed by the options, or whatever suits these opponents"""
+        return self.confidence or round(best_bar(self.seen) * 100)
+
+    def pace(self):
+        """median of the reader's last eight, once there are three"""
+        return tuple(float(x) for x in np.median(self.reads[-8:], 0)) if len(self.reads) >= 3 else None
+
     def listen(self, mode):
         self.quiet()
-        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread, bar=self.confidence, fast=self.fast)      # a reread may start anywhere
+        if mode == "tossup":
+            log.info("Q%d bar %d, reader %s, first buzzes %s", self.n, self.bar(), self.pace(), [w for _, w in self.seen[-20:]])
+        self.q = q = Question(lambda d: self.event(q, d), mode, strong=self.strong, think=bool(self.public), gate=mode == "tossup" and not self.reread, bar=self.bar(), fast=self.fast, reads=self.pace())      # a reread may start anywhere
         if mode != "human":
             self.traces.append({"n": self.n, "title": f"Bonus {self.n}" if self.bonus else f"Question {self.n}" + " (reread)" * self.reread, "text": "", "rows": [], "results": [], "thoughts": [], "t": 0.0, "q": q})
         self.task = asyncio.create_task(self.guard(q))
@@ -367,6 +396,9 @@ class Game:
             log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "turbo" if d.get("fast") else "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
         elif k == "heard" and self.phase == "bot" and not self.bonus and not q.done:
             log.info("Q%d   after the buzz: %s", self.n, d["text"][q.at:])
+            more = re.sub(r"\W", "", NOT_QUESTION.sub("", d["text"][q.at:]))
+            if more != q.more and not q.go_at:
+                q.more, q.read = more, time.time() - self.buzzed_at
         elif k != "heard" or not q.logged:
             q.logged = True
             log.info("Q%d %s | packets %s", self.n, d, dict(self.ears.n))
@@ -378,12 +410,14 @@ class Game:
             await self.show(f"Something broke ({d['error'][:120]}). Press Next question and reread it.", Idle(self))
         elif k == "buzz" and self.phase == "reading":
             self.phase, self.who, self.interrupt, q.why, q.at = "bot", "LeBot", not d.get("finished"), WHY.get(d["why"], d["why"]), len(d["heard"])
-            self.buzzed_at = time.time()
+            self.buzzed_at, q.beep_at, q.more, q.read, q.go_at = time.time(), time.monotonic(), "", 0.0, None
             self.play(beep(880))
             await self.show(f"🔔 **LeBot buzzed** ({q.why}). Say \"LeBot\" to call on it.\n> {d['heard']} **[buzz]**", Called(self))
         elif k == "draft" and self.phase == "bot" and d["guess"] != "UNKNOWN":
             self.draft(d["guess"])
         elif k == "answer" and self.phase == "bot":
+            if not self.bonus and self.interrupt and q.go_at:
+                self.reads.append((min(q.read, q.go_at - q.beep_at), q.go_at - q.beep_at + .6))
             self.last = a = "no answer" if d["guess"] == "UNKNOWN" else d["guess"]
             asyncio.create_task(self.say(a))
             text = q.text if self.bonus else f"{q.text[:q.at]} **[buzz]** {q.text[q.at:]}"
@@ -441,7 +475,9 @@ class Game:
             return
         bot, late = self.phase == "bot", self.who is not None and self.reread
         me, other = ("LeBot", "Humans") if bot else ("Humans", "LeBot")
-        self.undo = dict(score=dict(self.score), phase=self.phase, who=self.who, last=self.last, n=self.n, bonus=self.bonus, interrupt=self.interrupt, reread=self.reread)
+        self.undo = dict(score=dict(self.score), phase=self.phase, who=self.who, last=self.last, n=self.n, bonus=self.bonus, interrupt=self.interrupt, reread=self.reread, seen=list(self.seen))
+        if not self.bonus and not self.reread:
+            self.seen.append((self.bar() / 100, "LeBot" if bot else "right" if kind == "right" else "wrong"))
         worth, neg = 10 if self.bonus else 4, kind == "neg" and not self.bonus and not late            # the second team can't be penalised
         self.score[me] += worth * (kind == "right"); self.score[other] += 4 * neg
         name = me if self.bonus else "LeBot" if bot else self.who.display_name
@@ -571,7 +607,7 @@ def make_bot():
     async def duel(ctx, bonuses: discord.Option(bool, "a 10 point bonus after each right tossup", required=False, default=False),
                    strong: discord.Option(bool, "for a top opponent: buzzes sooner, wrong a bit more often", required=False, default=False),
                    insights: discord.Option(bool, "for testing: everyone sees what LeBot hears and thinks, live", required=False, default=False),
-                   confidence: discord.Option(int, "how likely to be right before it buzzes, in percent (normally 88); lower is sooner and riskier", min_value=30, max_value=95, required=False, default=None),
+                   confidence: discord.Option(int, "how sure before it buzzes, in percent. Leave empty: it adapts to who it plays. Lower is sooner", min_value=30, max_value=95, required=False, default=None),
                    crazy: discord.Option(bool, "for fun: buzzes on a hunch (strong, confidence 75)", required=False, default=False),
                    fast: discord.Option(bool, "Opus fast mode as a third opinion: buzzes a bit sooner, costs about 10 cents more a question", required=False, default=False)):
         v = ctx.author.voice

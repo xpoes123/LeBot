@@ -189,7 +189,7 @@ async def listen(ws: WebSocket):
         pass
 
 
-_early, _claude = {}, None
+_early, _claude, _fits = {}, None, set()
 _hints = None      # question-bank words for the transcriber (ears.py), loaded on the first game
 CHECKS_MAX = 120     # per question, both streams: caps the spend on /play
 
@@ -228,11 +228,20 @@ async def play(ws: WebSocket):
         return await ws.close()
     if window not in _early:
         _early[window] = await asyncio.to_thread(player.load, window)
+    try:                                            # ?read=1.0&win=2.6: how this reader has been: seconds read on after a buzz, seconds from the buzz to the answer
+        who = player.reader(float(ws.query_params.get("read", 0)), float(ws.query_params.get("win", 0)))
+    except ValueError:
+        who = None
+    if who and who not in _early:                   # takes a second: this question still gets the default
+        _early[who] = _early[window]
+        async def fit(who=who):
+            _early[who] = await asyncio.to_thread(player.load, window, who)
+        _fits.add(k := asyncio.create_task(fit())); k.add_done_callback(_fits.discard)
     _claude = _claude or anthropic.AsyncAnthropic(max_retries=0)
     warm = [asyncio.create_task(_claude.models.retrieve(odds.BRAINS["sonnet"][0], timeout=5)) for _ in range(6)]      # free; opens the connections before the first check
     bar = ws.query_params.get("bar", "")            # ?bar=75: buzz once it is 75% likely to be right (default 88)
     bar = min(95, max(30, int(bar))) / 100 if bar.isdigit() else None
-    p, cat, turns, jobs, count = player.Player(_early[window], window, strong=bool(ws.query_params.get("strong")), bar=bar), ws.query_params.get("cat", "")[:20], {}, set(), 0
+    p, cat, turns, jobs, count = player.Player(_early[who or window], window, strong=bool(ws.query_params.get("strong")), bar=bar), ws.query_params.get("cat", "")[:20], {}, set(), 0
     if ws.query_params.get("recognize"):
         p.run = 1.5                                     # until it is called on, words the reader still says are fair game
     model, _, usd_in, usd_out = odds.BRAINS["sonnet"]

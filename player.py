@@ -280,9 +280,17 @@ class Early:
         return np.mean([m.predict_proba(np.array(X, float))[:, 1] for m in self.m], 0)
 
 
-def load(window):
+READERS = [(1.0, 2.2), (1.0, 2.6), (1.0, 3.0), (1.5, 3.0)]      # (s the reader reads on after a buzz, s from the buzz to LeBot's answer): labels for these are in TRAIN
+
+
+def reader(read, win):
+    """the most generous trained reader this one is at least as slow as, or None: the default (.5, the window)"""
+    return max((r for r in READERS if r[0] <= read + .1 and r[1] <= win + .1), default=None, key=lambda r: (r[1], r[0]))
+
+
+def load(window, who=None):
     d = np.load(TRAIN)
-    return Early(d["X"].astype(float), d[f"y{window}"], d["w"])
+    return Early(d["X"].astype(float), d[f"y{who[0]}_{who[1]}" if who else f"y{window}"], d["w"])
 
 
 SURER = .1                        # the thinking stream's last answer beats a newer quick one when it is this much surer ...
@@ -450,6 +458,8 @@ def export():
     for w in BARS:
         E.WIN = w
         out["X"], out[f"y{w}"], out["w"] = E.rows(items)
+    for E.RUN, E.WIN in READERS:
+        out[f"y{E.RUN}_{E.WIN}"] = E.rows(items)[1]
     np.savez_compressed(TRAIN, **{**out, "X": out["X"].astype(np.float32)})
     print(len(items), "tossups,", len(out["X"]), "moments,", TRAIN.stat().st_size // 1024, "KB")
 
@@ -493,6 +503,7 @@ def check():
     p = Player(lambda X: [0.0])
     p.hear(0, "Physics, multiple choice. Which of the following is heavier than the proton? W, muon. X"); p.tick(2); assert not p.buzz
     p.tick(3.1); assert not p.buzz; p.tick(8.1); assert p.buzz["why"] == "pause"
+    assert reader(.5, 1.5) is None and reader(1.0, 2.55) == (1.0, 2.6) and reader(.3, 9) is None and reader(2, 2.3) == (1.0, 2.2) and reader(9, 9) == (1.5, 3.0)
     print("rules ok")
 
 

@@ -86,6 +86,17 @@ async def main():
     # the "can't hear you" note is not for a reader who was heard a moment ago
     g = bot.Game(VC(), CH(), who(1, "Reader")); await g.start(); CH.said.clear(); g.audio(1, loud); g.q.heard_at = None; await g.deaf(g.q); assert not CH.said
     g.reader_at = -1e9; await g.deaf(g.q); assert "can't hear" in CH.said[-1]; await g.close()
+    # the bar follows the opponents: later against slow ones, sooner against fast and accurate ones; a fixed confidence stays; undo forgets
+    lo, hi = bot.best_bar([(.88, "right")] * 12), bot.best_bar([(.88, "LeBot")] * 12); print("bar: start", bot.best_bar([]), "fast opponent", lo, "slow", hi); assert lo <= .80 < bot.best_bar([]) <= hi
+    g = bot.Game(VC(), CH(), who(1, "Reader")); await g.start(); first = g.q.bar; assert g.pace() is None and g.q.reads is None
+    for k in range(9):
+        await g.human(who(2, "Player")); await g.judge("right")
+    assert g.q.bar < first and len(g.seen) == 9; await g.take_back(); assert len(g.seen) == 8; await g.judge("right")
+    for k in range(3):                                  # the reader says two more words, then "LeBot" after 2 s
+        await ev(type="buzz", why="sure", heard="a b", finished=False); q = g.q; await ev(type="heard", text="a b" + " c d"); q.read, q.go_at = .9, q.beep_at + 2.0
+        await ev(type="heard", text="a b c d LeBot"); assert q.read == .9; await ev(type="answer", guess="7", p=.9); await g.judge("right")
+    assert np.allclose(g.pace(), (.9, 2.6)) and g.q.reads == g.pace() and g.seen[-1][1] == "LeBot"; await g.close()
+    g = bot.Game(VC(), CH(), who(1, "Reader"), confidence=75); g.seen = [(.75, "LeBot")] * 9; assert g.bar() == 75; await g.close()
     # fast:True asks the server for the fast mode stream; the panel names it
     g = bot.Game(VC(), CH(), who(1, "Reader"), fast=True); await g.start(); assert g.q.fast; await g.close()
     assert "turbo " in bot.insight({**g.traces[-1], "rows": [("check", 1.0, "turbo", "Iron", .9, 3)]}).description
