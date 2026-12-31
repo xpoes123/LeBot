@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How LeBot works</title>
+<meta name="description" content="How a bot hears a Science Bowl question, guesses while it is still being read, and decides when to buzz.">
+<link rel="stylesheet" href="https://share.djiang.xyz/ui/ui.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 var(--font-sans)}
+main{max-width:920px;margin:0 auto;padding:20px 16px 80px}a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;margin-bottom:40px}
+.top b{font-size:18px}.top b a{color:inherit;text-decoration:none}.top nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.05;margin:0 0 16px;max-width:16ch;text-wrap:balance}
+.lede{font-size:20px;color:var(--muted);max-width:56ch;margin:0}
+h2{font-size:26px;line-height:1.2;margin:72px 0 8px}h2+p{color:var(--muted);max-width:62ch;margin:0 0 22px}
+h3{font-size:16px;margin:0 0 6px}p{margin:0 0 10px}.dim{color:var(--muted);font-size:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px;counter-reset:s}
+.pipe div{border-top:2px solid var(--accent);padding-top:12px;font-size:15px;color:var(--muted);counter-increment:s}
+.pipe b{display:block;color:var(--text);font-size:19px}.pipe b::before{content:counter(s) ". "}
+.pipe i{display:block;font-style:normal;font-size:30px;line-height:1.2;color:var(--text);font-variant-numeric:tabular-nums;margin:6px 0 2px}
+.ex{margin:0 0 16px}.ahead{float:right;color:var(--ok)}.ex .q{font-size:16px;margin:0 0 4px}.cut{color:var(--warn);font-weight:600;white-space:nowrap}
+.ex svg{width:100%;height:auto;display:block;margin:6px 0}.ex figcaption{font-size:15px;color:var(--muted);margin-top:10px}
+.grid{stroke:var(--line);stroke-width:1}.ax{fill:var(--muted);font-size:12px}.bar{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.conf{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round}.dot{fill:var(--accent)}
+.gap{fill:var(--ok);opacity:.14}.lead{fill:var(--ok);font-size:20px;font-weight:700}
+.buzz{stroke:var(--warn);stroke-width:2}.lb{fill:var(--warn);font-size:13px;font-weight:700}.hum{stroke:var(--muted);stroke-width:2}
+.trace{list-style:none;margin:8px 0 0;padding:0;font-size:14px;columns:2;column-gap:28px}
+.trace li{display:grid;grid-template-columns:52px 1fr auto;gap:8px;padding:4px 0;border-top:1px solid var(--line);break-inside:avoid}
+.trace time{color:var(--muted);font-variant-numeric:tabular-nums}.trace b{font-variant-numeric:tabular-nums}
+.trace li:last-child span,.trace li:last-child b{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:10px 14px 10px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;border:0;font-size:13px}td:first-child{font-weight:600;white-space:nowrap}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nums div{border-top:2px solid var(--accent);padding-top:10px;font-size:14px;color:var(--muted)}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--text);font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two ul{margin:0;padding-left:18px;font-size:15px}.two li{margin-bottom:8px}
+.bars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}
+.bars div{padding:14px 8px;border:1px solid var(--line);border-radius:10px;font-size:14px;color:var(--muted)}.bars b{display:block;font-size:34px;color:var(--text)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px}.cta a{border:1px solid var(--accent);border-radius:8px;padding:12px 18px;text-decoration:none;font-weight:600}
+.cta a:first-child{background:var(--accent);color:var(--on-accent)}
+@media(max-width:760px){.pipe,.nums{grid-template-columns:1fr 1fr}.two,.bars{grid-template-columns:1fr}.trace{columns:1}h2{margin-top:52px}.scroll{overflow-x:auto}}
+</style></head><body><main>
+<!-- ponytail: built once by a script; the three charts are drawn from the match data in home.html (const D). Redraw them if that data changes. -->
+<header class="top"><b><a href="/">LeBot</a></b><nav><a href="/#match">Watch a match</a><a href="/how">How it works</a><a href="/lab">Question lab</a><a href="/read">Read to it</a><a href="https://github.com/xpoes123/LeBot">GitHub</a></nav></header>
+
+<h1>How LeBot beats people to the buzzer</h1>
+<p class="lede">A Science Bowl question takes about fifteen seconds to read. Good players answer before it ends. So LeBot cannot wait for the question: it has to guess from half a sentence, know how far to trust the guess, and decide whether buzzing now is worth the penalty for being wrong.</p>
+
+<div class="pipe">
+ <div><b>Hear</b><i>0.6 s</i>behind the reader. Streaming speech-to-text, tuned to catch “W, X, Y, Z”.</div>
+ <div><b>Guess</b><i>0.46 s</i>for the quick model’s answer. A slower, thinking model runs beside it and answers in about 1.5 s.</div>
+ <div><b>Decide</b><i>6 rules</i>and a small model trained on its own past games say buzz or keep listening.</div>
+ <div><b>Answer</b><i>1.5 s</i>after the buzz, it answers with the newest guess, like a player who buzzed on a hunch.</div>
+</div>
+
+<h2>Three real buzzes</h2>
+<p>From the 2019 Nevada final. The gold line is how sure LeBot was of its best guess, the dashed line is how sure it had to be, and the green band is how long the humans took after it.</p>
+<figure class="card ex"><h3>Question 11: Energy, multiple choice <span class="ahead">15.4 s ahead</span></h3><p class="q">“This category is energy. It&#x27;s a multiple choice question. The spallation neutron source at Oak Ridge National Lab is used to study material properties. Which of the following best describes neutron spallation? W, high energy protons collide with a nucleus which then emits neutrons.” <span class="cut">← buzz</span></p><svg viewBox="0 0 760 320" role="img" aria-label="LeBot confidence over time on question 11"><line x1="44" x2="746" y1="286" y2="286" class="grid"/><text x="36" y="290" class="ax" text-anchor="end">0%</text><line x1="44" x2="746" y1="172.0" y2="172.0" class="grid"/><text x="36" y="176.0" class="ax" text-anchor="end">50%</text><line x1="44" x2="746" y1="58" y2="58" class="grid"/><text x="36" y="62" class="ax" text-anchor="end">100%</text><path d="M44.0,69.4 H85.7 V69.4 H104.6 V103.6 H115.3 V103.6 H134.9 V103.6 H151.0 V103.6 H161.6 V103.6 H175.9 V103.6 H202.2 V103.6 H221.0 V103.6 H240.2 V103.6 H260.0 V103.6 H279.0 V103.6 H308.4 V103.6 H322.3 V103.6 H345.6 V103.6 H358.2 V103.6 H374.4 V103.6 H393.2 V103.6 H414.2 V103.6 H414.2" class="bar"/><text x="48.0" y="63.400000000000006" class="ax">bar to buzz</text><rect x="414.2" y="58" width="302.4" height="228" class="gap"/><text x="565.4" y="178.0" class="lead" text-anchor="middle">15.4 s ahead</text><path d="M44.0,286.0 H85.7 V286.0 H104.6 V286.0 H115.3 V286.0 H134.9 V286.0 H151.0 V286.0 H161.6 V96.8 H175.9 V286.0 H202.2 V286.0 H221.0 V286.0 H240.2 V286.0 H260.0 V286.0 H279.0 V286.0 H308.4 V286.0 H322.3 V131.0 H345.6 V265.5 H358.2 V217.6 H374.4 V229.0 H393.2 V226.7 H414.2 V69.4" class="conf"/><circle cx="161.6" cy="96.8" r="4" class="dot"/><circle cx="322.3" cy="131.0" r="4" class="dot"/><circle cx="358.2" cy="217.6" r="4" class="dot"/><circle cx="374.4" cy="229.0" r="4" class="dot"/><circle cx="414.2" cy="69.4" r="4" class="dot"/><line x1="414.2" x2="414.2" y1="32" y2="286" class="buzz"/><text x="418.2" y="26" class="lb" text-anchor="end">LeBot buzzes: W</text><line x1="716.6" x2="716.6" y1="50" y2="286" class="hum"/><text x="716.6" y="46" class="ax" text-anchor="end">first human (wrong)</text><text x="44.0" y="308" class="ax" text-anchor="middle">0 s</text><text x="142.0" y="308" class="ax" text-anchor="middle">5 s</text><text x="240.0" y="308" class="ax" text-anchor="middle">10 s</text><text x="338.0" y="308" class="ax" text-anchor="middle">15 s</text><text x="436.0" y="308" class="ax" text-anchor="middle">20 s</text><text x="533.9" y="308" class="ax" text-anchor="middle">25 s</text><text x="631.9" y="308" class="ax" text-anchor="middle">30 s</text><text x="729.9" y="308" class="ax" text-anchor="middle">35 s</text></svg><ol class="trace"><li><time>2.1 s</time><span>Nothing yet</span><b></b></li><li><time>6.0 s</time><span>Oak Ridge National Laborat…</span><b>83%</b></li><li><time>6.7 s</time><span>Nothing yet</span><b></b></li><li><time>14.2 s</time><span>High-energy protons striking a heavy</span><b>68%</b></li><li><time>15.4 s</time><span>W</span><b>9%</b></li><li><time>16.0 s</time><span>W</span><b>30%</b></li><li><time>16.9 s</time><span>W</span><b>25%</b></li><li><time>17.8 s</time><span>W</span><b>26%</b></li><li><time>18.9 s</time><span>W</span><b>95%</b></li></ol><figcaption>Twice it had an answer in words, once above the bar. On multiple choice the answer has to be a letter, so it waited. The moment choice W was read and matched, it buzzed. Both teams then answered wrong, 15 and 20 seconds later.</figcaption></figure>
+<figure class="card ex"><h3>Question 18: Energy, short answer <span class="ahead">2.3 s ahead</span></h3><p class="q">“The category is energy, a short answer question. Scientists at Los Alamos National Lab are studying upwelling in the Southern Ocean using a combination of seawater measurements and modeling. In particular, they identified five major upwelling hotspots associated with undersea topographic features in the path of what ocean current the largest and” <span class="cut">← buzz</span></p><svg viewBox="0 0 760 320" role="img" aria-label="LeBot confidence over time on question 18"><line x1="44" x2="746" y1="286" y2="286" class="grid"/><text x="36" y="290" class="ax" text-anchor="end">0%</text><line x1="44" x2="746" y1="172.0" y2="172.0" class="grid"/><text x="36" y="176.0" class="ax" text-anchor="end">50%</text><line x1="44" x2="746" y1="58" y2="58" class="grid"/><text x="36" y="62" class="ax" text-anchor="end">100%</text><path d="M44.0,69.4 H107.7 V69.4 H135.7 V69.4 H162.2 V69.4 H190.7 V69.4 H213.0 V69.4 H239.4 V69.4 H272.8 V69.4 H305.3 V69.4 H338.3 V69.4 H364.5 V69.4 H383.1 V69.4 H410.8 V69.4 H432.7 V69.4 H466.1 V69.4 H501.6 V69.4 H511.8 V69.4 H545.5 V69.4 H574.3 V69.4 H606.8 V103.6 H630.6 V103.6 H630.6" class="bar"/><text x="48.0" y="63.400000000000006" class="ax">bar to buzz</text><rect x="630.6" y="58" width="70.4" height="228" class="gap"/><path d="M44.0,286.0 H107.7 V286.0 H135.7 V286.0 H162.2 V286.0 H190.7 V286.0 H213.0 V286.0 H239.4 V286.0 H272.8 V286.0 H305.3 V286.0 H338.3 V286.0 H364.5 V286.0 H383.1 V286.0 H410.8 V286.0 H432.7 V286.0 H466.1 V249.5 H501.6 V286.0 H511.8 V121.8 H545.5 V188.0 H574.3 V249.5 H606.8 V197.1 H630.6 V76.2" class="conf"/><circle cx="466.1" cy="249.5" r="4" class="dot"/><circle cx="511.8" cy="121.8" r="4" class="dot"/><circle cx="545.5" cy="188.0" r="4" class="dot"/><circle cx="574.3" cy="249.5" r="4" class="dot"/><circle cx="606.8" cy="197.1" r="4" class="dot"/><circle cx="630.6" cy="76.2" r="4" class="dot"/><line x1="630.6" x2="630.6" y1="32" y2="286" class="buzz"/><text x="634.6" y="26" class="lb" text-anchor="end">LeBot buzzes: Antarctic Circumpolar</text><line x1="700.9" x2="700.9" y1="50" y2="286" class="hum"/><text x="700.9" y="46" class="ax" text-anchor="end">first human (wrong)</text><text x="44.0" y="308" class="ax" text-anchor="middle">0 s</text><text x="194.3" y="308" class="ax" text-anchor="middle">5 s</text><text x="344.6" y="308" class="ax" text-anchor="middle">10 s</text><text x="495.0" y="308" class="ax" text-anchor="middle">15 s</text><text x="645.3" y="308" class="ax" text-anchor="middle">20 s</text></svg><ol class="trace"><li><time>2.1 s</time><span>Nothing yet</span><b></b></li><li><time>14.0 s</time><span>Antarctic Circumpolar</span><b>16%</b></li><li><time>15.2 s</time><span>Nothing yet</span><b></b></li><li><time>15.6 s</time><span>Ridges</span><b>72%</b></li><li><time>16.7 s</time><span>Seamounts</span><b>43%</b></li><li><time>17.6 s</time><span>Drake Passage</span><b>16%</b></li><li><time>18.7 s</time><span>Antarctic Circumpolar</span><b>39%</b></li><li><time>19.5 s</time><span>Antarctic Circumpolar</span><b>92%</b></li></ol><figcaption>Its first idea was right but only 16% sure. It kept listening through three wrong ideas, and buzzed when “the largest and strongest” settled it. Both teams then guessed wrong.</figcaption></figure>
+<figure class="card ex"><h3>Question 10: Biology, short answer <span class="ahead">2.1 s ahead</span></h3><p class="q">“The category is biology. This is a short answer question. What stage of embryonic development that follows the morula is characterized as a” <span class="cut">← buzz</span></p><svg viewBox="0 0 760 320" role="img" aria-label="LeBot confidence over time on question 10"><line x1="44" x2="746" y1="286" y2="286" class="grid"/><text x="36" y="290" class="ax" text-anchor="end">0%</text><line x1="44" x2="746" y1="172.0" y2="172.0" class="grid"/><text x="36" y="176.0" class="ax" text-anchor="end">50%</text><line x1="44" x2="746" y1="58" y2="58" class="grid"/><text x="36" y="62" class="ax" text-anchor="end">100%</text><path d="M44.0,69.4 H170.3 V69.4 H228.1 V103.6 H300.3 V103.6 H356.8 V103.6 H432.0 V103.6 H492.1 V103.6 H531.9 V103.6 H531.9" class="bar"/><text x="48.0" y="63.400000000000006" class="ax">bar to buzz</text><rect x="531.9" y="58" width="123.9" height="228" class="gap"/><path d="M44.0,286.0 H170.3 V286.0 H228.1 V286.0 H300.3 V286.0 H356.8 V286.0 H432.0 V235.8 H492.1 V140.1 H531.9 V69.4" class="conf"/><circle cx="432.0" cy="235.8" r="4" class="dot"/><circle cx="492.1" cy="140.1" r="4" class="dot"/><circle cx="531.9" cy="69.4" r="4" class="dot"/><line x1="531.9" x2="531.9" y1="32" y2="286" class="buzz"/><text x="535.9" y="26" class="lb" text-anchor="end">LeBot buzzes: Blastula</text><line x1="655.8" x2="655.8" y1="50" y2="286" class="hum"/><text x="655.8" y="46" class="ax" text-anchor="end">first human</text><text x="44.0" y="308" class="ax" text-anchor="middle">0 s</text><text x="344.8" y="308" class="ax" text-anchor="middle">5 s</text><text x="645.5" y="308" class="ax" text-anchor="middle">10 s</text></svg><ol class="trace"><li><time>2.1 s</time><span>Nothing yet</span><b></b></li><li><time>6.5 s</time><span>gastrula</span><b>22%</b></li><li><time>7.5 s</time><span>Gastrula</span><b>64%</b></li><li><time>8.1 s</time><span>Blastula</span><b>95%</b></li></ol><figcaption>A small swerve: “gastrula” for a second, then “fluid” arrives and it switches. It buzzed mid-sentence, two seconds before the human who also knew it.</figcaption></figure>
+
+<h2>Guessing: two models at once</h2>
+<p>Every few words, the words heard so far go to two language models. Each returns one answer and a probability that it is right.</p>
+<div class="two">
+ <div class="card"><h3>The quick one</h3><p>Claude Opus with thinking switched off. It answers in under half a second, so its guess is always fresh. It is the one that catches a question the instant it becomes obvious.</p></div>
+ <div class="card"><h3>The careful one</h3><p>Claude Sonnet with thinking on. It is a second slower but its confidence means more. When the two disagree, the careful one’s answer wins if it is surer and less than three seconds old.</p></div>
+</div>
+
+<h2>Deciding: when is a guess worth a buzz?</h2>
+<p>A wrong interrupt gives the other side four points, so being fast is only good if it is also right. Whichever of these happens first makes it buzz.</p>
+<div class="card scroll"><table>
+<tr><th>Rule</th><th>When it fires</th></tr>
+<tr><td>Sure</td><td>A model is 92% sure, and the reader has asked something.</td></tr>
+<tr><td>Early</td><td>A small model trained on LeBot’s own recorded games predicts that if it buzzes now, the right answer will be back before it has to speak. This is the hunch buzz: it buzzes first and finishes thinking after.</td></tr>
+<tr><td>Heard choice</td><td>Multiple choice: it already knows the answer in words, and the reader has just read the choice that says it. No model call needed.</td></tr>
+<tr><td>Pattern</td><td>Multiple choice: the first choice shows how they are all worded (“positive, negative”), so it says the right one in that wording without waiting to hear it.</td></tr>
+<tr><td>Last item</td><td>Ordering and “identify all” questions: it buzzes one word into the last item.</td></tr>
+<tr><td>End</td><td>The question is over: a question mark and silence. Nothing is left to interrupt, so a 60% guess is worth saying.</td></tr>
+</table></div>
+<p class="dim" style="margin-top:12px">Multiple choice has a trap that the rules are built around: an answer in words only counts if it matches the choice word for word. So LeBot does not buzz on its own certainty there. It waits for a letter, or for enough of the first choice to copy the wording. In a bank of 18,390 multiple choice questions, pairs come in the order AB, Ab, aB, ab 81% of the time and numbers ascend 84% of the time, which is what makes the pattern rule safe.</p>
+
+<h2>It adjusts to the room</h2>
+<p>How early to buzz depends on who else is playing. LeBot watches who wins each race and whether they are right, and moves its bar during the game.</p>
+<div class="bars">
+ <div><b>76%</b>against fast players who keep being right</div>
+ <div><b>84%</b>at the start of a game</div>
+ <div><b>92%</b>against slow players: no reason to gamble</div>
+</div>
+<p class="dim" style="margin-top:12px">It also learns the reader. After three interrupts it knows how long this person keeps talking after the beep and how long they take to call on it, and uses that to judge how much thinking time a buzz buys.</p>
+
+<h2>Results</h2>
+<p>All scores are tossups only, four points each, four to the other side for a wrong interrupt.</p>
+<div class="nums">
+ <div><b>52–28</b>2019 Nevada final, against both teams together</div>
+ <div><b>96–64</b>first live game, two people on Discord voice</div>
+ <div><b>64–36</b>rematch against the same two</div>
+ <div><b>52–52</b>one on one against a strong player</div>
+</div>
+<p class="dim" style="margin-top:14px">Replayed against recorded rooms of students it won 8 of 10 games, 560 to 388 against both teams together. Those questions were partly used for tuning, so treat that one as an upper bound.</p>
+
+<h2>Where it still loses</h2>
+<p>Knowing the answer is mostly solved. Knowing that it knows is not.</p>
+<div class="two">
+ <div class="card"><h3>It loses on confidence</h3><p>Of 68 tossups a human won by buzzing first, LeBot had the right answer in hand on 54. In half of those it simply was not sure enough yet.</p><p style="margin:0">Against the strong player it lost eight races in a row. In five it already had the right idea.</p></div>
+ <div class="card"><h3>Tried, measured, thrown out</h3><ul>
+  <li>Training on the best possible buzz point of 737 recorded questions: no gain over the rules.</li>
+  <li>Learning from 3,679 real human buzzes where people tend to buzz: no gain.</li>
+  <li>Lowering the bar until it beats the strong player: it gets there first, then gives the points back in wrong answers.</li>
+  <li>Letting people buzz by voice: it fired on chatter. They press a button.</li></ul></div>
+</div>
+
+<div class="cta"><a href="/#match">Watch it play the final</a><a href="https://github.com/xpoes123/LeBot">Read the code</a></div>
+</main></body></html>

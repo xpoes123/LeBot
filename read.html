@@ -15,29 +15,34 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LeBot — read to it</title>
-<link rel="stylesheet" href="/tokyo-night.css">
+<title>Read to LeBot</title>
+<link rel="stylesheet" href="https://share.djiang.xyz/ui/ui.css">
 <style>
-  body { background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
-  main { max-width: 860px; margin: 0 auto; }
-  h1 { font-size: 20px; margin: 0 0 4px; }
-  .sub { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.5 var(--font-sans); margin: 0; padding: 20px 16px 60px; }
+  a { color: var(--accent); }
+  .top { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; justify-content: space-between; margin-bottom: 28px; }
+  .top b { font-size: 18px; } .top b a { color: inherit; text-decoration: none; } .top nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; }
+  main { max-width: 920px; margin: 0 auto; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 0 0 10px; }
+  .sub { color: var(--muted); margin: 0 0 18px; font-size: 17px; max-width: 60ch; }
+  .need { border: 1px solid var(--accent); border-radius: 10px; padding: 14px 16px; margin: 0 0 18px; }
   .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 16px; }
-  button { background: var(--blue); color: var(--bg); border: 0; border-radius: 6px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
-  button.ghost { background: var(--surface); color: var(--text); }
+  button { font: inherit; background: var(--accent); color: var(--on-accent); border: 0; border-radius: 6px; padding: 8px 14px; min-height: 40px; font-weight: 600; cursor: pointer; }
+  button.ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
   button.ok { background: var(--green); } button.bad { background: var(--red); }
   button:disabled { opacity: .5; cursor: default; }
-  label, select { font-size: 14px; } label { color: var(--muted); }
+  label, select { font-size: 14px; }
+  select { font: inherit; font-size: 14px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; } label { color: var(--muted); }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 12px; }
   #heard { font-size: 20px; line-height: 1.7; min-height: 4em; }
   #heard .interim { color: var(--muted); }
-  #heard .buzzmark { background: var(--blue); color: var(--bg); border-radius: 4px; padding: 0 4px; font-size: 14px; }
+  #heard .buzzmark { background: var(--warn); color: var(--bg); border-radius: 4px; padding: 0 4px; font-size: 14px; }
   .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   @media (max-width: 600px) { .row { grid-template-columns: 1fr; } #heard { font-size: 18px; } }
   .k { color: var(--muted); font-size: 13px; }
   .v { font-size: 22px; font-weight: 600; word-break: break-word; }
   #buzz { font-size: 30px; font-weight: 800; color: var(--muted); }
-  #buzz.on { color: var(--yellow); }
+  #buzz.on { color: var(--warn); }
   #mic.live { background: var(--red); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
   td, th { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -48,47 +53,49 @@
 </head>
 <body>
 <main>
+  <header class="top"><b><a href="/">LeBot</a></b><nav><a href="/#match">Watch a match</a><a href="/how">How it works</a><a href="/lab">Question lab</a><a href="/read">Read to it</a><a href="https://github.com/xpoes123/LeBot">GitHub</a></nav></header>
   <h1>Read to LeBot</h1>
-  <p class="sub">Read a short-answer tossup into your mic. It checks every word, beeps when it buzzes (stop reading —
-    or keep going to test the overread), and answers within ~2 s. Deepgram transcribes (same as the live bot).</p>
+  <p class="sub">Read a tossup into your microphone. LeBot checks its guess at every word and beeps when it buzzes. Stop reading when you hear the beep, and it answers within about two seconds.</p>
+  <p class="need" id="need" hidden>This page needs an access key, because every question costs money to run. Without one you can <a href="/#match">watch LeBot play a recorded final</a> or see <a href="/how">how it works</a>.</p>
   <p class="sub warn" id="nosr" hidden></p>
 
   <div class="bar">
     <button id="mic">🎙 Start question</button>
     <button id="end" class="ghost" disabled>End of question</button>
-    <label>category <select id="cat">
+    <label>Category <select id="cat">
       <option>BIOLOGY</option><option>CHEMISTRY</option><option>PHYSICS</option><option>MATH</option>
       <option>EARTH_SPACE</option><option>ENERGY</option><option>OTHER</option></select></label>
-    <label>mode <select id="mode"><option value="full">full send</option><option value="balanced" selected>balanced</option><option value="confident">confident</option></select></label>
+    <label>Style <select id="mode"><option value="full">Buzz early</option><option value="balanced" selected>Balanced</option><option value="confident">Only when sure</option></select></label>
   </div>
 
-  <div class="card"><div class="k">heard</div><div id="heard">—</div></div>
+  <div class="card"><div class="k">What LeBot has heard</div><div id="heard">—</div></div>
 
   <div class="row">
     <div class="card">
-      <div class="k">current guess</div>
+      <div class="k">Its best guess</div>
       <div class="v" id="guess">—</div>
-      <div class="k" style="margin-top:8px">Jev P(buzz) <span id="pv">—</span> · threshold <span id="tv">—</span> · Haiku agrees <span id="ag">—</span></div>
+      <div class="k" style="margin-top:8px">Chance a buzz now is right <span id="pv">—</span> · it buzzes at <span id="tv">—</span> · second model agrees <span id="ag">—</span></div>
     </div>
     <div class="card">
-      <div class="k">buzz</div>
+      <div class="k">Buzz</div>
       <div id="buzz">—</div>
       <div class="k" id="buzzat"></div>
       <div style="margin-top:10px" id="grade" hidden>
-        <button class="ok" id="right">✓ right</button> <button class="bad" id="wrong">✗ wrong</button>
+        <button class="ok" id="right">✓ Right</button> <button class="bad" id="wrong">✗ Wrong</button>
       </div>
     </div>
   </div>
 
   <div class="card">
-    <div class="k">scoreboard — <span id="score">0 questions</span></div>
-    <table><thead><tr><th>#</th><th>answer</th><th>buzzed at</th><th>mode</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+    <div class="k">Score: <span id="score">0 questions</span></div>
+    <table><thead><tr><th>#</th><th>Answer</th><th>Buzzed at</th><th>Style</th><th></th></tr></thead><tbody id="rows"></tbody></table>
   </div>
 
-  <div class="card"><div class="k">ticks</div><div id="log"></div></div>
+  <div class="card"><div class="k">Every check, newest first</div><div id="log"></div></div>
 </main>
 <script>
 const $ = id => document.getElementById(id);
+$('need').hidden = !!window.LEBOT_KEY;
 let sock = null, recorder = null, stream = null, active = false, gen = 0, chunks = [];
 function warn(msg) { $('nosr').textContent = msg; $('nosr').hidden = !msg; }
 let finals = '', interim = '', checked = 0, inflight = 0, history = [], latest = -1;
