@@ -1,8 +1,9 @@
 """The rest of the ISOBowl and Stanford/JHU/DASONI tossups with human buzzes, run like iso.json / ssb.json were (iso_levels.py, vod_levels.py):
-Sonnet by claude -p every two words, odds.ASK, graded by vod_ready.grade. Subscription only, 4 calls at a time, stops at a usage limit.
-  python3 iso_rest.py [N]     next N questions (default all) -> ~/data/lebot/levels/{iso,ssb}-rest.json; rerun to resume
+Sonnet by claude -p every two words, odds.ASK, graded by vod_ready.grade with Sonnet as the judge (the originals used Opus 5.6).
+Sonnet 5.6 only, subscription only, 4 calls at a time, stops at a usage limit.
+  python3 iso_rest.py [N]     up to the first N questions of the fixed order, counting those done (default 330) -> ~/data/lebot/levels/{iso,ssb}-rest.json; rerun to resume
   python3 iso_rest.py check   ask 5 already-done questions again and compare (writes nothing there)"""
-import json, os, random, re, subprocess, sys, threading, time
+import collections, json, os, random, re, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import iso_levels as I, vod_levels as V, odds
@@ -12,7 +13,7 @@ WAYS, MODEL, OUT, SEED, GRADE_EVERY = 4, odds.BRAINS["sonnet"][0], I.OUT, 11, 5
 CLI = ["--tools", "", "--strict-mcp-config", "--setting-sources", "", "--no-session-persistence", "--output-format", "json"]
 ENV = {k: v for k, v in os.environ.items() if not k.startswith(("CLAUDE", "ANTHROPIC"))}
 GATE, STOP = threading.Semaphore(WAYS), threading.Event()
-STATS = {"calls": 0, "grade_calls": 0, "usd": 0.0}
+STATS = {"calls": 0, "grade_calls": 0, "usd": 0.0, "models": collections.Counter()}     # models: what each call really used
 GRADING = []                    # graders waiting for a slot: checks let them in first, or a grade waits for the whole queue
 
 
@@ -29,6 +30,7 @@ def cli(model, prompt, timeout, extra=(), env=ENV):
         r = subprocess.run(["claude", "-p", "--model", model, *extra, *CLI], input=prompt, capture_output=True, text=True, timeout=timeout, env=env)
     d = json.loads(r.stdout) if r.stdout.startswith("{") else {"is_error": True, "result": (r.stdout + r.stderr)[:300]}
     STATS["usd"] += d.get("total_cost_usd") or 0
+    STATS["models"].update(d.get("modelUsage", {}).keys())
     if d.get("is_error") or r.returncode:
         msg = f"{d.get('api_error_status')} {str(d.get('result'))[:300]}"
         if re.search(r"(?i)\b(401|403|429)\b|limit|credit|log ?in|authenticat", msg):
@@ -39,11 +41,11 @@ def cli(model, prompt, timeout, extra=(), env=ENV):
 
 
 def judge(prompt, model):
-    """vod_cuts.claude, locked down and counted"""
+    """vod_cuts.claude, locked down and counted, always on MODEL whatever the grader asks for"""
     STATS["grade_calls"] += 1
     GRADING.append(1)
     try:
-        d = cli(model, prompt, 280, env={**ENV, "MAX_THINKING_TOKENS": "0"})
+        d = cli(MODEL, prompt, 280, env={**ENV, "MAX_THINKING_TOKENS": "0"})
     finally:
         GRADING.pop()
     return json.loads(re.search(r"\{.*\}", d["result"], re.S).group())
@@ -107,17 +109,20 @@ def grade(Q, done, keys):
     pairs = [(Q[s][k], c) for s, k in keys for c in done[s][k] if "a" in c and "ok" not in c]
     if pairs:
         R.grade(pairs)
+        for _, c in pairs:
+            if "ok" in c:
+                c["grader"] = MODEL
         for s in {s for s, _ in keys}:
             save(s, done[s])
 
 
-def run(n):
+def run(cap):
     Q, buzzed = sources()
     done = {s: json.loads(f.read_text()) if (f := OUT / f"{s}-rest.json").exists() else {} for s in Q}
     allq = queue(Q, buzzed)
-    todo = [(s, k) for s, k in allq if k not in done[s]][:n]
+    todo = [(s, k) for s, k in allq[:cap] if k not in done[s]]
     checks = sum(len(cuts(s, Q[s][k])) for s, k in todo)
-    print(f"{len(allq)} questions in all, {len(allq) - sum(k not in done[s] for s, k in allq)} done, asking {len(todo)} ({checks} checks)", flush=True)
+    print(f"{len(allq)} questions in all, {sum(k in done[s] for s, k in allq)} done, cap {cap}, asking {len(todo)} ({checks} checks)", flush=True)
     t0, n_done, n_checks, failed, ungraded = time.time(), 0, 0, 0, [(s, k) for s in done for k in done[s]]
     ex = ThreadPoolExecutor(WAYS)
     try:
@@ -141,7 +146,7 @@ def run(n):
                 ungraded = []
                 s_q = (time.time() - t0) / n_done
                 print(f"{time.strftime('%H:%M:%S')} {n_done}/{len(todo)} questions, {n_checks} checks, failed {failed} | {s_q:.1f} s and {(STATS['calls'] + STATS['grade_calls']) / n_done:.1f} calls a question "
-                      f"({STATS['grade_calls']} grading) | left {s_q * (len(todo) - n_done) / 3600:.1f} h | list price ${STATS['usd']:.2f}", flush=True)
+                      f"({STATS['grade_calls']} grading) | left {s_q * (len(todo) - n_done) / 3600:.1f} h | list price ${STATS['usd']:.2f} | models {dict(STATS['models'])}", flush=True)
     except (Halt, Exception) as e:
         STOP.set()
         ex.shutdown(wait=True, cancel_futures=True)
@@ -149,6 +154,21 @@ def run(n):
         sys.exit(1)
     ex.shutdown()
     print("finished:", ", ".join(f"{s}-rest {len(done[s])} questions, {sum(map(len, done[s].values()))} checks" for s in done), "| failed checks", failed, flush=True)
+
+
+def regrade():
+    """the Sonnet judge on answers the originals graded with Opus, 60 questions"""
+    Q, _ = sources()
+    pairs = []
+    for s in ("iso", "ssb"):
+        old = json.loads((OUT / f"{s}.json").read_text())
+        pairs += [(Q[s][k], o) for k in random.Random(2).sample(sorted(old), 30) for o in old[k] if "ok" in o]
+    new = [(q, {"a": o["a"]}) for q, o in pairs]
+    R.grade(new)
+    for mc in (True, False):
+        x = [(o["ok"], c["ok"]) for (q, o), (_, c) in zip(pairs, new) if q["mc"] == mc]
+        print("multiple choice" if mc else "short answer", "agree", sum(a == b for a, b in x), "of", len(x), "| Opus right, Sonnet wrong", sum(a and not b for a, b in x), "| the reverse", sum(b and not a for a, b in x))
+    print("calls", STATS["grade_calls"], dict(STATS["models"]))
 
 
 def check():
@@ -176,4 +196,4 @@ def check():
 
 
 if __name__ == "__main__":
-    check() if sys.argv[1:] == ["check"] else run(int(sys.argv[1]) if sys.argv[1:] else None)
+    globals()[sys.argv[1]]() if sys.argv[1:] in (["check"], ["regrade"]) else run(int(sys.argv[1]) if sys.argv[1:] else 330)
