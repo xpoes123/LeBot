@@ -1,0 +1,1053 @@
+{
+ "checks": 10833,
+ "questions": 752,
+ "right": 0.481,
+ "models": {
+  "stated confidence, as is": {
+   "brier": 0.1664,
+   "brier ci": [
+    0.1547,
+    0.1779
+   ],
+   "logloss": 0.5023,
+   "logloss ci": [
+    0.4695,
+    0.5349
+   ],
+   "reliability": 0.0176,
+   "resolution": 0.0988,
+   "uncertainty": 0.2496,
+   "auc": 0.8626,
+   "ece": 0.1085,
+   "ece ci": [
+    0.0909,
+    0.1294
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 4510,
+     "questions": 640,
+     "mean said": 0.247,
+     "right": 0.173,
+     "right ci": [
+      0.1524,
+      0.1935
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 1385,
+     "questions": 479,
+     "mean said": 0.574,
+     "right": 0.389,
+     "right ci": [
+      0.3475,
+      0.4334
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 667,
+     "questions": 330,
+     "mean said": 0.728,
+     "right": 0.465,
+     "right ci": [
+      0.4034,
+      0.5258
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 986,
+     "questions": 392,
+     "mean said": 0.839,
+     "right": 0.625,
+     "right ci": [
+      0.5753,
+      0.6776
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 804,
+     "questions": 383,
+     "mean said": 0.921,
+     "right": 0.741,
+     "right ci": [
+      0.6847,
+      0.7958
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 2481,
+     "questions": 663,
+     "mean said": 0.976,
+     "right": 0.955,
+     "right ci": [
+      0.9347,
+      0.9722
+     ]
+    }
+   ],
+   "auc, first third": 0.6928,
+   "auc, middle third": 0.7693,
+   "auc, last third": 0.8724
+  },
+  "Platt on stated confidence": {
+   "brier": 0.1496,
+   "brier ci": [
+    0.1401,
+    0.1591
+   ],
+   "logloss": 0.4589,
+   "logloss ci": [
+    0.4351,
+    0.4835
+   ],
+   "reliability": 0.0012,
+   "resolution": 0.1005,
+   "uncertainty": 0.2496,
+   "auc": 0.8612,
+   "ece": 0.0277,
+   "ece ci": [
+    0.0194,
+    0.0465
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 5940,
+     "questions": 696,
+     "mean said": 0.219,
+     "right": 0.226,
+     "right ci": [
+      0.2059,
+      0.2477
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 1295,
+     "questions": 463,
+     "mean said": 0.598,
+     "right": 0.537,
+     "right ci": [
+      0.4896,
+      0.5878
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 643,
+     "questions": 324,
+     "mean said": 0.752,
+     "right": 0.706,
+     "right ci": [
+      0.65,
+      0.7582
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 735,
+     "questions": 365,
+     "mean said": 0.837,
+     "right": 0.8,
+     "right ci": [
+      0.7425,
+      0.849
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 2220,
+     "questions": 637,
+     "mean said": 0.921,
+     "right": 0.96,
+     "right ci": [
+      0.9389,
+      0.9781
+     ]
+    }
+   ],
+   "auc, first third": 0.6907,
+   "auc, middle third": 0.7671,
+   "auc, last third": 0.8712
+  },
+  "current model (19 numbers)": {
+   "brier": 0.1347,
+   "brier ci": [
+    0.1258,
+    0.1432
+   ],
+   "logloss": 0.4223,
+   "logloss ci": [
+    0.3965,
+    0.4485
+   ],
+   "reliability": 0.0004,
+   "resolution": 0.1149,
+   "uncertainty": 0.2496,
+   "auc": 0.8833,
+   "ece": 0.0162,
+   "ece ci": [
+    0.0137,
+    0.0304
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6112,
+     "questions": 700,
+     "mean said": 0.213,
+     "right": 0.209,
+     "right ci": [
+      0.1882,
+      0.2293
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 1078,
+     "questions": 447,
+     "mean said": 0.599,
+     "right": 0.571,
+     "right ci": [
+      0.5198,
+      0.6169
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 536,
+     "questions": 318,
+     "mean said": 0.751,
+     "right": 0.743,
+     "right ci": [
+      0.6902,
+      0.7914
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 860,
+     "questions": 424,
+     "mean said": 0.856,
+     "right": 0.876,
+     "right ci": [
+      0.833,
+      0.9099
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 1171,
+     "questions": 484,
+     "mean said": 0.93,
+     "right": 0.963,
+     "right ci": [
+      0.9404,
+      0.98
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 1076,
+     "questions": 450,
+     "mean said": 0.965,
+     "right": 0.968,
+     "right ci": [
+      0.9257,
+      0.9946
+     ]
+    }
+   ],
+   "auc, first third": 0.7233,
+   "auc, middle third": 0.8078,
+   "auc, last third": 0.8881
+  },
+  "logistic, features x multiple choice": {
+   "brier": 0.1337,
+   "brier ci": [
+    0.1244,
+    0.1429
+   ],
+   "logloss": 0.4172,
+   "logloss ci": [
+    0.3898,
+    0.4455
+   ],
+   "reliability": 0.0004,
+   "resolution": 0.116,
+   "uncertainty": 0.2496,
+   "auc": 0.8871,
+   "ece": 0.0162,
+   "ece ci": [
+    0.012,
+    0.0295
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6046,
+     "questions": 692,
+     "mean said": 0.2,
+     "right": 0.207,
+     "right ci": [
+      0.1869,
+      0.2272
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 1015,
+     "questions": 432,
+     "mean said": 0.598,
+     "right": 0.559,
+     "right ci": [
+      0.5061,
+      0.6072
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 536,
+     "questions": 329,
+     "mean said": 0.751,
+     "right": 0.715,
+     "right ci": [
+      0.6636,
+      0.7635
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 838,
+     "questions": 424,
+     "mean said": 0.856,
+     "right": 0.846,
+     "right ci": [
+      0.8,
+      0.8871
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 821,
+     "questions": 428,
+     "mean said": 0.928,
+     "right": 0.944,
+     "right ci": [
+      0.9174,
+      0.9652
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 1577,
+     "questions": 538,
+     "mean said": 0.972,
+     "right": 0.969,
+     "right ci": [
+      0.937,
+      0.9918
+     ]
+    }
+   ],
+   "auc, first third": 0.7412,
+   "auc, middle third": 0.8201,
+   "auc, last third": 0.8849
+  },
+  "boosted trees": {
+   "brier": 0.133,
+   "brier ci": [
+    0.124,
+    0.1422
+   ],
+   "logloss": 0.4152,
+   "logloss ci": [
+    0.3887,
+    0.4432
+   ],
+   "reliability": 0.0001,
+   "resolution": 0.1161,
+   "uncertainty": 0.2496,
+   "auc": 0.8873,
+   "ece": 0.0068,
+   "ece ci": [
+    0.0094,
+    0.0245
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6272,
+     "questions": 696,
+     "mean said": 0.217,
+     "right": 0.216,
+     "right ci": [
+      0.1964,
+      0.2369
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 968,
+     "questions": 417,
+     "mean said": 0.596,
+     "right": 0.586,
+     "right ci": [
+      0.5364,
+      0.6349
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 455,
+     "questions": 287,
+     "mean said": 0.754,
+     "right": 0.752,
+     "right ci": [
+      0.6947,
+      0.8024
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 696,
+     "questions": 389,
+     "mean said": 0.853,
+     "right": 0.858,
+     "right ci": [
+      0.8108,
+      0.8975
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 651,
+     "questions": 390,
+     "mean said": 0.929,
+     "right": 0.937,
+     "right ci": [
+      0.9082,
+      0.9605
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 1791,
+     "questions": 529,
+     "mean said": 0.975,
+     "right": 0.971,
+     "right ci": [
+      0.9439,
+      0.9894
+     ]
+    }
+   ],
+   "auc, first third": 0.7406,
+   "auc, middle third": 0.8201,
+   "auc, last third": 0.8866
+  },
+  "neural net (16)": {
+   "brier": 0.1331,
+   "brier ci": [
+    0.1237,
+    0.1422
+   ],
+   "logloss": 0.4173,
+   "logloss ci": [
+    0.3892,
+    0.4464
+   ],
+   "reliability": 0.0003,
+   "resolution": 0.1161,
+   "uncertainty": 0.2496,
+   "auc": 0.8875,
+   "ece": 0.0127,
+   "ece ci": [
+    0.0105,
+    0.0277
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6073,
+     "questions": 691,
+     "mean said": 0.202,
+     "right": 0.207,
+     "right ci": [
+      0.1866,
+      0.2271
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 984,
+     "questions": 420,
+     "mean said": 0.601,
+     "right": 0.57,
+     "right ci": [
+      0.5154,
+      0.621
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 530,
+     "questions": 333,
+     "mean said": 0.751,
+     "right": 0.698,
+     "right ci": [
+      0.6401,
+      0.7467
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 799,
+     "questions": 433,
+     "mean said": 0.856,
+     "right": 0.86,
+     "right ci": [
+      0.819,
+      0.8955
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 934,
+     "questions": 480,
+     "mean said": 0.928,
+     "right": 0.936,
+     "right ci": [
+      0.905,
+      0.9616
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 1513,
+     "questions": 482,
+     "mean said": 0.972,
+     "right": 0.968,
+     "right ci": [
+      0.9355,
+      0.9919
+     ]
+    }
+   ],
+   "auc, first third": 0.7415,
+   "auc, middle third": 0.8225,
+   "auc, last third": 0.8849
+  },
+  "neural net (32,16)": {
+   "brier": 0.1369,
+   "brier ci": [
+    0.1272,
+    0.1466
+   ],
+   "logloss": 0.4276,
+   "logloss ci": [
+    0.3962,
+    0.4599
+   ],
+   "reliability": 0.0011,
+   "resolution": 0.1134,
+   "uncertainty": 0.2496,
+   "auc": 0.883,
+   "ece": 0.0292,
+   "ece ci": [
+    0.0193,
+    0.0439
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6061,
+     "questions": 681,
+     "mean said": 0.191,
+     "right": 0.212,
+     "right ci": [
+      0.1916,
+      0.2315
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 946,
+     "questions": 422,
+     "mean said": 0.596,
+     "right": 0.542,
+     "right ci": [
+      0.4915,
+      0.5898
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 486,
+     "questions": 293,
+     "mean said": 0.751,
+     "right": 0.681,
+     "right ci": [
+      0.6216,
+      0.7366
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 604,
+     "questions": 348,
+     "mean said": 0.854,
+     "right": 0.796,
+     "right ci": [
+      0.7428,
+      0.842
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 540,
+     "questions": 364,
+     "mean said": 0.928,
+     "right": 0.913,
+     "right ci": [
+      0.881,
+      0.9435
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 2196,
+     "questions": 590,
+     "mean said": 0.982,
+     "right": 0.962,
+     "right ci": [
+      0.9379,
+      0.981
+     ]
+    }
+   ],
+   "auc, first third": 0.7491,
+   "auc, middle third": 0.8145,
+   "auc, last third": 0.8796
+  },
+  "no stated confidence at all (trees)": {
+   "brier": 0.1608,
+   "brier ci": [
+    0.1532,
+    0.1687
+   ],
+   "logloss": 0.4889,
+   "logloss ci": [
+    0.4683,
+    0.5094
+   ],
+   "reliability": 0.0005,
+   "resolution": 0.089,
+   "uncertainty": 0.2496,
+   "auc": 0.84,
+   "ece": 0.0198,
+   "ece ci": [
+    0.0148,
+    0.0347
+   ],
+   "table": [
+    {
+     "said": "0%-50%",
+     "n": 6198,
+     "questions": 734,
+     "mean said": 0.266,
+     "right": 0.25,
+     "right ci": [
+      0.2296,
+      0.2719
+     ]
+    },
+    {
+     "said": "50%-70%",
+     "n": 1550,
+     "questions": 610,
+     "mean said": 0.596,
+     "right": 0.59,
+     "right ci": [
+      0.5489,
+      0.6296
+     ]
+    },
+    {
+     "said": "70%-80%",
+     "n": 708,
+     "questions": 409,
+     "mean said": 0.752,
+     "right": 0.788,
+     "right ci": [
+      0.7439,
+      0.8302
+     ]
+    },
+    {
+     "said": "80%-90%",
+     "n": 1089,
+     "questions": 527,
+     "mean said": 0.853,
+     "right": 0.88,
+     "right ci": [
+      0.8406,
+      0.9125
+     ]
+    },
+    {
+     "said": "90%-95%",
+     "n": 770,
+     "questions": 398,
+     "mean said": 0.928,
+     "right": 0.96,
+     "right ci": [
+      0.9402,
+      0.9772
+     ]
+    },
+    {
+     "said": "95%-100%",
+     "n": 518,
+     "questions": 258,
+     "mean said": 0.965,
+     "right": 0.952,
+     "right ci": [
+      0.8803,
+      0.996
+     ]
+    }
+   ],
+   "auc, first third": 0.6416,
+   "auc, middle third": 0.7451,
+   "auc, last third": 0.8176
+  }
+ },
+ "chosen": "boosted trees",
+ "logloss difference ci": {
+  "boosted trees minus current model (19 numbers)": [
+   -0.0124,
+   -0.0014
+  ],
+  "boosted trees minus stated confidence, as is": [
+   -0.1096,
+   -0.0655
+  ],
+  "boosted trees minus no stated confidence at all (trees)": [
+   -0.0904,
+   -0.0591
+  ]
+ },
+ "slices": [
+  {
+   "slice": "multiple choice",
+   "checks": 5204,
+   "questions": 297,
+   "mean said": 0.464,
+   "right": 0.453,
+   "said minus right": 0.011,
+   "ci": [
+    -0.0126,
+    0.0338
+   ],
+   "ece": 0.0155,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    1136,
+    0.963,
+    0.959
+   ]
+  },
+  {
+   "slice": "short answer",
+   "checks": 5629,
+   "questions": 467,
+   "mean said": 0.5,
+   "right": 0.507,
+   "said minus right": -0.007,
+   "ci": [
+    -0.0338,
+    0.0182
+   ],
+   "ece": 0.012,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    1306,
+    0.962,
+    0.965
+   ]
+  },
+  {
+   "slice": "first third",
+   "checks": 1649,
+   "questions": 445,
+   "mean said": 0.17,
+   "right": 0.129,
+   "said minus right": 0.04,
+   "ci": [
+    0.0162,
+    0.0668
+   ],
+   "ece": 0.0426,
+   "off": true,
+   "said 90%+: n, mean said, right": [
+    16,
+    0.964,
+    0.5
+   ]
+  },
+  {
+   "slice": "last third",
+   "checks": 4737,
+   "questions": 752,
+   "mean said": 0.72,
+   "right": 0.728,
+   "said minus right": -0.008,
+   "ci": [
+    -0.0279,
+    0.0149
+   ],
+   "ece": 0.0118,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    2124,
+    0.964,
+    0.972
+   ]
+  },
+  {
+   "slice": "middle third",
+   "checks": 4447,
+   "questions": 742,
+   "mean said": 0.345,
+   "right": 0.349,
+   "said minus right": -0.003,
+   "ci": [
+    -0.0274,
+    0.0206
+   ],
+   "ece": 0.013,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    302,
+    0.956,
+    0.917
+   ]
+  },
+  {
+   "slice": "biology",
+   "checks": 1661,
+   "questions": 122,
+   "mean said": 0.524,
+   "right": 0.53,
+   "said minus right": -0.006,
+   "ci": [
+    -0.0516,
+    0.0364
+   ],
+   "ece": 0.0347,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    436,
+    0.967,
+    0.991
+   ]
+  },
+  {
+   "slice": "chemistry",
+   "checks": 1630,
+   "questions": 107,
+   "mean said": 0.51,
+   "right": 0.507,
+   "said minus right": 0.003,
+   "ci": [
+    -0.0513,
+    0.0624
+   ],
+   "ece": 0.0173,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    381,
+    0.961,
+    0.95
+   ]
+  },
+  {
+   "slice": "earth",
+   "checks": 1556,
+   "questions": 137,
+   "mean said": 0.553,
+   "right": 0.544,
+   "said minus right": 0.009,
+   "ci": [
+    -0.0301,
+    0.0534
+   ],
+   "ece": 0.0329,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    420,
+    0.962,
+    0.917
+   ]
+  },
+  {
+   "slice": "energy",
+   "checks": 1201,
+   "questions": 59,
+   "mean said": 0.421,
+   "right": 0.411,
+   "said minus right": 0.01,
+   "ci": [
+    -0.0399,
+    0.0543
+   ],
+   "ece": 0.0356,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    226,
+    0.957,
+    0.991
+   ]
+  },
+  {
+   "slice": "math",
+   "checks": 1419,
+   "questions": 133,
+   "mean said": 0.427,
+   "right": 0.424,
+   "said minus right": 0.003,
+   "ci": [
+    -0.0329,
+    0.0363
+   ],
+   "ece": 0.0178,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    277,
+    0.96,
+    0.96
+   ]
+  },
+  {
+   "slice": "other",
+   "checks": 1152,
+   "questions": 81,
+   "mean said": 0.49,
+   "right": 0.488,
+   "said minus right": 0.002,
+   "ci": [
+    -0.0442,
+    0.0511
+   ],
+   "ece": 0.0289,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    250,
+    0.967,
+    0.98
+   ]
+  },
+  {
+   "slice": "physics",
+   "checks": 2214,
+   "questions": 129,
+   "mean said": 0.447,
+   "right": 0.453,
+   "said minus right": -0.006,
+   "ci": [
+    -0.0418,
+    0.0295
+   ],
+   "ece": 0.029,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    452,
+    0.965,
+    0.962
+   ]
+  },
+  {
+   "slice": "clean text",
+   "checks": 6872,
+   "questions": 607,
+   "mean said": 0.508,
+   "right": 0.512,
+   "said minus right": -0.004,
+   "ci": [
+    -0.0206,
+    0.0158
+   ],
+   "ece": 0.0127,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    1765,
+    0.965,
+    0.958
+   ]
+  },
+  {
+   "slice": "speech-to-text",
+   "checks": 3961,
+   "questions": 145,
+   "mean said": 0.438,
+   "right": 0.428,
+   "said minus right": 0.01,
+   "ci": [
+    -0.0244,
+    0.0475
+   ],
+   "ece": 0.0208,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    677,
+    0.959,
+    0.972
+   ]
+  },
+  {
+   "slice": "after the training cutoffs",
+   "checks": 364,
+   "questions": 91,
+   "mean said": 0.612,
+   "right": 0.626,
+   "said minus right": -0.014,
+   "ci": [
+    -0.0567,
+    0.0359
+   ],
+   "ece": 0.0389,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    120,
+    0.952,
+    0.942
+   ]
+  },
+  {
+   "slice": "before or unknown",
+   "checks": 10469,
+   "questions": 661,
+   "mean said": 0.478,
+   "right": 0.476,
+   "said minus right": 0.002,
+   "ci": [
+    -0.0154,
+    0.0199
+   ],
+   "ece": 0.0061,
+   "off": false,
+   "said 90%+: n, mean said, right": [
+    2322,
+    0.963,
+    0.963
+   ]
+  }
+ ]
+}
