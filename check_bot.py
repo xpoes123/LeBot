@@ -1,5 +1,6 @@
 """Scoring and buzz order of the Discord game, with a fake call.   <bot venv>/python check_bot.py"""
-import asyncio, types
+import asyncio, json, shutil, tempfile, types
+from pathlib import Path
 import numpy as np
 import bot
 
@@ -21,13 +22,16 @@ async def main():
     bot.Question.run = hang
     async def quiet(self, a): pass
     bot.Game.say = quiet
-    g = bot.Game(VC(), CH(), who(1, "Reader"))
+    bot.GAMES = Path(tempfile.mkdtemp())
+    g = bot.Game(VC(), CH(), who(1, "Reader")); first_file = g.file
     async def ev(**d):
         await g.event(g.q, d); await asyncio.sleep(.01)
     loud = (np.ones(320) * 3000).astype(np.int16).tobytes()
     # LeBot buzzes; a late human buzz does nothing; "correct" scores and opens the next question
     await g.start(); g.q.text = "what is"; await ev(type="buzz", why="sure", heard="what", finished=False); assert not await g.human(who(2, "Player"))
     await ev(type="answer", guess="Water", p=.97); await ev(type="verdict", right=True); assert g.score == {"LeBot": 4, "Humans": 0} and g.phase == "reading" and g.n == 2
+    kinds = [json.loads(l) for l in first_file.read_text().splitlines()]         # the game file has what a replay needs
+    assert [k["kind"] for k in kinds] == ["game", "server", "server", "server", "ruling"] and kinds[-1]["score"] == {"LeBot": 4, "Humans": 0} and kinds[2]["d"]["guess"] == "Water", kinds
     await g.judge("right"); assert g.score["LeBot"] == 4
     # wrong interrupt: +4 to the humans, one of them takes the rebound; then on to question 3
     await ev(type="buzz", why="early", heard="x", finished=False); await ev(type="answer", guess="UNKNOWN", p=0); await ev(type="verdict", right=False); assert g.score["Humans"] == 4 and g.phase == "rebound"
@@ -104,5 +108,6 @@ async def main():
     g = bot.Game(VC(), CH(), who(1, "Reader"), insights=True); await g.start(); assert g.q.think; await ev(type="check", t=2.5, quick=False, a="Light", p=.9, n=1); await ev(type="thought", t=2.9, text="Nothing is *faster*.", a="Light", p=.9)
     await ev(type="buzz", why="steady", heard="x", finished=False, t=3); await ev(type="answer", guess="Light", p=.9, t=5); await ev(type="verdict", right=True); assert g.n == 2 and len(g.panels) == 2
     await g.close(); CH.said.clear(); await asyncio.wait_for(g.public, 4); shown = [x.description for x in CH.said if not isinstance(x, str)]; assert any("Light" in x and "right, +4" in x and "Nothing is" in x for x in shown), CH.said
+    shutil.rmtree(bot.GAMES)
     print("game ok")
 asyncio.run(main())

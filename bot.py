@@ -87,6 +87,7 @@ class Ears:
             self.n[f"failed: {type(e).__name__} {e}"[:90]] += 1
 
 
+GAMES = Path.home() / "data/lebot/games"       # one file per game, every event, for replays. Players' names are in them: never public as they are
 RIVAL = json.loads((Path(__file__).parent / "rival.json").read_text())       # points per tossup and how often the humans are first, by LeBot's bar and their speed; from replays (STATUS.md)
 
 
@@ -225,6 +226,9 @@ class Game:
         self.strong, self.confidence = strong, confidence
         log.info("game: reader %s, bonuses %s, strong %s, fast %s, insights %s, confidence %s", reader.display_name, bonuses, strong, fast, insights, confidence or "default")
         self.buzzed_at, self.reader_at = 0.0, -1e9
+        GAMES.mkdir(parents=True, exist_ok=True)
+        self.file = GAMES / time.strftime("%Y-%m-%d_%H%M%S.jsonl")
+        self.rec("game", reader=reader.display_name, bonuses=bonuses, strong=strong, fast=fast, confidence=confidence)
         self.bonuses, self.bonus, self.undo, self.interrupt, self.reread = bonuses, None, None, False, False      # bonus: whose bonus is being read
         self.drafts, self.traces, self.marked, self.watchers = {}, [], None, {}       # traces: what insights shows, one per question read
         self.vc, self.channel, self.reader = vc, channel, reader
@@ -236,6 +240,14 @@ class Game:
         c.add_socket_listener(self.ears.packet)
         self.panels = []                                # insights for everyone: [message, trace, what it shows now]
         self.public = asyncio.create_task(self.panel()) if insights else None
+
+    def rec(self, kind, **d):
+        """one line per event: wall clock, question number, what happened. A replay must never break a game, so a full disk is only logged."""
+        try:
+            with self.file.open("a") as f:
+                f.write(json.dumps({"T": time.time(), "n": getattr(self, "n", 0), "kind": kind, **d}, default=str) + "\n")
+        except OSError as e:
+            log.warning("game file: %r", e)
 
     def audio(self, user, pcm):
         if user == self.reader.id:
@@ -392,6 +404,7 @@ class Game:
             return
         k = d["type"]
         self.trace(q, d)
+        self.rec("server", phase=self.phase, d=d)
         if k == "check":
             log.info("Q%d   %.1fs %s %s %s %s", self.n, d["t"], "turbo" if d.get("fast") else "quick" if d["quick"] else "slow", d.get("a"), d.get("p"), d.get("error", ""))
         elif k == "heard" and self.phase == "bot" and not self.bonus and not q.done:
@@ -434,6 +447,7 @@ class Game:
         """a press of BUZZ, or "buzz" typed in the channel (i: the click or the message). Discord stamps it when it gets it; LeBot's own buzz has no such trip, so one stamped before LeBot's buzz wins even if it arrives after"""
         at, lost = discord.utils.snowflake_time(i.id).timestamp(), time.time() - self.buzzed_at
         early = self.phase == "bot" and not self.bonus and self.q and not self.q.done and at < self.buzzed_at
+        self.rec("press", who=user.display_name, at=at, typed=typed, phase=self.phase, lebot_at=self.buzzed_at)
         log.info("Q%d BUZZ %s by %s: %.0f ms to get here, phase %s%s", self.n, "typed" if typed else "pressed", user.display_name, (time.time() - at) * 1000, self.phase, f", {(at - self.buzzed_at) * 1000:+.0f} ms from LeBot's" if self.phase == "bot" else "")
         if early:
             self.phase = "reading"
@@ -459,6 +473,7 @@ class Game:
         q, late, self.phase, self.who, self.active, self.last = self.q, self.phase == "rebound", "human", user, time.monotonic(), "(spoken)"
         self.interrupt = not late and not (q and re.search(r"[.?]$", q.text) and time.monotonic() - (q.heard_at or 0) > .5)       # the reader had stopped: not an interrupt
         self.play(beep(440))
+        self.rec("human", who=user.display_name, rebound=late, interrupt=self.interrupt, text=q.text if q else "")
         log.info("Q%d human buzz (%s)%s: %s", self.n, "rebound" if late else "first", " interrupt" if self.interrupt else "", q.text if q else "")
         if self.traces:
             self.traces[-1]["rows"].append(("buzz", self.traces[-1]["t"] if q else 0, f"{user.display_name} BUZZED"))
@@ -483,6 +498,7 @@ class Game:
         name = me if self.bonus else "LeBot" if bot else self.who.display_name
         line = f"{'Bonus' if self.bonus else 'Q'}{'' if self.bonus else self.n}: {name} {discord.utils.escape_markdown(self.last)}: " + (f"right, +{worth}" if kind == "right" else f"wrong interrupt, +4 {other}" if neg else "wrong")
         done, was_bonus, first = kind == "right" or bool(self.bonus) or late, self.bonus, self.undo
+        self.rec("ruling", ruling=kind, by=name, said=self.last, bonus=bool(self.bonus), score=dict(self.score))
         self.quiet(); self.phase = "idle"
         if self.traces:
             self.marked = self.traces[-1]; self.marked["results"].append(line)
@@ -503,6 +519,7 @@ class Game:
         self.quiet()
         u, self.undo = self.undo, None
         self.__dict__.update(u)
+        self.rec("took_back", score=dict(self.score))
         if self.marked:
             self.marked["results"].pop(); del self.traces[self.traces.index(self.marked) + 1:]; self.marked = None
         await self.show(f"Took back the last ruling. {'LeBot' if self.phase == 'bot' else 'Humans'} said {discord.utils.escape_markdown(self.last)}: how was it?", (JudgeBonus if self.bonus else Judge)(self), new=True)
