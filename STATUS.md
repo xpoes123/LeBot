@@ -47,7 +47,7 @@
   pattern answers from the end of W (56 of 60 exact at 93%+); lists may be answered in words once item 1 is read (7 of 8, rare). Tried, not used: two- and three-word names before the choices (about half are not word for word),
   the fast model naming a read choice (64-75% right), no early buzz while the models disagree (-8).
   `strong:True` buzzes when both models agree: new buzzes right 23 of 27 on NSBA 4 text, 0.7 s sooner, but no gain in replayed matches even with humans 1.5 s faster. Off by default.
-- Live site front page (2026-12-30, main, PR #67): `/` is now `home.html`, an intro plus the Nevada 2019 replay; the question tool moved to `/lab`. Not on `moonshot` yet: merge main in before deploying it.
+- Live site (main, PRs #67, #69, #70; 2026-12-31): `/` is `home.html`, an intro plus the Nevada 2019 replay as a reel of its 6 best buzzes (video stops on each buzz, spoken answer, Correct card; full match one button away). `/how` is the how-it-works page, charts drawn from the replay data. `/read` restyled. The question tool is at `/lab`. Spoken answers are Chatterbox's default voice, embedded in `home.html` (`VOICE`): swap when a better voice exists. Not on `moonshot` yet: merge main in before deploying it.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 
 ## Next
