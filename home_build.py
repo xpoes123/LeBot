@@ -107,6 +107,7 @@ if __name__ == "__main__":
                                      for g, f in CLIPS.items()})
     (HERE / "home.html").write_text(page)
     tally = lambda qs: (sum(q["bot"] for q in qs), sum(q["room"] for q in qs))
+    assert tally(D["qs"]) == (124, 96)          # the numbers written into the page's copy
     hows = [q["how"] for q in D["qs"]]
     print("LeBot vs both teams", tally(D["qs"]), {r: tally([q for q in D["qs"] if q["round"] == r]) for r, _ in ROUNDS})
     print({h: hows.count(h) for h in set(hows)})
