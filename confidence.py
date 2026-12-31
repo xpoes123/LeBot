@@ -1,5 +1,5 @@
 """Turning the model's "stated confidence" into a measured probability, and scoring it in points. Offline, recorded data only. See CONFIDENCE_PROTOCOL.md.
-  python3 confidence.py split | probs | points | unruled | final
+  python3 confidence.py split | probs | points | unruled | final   [text sets, default: iso fresh nsba4 ssb]
 split: lock 20% of questions (by source and type, fixed seed) -> confidence_locked.json. Only `final` scores them
 probs: one row per thinking check, label = that guess was judged right; grouped 5-fold CV on the other 80% -> confidence.json
 points: buzz rules from a ladder of baselines replayed on the 14 recorded matches, out of fold -> confidence_points.json
@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 
 CMD = sys.argv[1] if len(sys.argv) > 1 else "probs"
+TEXT = sys.argv[2:] or ["iso", "fresh", "nsba4", "ssb"]      # text question sets in ~/data/lebot/levels/, by name
 sys.argv = ["x", "1.5", ".5"]
 import vod_early as E
 import player as P
@@ -25,7 +26,6 @@ SEED = 20261231
 TEN = "7V2sxvkgr4Y Dr0TMJThSLE Llv9yADVLGU Hj7e3SmjrBU ne22Z4u0z8U L54LJ48LI54 PG1B47M-ZJ0 KsFIvkc0UKE zQ1NCAQNXsA xZ3f6cYMoYw".split()
 MATCHES = list(E.FOUR) + TEN
 NATS = "rNc2Kflrm9k"
-TEXT = ("iso", "fresh", "nsba4", "ssb")
 CATS = ("biology", "chemistry", "physics", "math", "earth", "energy")
 LOCK = C.HERE / "confidence_locked.json"
 OPP = np.array(json.loads((LV / "opponents.json").read_text()), float)      # [buzz time / question time, right] of the first human buzz of a room
