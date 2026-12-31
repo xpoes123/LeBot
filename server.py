@@ -126,6 +126,11 @@ def lab():
     return HTMLResponse(Path("lebot.html").read_text())
 
 
+@app.get("/how")
+def how():
+    return HTMLResponse(Path("how.html").read_text())
+
+
 @app.get("/watch")
 def watch():
     return HTMLResponse(Path("watch.html").read_text())
