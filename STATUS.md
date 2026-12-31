@@ -51,6 +51,9 @@
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
 - **Unseen test, 2019 national championship** (`rNc2Kflrm9k`, rounds 8+9, 43 tossups, test copy at eb8c9f3 not frozen a067336, nothing tuned on it): **124-96** (round 8 72-40, round 9 52-56). 25 right, 8 wrong (7 wrong interrupts, far more than on NSBA), 10 human first.
 
+- **Confidence study (`confidence.py`, `CONFIDENCE_PROTOCOL.md`), paused 2026-12-31.** Done: 187 of 939 questions locked (not opened), model comparison (boosted trees best: log loss .415 vs .422 current, .502 stated confidence), replay ladder (`confidence_points.json`). No model in the player beat the current rule; a derived bar did on the ten games, barely. Player unchanged.
+  Left: `python3 confidence.py unruled` (rule those nationals answers into `confidence_nationals_ruled.json`), then `final` once; cost-outs; `/how` calibration section; the fresh set (stopped at 72 of 855 tossups).
+
 ## Next
 1. David: OK to put the new player and `/duel` on the live site? Then play a real person; remove `lebot-staging` afterwards.
 2. Watch the new front page once on a real browser (headless YouTube would not play); `/how` still quotes numbers from other replays.

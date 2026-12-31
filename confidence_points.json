@@ -1,0 +1,1456 @@
+{
+ "derived bar": {
+  "bar by tenth of the question": [
+   0.976,
+   0.975,
+   0.969,
+   0.967,
+   0.943,
+   0.902,
+   0.842,
+   0.823,
+   0.837,
+   0.851
+  ],
+  "break even if waiting were worth nothing": 0.615,
+  "rebound converted": 0.598,
+  "human buzzes in each tenth, of those still waiting": [
+   0.006,
+   0.005,
+   0.013,
+   0.028,
+   0.036,
+   0.068,
+   0.095,
+   0.142,
+   0.159,
+   0.145
+  ],
+  "typical words": {
+   "multiple choice": 39.6,
+   "short answer": 29.1
+  }
+ },
+ "settings": {
+  "oracle: first moment the guess is right": null,
+  "wait for the whole question": null,
+  "buzz after word k": 55,
+  "threshold on: stated confidence, as is": 0.8,
+  "threshold on: Platt on stated confidence": 0.75,
+  "threshold on: current model (19 numbers)": 0.84,
+  "threshold on: logistic, features x multiple choice": 0.84,
+  "threshold on: boosted trees": 0.8,
+  "threshold on: neural net (16)": 0.86,
+  "threshold on: neural net (32,16)": 0.9,
+  "current player's rule": null,
+  "player with: current model (19 numbers)": [
+   0.86,
+   0.6
+  ],
+  "player with: logistic, features x multiple choice": [
+   0.86,
+   0.75
+  ],
+  "player with: boosted trees": [
+   0.86,
+   0.75
+  ],
+  "player with: neural net (16)": [
+   0.9,
+   0.75
+  ],
+  "player with: neural net (32,16)": [
+   0.94,
+   0.75
+  ],
+  "derived bar on: boosted trees": null
+ },
+ "14 matches, unlocked": {
+  "oracle: first moment the guess is right": {
+   "tossups": 268,
+   "for": 1052,
+   "against": 48,
+   "points per tossup": 3.746,
+   "buzz rate": 0.929,
+   "buzz precision": 1.0,
+   "mean buzz position": 0.589,
+   "wrong interrupts": 0,
+   "expected wins": 0.756,
+   "share of oracle points": 1.0,
+   "share of oracle expected wins": 1.0,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     2.1227,
+     3.1942
+    ],
+    "expected wins": [
+     0.3287,
+     0.4228
+    ],
+    "buzz precision": [
+     0.155,
+     0.2784
+    ],
+    "wrong interrupts": [
+     -35.0,
+     -13.0
+    ]
+   }
+  },
+  "wait for the whole question": {
+   "tossups": 268,
+   "for": 528,
+   "against": 676,
+   "points per tossup": -0.552,
+   "buzz rate": 1.0,
+   "buzz precision": 0.795,
+   "mean buzz position": 2.611,
+   "wrong interrupts": 3,
+   "expected wins": 0.104,
+   "share of oracle points": -0.147,
+   "share of oracle expected wins": 0.138,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -2.2058,
+     -1.0479
+    ],
+    "expected wins": [
+     -0.327,
+     -0.2283
+    ],
+    "buzz precision": [
+     -0.0274,
+     0.0482
+    ],
+    "wrong interrupts": [
+     -32.0,
+     -9.0
+    ]
+   }
+  },
+  "buzz after word k": {
+   "tossups": 268,
+   "for": 520,
+   "against": 700,
+   "points per tossup": -0.672,
+   "buzz rate": 1.0,
+   "buzz precision": 0.772,
+   "mean buzz position": 2.419,
+   "wrong interrupts": 13,
+   "expected wins": 0.122,
+   "share of oracle points": -0.179,
+   "share of oracle expected wins": 0.161,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -2.3843,
+     -1.1311
+    ],
+    "expected wins": [
+     -0.307,
+     -0.2105
+    ],
+    "buzz precision": [
+     -0.0616,
+     0.0334
+    ],
+    "wrong interrupts": [
+     -23.0,
+     3.0
+    ]
+   }
+  },
+  "threshold on: stated confidence, as is": {
+   "tossups": 268,
+   "for": 716,
+   "against": 520,
+   "points per tossup": 0.731,
+   "buzz rate": 1.0,
+   "buzz precision": 0.743,
+   "mean buzz position": 1.297,
+   "wrong interrupts": 32,
+   "expected wins": 0.361,
+   "share of oracle points": 0.195,
+   "share of oracle expected wins": 0.478,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.8792,
+     0.1452
+    ],
+    "expected wins": [
+     -0.0565,
+     0.0189
+    ],
+    "buzz precision": [
+     -0.0846,
+     -0.0028
+    ],
+    "wrong interrupts": [
+     -3.025,
+     22.0
+    ]
+   }
+  },
+  "threshold on: Platt on stated confidence": {
+   "tossups": 268,
+   "for": 740,
+   "against": 496,
+   "points per tossup": 0.91,
+   "buzz rate": 1.0,
+   "buzz precision": 0.743,
+   "mean buzz position": 1.29,
+   "wrong interrupts": 31,
+   "expected wins": 0.36,
+   "share of oracle points": 0.243,
+   "share of oracle expected wins": 0.476,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.6737,
+     0.3137
+    ],
+    "expected wins": [
+     -0.057,
+     0.017
+    ],
+    "buzz precision": [
+     -0.0851,
+     -0.0025
+    ],
+    "wrong interrupts": [
+     -4.0,
+     21.0
+    ]
+   }
+  },
+  "threshold on: current model (19 numbers)": {
+   "tossups": 268,
+   "for": 780,
+   "against": 444,
+   "points per tossup": 1.254,
+   "buzz rate": 1.0,
+   "buzz precision": 0.769,
+   "mean buzz position": 1.302,
+   "wrong interrupts": 19,
+   "expected wins": 0.37,
+   "share of oracle points": 0.335,
+   "share of oracle expected wins": 0.489,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.2314,
+     0.5714
+    ],
+    "expected wins": [
+     -0.0387,
+     0.0177
+    ],
+    "buzz precision": [
+     -0.0547,
+     0.0213
+    ],
+    "wrong interrupts": [
+     -14.0,
+     6.0
+    ]
+   }
+  },
+  "threshold on: logistic, features x multiple choice": {
+   "tossups": 268,
+   "for": 756,
+   "against": 472,
+   "points per tossup": 1.06,
+   "buzz rate": 1.0,
+   "buzz precision": 0.772,
+   "mean buzz position": 1.334,
+   "wrong interrupts": 20,
+   "expected wins": 0.351,
+   "share of oracle points": 0.283,
+   "share of oracle expected wins": 0.464,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.4411,
+     0.383
+    ],
+    "expected wins": [
+     -0.0614,
+     0.0006
+    ],
+    "buzz precision": [
+     -0.0502,
+     0.0218
+    ],
+    "wrong interrupts": [
+     -14.0,
+     7.0
+    ]
+   }
+  },
+  "threshold on: boosted trees": {
+   "tossups": 268,
+   "for": 768,
+   "against": 468,
+   "points per tossup": 1.119,
+   "buzz rate": 1.0,
+   "buzz precision": 0.754,
+   "mean buzz position": 1.287,
+   "wrong interrupts": 24,
+   "expected wins": 0.367,
+   "share of oracle points": 0.299,
+   "share of oracle expected wins": 0.485,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.3771,
+     0.4202
+    ],
+    "expected wins": [
+     -0.0396,
+     0.0111
+    ],
+    "buzz precision": [
+     -0.0679,
+     0.0046
+    ],
+    "wrong interrupts": [
+     -10.0,
+     11.0
+    ]
+   }
+  },
+  "threshold on: neural net (16)": {
+   "tossups": 268,
+   "for": 772,
+   "against": 460,
+   "points per tossup": 1.164,
+   "buzz rate": 1.0,
+   "buzz precision": 0.757,
+   "mean buzz position": 1.384,
+   "wrong interrupts": 24,
+   "expected wins": 0.345,
+   "share of oracle points": 0.311,
+   "share of oracle expected wins": 0.456,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.3678,
+     0.5344
+    ],
+    "expected wins": [
+     -0.0744,
+     0.0006
+    ],
+    "buzz precision": [
+     -0.0677,
+     0.0111
+    ],
+    "wrong interrupts": [
+     -10.0,
+     12.0
+    ]
+   }
+  },
+  "threshold on: neural net (32,16)": {
+   "tossups": 268,
+   "for": 712,
+   "against": 512,
+   "points per tossup": 0.746,
+   "buzz rate": 1.0,
+   "buzz precision": 0.754,
+   "mean buzz position": 1.382,
+   "wrong interrupts": 26,
+   "expected wins": 0.332,
+   "share of oracle points": 0.199,
+   "share of oracle expected wins": 0.439,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.8508,
+     0.1897
+    ],
+    "expected wins": [
+     -0.0866,
+     -0.01
+    ],
+    "buzz precision": [
+     -0.0712,
+     0.0075
+    ],
+    "wrong interrupts": [
+     -7.025,
+     13.0
+    ]
+   }
+  },
+  "current player's rule": {
+   "tossups": 268,
+   "for": 760,
+   "against": 468,
+   "points per tossup": 1.09,
+   "buzz rate": 0.955,
+   "buzz precision": 0.785,
+   "mean buzz position": 1.188,
+   "wrong interrupts": 23,
+   "expected wins": 0.381,
+   "share of oracle points": 0.291,
+   "share of oracle expected wins": 0.504,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     0.0,
+     0.0
+    ],
+    "expected wins": [
+     0.0,
+     0.0
+    ],
+    "buzz precision": [
+     0.0,
+     0.0
+    ],
+    "wrong interrupts": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "player with: current model (19 numbers)": {
+   "tossups": 268,
+   "for": 768,
+   "against": 464,
+   "points per tossup": 1.134,
+   "buzz rate": 0.955,
+   "buzz precision": 0.777,
+   "mean buzz position": 1.162,
+   "wrong interrupts": 25,
+   "expected wins": 0.385,
+   "share of oracle points": 0.303,
+   "share of oracle expected wins": 0.509,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.2205,
+     0.3308
+    ],
+    "expected wins": [
+     -0.0118,
+     0.0205
+    ],
+    "buzz precision": [
+     -0.0316,
+     0.014
+    ],
+    "wrong interrupts": [
+     -4.0,
+     8.0
+    ]
+   }
+  },
+  "player with: logistic, features x multiple choice": {
+   "tossups": 268,
+   "for": 768,
+   "against": 468,
+   "points per tossup": 1.119,
+   "buzz rate": 0.955,
+   "buzz precision": 0.781,
+   "mean buzz position": 1.169,
+   "wrong interrupts": 27,
+   "expected wins": 0.382,
+   "share of oracle points": 0.299,
+   "share of oracle expected wins": 0.505,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.1521,
+     0.2014
+    ],
+    "expected wins": [
+     -0.0128,
+     0.0137
+    ],
+    "buzz precision": [
+     -0.0226,
+     0.0117
+    ],
+    "wrong interrupts": [
+     0.0,
+     9.0
+    ]
+   }
+  },
+  "player with: boosted trees": {
+   "tossups": 268,
+   "for": 720,
+   "against": 512,
+   "points per tossup": 0.776,
+   "buzz rate": 0.963,
+   "buzz precision": 0.736,
+   "mean buzz position": 1.148,
+   "wrong interrupts": 35,
+   "expected wins": 0.366,
+   "share of oracle points": 0.207,
+   "share of oracle expected wins": 0.484,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.6984,
+     0.0291
+    ],
+    "expected wins": [
+     -0.0337,
+     0.0029
+    ],
+    "buzz precision": [
+     -0.0814,
+     -0.0201
+    ],
+    "wrong interrupts": [
+     5.0,
+     20.0
+    ]
+   }
+  },
+  "player with: neural net (16)": {
+   "tossups": 268,
+   "for": 760,
+   "against": 488,
+   "points per tossup": 1.015,
+   "buzz rate": 0.955,
+   "buzz precision": 0.766,
+   "mean buzz position": 1.13,
+   "wrong interrupts": 32,
+   "expected wins": 0.387,
+   "share of oracle points": 0.271,
+   "share of oracle expected wins": 0.512,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.3693,
+     0.242
+    ],
+    "expected wins": [
+     -0.013,
+     0.0273
+    ],
+    "buzz precision": [
+     -0.0426,
+     0.0034
+    ],
+    "wrong interrupts": [
+     2.0,
+     17.0
+    ]
+   }
+  },
+  "player with: neural net (32,16)": {
+   "tossups": 268,
+   "for": 752,
+   "against": 512,
+   "points per tossup": 0.896,
+   "buzz rate": 0.955,
+   "buzz precision": 0.75,
+   "mean buzz position": 1.121,
+   "wrong interrupts": 37,
+   "expected wins": 0.379,
+   "share of oracle points": 0.239,
+   "share of oracle expected wins": 0.501,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.5,
+     0.1151
+    ],
+    "expected wins": [
+     -0.0248,
+     0.0213
+    ],
+    "buzz precision": [
+     -0.063,
+     -0.0094
+    ],
+    "wrong interrupts": [
+     7.0,
+     22.0
+    ]
+   }
+  },
+  "derived bar on: boosted trees": {
+   "tossups": 268,
+   "for": 780,
+   "against": 432,
+   "points per tossup": 1.299,
+   "buzz rate": 1.0,
+   "buzz precision": 0.765,
+   "mean buzz position": 1.372,
+   "wrong interrupts": 13,
+   "expected wins": 0.348,
+   "share of oracle points": 0.347,
+   "share of oracle expected wins": 0.46,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.1984,
+     0.6043
+    ],
+    "expected wins": [
+     -0.059,
+     -0.0061
+    ],
+    "buzz precision": [
+     -0.0552,
+     0.0146
+    ],
+    "wrong interrupts": [
+     -21.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "ten NSBA games, unlocked": {
+  "oracle: first moment the guess is right": {
+   "tossups": 163,
+   "for": 640,
+   "against": 28,
+   "points per tossup": 3.755,
+   "buzz rate": 0.914,
+   "buzz precision": 1.0,
+   "mean buzz position": 0.621,
+   "wrong interrupts": 0,
+   "expected wins": 0.728,
+   "share of oracle points": 1.0,
+   "share of oracle expected wins": 1.0,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     2.0891,
+     3.6434
+    ],
+    "expected wins": [
+     0.3201,
+     0.4599
+    ],
+    "buzz precision": [
+     0.1677,
+     0.3519
+    ],
+    "wrong interrupts": [
+     -24.0,
+     -6.0
+    ]
+   }
+  },
+  "wait for the whole question": {
+   "tossups": 163,
+   "for": 312,
+   "against": 432,
+   "points per tossup": -0.736,
+   "buzz rate": 1.0,
+   "buzz precision": 0.761,
+   "mean buzz position": 2.645,
+   "wrong interrupts": 2,
+   "expected wins": 0.098,
+   "share of oracle points": -0.196,
+   "share of oracle expected wins": 0.135,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -2.3697,
+     -0.8536
+    ],
+    "expected wins": [
+     -0.3077,
+     -0.174
+    ],
+    "buzz precision": [
+     -0.0227,
+     0.0624
+    ],
+    "wrong interrupts": [
+     -22.0,
+     -3.0
+    ]
+   }
+  },
+  "buzz after word k": {
+   "tossups": 163,
+   "for": 296,
+   "against": 460,
+   "points per tossup": -1.006,
+   "buzz rate": 1.0,
+   "buzz precision": 0.73,
+   "mean buzz position": 2.512,
+   "wrong interrupts": 9,
+   "expected wins": 0.102,
+   "share of oracle points": -0.268,
+   "share of oracle expected wins": 0.14,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -2.7954,
+     -0.9938
+    ],
+    "expected wins": [
+     -0.3054,
+     -0.1705
+    ],
+    "buzz precision": [
+     -0.0846,
+     0.045
+    ],
+    "wrong interrupts": [
+     -17.0,
+     6.0
+    ]
+   }
+  },
+  "threshold on: stated confidence, as is": {
+   "tossups": 163,
+   "for": 436,
+   "against": 336,
+   "points per tossup": 0.613,
+   "buzz rate": 1.0,
+   "buzz precision": 0.718,
+   "mean buzz position": 1.417,
+   "wrong interrupts": 17,
+   "expected wins": 0.327,
+   "share of oracle points": 0.163,
+   "share of oracle expected wins": 0.449,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.9683,
+     0.4607
+    ],
+    "expected wins": [
+     -0.0579,
+     0.036
+    ],
+    "buzz precision": [
+     -0.0665,
+     0.0173
+    ],
+    "wrong interrupts": [
+     -7.0,
+     13.0
+    ]
+   }
+  },
+  "threshold on: Platt on stated confidence": {
+   "tossups": 163,
+   "for": 452,
+   "against": 320,
+   "points per tossup": 0.81,
+   "buzz rate": 1.0,
+   "buzz precision": 0.724,
+   "mean buzz position": 1.399,
+   "wrong interrupts": 17,
+   "expected wins": 0.328,
+   "share of oracle points": 0.216,
+   "share of oracle expected wins": 0.451,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.7389,
+     0.6134
+    ],
+    "expected wins": [
+     -0.0562,
+     0.0385
+    ],
+    "buzz precision": [
+     -0.0597,
+     0.022
+    ],
+    "wrong interrupts": [
+     -7.0,
+     13.0
+    ]
+   }
+  },
+  "threshold on: current model (19 numbers)": {
+   "tossups": 163,
+   "for": 484,
+   "against": 276,
+   "points per tossup": 1.276,
+   "buzz rate": 1.0,
+   "buzz precision": 0.748,
+   "mean buzz position": 1.407,
+   "wrong interrupts": 10,
+   "expected wins": 0.336,
+   "share of oracle points": 0.34,
+   "share of oracle expected wins": 0.462,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.152,
+     0.9368
+    ],
+    "expected wins": [
+     -0.0368,
+     0.0284
+    ],
+    "buzz precision": [
+     -0.0369,
+     0.0441
+    ],
+    "wrong interrupts": [
+     -13.0,
+     4.0
+    ]
+   }
+  },
+  "threshold on: logistic, features x multiple choice": {
+   "tossups": 163,
+   "for": 460,
+   "against": 304,
+   "points per tossup": 0.957,
+   "buzz rate": 1.0,
+   "buzz precision": 0.742,
+   "mean buzz position": 1.417,
+   "wrong interrupts": 12,
+   "expected wins": 0.317,
+   "share of oracle points": 0.255,
+   "share of oracle expected wins": 0.435,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.5334,
+     0.6467
+    ],
+    "expected wins": [
+     -0.0608,
+     0.0144
+    ],
+    "buzz precision": [
+     -0.0421,
+     0.0357
+    ],
+    "wrong interrupts": [
+     -12.0,
+     6.0
+    ]
+   }
+  },
+  "threshold on: boosted trees": {
+   "tossups": 163,
+   "for": 480,
+   "against": 284,
+   "points per tossup": 1.202,
+   "buzz rate": 1.0,
+   "buzz precision": 0.73,
+   "mean buzz position": 1.362,
+   "wrong interrupts": 14,
+   "expected wins": 0.344,
+   "share of oracle points": 0.32,
+   "share of oracle expected wins": 0.473,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.234,
+     0.8787
+    ],
+    "expected wins": [
+     -0.0236,
+     0.0355
+    ],
+    "buzz precision": [
+     -0.0527,
+     0.0231
+    ],
+    "wrong interrupts": [
+     -9.0,
+     8.0
+    ]
+   }
+  },
+  "threshold on: neural net (16)": {
+   "tossups": 163,
+   "for": 480,
+   "against": 288,
+   "points per tossup": 1.178,
+   "buzz rate": 1.0,
+   "buzz precision": 0.724,
+   "mean buzz position": 1.494,
+   "wrong interrupts": 16,
+   "expected wins": 0.315,
+   "share of oracle points": 0.314,
+   "share of oracle expected wins": 0.433,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.3256,
+     0.9537
+    ],
+    "expected wins": [
+     -0.0763,
+     0.0255
+    ],
+    "buzz precision": [
+     -0.0651,
+     0.0237
+    ],
+    "wrong interrupts": [
+     -7.0,
+     10.0
+    ]
+   }
+  },
+  "threshold on: neural net (32,16)": {
+   "tossups": 163,
+   "for": 428,
+   "against": 336,
+   "points per tossup": 0.564,
+   "buzz rate": 1.0,
+   "buzz precision": 0.724,
+   "mean buzz position": 1.455,
+   "wrong interrupts": 17,
+   "expected wins": 0.306,
+   "share of oracle points": 0.15,
+   "share of oracle expected wins": 0.42,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.9945,
+     0.4103
+    ],
+    "expected wins": [
+     -0.084,
+     0.0203
+    ],
+    "buzz precision": [
+     -0.0614,
+     0.0197
+    ],
+    "wrong interrupts": [
+     -5.0,
+     10.0
+    ]
+   }
+  },
+  "current player's rule": {
+   "tossups": 163,
+   "for": 452,
+   "against": 308,
+   "points per tossup": 0.883,
+   "buzz rate": 0.957,
+   "buzz precision": 0.744,
+   "mean buzz position": 1.271,
+   "wrong interrupts": 14,
+   "expected wins": 0.338,
+   "share of oracle points": 0.235,
+   "share of oracle expected wins": 0.464,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     0.0,
+     0.0
+    ],
+    "expected wins": [
+     0.0,
+     0.0
+    ],
+    "buzz precision": [
+     0.0,
+     0.0
+    ],
+    "wrong interrupts": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "player with: current model (19 numbers)": {
+   "tossups": 163,
+   "for": 472,
+   "against": 288,
+   "points per tossup": 1.129,
+   "buzz rate": 0.957,
+   "buzz precision": 0.75,
+   "mean buzz position": 1.25,
+   "wrong interrupts": 14,
+   "expected wins": 0.345,
+   "share of oracle points": 0.301,
+   "share of oracle expected wins": 0.474,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.0941,
+     0.6234
+    ],
+    "expected wins": [
+     -0.0093,
+     0.0223
+    ],
+    "buzz precision": [
+     -0.0141,
+     0.0272
+    ],
+    "wrong interrupts": [
+     -4.0,
+     4.0
+    ]
+   }
+  },
+  "player with: logistic, features x multiple choice": {
+   "tossups": 163,
+   "for": 468,
+   "against": 300,
+   "points per tossup": 1.031,
+   "buzz rate": 0.957,
+   "buzz precision": 0.75,
+   "mean buzz position": 1.24,
+   "wrong interrupts": 16,
+   "expected wins": 0.348,
+   "share of oracle points": 0.275,
+   "share of oracle expected wins": 0.478,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.0755,
+     0.4
+    ],
+    "expected wins": [
+     -0.0057,
+     0.026
+    ],
+    "buzz precision": [
+     -0.0141,
+     0.0272
+    ],
+    "wrong interrupts": [
+     -2.0,
+     6.0
+    ]
+   }
+  },
+  "player with: boosted trees": {
+   "tossups": 163,
+   "for": 436,
+   "against": 320,
+   "points per tossup": 0.712,
+   "buzz rate": 0.963,
+   "buzz precision": 0.72,
+   "mean buzz position": 1.229,
+   "wrong interrupts": 20,
+   "expected wins": 0.336,
+   "share of oracle points": 0.19,
+   "share of oracle expected wins": 0.462,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.7144,
+     0.3394
+    ],
+    "expected wins": [
+     -0.0228,
+     0.0176
+    ],
+    "buzz precision": [
+     -0.0585,
+     0.0081
+    ],
+    "wrong interrupts": [
+     0.0,
+     13.0
+    ]
+   }
+  },
+  "player with: neural net (16)": {
+   "tossups": 163,
+   "for": 464,
+   "against": 308,
+   "points per tossup": 0.957,
+   "buzz rate": 0.957,
+   "buzz precision": 0.731,
+   "mean buzz position": 1.177,
+   "wrong interrupts": 20,
+   "expected wins": 0.36,
+   "share of oracle points": 0.255,
+   "share of oracle expected wins": 0.495,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.3468,
+     0.5576
+    ],
+    "expected wins": [
+     -0.0041,
+     0.0542
+    ],
+    "buzz precision": [
+     -0.0438,
+     0.0187
+    ],
+    "wrong interrupts": [
+     0.0,
+     13.0
+    ]
+   }
+  },
+  "player with: neural net (32,16)": {
+   "tossups": 163,
+   "for": 460,
+   "against": 328,
+   "points per tossup": 0.81,
+   "buzz rate": 0.957,
+   "buzz precision": 0.718,
+   "mean buzz position": 1.158,
+   "wrong interrupts": 24,
+   "expected wins": 0.355,
+   "share of oracle points": 0.216,
+   "share of oracle expected wins": 0.488,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     -0.5218,
+     0.4267
+    ],
+    "expected wins": [
+     -0.0127,
+     0.0528
+    ],
+    "buzz precision": [
+     -0.0606,
+     0.0065
+    ],
+    "wrong interrupts": [
+     4.0,
+     16.0
+    ]
+   }
+  },
+  "derived bar on: boosted trees": {
+   "tossups": 163,
+   "for": 492,
+   "against": 256,
+   "points per tossup": 1.448,
+   "buzz rate": 1.0,
+   "buzz precision": 0.742,
+   "mean buzz position": 1.479,
+   "wrong interrupts": 6,
+   "expected wins": 0.318,
+   "share of oracle points": 0.386,
+   "share of oracle expected wins": 0.437,
+   "minus current rule, 95% interval": {
+    "points per tossup": [
+     0.0258,
+     1.1157
+    ],
+    "expected wins": [
+     -0.0545,
+     0.0136
+    ],
+    "buzz precision": [
+     -0.0419,
+     0.037
+    ],
+    "wrong interrupts": [
+     -17.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "risk coverage": {
+  "stated confidence, as is": [
+   {
+    "bar": 0.3,
+    "coverage": 0.943,
+    "precision": 0.527
+   },
+   {
+    "bar": 0.4,
+    "coverage": 0.917,
+    "precision": 0.587
+   },
+   {
+    "bar": 0.5,
+    "coverage": 0.897,
+    "precision": 0.632
+   },
+   {
+    "bar": 0.6,
+    "coverage": 0.846,
+    "precision": 0.729
+   },
+   {
+    "bar": 0.65,
+    "coverage": 0.825,
+    "precision": 0.758
+   },
+   {
+    "bar": 0.7,
+    "coverage": 0.815,
+    "precision": 0.766
+   },
+   {
+    "bar": 0.75,
+    "coverage": 0.749,
+    "precision": 0.806
+   },
+   {
+    "bar": 0.8,
+    "coverage": 0.734,
+    "precision": 0.819
+   },
+   {
+    "bar": 0.84,
+    "coverage": 0.689,
+    "precision": 0.847
+   },
+   {
+    "bar": 0.86,
+    "coverage": 0.639,
+    "precision": 0.87
+   },
+   {
+    "bar": 0.88,
+    "coverage": 0.636,
+    "precision": 0.872
+   },
+   {
+    "bar": 0.9,
+    "coverage": 0.586,
+    "precision": 0.889
+   },
+   {
+    "bar": 0.92,
+    "coverage": 0.561,
+    "precision": 0.897
+   },
+   {
+    "bar": 0.94,
+    "coverage": 0.458,
+    "precision": 0.938
+   },
+   {
+    "bar": 0.96,
+    "coverage": 0.424,
+    "precision": 0.944
+   },
+   {
+    "bar": 0.98,
+    "coverage": 0.225,
+    "precision": 0.979
+   }
+  ],
+  "logistic, features x multiple choice": [
+   {
+    "bar": 0.3,
+    "coverage": 0.979,
+    "precision": 0.445
+   },
+   {
+    "bar": 0.4,
+    "coverage": 0.947,
+    "precision": 0.566
+   },
+   {
+    "bar": 0.5,
+    "coverage": 0.917,
+    "precision": 0.652
+   },
+   {
+    "bar": 0.6,
+    "coverage": 0.88,
+    "precision": 0.714
+   },
+   {
+    "bar": 0.65,
+    "coverage": 0.858,
+    "precision": 0.75
+   },
+   {
+    "bar": 0.7,
+    "coverage": 0.817,
+    "precision": 0.796
+   },
+   {
+    "bar": 0.75,
+    "coverage": 0.783,
+    "precision": 0.834
+   },
+   {
+    "bar": 0.8,
+    "coverage": 0.736,
+    "precision": 0.873
+   },
+   {
+    "bar": 0.84,
+    "coverage": 0.677,
+    "precision": 0.888
+   },
+   {
+    "bar": 0.86,
+    "coverage": 0.64,
+    "precision": 0.896
+   },
+   {
+    "bar": 0.88,
+    "coverage": 0.6,
+    "precision": 0.911
+   },
+   {
+    "bar": 0.9,
+    "coverage": 0.53,
+    "precision": 0.931
+   },
+   {
+    "bar": 0.92,
+    "coverage": 0.449,
+    "precision": 0.939
+   },
+   {
+    "bar": 0.94,
+    "coverage": 0.346,
+    "precision": 0.969
+   },
+   {
+    "bar": 0.96,
+    "coverage": 0.201,
+    "precision": 0.988
+   },
+   {
+    "bar": 0.98,
+    "coverage": 0.031,
+    "precision": 0.962
+   }
+  ],
+  "boosted trees": [
+   {
+    "bar": 0.3,
+    "coverage": 0.985,
+    "precision": 0.45
+   },
+   {
+    "bar": 0.4,
+    "coverage": 0.95,
+    "precision": 0.543
+   },
+   {
+    "bar": 0.5,
+    "coverage": 0.92,
+    "precision": 0.642
+   },
+   {
+    "bar": 0.6,
+    "coverage": 0.87,
+    "precision": 0.741
+   },
+   {
+    "bar": 0.65,
+    "coverage": 0.843,
+    "precision": 0.765
+   },
+   {
+    "bar": 0.7,
+    "coverage": 0.801,
+    "precision": 0.802
+   },
+   {
+    "bar": 0.75,
+    "coverage": 0.767,
+    "precision": 0.826
+   },
+   {
+    "bar": 0.8,
+    "coverage": 0.724,
+    "precision": 0.851
+   },
+   {
+    "bar": 0.84,
+    "coverage": 0.695,
+    "precision": 0.869
+   },
+   {
+    "bar": 0.86,
+    "coverage": 0.654,
+    "precision": 0.881
+   },
+   {
+    "bar": 0.88,
+    "coverage": 0.608,
+    "precision": 0.903
+   },
+   {
+    "bar": 0.9,
+    "coverage": 0.57,
+    "precision": 0.927
+   },
+   {
+    "bar": 0.92,
+    "coverage": 0.518,
+    "precision": 0.945
+   },
+   {
+    "bar": 0.94,
+    "coverage": 0.454,
+    "precision": 0.945
+   },
+   {
+    "bar": 0.96,
+    "coverage": 0.31,
+    "precision": 0.973
+   },
+   {
+    "bar": 0.98,
+    "coverage": 0.045,
+    "precision": 0.974
+   }
+  ],
+  "neural net (16)": [
+   {
+    "bar": 0.3,
+    "coverage": 0.982,
+    "precision": 0.461
+   },
+   {
+    "bar": 0.4,
+    "coverage": 0.942,
+    "precision": 0.55
+   },
+   {
+    "bar": 0.5,
+    "coverage": 0.918,
+    "precision": 0.631
+   },
+   {
+    "bar": 0.6,
+    "coverage": 0.89,
+    "precision": 0.701
+   },
+   {
+    "bar": 0.65,
+    "coverage": 0.875,
+    "precision": 0.737
+   },
+   {
+    "bar": 0.7,
+    "coverage": 0.85,
+    "precision": 0.78
+   },
+   {
+    "bar": 0.75,
+    "coverage": 0.82,
+    "precision": 0.808
+   },
+   {
+    "bar": 0.8,
+    "coverage": 0.772,
+    "precision": 0.834
+   },
+   {
+    "bar": 0.84,
+    "coverage": 0.73,
+    "precision": 0.864
+   },
+   {
+    "bar": 0.86,
+    "coverage": 0.703,
+    "precision": 0.869
+   },
+   {
+    "bar": 0.88,
+    "coverage": 0.665,
+    "precision": 0.877
+   },
+   {
+    "bar": 0.9,
+    "coverage": 0.622,
+    "precision": 0.901
+   },
+   {
+    "bar": 0.92,
+    "coverage": 0.58,
+    "precision": 0.906
+   },
+   {
+    "bar": 0.94,
+    "coverage": 0.531,
+    "precision": 0.918
+   },
+   {
+    "bar": 0.96,
+    "coverage": 0.443,
+    "precision": 0.949
+   },
+   {
+    "bar": 0.98,
+    "coverage": 0.31,
+    "precision": 0.966
+   }
+  ]
+ }
+}
