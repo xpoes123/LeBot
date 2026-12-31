@@ -56,7 +56,7 @@ main{padding:12px 12px 50px}.score{margin:8px 0}.score div{padding:2px 12px;font
 <p>LeBot listens to the reader, guesses the answer while the question is still being read, and buzzes when it is sure enough. Below it plays a real final against both teams at once.</p>
 <div class="stats"><div><b>52 to 28</b>against both finalists together, 2019 Nevada final, tossups only</div><div><b>11 of 18</b>tossups answered right in that match, 9 of them by buzzing before any human</div><div><b>96 to 64</b>in its first live game against two people, on Discord voice</div></div></section>
 <h2 id="match" style="font-size:20px">Watch it play the 2019 Nevada final</h2>
-<p class="dim">LeBot heard the same audio at real speed. Its buzzes, guesses and thoughts are replayed here in sync with the video.</p>
+<p class="dim">LeBot heard the same audio at real speed. Its buzzes, guesses and thoughts are replayed here in sync with the video. It opens on question 10; every tossup is in the list below.</p>
 <div class="grid">
  <section>
   <div class="sticky"><div class="vid"><div id="yt"></div></div>
@@ -165,7 +165,7 @@ function loop(){
 }
 $('next').onclick=()=>seek(D.qs[Math.min(cur+1,D.qs.length-1)]||D.qs[0]);
 $('prev').onclick=()=>seek(D.qs[Math.max(cur-1,0)]);$('again').onclick=()=>seek(D.qs[Math.max(cur,0)]);
-window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{videoId:D.vid,playerVars:{playsinline:1,rel:0,start:Math.floor(D.qs[0].start-1)},events:{onReady:()=>{ready=true;loop()},
+window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('yt',{videoId:D.vid,playerVars:{playsinline:1,rel:0,start:Math.floor(D.qs[9].start-1)},events:{onReady:()=>{ready=true;loop()},
   onError:e=>set('now','YouTube would not play this video here (error '+e.data+').')}})};
 window.__render=render;render(0);
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
