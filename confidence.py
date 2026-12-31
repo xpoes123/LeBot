@@ -323,7 +323,8 @@ def tossups(vids, M, keep=lambda q: True):
                     plan, heard = M[v][k]
                     ms = E.moments(plan, heard)
                     ps[name] = (plan, heard, ms, np.array([rich(plan, txt, t) for t, txt in ms], float) if ms else None)
-            out.append({"v": v, "q": q, "id": i, "pass": ps})
+            if ps:      # a tossup with no recorded checks cannot be replayed under any rule
+                out.append({"v": v, "q": q, "id": i, "pass": ps})
     return out
 
 
