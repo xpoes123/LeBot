@@ -1,0 +1,776 @@
+{
+ "title": "2019 National Science Bowl high school championship: Wayzata (A) vs Dulles (B), double-elimination rounds 8 and 9",
+ "url": "https://www.youtube.com/watch?v=rNc2Kflrm9k",
+ "note": "times = seconds in the video. buzzes = [tone onset, team, correct]; A's buzzer is a 3.1+3.55 kHz pair, B's about 3.5 kHz. end = last word of the reading (null = interrupted). reread = the full re-reading for the other team after a wrong interrupt. n 1-22 = round 8, n 23-43 = round 9.",
+ "teams": {
+  "A": "Wayzata",
+  "B": "Dulles"
+ },
+ "tossups": [
+  {
+   "n": 1,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 147.39,
+   "end": null,
+   "gold": "W) gallium(III) sulfate",
+   "buzzes": [
+    [
+     171.3,
+     "A",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 176.88,
+    "end": 200.31,
+    "buzz": [
+     200.01,
+     "B",
+     true
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "cat": "MATH",
+   "mc": false,
+   "start": 275.69,
+   "end": 282.02,
+   "gold": "67",
+   "buzzes": [
+    [
+     283.16,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 320.82,
+   "end": null,
+   "gold": "SNARE complex",
+   "buzzes": [
+    [
+     335.26,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 379.95,
+   "end": 394.88,
+   "gold": "1 only (North America)",
+   "buzzes": [
+    [
+     394.53,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 429.06,
+   "end": null,
+   "gold": "0 (zero)",
+   "buzzes": [
+    [
+     443.55,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 451.21,
+    "end": 466.42,
+    "buzz": [
+     466.24,
+     "A",
+     false
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 473.73,
+   "end": 493.83,
+   "gold": "W) hydrogen",
+   "buzzes": [
+    [
+     495.09,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "cat": "MATH",
+   "mc": false,
+   "start": 541.42,
+   "end": 552.34,
+   "gold": "-y (negative y)",
+   "buzzes": [
+    [
+     552.86,
+     "B",
+     false
+    ],
+    [
+     560.62,
+     "A",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 567.54,
+   "end": null,
+   "gold": "energy",
+   "buzzes": [
+    [
+     581.19,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 643.12,
+   "end": 659.78,
+   "gold": "Y) mantle convection",
+   "buzzes": [
+    [
+     659.5,
+     "B",
+     false
+    ],
+    [
+     663.8,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 710.01,
+   "end": null,
+   "gold": "X) 10 to the seventh",
+   "buzzes": [
+    [
+     725.32,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 747.46,
+    "end": 761.47,
+    "buzz": [
+     761.39,
+     "A",
+     true
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 832.64,
+   "end": 843.3,
+   "gold": "pi stacking (pi-pi stacking)",
+   "buzzes": [
+    [
+     843.71,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1101.14,
+   "end": null,
+   "gold": "haplodiploidy",
+   "buzzes": [
+    [
+     1105.75,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1112.38,
+    "end": 1124.15,
+    "buzz": [
+     1124.38,
+     "A",
+     true
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 1172.61,
+   "end": 1195.48,
+   "gold": "Y) only the P wave shadow zone forms an annulus",
+   "buzzes": [
+    [
+     1194.84,
+     "A",
+     false
+    ],
+    [
+     1198.5,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1239.71,
+   "end": null,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     1259.13,
+     "A",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1264.03,
+    "end": 1284.77,
+    "buzz": [
+     1287.36,
+     "B",
+     true
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1347.28,
+   "end": null,
+   "gold": "commutator",
+   "buzzes": [
+    [
+     1359.64,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 1406.08,
+   "end": null,
+   "gold": "W) 30S",
+   "buzzes": [
+    [
+     1425.89,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 1503.82,
+   "end": null,
+   "gold": "muscarine",
+   "buzzes": [
+    [
+     1512.27,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 1569.44,
+   "end": null,
+   "gold": "3, 1, 2",
+   "buzzes": [
+    [
+     1581.42,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 1587.43,
+    "end": 1599.6,
+    "buzz": [
+     1602.71,
+     "A",
+     false
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "cat": "MATH",
+   "mc": false,
+   "start": 1609.57,
+   "end": 1617.74,
+   "gold": "7",
+   "buzzes": [
+    [
+     1618.22,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 1712.84,
+   "end": null,
+   "gold": "Fischer-Tropsch process",
+   "buzzes": [
+    [
+     1724.14,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 1790.61,
+   "end": null,
+   "gold": "Josephson junction",
+   "buzzes": [
+    [
+     1804.73,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 1835.81,
+   "end": null,
+   "gold": "charge (electric charge)",
+   "buzzes": [
+    [
+     1840.84,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "cat": "CHEMISTRY",
+   "mc": false,
+   "start": 2054.06,
+   "end": 2067.79,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     2067.81,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "cat": "MATH",
+   "mc": true,
+   "start": 2135.81,
+   "end": null,
+   "gold": "Y) a perfect square",
+   "buzzes": [
+    [
+     2145.19,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 2156.37,
+    "end": 2168.99,
+    "buzz": [
+     2169.08,
+     "A",
+     true
+    ]
+   }
+  },
+  {
+   "n": 25,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 2242.23,
+   "end": 2255.16,
+   "gold": "1, 2, and 3 (all)",
+   "buzzes": [
+    [
+     2255.25,
+     "B",
+     false
+    ],
+    [
+     2259.65,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 2325.99,
+   "end": null,
+   "gold": "Auger (electron)",
+   "buzzes": [
+    [
+     2336.89,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 2402.25,
+   "end": 2414.59,
+   "gold": "Y) linearly",
+   "buzzes": [
+    [
+     2414.88,
+     "A",
+     false
+    ],
+    [
+     2419.47,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 2487.97,
+   "end": null,
+   "gold": "intertropical convergence zone",
+   "buzzes": [
+    [
+     2496.34,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "cat": "MATH",
+   "mc": false,
+   "start": 2540.3,
+   "end": null,
+   "gold": "78",
+   "buzzes": [
+    [
+     2547.96,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 2554.58,
+    "end": 2564.55,
+    "buzz": [
+     2565.54,
+     "A",
+     true
+    ]
+   }
+  },
+  {
+   "n": 30,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 2606.01,
+   "end": 2620.26,
+   "gold": "Z) Chandra",
+   "buzzes": [
+    [
+     2620.17,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 2671.2,
+   "end": null,
+   "gold": "X) rotation curves of galaxies",
+   "buzzes": [
+    [
+     2684.6,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "cat": "BIOLOGY",
+   "mc": true,
+   "start": 2737.35,
+   "end": 2752.32,
+   "gold": "Z) facial",
+   "buzzes": [
+    [
+     2751.99,
+     "B",
+     false
+    ],
+    [
+     2756.32,
+     "A",
+     false
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 2763.14,
+   "end": null,
+   "gold": "Y) nitro",
+   "buzzes": [
+    [
+     2775.5,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "cat": "ENERGY",
+   "mc": true,
+   "start": 3089.72,
+   "end": 3128.71,
+   "gold": "Z) mediating viral fusion and entry into the host",
+   "buzzes": [
+    [
+     3128.87,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "cat": "EARTH_SPACE",
+   "mc": true,
+   "start": 3189.37,
+   "end": 3206.43,
+   "gold": "Y) 125",
+   "buzzes": [
+    [
+     3206.19,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "cat": "PHYSICS",
+   "mc": true,
+   "start": 3284.75,
+   "end": 3299.87,
+   "gold": "W) mesons",
+   "buzzes": [
+    [
+     3299.43,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 37,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 3358.26,
+   "end": 3379.46,
+   "gold": "W) acyl chloride C=O stretch",
+   "buzzes": [
+    [
+     3379.35,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 38,
+   "cat": "ENERGY",
+   "mc": false,
+   "start": 3452.03,
+   "end": 3478.45,
+   "gold": "1 only",
+   "buzzes": [
+    [
+     3478.37,
+     "A",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 39,
+   "cat": "BIOLOGY",
+   "mc": false,
+   "start": 3542.78,
+   "end": null,
+   "gold": "clathrin",
+   "buzzes": [
+    [
+     3552.29,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 3561.01,
+    "end": 3570.16,
+    "buzz": [
+     3570.19,
+     "A",
+     true
+    ]
+   }
+  },
+  {
+   "n": 40,
+   "cat": "MATH",
+   "mc": true,
+   "start": 3648.62,
+   "end": null,
+   "gold": "Z) rotating it 90 degrees counterclockwise about the origin",
+   "buzzes": [
+    [
+     3665.72,
+     "B",
+     false
+    ]
+   ],
+   "reread": {
+    "start": 3675.24,
+    "end": 3697.28,
+    "buzz": [
+     3697.13,
+     "A",
+     false
+    ]
+   }
+  },
+  {
+   "n": 41,
+   "cat": "CHEMISTRY",
+   "mc": true,
+   "start": 3706.06,
+   "end": null,
+   "gold": "Y) Claisen condensation",
+   "buzzes": [
+    [
+     3720.98,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 42,
+   "cat": "EARTH_SPACE",
+   "mc": false,
+   "start": 3755.23,
+   "end": null,
+   "gold": "Pluto and Charon",
+   "buzzes": [
+    [
+     3766.57,
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "cat": "PHYSICS",
+   "mc": false,
+   "start": 3808.52,
+   "end": null,
+   "gold": "Z boson (Z0)",
+   "buzzes": [
+    [
+     3812.85,
+     "B",
+     true
+    ]
+   ]
+  }
+ ]
+}
