@@ -118,6 +118,11 @@ def _warm():
 
 @app.get("/")
 def index():
+    return HTMLResponse(Path("home.html").read_text())
+
+
+@app.get("/lab")
+def lab():
     return HTMLResponse(Path("lebot.html").read_text())
 
 
