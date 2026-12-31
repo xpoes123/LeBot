@@ -49,10 +49,11 @@
   `strong:True` buzzes when both models agree: new buzzes right 23 of 27 on NSBA 4 text, 0.7 s sooner, but no gain in replayed matches even with humans 1.5 s faster. Off by default.
 - Live site (main, PRs #67, #69, #70; 2026-12-31): `/` is `home.html`, an intro plus the Nevada 2019 replay as a reel of its 6 best buzzes (video stops on each buzz, spoken answer, Correct card; full match one button away). `/how` is the how-it-works page, charts drawn from the replay data. `/read` restyled. The question tool is at `/lab`. Spoken answers are Chatterbox's default voice, embedded in `home.html` (`VOICE`): swap when a better voice exists. Not on `moonshot` yet: merge main in before deploying it.
 - PR #66 (`vod-bench`) is open; the new player is on `moonshot`, which contains it and has no PR yet. The live site still runs the old player (7f5be98).
+- **Unseen test, 2019 national championship** (`rNc2Kflrm9k`, rounds 8+9, 43 tossups, test copy at eb8c9f3 not frozen a067336, nothing tuned on it): **124-96** (round 8 72-40, round 9 52-56). 25 right, 8 wrong (7 wrong interrupts, far more than on NSBA), 10 human first.
 
 ## Next
 1. David: OK to put the new player and `/duel` on the live site? Then play a real person; remove `lebot-staging` afterwards.
-2. An unseen test: nationals (`rNc2Kflrm9k`, audio downloaded, needs labels) or new packets.
+2. Decide whether the 2019 national final replaces Nevada on the front page (result under Now); needs a `vod_page.py` adapter for `/play` ticks and new notes/voices.
 3. Weak spots: lists (ordering pentane isomers was wrong in nearly every room), multiple choice won by humans before the choice is read.
 4. "W 500, x 5,000" (no comma after W) isn't recognised as choices.
 5. A real game against the stronger player with `/duel fast:True`, then read the `bar` lines in the log: does it go down, and does it pay?
